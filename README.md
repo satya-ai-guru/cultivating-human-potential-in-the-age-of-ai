@@ -3,6 +3,7 @@
 > **Subtitle:** *The Human Skills, Judgment, Agency, and Creativity That Will Define Our Future*
 > **Tagline:** *A practical guide to becoming more capable, creative, valuable, and human in an AI-powered world*
 > **Author:** Satya Gunampalli
+> **Live Interactive Edition:** https://cultivating-human-potential-in-the.vercel.app
 
 ---
 
