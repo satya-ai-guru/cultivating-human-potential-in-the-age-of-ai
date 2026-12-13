@@ -24,13 +24,19 @@ const dirsToLink = [
   ...manifest.parts.map((p) => p.slug),
 ];
 
+// Copy book directories cleanly on Vercel/CI; symlink locally for zero-duplication dev
+const useRealCopy = Boolean(process.env.VERCEL || process.env.CI);
 for (const dirName of dirsToLink) {
   const target = path.join(BOOK_ROOT, dirName);
   const linkPath = path.join(CONTENT_LINK_DIR, dirName);
   if (fs.existsSync(linkPath) || fs.lstatSync(linkPath, { throwIfNoEntry: false })) {
     fs.rmSync(linkPath, { recursive: true, force: true });
   }
-  fs.symlinkSync(target, linkPath, 'dir');
+  if (useRealCopy) {
+    fs.cpSync(target, linkPath, { recursive: true });
+  } else {
+    fs.symlinkSync(target, linkPath, 'dir');
+  }
 }
 
 // Helper to pick best hero image for a chapter (prefer raster .png/.jpg over .svg)
