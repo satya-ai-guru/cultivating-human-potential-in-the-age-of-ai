@@ -1,0 +1,82 @@
+{
+  "chapterNumber": 25,
+  "partNumber": 5,
+  "partTitle": "Reinventing Your Career in the Age of AI",
+  "slug": "ch-25-building-your-professional-identity-and-personal-brand",
+  "title": "Building Your Professional Identity and Personal Brand",
+  "subtitle": "How to escape the 291-applicant AI resume flood by reframing personal brand from loud self-promotion into public generosity, intellectual clarity, and a calm four-layer architecture of earned trust",
+  "status": "complete",
+  "wordCount": 2674,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When generative AI floods hiring queues with identical polished resumes and erodes trust in static claims, how do thoughtful, introverted students and professionals build a calm, authentic, and discoverable professional identity rooted in public generosity and earned trust?",
+  "capabilityStackLayers": [
+    "Level 2: AI Orchestration",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why a resume is no longer enough.",
+    "Defining your professional identity and positioning statement.",
+    "Identifying your distinctive strengths.",
+    "Communicating your professional philosophy.",
+    "Building an online presence.",
+    "LinkedIn as a professional discovery platform.",
+    "Personal websites and professional landing pages.",
+    "Writing articles and publishing ideas.",
+    "Developing credibility through consistent contributions.",
+    "Building a recognizable professional narrative."
+  ],
+  "keyTakeaways": [
+    "Static PDF resumes have hit a signal crisis: Ashby's 2026 report tracks 291 applications per hire (3.6%–4.7% interview conversion), LinkedIn sees ~8,200 applications per minute, 80% of hiring managers spot AI-written resumes (which are 3x more likely to fabricate claims at 74.8% vs. 24.6%), and Greenhouse's Nov 2026 report finds 90% of U.S. employers fear turning away real talent while 85% want applications to reveal who candidates actually are.",
+    "Reframe personal brand from vanity hype into public generosity, intellectual clarity, and earned trust—building from bedrock upward across Four Layers: (1) Core Philosophy & Values, (2) Distinctive Strengths at disciplinary intersections, (3) a plain-English Positioning Statement, and (4) three calm public surfaces (LinkedIn Discovery, an Owned One-Page Personal Hub, and Essays & Field Notes).",
+    "Follow Austin Kleon's Show Your Work! ethos ('You don't have to be a genius,' 'Think process, not product,' 'Share something small every day,' 'Teach what you know,' 'Don't turn into human spam') and William Zinsser's timeless rule ('Ultimately, the product that any writer has to sell is not the subject being written about, but who he or she is') to publish calmly without performative cringe.",
+    "Introverts hold a quiet superpower: pairing a clear positioning statement and one-page personal hub with three generous peer comments weekly and one honest fortnightly 'teach what you know' field note compounds into a recognizable narrative that lets recruiters and hiring leads discover your real judgment before a job is even posted.",
+    "Use AI strictly as a Socratic biographer and skeptical clarity editor—never to fabricate generic brand posts—building an unmistakable narrative that leads seamlessly into Chapter 26 (The Portfolio Career: Show What You Can Actually Do)."
+  ],
+  "featuredQuote": {
+    "text": "Ultimately, the product that any writer has to sell is not the subject being written about, but who he or she is.",
+    "author": "William Zinsser",
+    "source": "On Writing Well"
+  },
+  "tags": [
+    "professional-identity",
+    "personal-brand",
+    "positioning-statement",
+    "distinctive-strengths",
+    "professional-philosophy",
+    "linkedin-discovery",
+    "personal-website-hub",
+    "public-generosity",
+    "writing-in-public",
+    "earned-trust",
+    "introvert-friendly-visibility",
+    "resume-signal-crisis",
+    "capability-stack-level-2",
+    "capability-stack-level-4",
+    "capability-stack-level-5",
+    "flywheel-stages-4-5-6"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch25-hero-signal-in-the-sea.png",
+      "images/ch25-concept-identity-lighthouse.png",
+      "images/ch25-hero-signal-in-the-sea.svg",
+      "images/ch25-concept-identity-lighthouse.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch25-professional-identity-architecture.svg",
+      "diagrams/ch25-resume-vs-reputation-flywheel.svg"
+    ]
+  }
+}

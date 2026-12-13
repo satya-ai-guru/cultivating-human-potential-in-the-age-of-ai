@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1120" height="84" fill="#0F1E36"/>
+  <rect x="0" y="80" width="1120" height="4" fill="#0D9488"/>
+  <text x="36" y="36" fill="#FAF8F5" font-size="22" font-weight="700">The Zero-Burnout Sprint Engine: Daily Cadence, If–Then Triggers &amp; Small Wins</text>
+  <text x="36" y="62" fill="#CBD5E1" font-size="13.5">Systems over willpower (James Clear) · Implementation intentions (d = 0.65) · Weekly progress loops · Never Miss Twice</text>
+
+  <!-- ==================== TOP SECTION: 45-MINUTE DAILY CADENCE BAR ==================== -->
+  <g transform="translate(32, 104)" filter="url(#softShadow)">
+    <rect width="1056" height="176" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#0F1E36" font-size="15" font-weight="700">1. The 45-Minute Daily Sprint Block (Fits Inside a Busy Semester or Full-Time Workweek)</text>
+    <rect x="860" y="12" width="174" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="947" y="28" fill="#B45309" font-size="11.5" font-weight="700" text-anchor="middle">TOTAL: 45–60 MIN / DAY</text>
+
+    <!-- Proportional Segmented Timeline Bar (Total width = 1012px: 10m=225px, 25m=562px, 10m=225px) -->
+    <!-- Segment 1: 0–10 min -->
+    <rect x="22" y="48" width="222" height="42" rx="8" fill="#0D9488"/>
+    <text x="133" y="67" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">0–10 MIN · HUMAN FIRST</text>
+    <text x="133" y="83" fill="#CCFBF1" font-size="11" text-anchor="middle">Think before opening AI</text>
+
+    <!-- Segment 2: 10–35 min -->
+    <rect x="252" y="48" width="552" height="42" rx="8" fill="#D97706"/>
+    <text x="528" y="67" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">10–35 MIN · DEEP AI-AMPLIFIED PRACTICE &amp; BUILDING</text>
+    <text x="528" y="83" fill="#FEF3C7" font-size="11" text-anchor="middle">Study craft · interrogate AI · build workflow/prototype · draft public artifact</text>
+
+    <!-- Segment 3: 35–45 min -->
+    <rect x="812" y="48" width="222" height="42" rx="8" fill="#0F1E36"/>
+    <text x="923" y="67" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">35–45 MIN · REFLECT &amp; QUEUE</text>
+    <text x="923" y="83" fill="#CBD5E1" font-size="11" text-anchor="middle">Log decision &amp; next cue</text>
+
+    <!-- Three Detail Callouts Under the Segments -->
+    <rect x="22" y="102" width="222" height="58" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="34" y="122" fill="#0F766E" font-size="11.5" font-weight="700">Protect Cognitive Depth</text>
+    <text x="34" y="140" fill="#334155" font-size="11">Write 1 hypothesis or question</text>
+    <text x="34" y="153" fill="#334155" font-size="11">in your own words first.</text>
+
+    <rect x="252" y="102" width="552" height="58" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="266" y="122" fill="#B45309" font-size="11.5" font-weight="700">Single-Focus Creation (No Tab-Hopping)</text>
+    <text x="266" y="140" fill="#334155" font-size="11">Days 1–30: Deconstruct 1 exemplar + critique AI output. Days 31–60: Ship 1 workflow step or test.</text>
+    <text x="266" y="153" fill="#334155" font-size="11">Days 61–90: Draft 250 words of your article, record 1 demo clip, or send 2 thoughtful peer notes.</text>
+
+    <rect x="812" y="102" width="222" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="824" y="122" fill="#0F1E36" font-size="11.5" font-weight="700">Eliminate Tomorrow's Friction</text>
+    <text x="824" y="140" fill="#334155" font-size="11">Record 3-line progress log &amp;</text>
+    <text x="824" y="153" fill="#334155" font-size="11">leave tomorrow's 1st task open.</text>
+  </g>
+
+  <!-- ==================== BOTTOM THREE CARDS ==================== -->
+  <!-- Card A: Gollwitzer If-Then Implementation Intentions -->
+  <g transform="translate(32, 300)" filter="url(#softShadow)">
+    <rect width="340" height="296" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="340" height="46" rx="12" fill="#0D9488"/>
+    <rect y="34" width="340" height="12" fill="#0D9488"/>
+    <text x="18" y="29" fill="#FFFFFF" font-size="14.5" font-weight="700">2. If–Then Implementation Triggers</text>
+
+    <rect x="16" y="58" width="308" height="36" rx="6" fill="#F0FDFA"/>
+    <text x="26" y="74" fill="#0F766E" font-size="11" font-weight="700">Gollwitzer &amp; Sheeran (2006) Meta-Analysis</text>
+    <text x="26" y="88" fill="#334155" font-size="10.8">94 studies · 8,000+ people · d = 0.65 effect size</text>
+
+    <!-- 3 Concrete If-Then Trigger Rows -->
+    <g transform="translate(16, 108)">
+      <rect width="308" height="50" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="20" fill="#0F766E" font-size="11" font-weight="700">IF (Student): I finish my last Tuesday class,</text>
+      <text x="12" y="38" fill="#1E293B" font-size="11.2">THEN I spend 45 min in the library before home.</text>
+    </g>
+
+    <g transform="translate(16, 168)">
+      <rect width="308" height="50" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="20" fill="#0F766E" font-size="11" font-weight="700">IF (Full-Time): I pour my 6:30 AM coffee,</text>
+      <text x="12" y="38" fill="#1E293B" font-size="11.2">THEN I run 45 min before checking work email.</text>
+    </g>
+
+    <g transform="translate(16, 228)">
+      <rect width="308" height="52" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="20" fill="#0F766E" font-size="11" font-weight="700">IF (Obstacle): An AI bug stalls me past 15 min,</text>
+      <text x="12" y="38" fill="#1E293B" font-size="11.2">THEN I log the error &amp; ask 1 peer or AI coach.</text>
+    </g>
+  </g>
+
+  <!-- Card B: Amabile & Kramer Weekly Small-Win Checkpoint -->
+  <g transform="translate(390, 300)" filter="url(#softShadow)">
+    <rect width="340" height="296" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="340" height="46" rx="12" fill="#D97706"/>
+    <rect y="34" width="340" height="12" fill="#D97706"/>
+    <text x="18" y="29" fill="#FFFFFF" font-size="14.5" font-weight="700">3. Weekly Small-Win Checkpoint</text>
+
+    <rect x="16" y="58" width="308" height="36" rx="6" fill="#FFFBEB"/>
+    <text x="26" y="74" fill="#B45309" font-size="11" font-weight="700">Amabile &amp; Kramer (2011) Progress Principle</text>
+    <text x="26" y="88" fill="#334155" font-size="10.8">~12,000 diary entries · Setbacks hit 2–3x harder</text>
+
+    <!-- Weekly Loop Visual Steps -->
+    <g transform="translate(16, 108)">
+      <rect width="308" height="44" rx="7" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+      <circle cx="22" cy="22" r="11" fill="#D97706"/>
+      <text x="22" y="26" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">1</text>
+      <text x="42" y="19" fill="#0F1E36" font-size="11.5" font-weight="700">Name 1 Concrete Shipped Win</text>
+      <text x="42" y="34" fill="#475569" font-size="10.8">A note, prototype screen, test, or conversation.</text>
+    </g>
+
+    <g transform="translate(16, 162)">
+      <rect width="308" height="44" rx="7" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.2"/>
+      <circle cx="22" cy="22" r="11" fill="#D97706"/>
+      <text x="22" y="26" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">2</text>
+      <text x="42" y="19" fill="#0F1E36" font-size="11.5" font-weight="700">Spot 1 Friction Point Honestly</text>
+      <text x="42" y="34" fill="#475569" font-size="10.8">Shrink scope—never blame character (Dweck).</text>
+    </g>
+
+    <g transform="translate(16, 216)">
+      <rect width="308" height="64" rx="7" fill="#0F1E36"/>
+      <text x="14" y="21" fill="#FCD34D" font-size="10.8" font-weight="700">FRIDAY 20-MINUTE RITUAL</text>
+      <text x="14" y="39" fill="#FAF8F5" font-size="11.5">Celebrate your micro-milestone aloud or with</text>
+      <text x="14" y="54" fill="#FAF8F5" font-size="11.5">an accountability partner to fuel inner work life.</text>
+    </g>
+  </g>
+
+  <!-- Card C: Burnout Recovery & Never Miss Twice Rule -->
+  <g transform="translate(748, 300)" filter="url(#softShadow)">
+    <rect width="340" height="296" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="340" height="46" rx="12" fill="#E05A47"/>
+    <rect y="34" width="340" height="12" fill="#E05A47"/>
+    <text x="18" y="29" fill="#FFFFFF" font-size="14.5" font-weight="700">4. Zero-Burnout Recovery Protocol</text>
+
+    <rect x="16" y="58" width="308" height="36" rx="6" fill="#FEF2F2"/>
+    <text x="26" y="74" fill="#B91C1C" font-size="11" font-weight="700">Lally et al. (2009) Resilience Finding</text>
+    <text x="26" y="88" fill="#334155" font-size="10.8">Missing 1 single day did NOT derail habit formation</text>
+
+    <!-- Rule 1 -->
+    <g transform="translate(16, 108)">
+      <rect width="308" height="54" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="20" fill="#B91C1C" font-size="11.5" font-weight="700">Rule 1: Never Miss Twice</text>
+      <text x="12" y="37" fill="#334155" font-size="11">Exams, family emergencies, or travel happen.</text>
+      <text x="12" y="49" fill="#334155" font-size="11">Drop guilt immediately—just return tomorrow.</text>
+    </g>
+
+    <!-- Rule 2 -->
+    <g transform="translate(16, 172)">
+      <rect width="308" height="54" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="20" fill="#0F766E" font-size="11.5" font-weight="700">Rule 2: 10-Min Minimum Viable Day</text>
+      <text x="12" y="37" fill="#334155" font-size="11">On chaotic days, shrink to 10 min: read 1 page,</text>
+      <text x="12" y="49" fill="#334155" font-size="11">test 1 prompt, or write 3 lines in your journal.</text>
+    </g>
+
+    <!-- Rule 3 -->
+    <g transform="translate(16, 236)">
+      <rect width="308" height="44" rx="7" fill="#0F1E36"/>
+      <text x="154" y="19" fill="#FCA5A5" font-size="10.8" font-weight="700" text-anchor="middle">THE SUSTAINABILITY PROMISE</text>
+      <text x="154" y="35" fill="#FAF8F5" font-size="11.5" text-anchor="middle">5–6 steady days/week beats 2 weeks of burnout.</text>
+    </g>
+  </g>
+</svg>

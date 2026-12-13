@@ -1,0 +1,331 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Sunlit glass-and-timber studio observatory where a calm solo creator works at the center surrounded by five organized orbital stations: a library archive, a research telescope, a drafting loom, a project clockwork board, and a welcoming sunlit client bridge">
+  <defs>
+    <!-- Sky and sunlit backdrop -->
+    <linearGradient id="skyWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4DC"/>
+      <stop offset="52%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navyFrame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#162B4D"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="timberWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C88A4B"/>
+      <stop offset="55%" stop-color="#A66B32"/>
+      <stop offset="100%" stop-color="#7C4D21"/>
+    </linearGradient>
+    <linearGradient id="timberDeck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E7D8C1"/>
+      <stop offset="100%" stop-color="#D4BEA0"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="amberGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="coralAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EE7260"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="glassPane" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E2F4F2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F1E36" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.14"/>
+    </filter>
+    <filter id="amberGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Architectural Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#skyWarm)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sunHalo)"/>
+
+  <!-- Distant Horizon Silhouette (Calm City & Hills beyond Glass Dome) -->
+  <path d="M 54 430 Q 240 385 430 412 T 860 404 T 1226 426 L 1226 520 L 54 520 Z" fill="#E6DEC9" opacity="0.65"/>
+  <path d="M 54 452 Q 300 418 560 440 T 1010 426 T 1226 446 L 1226 530 L 54 530 Z" fill="#D8CEBA" opacity="0.55"/>
+
+  <!-- Glass-and-Timber Observatory Dome Ribs -->
+  <g stroke="#0F1E36" fill="none" opacity="0.18">
+    <path d="M 110 540 C 110 175 340 48 640 48 C 940 48 1170 175 1170 540" stroke-width="4"/>
+    <path d="M 210 540 C 210 215 395 72 640 72 C 885 72 1070 215 1070 540" stroke-width="2.5"/>
+    <path d="M 340 540 C 340 260 465 98 640 98 C 815 98 940 260 940 540" stroke-width="2"/>
+    <path d="M 128 310 Q 640 205 1152 310" stroke-width="2"/>
+    <path d="M 114 415 Q 640 340 1166 415" stroke-width="2"/>
+  </g>
+
+  <!-- Glass Shimmer Panes -->
+  <polygon points="180,190 360,92 430,118 238,245" fill="url(#glassPane)"/>
+  <polygon points="880,104 1058,186 1015,244 834,142" fill="url(#glassPane)"/>
+
+  <!-- Observatory Sunburst Oculus at Top Center -->
+  <g transform="translate(640, 114)">
+    <circle cx="0" cy="0" r="68" fill="#FAF8F5" stroke="#D97706" stroke-width="3" opacity="0.92"/>
+    <circle cx="0" cy="0" r="54" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="0" cy="0" r="38" fill="#0F1E36"/>
+    <polygon points="0,-24 20,0 0,24 -20,0" fill="none" stroke="#D97706" stroke-width="2.6"/>
+    <circle cx="0" cy="0" r="9" fill="#14B8A6"/>
+    <circle cx="0" cy="0" r="4" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Side Architectural Navy & Brass Framing Pillars -->
+  <rect x="0" y="0" width="54" height="720" fill="url(#navyFrame)"/>
+  <rect x="1226" y="0" width="54" height="720" fill="url(#navyFrame)"/>
+  <rect x="54" y="0" width="6" height="720" fill="url(#amberGold)"/>
+  <rect x="1220" y="0" width="6" height="720" fill="url(#amberGold)"/>
+  <rect x="0" y="0" width="1280" height="24" fill="url(#navyFrame)"/>
+  <rect x="54" y="24" width="1172" height="4" fill="#D97706"/>
+
+  <!-- Observatory Floor & Concentric Timber/Stone Rings -->
+  <ellipse cx="640" cy="560" rx="640" ry="185" fill="url(#timberDeck)"/>
+  <ellipse cx="640" cy="554" rx="540" ry="148" fill="none" stroke="#B79E7E" stroke-width="2"/>
+  <ellipse cx="640" cy="554" rx="430" ry="116" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="10 8" opacity="0.65"/>
+  <ellipse cx="640" cy="554" rx="285" ry="76" fill="none" stroke="#D97706" stroke-width="2.4" opacity="0.72"/>
+  <ellipse cx="640" cy="554" rx="172" ry="46" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+
+  <!-- Orbital Flow Arcs Connecting Central Creator to All 5 Stations & Oculus -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Station 1 (Library Archive) to Center -->
+    <path d="M 220 458 Q 375 492 528 518" stroke="#0D9488" stroke-width="3.2"/>
+    <path d="M 220 458 Q 375 492 528 518" stroke="#FAF8F5" stroke-width="1.2" stroke-dasharray="6 10"/>
+    <!-- Station 2 (Research Telescope) to Center -->
+    <path d="M 358 318 Q 472 396 566 476" stroke="#D97706" stroke-width="3.2"/>
+    <!-- Station 3 (Drafting Loom) to Center -->
+    <path d="M 640 290 L 640 434" stroke="#0D9488" stroke-width="3.2"/>
+    <!-- Station 4 (Project Clockwork) to Center -->
+    <path d="M 922 318 Q 808 396 714 476" stroke="#E05A47" stroke-width="3.2"/>
+    <!-- Station 5 (Sunlit Client Bridge) to Center -->
+    <path d="M 1060 458 Q 905 492 752 518" stroke="#D97706" stroke-width="3.2"/>
+
+    <!-- Upper Harmonic Arcs Converging into Oculus -->
+    <path d="M 200 374 Q 260 175 572 114" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="8 6" opacity="0.75"/>
+    <path d="M 358 232 Q 450 142 578 122" stroke="#D97706" stroke-width="2.2" opacity="0.8"/>
+    <path d="M 640 182 L 640 218" stroke="#0D9488" stroke-width="2.6"/>
+    <path d="M 922 232 Q 830 142 702 122" stroke="#E05A47" stroke-width="2.2" opacity="0.8"/>
+    <path d="M 1080 374 Q 1020 175 708 114" stroke="#D97706" stroke-width="2.2" stroke-dasharray="8 6" opacity="0.75"/>
+  </g>
+
+  <!-- Glowing Amber Approval Nodes Along Flow Paths -->
+  <g filter="url(#amberGlow)">
+    <circle cx="388" cy="494" r="7" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="468" cy="402" r="7" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="640" cy="378" r="7" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="812" cy="402" r="7" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="892" cy="494" r="7" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- STATION 1 (FAR LEFT): LIBRARY ARCHIVE / KNOWLEDGE VAULT               -->
+  <!-- ===================================================================== -->
+  <g transform="translate(200, 444)" filter="url(#cardShadow)">
+    <!-- Platform -->
+    <ellipse cx="0" cy="46" rx="108" ry="28" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+    <ellipse cx="0" cy="40" rx="96" ry="22" fill="#FAF8F5"/>
+    <!-- Timber & Navy Library Case -->
+    <rect x="-74" y="-66" width="148" height="104" rx="12" fill="url(#navyFrame)" stroke="#0D9488" stroke-width="3"/>
+    <rect x="-64" y="-56" width="128" height="84" rx="8" fill="#183259"/>
+    <!-- Shelving Lines -->
+    <rect x="-56" y="-18" width="112" height="5" rx="2" fill="url(#timberWarm)"/>
+    <rect x="-56" y="16" width="112" height="5" rx="2" fill="url(#timberWarm)"/>
+    <!-- Organized Color-Coded Knowledge Volumes (Row 1) -->
+    <rect x="-50" y="-48" width="14" height="30" rx="2" fill="#0D9488"/>
+    <rect x="-33" y="-44" width="11" height="26" rx="2" fill="#D97706"/>
+    <rect x="-19" y="-50" width="16" height="32" rx="2" fill="#FAF8F5"/>
+    <rect x="0" y="-45" width="13" height="27" rx="2" fill="#E05A47"/>
+    <rect x="16" y="-49" width="15" height="31" rx="2" fill="#14B8A6"/>
+    <rect x="34" y="-43" width="14" height="25" rx="2" fill="#F59E0B"/>
+    <!-- Row 2 Books & Index Cards -->
+    <rect x="-50" y="-10" width="18" height="26" rx="2" fill="#F59E0B"/>
+    <rect x="-28" y="-12" width="12" height="28" rx="2" fill="#0D9488"/>
+    <rect x="-13" y="-8" width="16" height="24" rx="2" fill="#475569"/>
+    <rect x="7" y="-12" width="22" height="28" rx="3" fill="#FAF8F5"/>
+    <line x1="12" y1="-4" x2="24" y2="-4" stroke="#0F1E36" stroke-width="2.2"/>
+    <line x1="12" y1="3" x2="22" y2="3" stroke="#0D9488" stroke-width="2.2"/>
+    <rect x="33" y="-10" width="16" height="26" rx="2" fill="#E05A47"/>
+    <!-- Top Arch Accent -->
+    <path d="M -52 -66 Q 0 -92 52 -66" fill="#0D9488" stroke="#0F1E36" stroke-width="2.5"/>
+    <circle cx="0" cy="-73" r="6" fill="#FAF8F5"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- STATION 2 (MID-LEFT): RESEARCH TELESCOPE                              -->
+  <!-- ===================================================================== -->
+  <g transform="translate(358, 294)" filter="url(#cardShadow)">
+    <ellipse cx="0" cy="42" rx="98" ry="25" fill="#0F1E36" stroke="#0D9488" stroke-width="3"/>
+    <ellipse cx="0" cy="36" rx="86" ry="19" fill="#FAF8F5"/>
+    <!-- Observatory Pod -->
+    <path d="M -70 30 L -70 -36 Q 0 -76 70 -36 L 70 30 Z" fill="url(#navyFrame)" stroke="#D97706" stroke-width="3"/>
+    <path d="M -58 24 L -58 -30 Q 0 -62 58 -30 L 58 24 Z" fill="#183259"/>
+    <!-- Brass & Teal Tripod + Research Telescope -->
+    <line x1="-18" y1="22" x2="0" y2="-8" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+    <line x1="18" y1="22" x2="0" y2="-8" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="24" x2="0" y2="-6" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Telescope Barrel -->
+    <g transform="translate(0, -14) rotate(-28)">
+      <rect x="-42" y="-10" width="76" height="20" rx="5" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+      <rect x="24" y="-13" width="16" height="26" rx="4" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="-48" y="-6" width="10" height="12" rx="2" fill="#E05A47"/>
+      <circle cx="38" cy="0" r="8" fill="#FAF8F5" opacity="0.88"/>
+    </g>
+    <!-- Star Signal Rays -->
+    <circle cx="40" cy="-42" r="5" fill="#FDE68A"/>
+    <line x1="28" y1="-34" x2="36" y2="-39" stroke="#FDE68A" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- STATION 3 (TOP CENTER): DRAFTING LOOM / CONTENT & QUALITY CRAFT       -->
+  <!-- ===================================================================== -->
+  <g transform="translate(640, 266)" filter="url(#cardShadow)">
+    <ellipse cx="0" cy="44" rx="108" ry="26" fill="#0F1E36" stroke="#0D9488" stroke-width="3"/>
+    <ellipse cx="0" cy="38" rx="96" ry="20" fill="#FAF8F5"/>
+    <!-- Timber & Teal Loom Frame -->
+    <path d="M -78 32 L -78 -38 Q 0 -76 78 -38 L 78 32 Z" fill="url(#tealGlow)" stroke="#0F1E36" stroke-width="3"/>
+    <rect x="-64" y="-36" width="128" height="64" rx="8" fill="#0F1E36"/>
+    <!-- Vertical Warp Threads -->
+    <g stroke="#FAF8F5" stroke-width="1.6" opacity="0.55">
+      <line x1="-42" y1="-28" x2="-42" y2="20"/>
+      <line x1="-25" y1="-28" x2="-25" y2="20"/>
+      <line x1="-8" y1="-28" x2="-8" y2="20"/>
+      <line x1="8" y1="-28" x2="8" y2="20"/>
+      <line x1="25" y1="-28" x2="25" y2="20"/>
+      <line x1="42" y1="-28" x2="42" y2="20"/>
+    </g>
+    <!-- Woven Golden & Cream Manuscript Tapestry -->
+    <rect x="-48" y="-18" width="96" height="9" rx="4" fill="#D97706"/>
+    <rect x="-48" y="-4" width="96" height="9" rx="4" fill="#FAF8F5"/>
+    <rect x="-48" y="10" width="96" height="9" rx="4" fill="#E05A47"/>
+    <!-- Brass Shuttle / Nib Centerpiece -->
+    <polygon points="-24,-10 0,-22 24,-10 0,2" fill="#F59E0B" stroke="#0F1E36" stroke-width="2.2"/>
+    <circle cx="0" cy="-10" r="4" fill="#0F1E36"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- STATION 4 (MID-RIGHT): PROJECT CLOCKWORK BOARD                        -->
+  <!-- ===================================================================== -->
+  <g transform="translate(922, 294)" filter="url(#cardShadow)">
+    <ellipse cx="0" cy="42" rx="98" ry="25" fill="#0F1E36" stroke="#E05A47" stroke-width="3"/>
+    <ellipse cx="0" cy="36" rx="86" ry="19" fill="#FAF8F5"/>
+    <!-- Coral & Navy Board -->
+    <path d="M -70 30 L -70 -36 Q 0 -76 70 -36 L 70 30 Z" fill="url(#coralAccent)" stroke="#0F1E36" stroke-width="3"/>
+    <rect x="-56" y="-36" width="112" height="60" rx="8" fill="#0F1E36"/>
+    <!-- Three Kanban / Milestone Columns -->
+    <rect x="-48" y="-26" width="28" height="42" rx="4" fill="#1E3A5F"/>
+    <rect x="-14" y="-26" width="28" height="42" rx="4" fill="#1E3A5F"/>
+    <rect x="20" y="-26" width="28" height="42" rx="4" fill="#1E3A5F"/>
+    <!-- Cards -->
+    <rect x="-44" y="-20" width="20" height="8" rx="2" fill="#FAF8F5"/>
+    <rect x="-44" y="-8" width="20" height="8" rx="2" fill="#0D9488"/>
+    <rect x="-10" y="-20" width="20" height="8" rx="2" fill="#D97706"/>
+    <rect x="-10" y="-8" width="20" height="8" rx="2" fill="#FAF8F5"/>
+    <rect x="24" y="-20" width="20" height="8" rx="2" fill="#14B8A6"/>
+    <!-- Interlocking Clockwork Gear -->
+    <g transform="translate(34, 4)">
+      <circle cx="0" cy="0" r="11" fill="#F59E0B" stroke="#0F1E36" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4.5" fill="#0F1E36"/>
+    </g>
+    <g transform="translate(-34, 8)">
+      <circle cx="0" cy="0" r="7" fill="#E05A47" stroke="#FAF8F5" stroke-width="1.6"/>
+      <circle cx="0" cy="0" r="2.5" fill="#FAF8F5"/>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- STATION 5 (FAR RIGHT): WELCOMING SUNLIT CLIENT BRIDGE                 -->
+  <!-- ===================================================================== -->
+  <g transform="translate(1080, 444)" filter="url(#cardShadow)">
+    <ellipse cx="0" cy="46" rx="108" ry="28" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+    <ellipse cx="0" cy="40" rx="96" ry="22" fill="#FAF8F5"/>
+    <!-- Sunlit Bridge Pavilion -->
+    <rect x="-74" y="-66" width="148" height="104" rx="12" fill="url(#navyFrame)" stroke="#D97706" stroke-width="3"/>
+    <rect x="-64" y="-56" width="128" height="84" rx="8" fill="#FFF8EA"/>
+    <!-- Warm Sunrise Arch Behind Bridge -->
+    <circle cx="0" cy="-16" r="32" fill="#FDE68A"/>
+    <circle cx="0" cy="-16" r="20" fill="#F59E0B" opacity="0.8"/>
+    <!-- Teal Water Below Bridge -->
+    <rect x="-64" y="6" width="128" height="22" rx="4" fill="#0D9488"/>
+    <path d="M -54 15 Q -32 10 -10 15 T 34 15 T 58 15" fill="none" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+    <!-- Graceful Timber & Brass Bridge Arch -->
+    <path d="M -60 8 Q 0 -32 60 8" fill="none" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -60 2 Q 0 -38 60 2" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+    <!-- Vertical Bridge Cables -->
+    <line x1="-34" y1="-10" x2="-34" y2="6" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="0" y1="-22" x2="0" y2="6" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="34" y1="-10" x2="34" y2="6" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Two Friendly Geometric Figures Meeting on the Bridge -->
+    <circle cx="-16" cy="-18" r="6" fill="#0F1E36"/>
+    <path d="M -22 -10 L -10 -10 L -12 2 L -20 2 Z" fill="#0D9488"/>
+    <circle cx="16" cy="-18" r="6" fill="#0F1E36"/>
+    <path d="M 10 -10 L 22 -10 L 20 2 L 12 2 Z" fill="#E05A47"/>
+    <!-- Top Arch Accent -->
+    <path d="M -52 -66 Q 0 -92 52 -66" fill="#D97706" stroke="#0F1E36" stroke-width="2.5"/>
+    <circle cx="0" cy="-73" r="6" fill="#FAF8F5"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTERPIECE: CALM SOLO CREATOR AT SUNLIT TIMBER STUDIO DESK           -->
+  <!-- ===================================================================== -->
+  <g transform="translate(640, 526)" filter="url(#softShadow)">
+    <!-- Stepped Timber Pedestal -->
+    <ellipse cx="0" cy="96" rx="146" ry="32" fill="#7C4D21"/>
+    <ellipse cx="0" cy="88" rx="138" ry="29" fill="url(#timberWarm)" stroke="#0F1E36" stroke-width="2.5"/>
+    <ellipse cx="0" cy="76" rx="116" ry="23" fill="#FAF8F5" stroke="#D97706" stroke-width="2"/>
+
+    <!-- Minimalist Chair Back -->
+    <rect x="-38" y="-26" width="76" height="58" rx="14" fill="#475569" stroke="#0F1E36" stroke-width="2.5"/>
+
+    <!-- Calm Solo Creator Silhouette (Warm Editorial Geometry) -->
+    <!-- Torso / Tailored Navy Jacket with Teal Collar -->
+    <path d="M -46 38 C -44 -2 -26 -20 0 -20 C 26 -20 44 -2 46 38 Z" fill="#0F1E36"/>
+    <polygon points="-14,-20 0,8 14,-20" fill="#0D9488"/>
+    <polygon points="-6,-20 0,-4 6,-20" fill="#FAF8F5"/>
+    <!-- Shoulders & Poised Arms Reaching to Desk -->
+    <path d="M -42 12 L -70 36 L -50 46 L -28 24 Z" fill="#162B4D"/>
+    <path d="M 42 12 L 70 36 L 50 46 L 28 24 Z" fill="#162B4D"/>
+    <!-- Head & Calm Halo -->
+    <circle cx="0" cy="-48" r="24" fill="#C68B66" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -23 -52 C -22 -74 22 -74 23 -52 C 14 -62 -14 -62 -23 -52 Z" fill="#0F1E36"/>
+    <!-- Subtle Golden Clarity Ring Behind Head -->
+    <circle cx="0" cy="-48" r="34" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5 5" opacity="0.8"/>
+
+    <!-- Curved Timber Architect's Studio Desk -->
+    <path d="M -112 36 Q 0 18 112 36 L 122 62 Q 0 46 -122 62 Z" fill="url(#timberWarm)" stroke="#0F1E36" stroke-width="2.8"/>
+    <path d="M -118 62 L -102 88 L -88 88 L -100 60 Z" fill="#0F1E36"/>
+    <path d="M 118 62 L 102 88 L 88 88 L 100 60 Z" fill="#0F1E36"/>
+
+    <!-- Desk Items: Clean Open Notebook, Glowing Amber Compass, Sleek Screen & Ceramic Cup -->
+    <!-- Sleek Minimalist Laptop / Console -->
+    <polygon points="-32,26 32,26 26,-4 -26,-4" fill="#0F1E36" stroke="#0D9488" stroke-width="2.2"/>
+    <polygon points="-24,20 24,20 20,2 -20,2" fill="#14B8A6" opacity="0.85"/>
+    <rect x="-14" y="6" width="28" height="3.5" rx="1.5" fill="#FAF8F5"/>
+    <rect x="-14" y="12" width="18" height="3.5" rx="1.5" fill="#FDE68A"/>
+    <!-- Open Cream Sketchbook (Left) -->
+    <polygon points="-92,38 -52,32 -46,48 -88,52" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="-70" y1="35" x2="-67" y2="50" stroke="#475569" stroke-width="1.5"/>
+    <!-- Warm Ceramic Mug (Right) -->
+    <rect x="64" y="26" width="16" height="18" rx="3" fill="#E05A47" stroke="#0F1E36" stroke-width="1.8"/>
+    <path d="M 80 30 Q 87 30 87 35 Q 87 40 80 40" fill="none" stroke="#0F1E36" stroke-width="1.8"/>
+    <!-- Plant Sprig on Desk -->
+    <circle cx="94" cy="38" r="7" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.6"/>
+    <path d="M 94 34 Q 88 22 96 18 Q 100 26 94 34 Z" fill="#0D9488"/>
+    <path d="M 95 34 Q 104 24 106 20 Q 106 30 95 34 Z" fill="#14B8A6"/>
+  </g>
+</svg>

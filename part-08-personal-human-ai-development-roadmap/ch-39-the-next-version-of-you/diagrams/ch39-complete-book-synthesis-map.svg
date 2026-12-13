@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Grand Synthesis Map uniting Signature Framework 1 The Human-AI Capability Stack, Signature Framework 2 The Opportunity Flywheel, Beginner's Mind and Purpose at the center, and all 8 Parts of Cultivating Human Potential in the Age of AI">
+  <defs>
+    <filter id="softElev" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Cream Background & Crisp Border -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="16" y="16" width="1088" height="588" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1088" height="6" rx="3" fill="url(#ribbonGrad)"/>
+
+  <!-- Header -->
+  <text x="560" y="52" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#0D9488">GRAND FINALE SYNTHESIS · ALL 8 PARTS &amp; 39 CHAPTERS</text>
+  <text x="560" y="80" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="24" font-weight="700" fill="#0F1E36">Cultivating Human Potential: Complete Book Architecture</text>
+  <text x="560" y="102" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#475569">How the Capability Stack (Depth) and the Opportunity Flywheel (Momentum) unite around Beginner's Mind &amp; Purpose</text>
+
+  <!-- LEFT PANEL: SIGNATURE FRAMEWORK 1 — THE HUMAN-AI CAPABILITY STACK -->
+  <g transform="translate(36, 124)" filter="url(#softElev)">
+    <rect x="0" y="0" width="326" height="372" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+    <text x="163" y="26" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#0D9488">SIGNATURE FRAMEWORK 1</text>
+    <text x="163" y="46" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0F1E36">The Human-AI Capability Stack</text>
+
+    <!-- L5: Vision & Purpose -->
+    <rect x="18" y="64" width="290" height="52" rx="7" fill="#E05A47"/>
+    <text x="32" y="85" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FDECE9">LEVEL 5 · COMPASS</text>
+    <text x="32" y="104" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Vision &amp; Purpose (Part VII)</text>
+
+    <!-- L4: Human Judgment -->
+    <rect x="18" y="124" width="290" height="52" rx="7" fill="#D97706"/>
+    <text x="32" y="145" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FEF3C7">LEVEL 4 · STEWARDSHIP</text>
+    <text x="32" y="164" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Human Judgment &amp; Wisdom (Parts II–III)</text>
+
+    <!-- L3: Cognitive Depth -->
+    <rect x="18" y="184" width="290" height="52" rx="7" fill="#0F1E36"/>
+    <text x="32" y="205" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#CBD5E1">LEVEL 3 · ORIGINALITY</text>
+    <text x="32" y="224" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Cognitive Depth &amp; Taste (Parts I–II)</text>
+
+    <!-- L2: AI Orchestration -->
+    <rect x="18" y="244" width="290" height="52" rx="7" fill="#0D9488"/>
+    <text x="32" y="265" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#CCFBF1">LEVEL 2 · MULTIPLIER</text>
+    <text x="32" y="284" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">AI Orchestration &amp; Building (Part IV)</text>
+
+    <!-- L1: AI Literacy -->
+    <rect x="18" y="304" width="290" height="52" rx="7" fill="#475569"/>
+    <text x="32" y="325" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">LEVEL 1 · BASELINE</text>
+    <text x="32" y="344" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">AI Literacy &amp; Fluency (Part IV)</text>
+  </g>
+
+  <!-- Bidirectional Connector Left <-> Center -->
+  <g transform="translate(366, 302)">
+    <line x1="2" y1="8" x2="28" y2="8" stroke="#0F1E36" stroke-width="2.2"/>
+    <polygon points="24,2 34,8 24,14" fill="#0F1E36"/>
+    <polygon points="8,2 -2,8 8,14" fill="#0D9488"/>
+  </g>
+
+  <!-- CENTER HUB: THE NEXT VERSION OF YOU -->
+  <g transform="translate(404, 124)" filter="url(#softElev)">
+    <rect x="0" y="0" width="312" height="372" rx="12" fill="#0F1E36"/>
+    <rect x="10" y="10" width="292" height="352" rx="8" fill="none" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.45"/>
+
+    <text x="156" y="36" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#F59E0B">THE HUMAN CORE</text>
+    <text x="156" y="62" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="20" font-weight="700" fill="#FFFFFF">The Next Version of You</text>
+
+    <!-- Central Emblem Circle -->
+    <circle cx="156" cy="148" r="68" fill="#1B3256" stroke="#14B8A6" stroke-width="2.5"/>
+    <circle cx="156" cy="148" r="57" fill="none" stroke="#F59E0B" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <text x="156" y="136" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.4" fill="#F59E0B">BEGINNER'S MIND</text>
+    <text x="156" y="154" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FFFFFF">&amp; PURPOSE</text>
+    <text x="156" y="172" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" fill="#99F6E4">Permanent Beta</text>
+
+    <!-- 4 Quadrants of Personal Agency -->
+    <rect x="22" y="226" width="128" height="52" rx="7" fill="#1B3256" stroke="#0D9488" stroke-width="1"/>
+    <text x="86" y="248" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#14B8A6">1. LEARN</text>
+    <text x="86" y="266" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Curiosity &amp; Depth</text>
+
+    <rect x="162" y="226" width="128" height="52" rx="7" fill="#1B3256" stroke="#D97706" stroke-width="1"/>
+    <text x="226" y="248" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#F59E0B">2. BUILD</text>
+    <text x="226" y="266" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Creation = Confidence</text>
+
+    <rect x="22" y="290" width="128" height="52" rx="7" fill="#1B3256" stroke="#E05A47" stroke-width="1"/>
+    <text x="86" y="312" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#F07B67">3. LEAD</text>
+    <text x="86" y="330" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Care &amp; Mentorship</text>
+
+    <rect x="162" y="290" width="128" height="52" rx="7" fill="#1B3256" stroke="#94A3B8" stroke-width="1"/>
+    <text x="226" y="312" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4. ADAPT</text>
+    <text x="226" y="330" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Next 1,000 Days OS</text>
+  </g>
+
+  <!-- Bidirectional Connector Center <-> Right -->
+  <g transform="translate(720, 302)">
+    <line x1="2" y1="8" x2="28" y2="8" stroke="#0F1E36" stroke-width="2.2"/>
+    <polygon points="24,2 34,8 24,14" fill="#D97706"/>
+    <polygon points="8,2 -2,8 8,14" fill="#0F1E36"/>
+  </g>
+
+  <!-- RIGHT PANEL: SIGNATURE FRAMEWORK 2 — THE OPPORTUNITY FLYWHEEL -->
+  <g transform="translate(758, 124)" filter="url(#softElev)">
+    <rect x="0" y="0" width="326" height="372" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+    <text x="163" y="26" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#D97706">SIGNATURE FRAMEWORK 2</text>
+    <text x="163" y="46" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0F1E36">The Opportunity Flywheel</text>
+
+    <!-- Subtle Vertical Spine Connecting 6 Stages + Loop Back Arrow -->
+    <line x1="42" y1="84" x2="42" y2="336" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Loop-back curve on far right -->
+    <path d="M294 332 L308 332 L308 82 L294 82" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="296,77 286,82 296,87" fill="#D97706"/>
+
+    <!-- Stage 1 -->
+    <circle cx="42" cy="82" r="14" fill="#0F1E36"/>
+    <text x="42" y="87" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="66" y="64" width="222" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="78" y="80" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Learn Deeply</text>
+    <text x="78" y="94" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">Mental models &amp; curiosity (Parts I–II)</text>
+
+    <!-- Stage 2 -->
+    <circle cx="42" cy="132" r="14" fill="#0D9488"/>
+    <text x="42" y="137" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+    <rect x="66" y="114" width="222" height="36" rx="6" fill="#E6F6F4" stroke="#99F6E4" stroke-width="1.2"/>
+    <text x="78" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Think Critically</text>
+    <text x="78" y="144" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">Taste, systems &amp; judgment (Parts II–III)</text>
+
+    <!-- Stage 3 -->
+    <circle cx="42" cy="182" r="14" fill="#D97706"/>
+    <text x="42" y="187" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+    <rect x="66" y="164" width="222" height="36" rx="6" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.2"/>
+    <text x="78" y="180" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Build</text>
+    <text x="78" y="194" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">Turn ideas into real products (Part IV)</text>
+
+    <!-- Stage 4 -->
+    <circle cx="42" cy="232" r="14" fill="#E05A47"/>
+    <text x="42" y="237" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+    <rect x="66" y="214" width="222" height="36" rx="6" fill="#FDECE9" stroke="#F8C6BE" stroke-width="1.2"/>
+    <text x="78" y="230" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Demonstrate</text>
+    <text x="78" y="244" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">Portfolios &amp; build in public (Parts V–VI)</text>
+
+    <!-- Stage 5 -->
+    <circle cx="42" cy="282" r="14" fill="#0D9488"/>
+    <text x="42" y="287" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
+    <rect x="66" y="264" width="222" height="36" rx="6" fill="#E6F6F4" stroke="#99F6E4" stroke-width="1.2"/>
+    <text x="78" y="280" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Connect</text>
+    <text x="78" y="294" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">Trust, mentorship &amp; peers (Parts III &amp; VI)</text>
+
+    <!-- Stage 6 -->
+    <circle cx="42" cy="332" r="14" fill="#D97706"/>
+    <text x="42" y="337" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">6</text>
+    <rect x="66" y="314" width="222" height="36" rx="6" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.2"/>
+    <text x="78" y="330" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Create Opportunities</text>
+    <text x="78" y="344" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#475569">For yourself &amp; for others (Parts VII–VIII)</text>
+  </g>
+
+  <!-- Bottom 8-Part Book Journey Timeline Bar -->
+  <g transform="translate(36, 514)">
+    <rect x="0" y="0" width="1048" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <text x="18" y="22" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#64748B">THE 8-PART FULL-CIRCLE JOURNEY (CHAPTERS 1–39)</text>
+
+    <!-- 8 Compact Part Chips -->
+    <rect x="18" y="32" width="118" height="28" rx="5" fill="#0F1E36"/>
+    <text x="77" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">I · Mental Models</text>
+
+    <rect x="144" y="32" width="124" height="28" rx="5" fill="#1B3256"/>
+    <text x="206" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">II · Human Core</text>
+
+    <rect x="276" y="32" width="124" height="28" rx="5" fill="#0D9488"/>
+    <text x="338" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">III · Human Skills</text>
+
+    <rect x="408" y="32" width="126" height="28" rx="5" fill="#0F766E"/>
+    <text x="471" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">IV · AI Amplify</text>
+
+    <rect x="542" y="32" width="118" height="28" rx="5" fill="#D97706"/>
+    <text x="601" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">V · Reinvention</text>
+
+    <rect x="668" y="32" width="118" height="28" rx="5" fill="#B45309"/>
+    <text x="727" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">VI · Public Proof</text>
+
+    <rect x="794" y="32" width="118" height="28" rx="5" fill="#E05A47"/>
+    <text x="853" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">VII · Leadership</text>
+
+    <rect x="920" y="32" width="112" height="28" rx="5" fill="#0F1E36" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="976" y="50" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F59E0B">VIII · Roadmap ★</text>
+  </g>
+</svg>

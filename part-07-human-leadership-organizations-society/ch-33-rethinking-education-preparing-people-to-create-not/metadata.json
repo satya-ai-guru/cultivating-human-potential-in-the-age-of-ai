@@ -1,0 +1,86 @@
+{
+  "chapterNumber": 33,
+  "partNumber": 7,
+  "partTitle": "Human Leadership, Organizations, and Society",
+  "slug": "ch-33-rethinking-education-preparing-people-to-create-not",
+  "title": "Rethinking Education: Preparing People to Create, Not Just Consume",
+  "subtitle": "How students, educators, parents, and communities can replace industrial-era memorization and cognitive outsourcing with Socratic AI partnership, project-based building, entrepreneurial agency, intergenerational mentorship, and intentional equity",
+  "status": "complete",
+  "wordCount": 2686,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do we reinvent education—and empower students to reclaim their own learning today—so people develop curiosity, productive struggle, entrepreneurial creation, intergenerational wisdom, and equitable access for jobs that do not yet exist?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why traditional education needs reinvention.",
+    "The limitations of memorization-based learning.",
+    "Teaching curiosity and independent thinking.",
+    "Project-based and experiential learning.",
+    "AI as a learning partner.",
+    "Building rather than merely using technology.",
+    "Developing entrepreneurial thinking in students.",
+    "Mentorship and intergenerational learning.",
+    "Equity and access to AI.",
+    "Preparing students for jobs that do not yet exist."
+  ],
+  "keyTakeaways": [
+    "Institutions adopted AI tools far faster than pedagogy: UNESCO (2026) finds 92% of higher education professionals use AI tools, yet only 23.6% feel very confident—while OECD (2026) proves pedagogical design around active inquiry, human oversight, and metacognitive reflection matters far more than raw model power.",
+    "Unconstrained AI creates cognitive outsourcing, whereas Socratic AI protects productive struggle: Bastani et al. (Wharton, 2024) showed high school math students given general LLMs scored worse on closed-book exams once AI was removed (Oakley & Sejnowski 2025 Memory Paradox), whereas Vanacore et al. (2026) proved hint-scaffolded Socratic tutors strengthen advanced problem-solving.",
+    "Static memorization cannot prepare learners for unnamed roles: WEF (2025) projects 39%–40% of core skills shifting by 2030 and 59% of workers needing reskilling—making Alvin Toffler's learn-unlearn-relearn cadence, project-based building, and entrepreneurial thinking essential.",
+    "Intergenerational mentorship multiplies human wisdom across ages: AARP (2026) shows 86% view mentorship as vital, with 87% of younger workers gaining fresh perspective and 85% learning new skills from older colleagues—mirroring Satya Gunampalli's Kurnool library roots and SunRise Foundation mission.",
+    "Equity and access to AI must be engineered intentionally: UNESCO (2026) shows 74% global internet use in 2025 yet only 40% of primary and 50% of lower secondary schools connected—requiring low-bandwidth open curricula, public library builder hubs, and inclusive initiatives like Fei-Fei Li's AI4ALL."
+  ],
+  "featuredQuote": {
+    "text": "By instructing students how to learn, unlearn and relearn, a powerful new dimension can be added to education.",
+    "author": "Alvin Toffler",
+    "source": "Future Shock (1970, p. 211)"
+  },
+  "tags": [
+    "rethinking-education",
+    "creator-centered-learning",
+    "socratic-ai-tutoring",
+    "productive-struggle",
+    "cognitive-outsourcing",
+    "project-based-learning",
+    "entrepreneurial-students",
+    "intergenerational-mentorship",
+    "ai-equity-and-access",
+    "jobs-not-yet-invented",
+    "learn-unlearn-relearn",
+    "human-centered-ai",
+    "sunrise-foundation",
+    "capability-stack-all-layers",
+    "opportunity-flywheel-full-loop"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch33-hero-factory-to-creator-studio.png",
+      "images/ch33-concept-socratic-learning-orbit.png",
+      "images/ch33-hero-factory-to-creator-studio.svg",
+      "images/ch33-concept-socratic-learning-orbit.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch33-factory-memorization-vs-creator-education.svg",
+      "diagrams/ch33-ai-crutch-vs-socratic-partner.svg"
+    ]
+  }
+}

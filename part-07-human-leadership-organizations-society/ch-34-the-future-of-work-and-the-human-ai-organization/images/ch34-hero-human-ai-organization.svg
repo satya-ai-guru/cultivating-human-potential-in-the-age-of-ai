@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural illustration contrasting a fading stepped industrial pyramid on the left with a radiant network of agile human-AI pods linked by warm amber care arcs and ocean-teal AI agent prisms beneath a golden sunrise arch on the right">
+  <defs>
+    <linearGradient id="bgCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#EFE9DD"/>
+    </linearGradient>
+    <radialGradient id="sunriseGlow" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A3256"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="tealPrism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="tealDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA7160"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="legacySlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="bridgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="archGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F1E36" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F1E36" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Base Canvas & Subtle Architectural Blueprint Grid -->
+  <rect width="1280" height="720" fill="url(#bgCream)"/>
+  <rect width="1280" height="720" fill="url(#archGrid)"/>
+  <rect width="1280" height="720" fill="url(#sunriseGlow)"/>
+
+  <!-- Fine Editorial Frame Border -->
+  <rect x="24" y="24" width="1232" height="672" rx="12" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+  <line x1="24" y1="628" x2="1256" y2="628" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="1.2"/>
+
+  <!-- Ascending SunRise Architectural Arch Framing Right Hemisphere -->
+  <path d="M 470 628 A 430 430 0 0 1 1220 628" fill="none" stroke="#D97706" stroke-opacity="0.20" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M 520 628 A 380 380 0 0 1 1185 628" fill="none" stroke="#0F1E36" stroke-opacity="0.09" stroke-width="1.5"/>
+  <path d="M 575 628 A 325 325 0 0 1 1140 628" fill="none" stroke="#0D9488" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Subtle Horizon Sun Disk Behind the Human-AI Network -->
+  <circle cx="875" cy="365" r="210" fill="#D97706" fill-opacity="0.06"/>
+  <circle cx="875" cy="365" r="145" fill="#D97706" fill-opacity="0.07"/>
+
+  <!-- ================================================================ -->
+  <!-- LEFT SIDE: FADING SILOED LEGACY PYRAMID (INDUSTRIAL ERA)         -->
+  <!-- ================================================================ -->
+  <g opacity="0.88">
+    <!-- Ground plinth -->
+    <rect x="68" y="610" width="356" height="18" rx="3" fill="#475569" fill-opacity="0.25"/>
+    <!-- Tier 4 (Base) — Rigid Siloed Compartments -->
+    <rect x="86" y="514" width="320" height="96" fill="url(#legacySlate)" stroke="#475569" stroke-opacity="0.55" stroke-width="1.5"/>
+    <line x1="150" y1="514" x2="150" y2="610" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="214" y1="514" x2="214" y2="610" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="278" y1="514" x2="278" y2="610" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="342" y1="514" x2="342" y2="610" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <!-- Small siloed windows -->
+    <g fill="#0F1E36" fill-opacity="0.22">
+      <rect x="104" y="534" width="28" height="20" rx="2"/>
+      <rect x="104" y="566" width="28" height="20" rx="2"/>
+      <rect x="168" y="534" width="28" height="20" rx="2"/>
+      <rect x="168" y="566" width="28" height="20" rx="2"/>
+      <rect x="232" y="534" width="28" height="20" rx="2"/>
+      <rect x="232" y="566" width="28" height="20" rx="2"/>
+      <rect x="296" y="534" width="28" height="20" rx="2"/>
+      <rect x="296" y="566" width="28" height="20" rx="2"/>
+      <rect x="358" y="534" width="28" height="20" rx="2"/>
+      <rect x="358" y="566" width="28" height="20" rx="2"/>
+    </g>
+
+    <!-- Tier 3 (Middle Management Layer) -->
+    <rect x="122" y="424" width="248" height="90" fill="url(#legacySlate)" stroke="#475569" stroke-opacity="0.55" stroke-width="1.5"/>
+    <line x1="184" y1="424" x2="184" y2="514" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="246" y1="424" x2="246" y2="514" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="308" y1="424" x2="308" y2="514" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <g fill="#0F1E36" fill-opacity="0.24">
+      <rect x="140" y="446" width="26" height="44" rx="2"/>
+      <rect x="202" y="446" width="26" height="44" rx="2"/>
+      <rect x="264" y="446" width="26" height="44" rx="2"/>
+      <rect x="326" y="446" width="26" height="44" rx="2"/>
+    </g>
+
+    <!-- Tier 2 (Director Layer) -->
+    <rect x="164" y="342" width="164" height="82" fill="url(#legacySlate)" stroke="#475569" stroke-opacity="0.55" stroke-width="1.5"/>
+    <line x1="246" y1="342" x2="246" y2="424" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="184" y="364" width="42" height="36" rx="2" fill="#0F1E36" fill-opacity="0.28"/>
+    <rect x="266" y="364" width="42" height="36" rx="2" fill="#0F1E36" fill-opacity="0.28"/>
+
+    <!-- Tier 1 (Apex Command) -->
+    <polygon points="246,248 192,342 300,342" fill="#475569" fill-opacity="0.38" stroke="#475569" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="246" cy="306" r="12" fill="#0F1E36" fill-opacity="0.45"/>
+
+    <!-- Dissolving geometric blocks lifting off the right edge of the pyramid -->
+    <rect x="342" y="376" width="22" height="22" rx="3" fill="#475569" fill-opacity="0.32" transform="rotate(14 353 387)"/>
+    <rect x="382" y="442" width="24" height="24" rx="4" fill="#D97706" fill-opacity="0.45" transform="rotate(24 394 454)"/>
+    <polygon points="376,320 396,308 408,328 388,340" fill="#0D9488" fill-opacity="0.45"/>
+    <rect x="418" y="388" width="18" height="18" rx="3" fill="#0D9488" fill-opacity="0.55" transform="rotate(-18 427 397)"/>
+    <circle cx="436" cy="482" r="9" fill="#D97706" fill-opacity="0.55"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- CENTER TRANSFORMATION BRIDGE (FROM RIGID PYRAMID TO POD NETWORK) -->
+  <!-- ================================================================ -->
+  <g>
+    <path d="M 358 468 C 470 468, 535 365, 766 365" fill="none" stroke="url(#bridgeGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 380 512 C 460 512, 515 485, 628 485" fill="none" stroke="url(#bridgeGrad)" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+    <path d="M 332 365 C 430 330, 505 235, 646 218" fill="none" stroke="url(#bridgeGrad)" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+    <!-- Direction chevron neatly aligned on horizontal segment entering hub -->
+    <polyline points="722,356 734,365 722,374" fill="none" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="622,358 634,367 622,376" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT SIDE: RADIANT HUMAN-AI POD NETWORK (FRONTIER ORGANIZATION) -->
+  <!-- ================================================================ -->
+
+  <!-- Inter-Pod Warm Amber Care & Governance Arcs -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 875 365 Q 785 255 715 205" stroke="#D97706" stroke-width="3.5" stroke-opacity="0.82"/>
+    <path d="M 875 365 Q 980 250 1065 215" stroke="#D97706" stroke-width="3.5" stroke-opacity="0.82"/>
+    <path d="M 875 365 Q 770 465 695 510" stroke="#D97706" stroke-width="3.5" stroke-opacity="0.82"/>
+    <path d="M 875 365 Q 990 475 1075 510" stroke="#D97706" stroke-width="3.5" stroke-opacity="0.82"/>
+    <!-- Perimeter collaborative web -->
+    <path d="M 715 205 Q 890 135 1065 215" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.65"/>
+    <path d="M 695 510 Q 885 590 1075 510" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.65"/>
+    <path d="M 715 205 Q 640 360 695 510" stroke="#0F1E36" stroke-width="1.8" stroke-dasharray="5 6" stroke-opacity="0.35"/>
+    <path d="M 1065 215 Q 1140 360 1075 510" stroke="#0F1E36" stroke-width="1.8" stroke-dasharray="5 6" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- CENTRAL HUB: HUMAN GOVERNANCE, CARE & SHARED STEWARDSHIP -->
+  <g filter="url(#softShadow)">
+    <!-- Outer navy architectural ring -->
+    <circle cx="875" cy="365" r="96" fill="#FAF8F5" stroke="#0F1E36" stroke-width="4"/>
+    <circle cx="875" cy="365" r="82" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="10 6"/>
+    <!-- Warm amber inner stewardship disk -->
+    <circle cx="875" cy="365" r="64" fill="url(#navyGrad)"/>
+    <circle cx="875" cy="365" r="46" fill="url(#amberGrad)" fill-opacity="0.22" stroke="#D97706" stroke-width="2"/>
+    <!-- Compass star representing Human Judgment & Purpose (L4-L5) -->
+    <polygon points="875,326 884,354 912,365 884,376 875,404 866,376 838,365 866,354" fill="url(#amberGrad)"/>
+    <circle cx="875" cy="365" r="10" fill="#FAF8F5"/>
+    <circle cx="875" cy="365" r="4.5" fill="#0F1E36"/>
+
+    <!-- Four Muted Coral Human-Oversight Checkpoint Gates on Cardinal Points -->
+    <g>
+      <circle cx="875" cy="269" r="11" fill="url(#coralGrad)" stroke="#FAF8F5" stroke-width="2.5"/>
+      <circle cx="875" cy="461" r="11" fill="url(#coralGrad)" stroke="#FAF8F5" stroke-width="2.5"/>
+      <circle cx="779" cy="365" r="11" fill="url(#coralGrad)" stroke="#FAF8F5" stroke-width="2.5"/>
+      <circle cx="971" cy="365" r="11" fill="url(#coralGrad)" stroke="#FAF8F5" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- POD 1 (TOP-LEFT): SMALL EMPOWERED PRODUCT & ENGINEERING POD -->
+  <g filter="url(#softShadow)">
+    <circle cx="715" cy="205" r="66" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="715" cy="205" r="48" fill="#0F1E36" fill-opacity="0.06"/>
+    <!-- Round collaboration table -->
+    <circle cx="715" cy="205" r="20" fill="url(#amberGrad)"/>
+    <!-- Three geometric human silhouettes around table -->
+    <circle cx="715" cy="171" r="8.5" fill="#0F1E36"/>
+    <path d="M 702 186 Q 715 178 728 186" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="685" cy="222" r="8.5" fill="#0F1E36"/>
+    <path d="M 674 236 Q 685 229 696 236" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="745" cy="222" r="8.5" fill="#0F1E36"/>
+    <path d="M 734 236 Q 745 229 756 236" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <!-- Orbiting Ocean-Teal AI Agent Prisms -->
+    <polygon points="642,165 656,151 670,165 656,179" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="758,144 771,131 784,144 771,157" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="646,246 657,235 668,246 657,257" fill="url(#tealDark)" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- POD 2 (TOP-RIGHT): CUSTOMER & STRATEGY POD -->
+  <g filter="url(#softShadow)">
+    <circle cx="1065" cy="215" r="66" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="1065" cy="215" r="48" fill="#0D9488" fill-opacity="0.08"/>
+    <circle cx="1065" cy="215" r="20" fill="url(#amberGrad)"/>
+    <!-- Three human figures -->
+    <circle cx="1065" cy="181" r="8.5" fill="#0F1E36"/>
+    <path d="M 1052 196 Q 1065 188 1078 196" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1035" cy="232" r="8.5" fill="#0F1E36"/>
+    <path d="M 1024 246 Q 1035 239 1046 246" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1095" cy="232" r="8.5" fill="#0F1E36"/>
+    <path d="M 1084 246 Q 1095 239 1106 246" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <!-- Orbiting AI Agent Prisms -->
+    <polygon points="1118,162 1132,148 1146,162 1132,176" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="1126,258 1139,245 1152,258 1139,271" fill="url(#tealDark)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="1002,154 1014,142 1026,154 1014,166" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- POD 3 (BOTTOM-LEFT): EMBEDDED RESKILLING & FRONTLINE POD -->
+  <g filter="url(#softShadow)">
+    <circle cx="695" cy="510" r="64" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="695" cy="510" r="46" fill="#D97706" fill-opacity="0.09"/>
+    <circle cx="695" cy="510" r="19" fill="url(#tealPrism)"/>
+    <!-- Two human figures + upward growth arc -->
+    <circle cx="670" cy="500" r="8.5" fill="#0F1E36"/>
+    <path d="M 659 514 Q 670 507 681 514" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="720" cy="500" r="8.5" fill="#0F1E36"/>
+    <path d="M 709 514 Q 720 507 731 514" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <!-- Embedded learning ring arc -->
+    <path d="M 662 536 A 36 36 0 0 0 728 536" fill="none" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+    <!-- Orbiting AI Agent Prisms -->
+    <polygon points="622,476 635,463 648,476 635,489" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="634,562 646,550 658,562 646,574" fill="url(#coralGrad)" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- POD 4 (BOTTOM-RIGHT): ENTREPRENEURIAL VENTURE & COMMUNITY POD -->
+  <g filter="url(#softShadow)">
+    <circle cx="1075" cy="510" r="64" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="1075" cy="510" r="46" fill="#E05A47" fill-opacity="0.08"/>
+    <circle cx="1075" cy="510" r="19" fill="url(#coralGrad)"/>
+    <!-- Three human nodes forming agile venture triangle -->
+    <circle cx="1075" cy="478" r="8.5" fill="#0F1E36"/>
+    <path d="M 1063 492 Q 1075 485 1087 492" fill="none" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1048" cy="528" r="8.5" fill="#0F1E36"/>
+    <circle cx="1102" cy="528" r="8.5" fill="#0F1E36"/>
+    <!-- Orbiting AI Agent Prisms -->
+    <polygon points="1132,472 1145,459 1158,472 1145,485" fill="url(#tealPrism)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="1124,558 1137,545 1150,558 1137,571" fill="url(#amberGrad)" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle Floating Geometric Accents (Light & Energy of Shared Abundance) -->
+  <g opacity="0.72">
+    <circle cx="875" cy="116" r="7" fill="#D97706"/>
+    <circle cx="848" cy="126" r="4" fill="#0D9488"/>
+    <circle cx="902" cy="126" r="4" fill="#0D9488"/>
+    <polygon points="562,190 572,180 582,190 572,200" fill="#D97706" fill-opacity="0.65"/>
+    <polygon points="1188,350 1198,340 1208,350 1198,360" fill="#0D9488" fill-opacity="0.7"/>
+    <circle cx="1172" cy="396" r="5.5" fill="#E05A47" fill-opacity="0.75"/>
+    <circle cx="520" cy="555" r="6" fill="#0D9488" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Clean Architectural Footer Accent Bars (Monocle Editorial Signature) -->
+  <rect x="68" y="654" width="118" height="8" rx="4" fill="#475569" fill-opacity="0.45"/>
+  <rect x="198" y="654" width="180" height="8" rx="4" fill="#D97706"/>
+  <rect x="390" y="654" width="220" height="8" rx="4" fill="#0D9488"/>
+  <rect x="622" y="654" width="140" height="8" rx="4" fill="#E05A47"/>
+  <rect x="774" y="654" width="438" height="8" rx="4" fill="#0F1E36"/>
+</svg>

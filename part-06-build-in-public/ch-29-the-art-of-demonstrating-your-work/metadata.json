@@ -1,0 +1,84 @@
+{
+  "chapterNumber": 29,
+  "partNumber": 6,
+  "partTitle": "Build in Public: Making Your Capabilities Visible",
+  "slug": "ch-29-the-art-of-demonstrating-your-work",
+  "title": "The Art of Demonstrating Your Work",
+  "subtitle": "How to rise above AI-generated code dumps and slide decks with the Five-Layer Proof Demonstration Stack—combining live prototypes, 180-second walkthrough videos, quantified before-and-after outcomes, clean documentation, and honest trade-offs",
+  "status": "complete",
+  "wordCount": 2715,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "In an era where AI agents generate over 40% of pull requests and polished resumes on command, how do you prove unmistakable human mastery, engineering rigor, and real-world judgment through live demonstration?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why showing is more powerful than telling.",
+    "Building project demonstrations.",
+    "Recording short explanatory videos.",
+    "Creating technical walkthroughs.",
+    "Writing project case studies.",
+    "Publishing working prototypes.",
+    "Sharing source code and documentation.",
+    "Demonstrating before-and-after transformations.",
+    "Quantifying outcomes.",
+    "Explaining decisions, trade-offs, and lessons learned."
+  ],
+  "keyTakeaways": [
+    "Raw output volume no longer proves skill: GitHub Octoverse 2026 recorded 34.3 billion commits across 225M+ developers—with over 40% of pull requests starting as AI agent drafts (up from 17% in March 2026) and agent-configured repos averaging 8x as many commits—making explained judgment far scarcer than raw code.",
+    "Showing real-world challenge clarity outperforms self-promotion four to one: the 2026 Edelman-LinkedIn B2B Thought Leadership Impact Report shows 56% of decision-makers trust clear real-world problem understanding versus only 14% who trust product or feature boasts.",
+    "Claim inflation has made inspectable work samples essential: with 81% of employers catching fake skills or AI-screener gaming (Greenhouse, Nov 2026), 70% now use skills-based entry-level hiring (NACE 2026) and 48% expect to use work samples through 2030 (WEF 2025).",
+    "Stack all five layers of proof on every flagship project: a Live Working Prototype, a 180-Second Video Walkthrough (following the 6-beat storyboard), Quantified Before-and-After Metrics with honest caveats, Reproducible Architecture & Code Documentation, and a candid Mini-ADR of Decisions, Trade-Offs, and Version 1 Lessons.",
+    "Embrace the open glass workshop mindset across every field: whether converting a college engineering lab, publishing a sanitized SRE triage sandbox, or turning messy marketing spreadsheets into a quantified case study, sharing process generously builds compounding trust and bridges directly into original thought leadership (Chapter 30)."
+  ],
+  "featuredQuote": {
+    "text": "Write the blog post for the thing that you were learning last week that you wish existed when you were trying to learn it.",
+    "author": "Kent C. Dodds",
+    "source": "Chats with Kent, Episode 01/12 (2019)"
+  },
+  "tags": [
+    "demonstrating-work",
+    "show-dont-tell",
+    "five-layer-demonstration-stack",
+    "three-minute-walkthrough-video",
+    "working-prototypes",
+    "before-and-after-case-studies",
+    "quantified-outcomes",
+    "architecture-decision-records",
+    "trade-offs-and-lessons-learned",
+    "learn-in-public",
+    "build-in-public",
+    "opportunity-flywheel-demonstrate",
+    "human-judgment"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch29-hero-glass-workshop-demo.png",
+      "images/ch29-concept-before-after-lens.png",
+      "images/ch29-hero-glass-workshop-demo.svg",
+      "images/ch29-concept-before-after-lens.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch29-five-layer-demonstration-stack.svg",
+      "diagrams/ch29-three-minute-demo-storyboard.svg"
+    ]
+  }
+}

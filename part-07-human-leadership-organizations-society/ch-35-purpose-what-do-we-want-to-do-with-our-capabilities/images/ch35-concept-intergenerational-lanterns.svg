@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="46%" stop-color="#1E3A5F"/>
+      <stop offset="78%" stop-color="#D97706" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+    <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="58%" stop-color="#F5EDE0"/>
+      <stop offset="100%" stop-color="#EAD8C0"/>
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#E05A47" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipCanvas">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipCanvas)">
+    <!-- Warm Archival Sky Backdrop -->
+    <rect x="0" y="0" width="1280" height="480" fill="url(#skyWash)"/>
+
+    <!-- Twilight-to-Dawn Crescent Band Upper Left -->
+    <path d="M0 0 L680 0 Q510 140 280 215 Q130 262 0 280 Z" fill="#0F1E36" opacity="0.10"/>
+
+    <!-- Distant Sun Disc Over Far-Right Village -->
+    <circle cx="1065" cy="185" r="115" fill="#D97706" fill-opacity="0.12"/>
+    <circle cx="1065" cy="185" r="68" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="1065" cy="185" r="42" fill="#D97706" fill-opacity="0.82"/>
+
+    <!-- Geometric Constellation Stars Left Sky -->
+    <g fill="#0F1E36" opacity="0.28">
+      <circle cx="115" cy="76" r="3.2"/>
+      <circle cx="195" cy="112" r="2.4"/>
+      <circle cx="275" cy="68" r="3.6"/>
+      <circle cx="362" cy="108" r="2.2"/>
+      <circle cx="448" cy="78" r="2.8"/>
+      <path d="M115 76 L195 112 L275 68 L362 108 L448 78" fill="none" stroke="#0F1E36" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+    </g>
+
+    <!-- Distant Layered Hills -->
+    <path d="M0 370 Q190 295 400 348 Q640 282 885 336 Q1080 278 1280 330 L1280 485 L0 485 Z" fill="#475569" opacity="0.24"/>
+    <path d="M0 412 Q250 365 510 402 Q770 360 1030 392 Q1165 370 1280 396 L1280 485 L0 485 Z" fill="#0F1E36" opacity="0.18"/>
+
+    <!-- Far-Left Heritage Library / Quiet Study Bank -->
+    <g transform="translate(36, 294)">
+      <rect x="0" y="72" width="136" height="82" fill="#0F1E36"/>
+      <polygon points="-8,72 68,26 144,72" fill="#475569"/>
+      <rect x="20" y="92" width="18" height="32" rx="9" fill="#D97706"/>
+      <rect x="59" y="92" width="18" height="32" rx="9" fill="#FAF8F5"/>
+      <rect x="98" y="92" width="18" height="32" rx="9" fill="#D97706"/>
+      <!-- Tree beside library -->
+      <rect x="158" y="96" width="6" height="58" fill="#0F1E36"/>
+      <circle cx="161" cy="84" r="24" fill="#0D9488"/>
+      <circle cx="178" cy="96" r="16" fill="#0F766E"/>
+    </g>
+
+    <!-- Far-Right Illuminated Next-Generation Community & Classrooms -->
+    <g transform="translate(1058, 272)">
+      <!-- Stepped School & Community Terrace -->
+      <rect x="16" y="76" width="104" height="72" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <polygon points="8,76 68,38 128,76" fill="#E05A47"/>
+      <rect x="28" y="94" width="16" height="24" rx="4" fill="#D97706"/>
+      <rect x="60" y="94" width="16" height="24" rx="4" fill="#D97706"/>
+      <rect x="92" y="94" width="16" height="24" rx="4" fill="#0D9488"/>
+      <!-- Adjacent Studio House -->
+      <rect x="130" y="92" width="70" height="56" fill="#0F1E36"/>
+      <path d="M130 92 A35 26 0 0 1 200 92 Z" fill="#0D9488"/>
+      <rect x="145" y="108" width="14" height="20" rx="3" fill="#D97706"/>
+      <rect x="172" y="108" width="14" height="20" rx="3" fill="#FAF8F5"/>
+    </g>
+
+    <!-- Tranquil Ocean-Teal River Filling Lower Portion -->
+    <rect x="0" y="458" width="1280" height="262" fill="url(#riverGrad)"/>
+
+    <!-- Concentric Golden & Teal Ripples on the River Surface -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Ripple cluster 1 (under elder's lantern) -->
+      <ellipse cx="385" cy="548" rx="48" ry="10" stroke="#F59E0B" stroke-width="2.5" opacity="0.78"/>
+      <ellipse cx="385" cy="554" rx="92" ry="18" stroke="#FAF8F5" stroke-width="1.6" opacity="0.45"/>
+      <ellipse cx="385" cy="560" rx="142" ry="26" stroke="#D97706" stroke-width="1.4" opacity="0.32"/>
+
+      <!-- Ripple cluster 2 (under mid-career lantern) -->
+      <ellipse cx="640" cy="566" rx="56" ry="12" stroke="#F59E0B" stroke-width="3" opacity="0.88"/>
+      <ellipse cx="640" cy="574" rx="112" ry="22" stroke="#FAF8F5" stroke-width="1.8" opacity="0.52"/>
+      <ellipse cx="640" cy="582" rx="176" ry="33" stroke="#E05A47" stroke-width="1.6" opacity="0.36"/>
+      <ellipse cx="640" cy="592" rx="248" ry="44" stroke="#FAF8F5" stroke-width="1.2" opacity="0.22"/>
+
+      <!-- Ripple cluster 3 (under youth lantern) -->
+      <ellipse cx="895" cy="548" rx="48" ry="10" stroke="#F59E0B" stroke-width="2.5" opacity="0.78"/>
+      <ellipse cx="895" cy="554" rx="92" ry="18" stroke="#FAF8F5" stroke-width="1.6" opacity="0.45"/>
+      <ellipse cx="895" cy="560" rx="142" ry="26" stroke="#D97706" stroke-width="1.4" opacity="0.32"/>
+    </g>
+
+    <!-- Soft Vertical Lantern Reflection Columns in Water -->
+    <g opacity="0.22">
+      <rect x="372" y="466" width="26" height="82" rx="12" fill="#F59E0B"/>
+      <rect x="624" y="466" width="32" height="104" rx="14" fill="#F59E0B"/>
+      <rect x="882" y="466" width="26" height="82" rx="12" fill="#E05A47"/>
+    </g>
+
+    <!-- Grand Arched Midnight-Navy Stone-and-Steel Bridge Spanning the River -->
+    <!-- Bridge Piers -->
+    <rect x="176" y="418" width="36" height="96" fill="#0F1E36"/>
+    <rect x="1068" y="418" width="36" height="96" fill="#0F1E36"/>
+
+    <!-- Bridge Main Arch Spandrel -->
+    <path d="M0 448 L212 448 Q640 245 1068 448 L1280 448 L1280 474 L1068 474 Q640 318 212 474 L0 474 Z" fill="#0F1E36"/>
+
+    <!-- Stepped Deck Walkway Arc -->
+    <path d="M168 424 Q640 218 1112 424" fill="none" stroke="#FAF8F5" stroke-width="10"/>
+    <path d="M168 424 Q640 218 1112 424" fill="none" stroke="#0F1E36" stroke-width="3"/>
+
+    <!-- Architectural Balustrade Verticals -->
+    <g stroke="#0F1E36" stroke-width="2.5" opacity="0.72">
+      <line x1="250" y1="393" x2="250" y2="371"/>
+      <line x1="315" y1="372" x2="315" y2="350"/>
+      <line x1="385" y1="353" x2="385" y2="331"/>
+      <line x1="455" y1="338" x2="455" y2="316"/>
+      <line x1="525" y1="328" x2="525" y2="306"/>
+      <line x1="595" y1="322" x2="595" y2="300"/>
+      <line x1="685" y1="322" x2="685" y2="300"/>
+      <line x1="755" y1="328" x2="755" y2="306"/>
+      <line x1="825" y1="338" x2="825" y2="316"/>
+      <line x1="895" y1="353" x2="895" y2="331"/>
+      <line x1="965" y1="372" x2="965" y2="350"/>
+      <line x1="1030" y1="393" x2="1030" y2="371"/>
+    </g>
+    <!-- Upper Handrail Arc -->
+    <path d="M210 385 Q640 198 1070 385" fill="none" stroke="#0D9488" stroke-width="3.5"/>
+
+    <!-- Glowing Flowing Light Arc Passing Lantern Energy Forward Across Generations -->
+    <path d="M385 282 Q512 204 640 248 Q768 204 895 282 Q980 255 1068 298" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="8 6" opacity="0.88"/>
+
+    <!-- GENERATION 1 (Left-Center): Elder Mentor Passing Lantern Forward -->
+    <g transform="translate(350, 314)">
+      <!-- Lantern Glow -->
+      <circle cx="40" cy="-34" r="56" fill="url(#lanternGlow)"/>
+      <!-- Elder Silhouette -->
+      <circle cx="0" cy="-58" r="11" fill="#0F1E36"/>
+      <path d="M-13,-44 L13,-44 L18,16 L-18,16 Z" fill="#0F1E36"/>
+      <rect x="-11" y="16" width="7.5" height="28" rx="3.5" fill="#0F1E36"/>
+      <rect x="4" y="16" width="7.5" height="28" rx="3.5" fill="#0F1E36"/>
+      <!-- Open Book tucked under left arm -->
+      <polygon points="-24,-14 -8,-18 -8,-4 -24,0" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.8"/>
+      <!-- Right arm holding warm amber lantern -->
+      <path d="M12,-36 L38,-34" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+      <!-- Lantern Body -->
+      <line x1="39" y1="-34" x2="39" y2="-22" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="31" y="-22" width="16" height="22" rx="4" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="35" y="-17" width="8" height="12" rx="2" fill="#FEF3C7"/>
+    </g>
+
+    <!-- GENERATION 2 (Center Summit): Mid-Career Leader / Builder Bridging Both Sides -->
+    <g transform="translate(640, 274)">
+      <!-- Central Radiant Lantern Glow -->
+      <circle cx="0" cy="-64" r="76" fill="url(#lanternGlow)"/>
+      <!-- Leader Figure -->
+      <circle cx="0" cy="-64" r="11.5" fill="#0D9488"/>
+      <path d="M-14,-49 L14,-49 L19,16 L-19,16 Z" fill="#0D9488"/>
+      <rect x="-11" y="16" width="8" height="30" rx="3.5" fill="#0F1E36"/>
+      <rect x="3" y="16" width="8" height="30" rx="3.5" fill="#0F1E36"/>
+      <!-- Left arm receiving, right arm extending forward -->
+      <path d="M-13,-38 L-42,-28" stroke="#0D9488" stroke-width="6" stroke-linecap="round"/>
+      <path d="M13,-38 L44,-48" stroke="#0D9488" stroke-width="6" stroke-linecap="round"/>
+      <!-- Raised Lantern Held High -->
+      <line x1="45" y1="-48" x2="45" y2="-36" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="35" y="-36" width="20" height="26" rx="5" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="40" y="-30" width="10" height="14" rx="2.5" fill="#FEF3C7"/>
+    </g>
+
+    <!-- GENERATION 3 (Right-Center): Young Student / Next-Gen Creator Stepping Forward -->
+    <g transform="translate(862, 314)">
+      <!-- Coral-Amber Lantern Glow -->
+      <circle cx="38" cy="-38" r="58" fill="url(#coralGlow)"/>
+      <!-- Student Figure -->
+      <circle cx="0" cy="-52" r="10" fill="#E05A47"/>
+      <path d="M-11,-39 L11,-39 L15,16 L-15,16 Z" fill="#E05A47"/>
+      <rect x="-10" y="16" width="7" height="28" rx="3.5" fill="#0F1E36"/>
+      <rect x="3" y="16" width="7" height="28" rx="3.5" fill="#0F1E36"/>
+      <!-- Arm carrying bright lantern toward the horizon community -->
+      <path d="M10,-31 L36,-42" stroke="#E05A47" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="37" y1="-42" x2="37" y2="-30" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="29" y="-30" width="16" height="22" rx="4" fill="#E05A47" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="33" y="-25" width="8" height="12" rx="2" fill="#FEF3C7"/>
+    </g>
+
+    <!-- Floating Spark Motes Rising Along the Arc -->
+    <g fill="#FEF3C7">
+      <circle cx="468" cy="242" r="4"/>
+      <circle cx="545" cy="226" r="3"/>
+      <circle cx="742" cy="228" r="3.5"/>
+      <circle cx="816" cy="246" r="4"/>
+      <circle cx="956" cy="264" r="3.5"/>
+      <circle cx="1015" cy="278" r="2.8"/>
+    </g>
+
+    <!-- Foreground Dark Framing Bank Curves -->
+    <path d="M0 648 Q160 612 315 665 L315 720 L0 720 Z" fill="#0F1E36"/>
+    <path d="M965 665 Q1120 612 1280 648 L1280 720 L965 720 Z" fill="#0F1E36"/>
+
+    <!-- Subtle Archival Border -->
+    <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#FAF8F5" stroke-opacity="0.24" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+{
+  "chapterNumber": 26,
+  "partNumber": 5,
+  "partTitle": "Reinventing Your Career in the Age of AI",
+  "slug": "ch-26-the-portfolio-career-show-what-you-can-actually-do",
+  "title": "The Portfolio Career: Show What You Can Actually Do",
+  "subtitle": "How to overcome the 2026 trust collapse around unverified resume claims by turning real problems, AI-powered artifacts, 3-minute walkthrough videos, and NDA-safe case studies into a living portfolio across every profession",
+  "status": "complete",
+  "wordCount": 2753,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When generative AI floods hiring funnels with 291 applications per hire and erodes trust in text-only claims, how can students, career switchers, and professionals across non-design fields build an inspectable, NDA-safe living portfolio that proves real capability and measurable impact?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Moving from claiming skills to demonstrating skills.",
+    "Why portfolios matter beyond traditional creative professions.",
+    "Building a portfolio around real problems.",
+    "Demonstrating thought leadership through practical work.",
+    "Showcasing AI-powered applications.",
+    "Publishing GitHub repositories and creating video demonstrations.",
+    "Developing case studies and documenting experiments and lessons learned.",
+    "Showing measurable business outcomes.",
+    "Maintaining a living portfolio that evolves with your capabilities."
+  ],
+  "keyTakeaways": [
+    "Unverified resume claims have hit a structural trust collapse: Ashby (2026) tracks 291 applications per hire (3.6%–4.7% interview conversion), Greenhouse (Nov 2026) finds 90% of U.S. employers believe they accidentally turned away real candidates while 81% caught AI screener gaming (49% fake skills; 28% hidden text/prompt injections), and Novoresume (2026) shows heavy AI-resume users are 3x more likely to fabricate claims (74.8% vs. 24.6%).",
+    "Employers are pivoting rapidly toward inspectable proof: 85% want applications to reveal more about candidates (Greenhouse 2026), 70% use skills-based hiring for entry-level roles (NACE 2026, up from 65%) even as Handshake (2025) sees +30% applications per job and -15% graduate postings, and 48% expect to rely on skills assessments and work samples through 2030 (WEF 2025).",
+    "Portfolios are no longer just for graphic designers or coders: finance analysts, healthcare coordinators, operations managers, marketers, teachers, and non-CS college students can climb the Five-Tier Proof Pyramid from Tier 1 bullet claims to Tier 4–5 inspectable dashboards, GitHub repositories, micro-AI utilities, and synthetic-data rebuilds.",
+    "Every flagship portfolio entry should unite five modular building blocks—Real Problem Statement, AI-Powered Prototype/Repo (or NDA-safe synthetic mirror), 3-Minute Walkthrough Video, Honest Case Study & Lessons Learned (following Austin Kleon's 'Think process, not product'), and Measurable Business Outcome.",
+    "Treat your portfolio as a living studio in 'permanent beta' (Reid Hoffman & Ben Casnocha: 'For life in permanent beta, the trick is to never stop starting')—pruning and refreshing 3–5 flagship proofs quarterly so they power high-trust conversations directly into Chapter 27."
+  ],
+  "featuredQuote": {
+    "text": "For life in permanent beta, the trick is to never stop starting.",
+    "author": "Reid Hoffman & Ben Casnocha",
+    "source": "The Startup of You"
+  },
+  "tags": [
+    "portfolio-career",
+    "skills-based-hiring",
+    "proof-of-work",
+    "living-portfolio",
+    "three-minute-video-demo",
+    "github-portfolio",
+    "ai-powered-applications",
+    "nda-safe-case-studies",
+    "synthetic-data-mirrors",
+    "measurable-outcomes",
+    "permanent-beta",
+    "non-technical-portfolios",
+    "student-coursework-to-proof",
+    "capability-stack-all-levels",
+    "flywheel-full-cycle"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch26-hero-living-portfolio-gallery.png",
+      "images/ch26-concept-proof-artifacts-workshop.png",
+      "images/ch26-hero-living-portfolio-gallery.svg",
+      "images/ch26-concept-proof-artifacts-workshop.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch26-proof-pyramid-claim-to-outcome.svg",
+      "diagrams/ch26-living-portfolio-architecture.svg"
+    ]
+  }
+}

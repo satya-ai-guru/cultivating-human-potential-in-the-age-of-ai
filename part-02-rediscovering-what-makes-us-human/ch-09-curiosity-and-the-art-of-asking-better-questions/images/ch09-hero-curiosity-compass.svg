@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of a young explorer inside an arched warm-lit library observatory gazing through a brass prism-telescope that splits a beam of light into cross-disciplinary constellations of gears, a DNA helix, musical waves, architectural arches, and open books">
+  <defs>
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1526"/>
+      <stop offset="55%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#16324F"/>
+    </linearGradient>
+    <linearGradient id="warmWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="65%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#E5D8C7"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#223654"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9A4E04"/>
+    </linearGradient>
+    <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#5EEAD4" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="beamAmber" x1="0%" y1="50%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#D97706" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="beamTeal" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#99F6E4" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#0D9488" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="beamCoral" x1="0%" y1="50%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#FCA5A5" stop-opacity="0.6"/>
+      <stop offset="60%" stop-color="#E05A47" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prismGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="skyArchClip">
+      <path d="M 430 610 L 430 250 A 410 310 0 0 1 1245 250 L 1245 610 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1280" height="720" fill="#0F1E36"/>
+
+  <!-- Observatory Night Sky Panoramic Window (Right two-thirds) -->
+  <rect x="400" y="24" width="856" height="620" fill="url(#nightSky)"/>
+
+  <!-- Distant celestial arcs & subtle compass geometry in the night sky -->
+  <g opacity="0.22" fill="none" stroke="#FAF8F5">
+    <circle cx="910" cy="330" r="280" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <circle cx="910" cy="330" r="205" stroke-width="1"/>
+    <circle cx="910" cy="330" r="125" stroke-width="1" stroke-dasharray="3 6"/>
+    <line x1="600" y1="330" x2="1220" y2="330" stroke-width="0.9"/>
+    <line x1="910" y1="45" x2="910" y2="600" stroke-width="0.9"/>
+    <line x1="705" y1="125" x2="1115" y2="535" stroke-width="0.8"/>
+    <line x1="705" y1="535" x2="1115" y2="125" stroke-width="0.8"/>
+  </g>
+
+  <!-- Subtle distant terraced mountain ridge along window horizon -->
+  <path d="M 420 570 Q 560 515 690 545 T 960 520 T 1260 555 L 1260 630 L 420 630 Z" fill="#132944"/>
+  <path d="M 420 595 Q 600 555 780 578 T 1120 562 L 1260 580 L 1260 630 L 420 630 Z" fill="#0D1D33"/>
+
+  <!-- Starfield dots -->
+  <g fill="#FAF8F5">
+    <circle cx="590" cy="115" r="2" opacity="0.7"/>
+    <circle cx="660" cy="82" r="1.6" opacity="0.5"/>
+    <circle cx="745" cy="96" r="2.4" opacity="0.85"/>
+    <circle cx="835" cy="68" r="1.8" opacity="0.65"/>
+    <circle cx="975" cy="82" r="2.2" opacity="0.8"/>
+    <circle cx="1095" cy="95" r="1.8" opacity="0.6"/>
+    <circle cx="1185" cy="130" r="2.5" opacity="0.85"/>
+    <circle cx="1210" cy="245" r="1.7" opacity="0.55"/>
+    <circle cx="1195" cy="395" r="2.1" opacity="0.7"/>
+    <circle cx="1150" cy="495" r="1.9" opacity="0.65"/>
+    <circle cx="645" cy="210" r="1.5" opacity="0.5"/>
+    <circle cx="715" cy="465" r="2.2" opacity="0.75"/>
+    <circle cx="835" cy="505" r="1.8" opacity="0.6"/>
+    <circle cx="1035" cy="485" r="2.3" opacity="0.8"/>
+    <circle cx="910" cy="142" r="2.6" opacity="0.9"/>
+  </g>
+
+  <!-- Prism-Split Spectrum Light Cones radiating from telescope prism (around x=596, y=344) -->
+  <g>
+    <!-- Upper Amber Ray (Gears + Architectural Arches) -->
+    <polygon points="598,340 1245,45 1245,198 600,348" fill="url(#beamAmber)"/>
+    <!-- Mid-Upper Cream-Gold Ray (DNA Helix) -->
+    <polygon points="600,344 1245,175 1245,335 602,352" fill="url(#beamTeal)"/>
+    <!-- Mid-Lower Teal Ray (Musical Waves) -->
+    <polygon points="600,348 1245,320 1245,465 598,356" fill="url(#beamAmber)" opacity="0.75"/>
+    <!-- Lower Coral Ray (Open Books) -->
+    <polygon points="598,352 1245,445 1245,585 594,359" fill="url(#beamCoral)"/>
+    <!-- Crisp refractive ray hairlines -->
+    <line x1="600" y1="344" x2="1195" y2="110" stroke="#FDE68A" stroke-width="1.4" opacity="0.55"/>
+    <line x1="600" y1="346" x2="1220" y2="255" stroke="#5EEAD4" stroke-width="1.4" opacity="0.5"/>
+    <line x1="600" y1="348" x2="1220" y2="395" stroke="#FAF8F5" stroke-width="1.2" opacity="0.45"/>
+    <line x1="600" y1="350" x2="1175" y2="515" stroke="#FCA5A5" stroke-width="1.4" opacity="0.5"/>
+  </g>
+
+  <!-- Cross-Disciplinary Constellation Network Connector Lines -->
+  <g stroke="#FDE68A" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.5" fill="none">
+    <path d="M 790 190 L 945 130 L 1110 215 L 1065 375 L 920 465 L 775 415 Z"/>
+    <line x1="790" y1="190" x2="1065" y2="375"/>
+    <line x1="945" y1="130" x2="920" y2="465"/>
+    <line x1="775" y1="415" x2="1110" y2="215"/>
+  </g>
+
+  <!-- CONSTELLATION 1 (Top-Center): Interlocking Engineering Gears -->
+  <g transform="translate(790, 185)">
+    <!-- Large gear -->
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#FDE68A" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="8" fill="#D97706"/>
+    <!-- Gear teeth -->
+    <g fill="#F59E0B">
+      <rect x="-5" y="-47" width="10" height="11" rx="2"/>
+      <rect x="-5" y="36" width="10" height="11" rx="2"/>
+      <rect x="-47" y="-5" width="11" height="10" rx="2"/>
+      <rect x="36" y="-5" width="11" height="10" rx="2"/>
+      <rect x="-5" y="-47" width="10" height="11" rx="2" transform="rotate(45)"/>
+      <rect x="-5" y="36" width="10" height="11" rx="2" transform="rotate(45)"/>
+      <rect x="-47" y="-5" width="11" height="10" rx="2" transform="rotate(45)"/>
+      <rect x="36" y="-5" width="11" height="10" rx="2" transform="rotate(45)"/>
+    </g>
+    <!-- Small interlocking teal gear -->
+    <g transform="translate(52, 26)">
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#5EEAD4" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="9" fill="#0D9488"/>
+      <g fill="#5EEAD4">
+        <rect x="-3.5" y="-29" width="7" height="8" rx="1.5"/>
+        <rect x="-3.5" y="21" width="7" height="8" rx="1.5"/>
+        <rect x="-29" y="-3.5" width="8" height="7" rx="1.5"/>
+        <rect x="21" y="-3.5" width="8" height="7" rx="1.5"/>
+        <rect x="-3.5" y="-29" width="7" height="8" rx="1.5" transform="rotate(45)"/>
+        <rect x="-3.5" y="21" width="7" height="8" rx="1.5" transform="rotate(45)"/>
+        <rect x="-29" y="-3.5" width="8" height="7" rx="1.5" transform="rotate(45)"/>
+        <rect x="21" y="-3.5" width="8" height="7" rx="1.5" transform="rotate(45)"/>
+      </g>
+    </g>
+    <!-- Star nodes -->
+    <circle cx="0" cy="0" r="4" fill="#FAF8F5"/>
+    <circle cx="52" cy="26" r="3.5" fill="#FAF8F5"/>
+  </g>
+
+  <!-- CONSTELLATION 2 (Top-Right): Architectural Arches & Drafting Compass -->
+  <g transform="translate(965, 130)">
+    <path d="M -52 38 L -52 2 A 22 22 0 0 1 -8 2 L -8 38" fill="none" stroke="#FAF8F5" stroke-width="2.3"/>
+    <path d="M -8 38 L -8 -16 A 26 26 0 0 1 44 -16 L 44 38" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M 44 38 L 44 2 A 22 22 0 0 1 88 2 L 88 38" fill="none" stroke="#FAF8F5" stroke-width="2.3"/>
+    <line x1="-65" y1="38" x2="100" y2="38" stroke="#5EEAD4" stroke-width="2"/>
+    <line x1="-58" y1="46" x2="94" y2="46" stroke="#F59E0B" stroke-width="1.2" opacity="0.7"/>
+    <!-- Keystone & star nodes -->
+    <polygon points="18,-50 25,-38 18,-26 11,-38" fill="#E05A47"/>
+    <circle cx="-30" cy="-20" r="3.5" fill="#FAF8F5"/>
+    <circle cx="18" cy="-42" r="4.5" fill="#FDE68A"/>
+    <circle cx="66" cy="-20" r="3.5" fill="#FAF8F5"/>
+  </g>
+
+  <!-- CONSTELLATION 3 (Far Right Upper-Mid): DNA Double Helix -->
+  <g transform="translate(1110, 248) rotate(-24)">
+    <path d="M -85 -22 C -50 -22, -45 22, -10 22 C 25 22, 30 -22, 65 -22 C 85 -22, 95 0, 105 12" fill="none" stroke="#5EEAD4" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M -85 22 C -50 22, -45 -22, -10 -22 C 25 -22, 30 22, 65 22 C 85 22, 95 0, 105 -12" fill="none" stroke="#F59E0B" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Base pair rungs -->
+    <line x1="-70" y1="-19" x2="-70" y2="19" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="-48" y1="-7" x2="-48" y2="7" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="-22" y1="18" x2="-22" y2="-18" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="6" y1="19" x2="6" y2="-19" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="30" y1="-6" x2="30" y2="6" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="56" y1="-20" x2="56" y2="20" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <line x1="80" y1="-16" x2="80" y2="16" stroke="#FAF8F5" stroke-width="1.8" opacity="0.85"/>
+    <!-- Glowing star nodes -->
+    <circle cx="-70" cy="-19" r="3.5" fill="#5EEAD4"/>
+    <circle cx="-10" cy="22" r="4" fill="#FAF8F5"/>
+    <circle cx="65" cy="-22" r="4" fill="#FDE68A"/>
+    <circle cx="65" cy="22" r="3.5" fill="#E05A47"/>
+  </g>
+
+  <!-- CONSTELLATION 4 (Mid-Right Lower): Harmonic Musical Waves & Note Geometry -->
+  <g transform="translate(1035, 390)">
+    <!-- Stave wave arcs -->
+    <path d="M -95 0 Q -55 -34 -15 0 T 65 0 T 145 0" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M -95 14 Q -55 -20 -15 14 T 65 14 T 145 14" fill="none" stroke="#5EEAD4" stroke-width="1.8" opacity="0.8" stroke-linecap="round"/>
+    <path d="M -95 -14 Q -55 -48 -15 -14 T 65 -14 T 145 -14" fill="none" stroke="#E05A47" stroke-width="1.6" opacity="0.8" stroke-linecap="round"/>
+    <!-- Geometric musical notes as constellation markers -->
+    <circle cx="-55" cy="-17" r="6.5" fill="#F59E0B"/>
+    <line x1="-49" y1="-17" x2="-49" y2="-48" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="25" cy="17" r="6.5" fill="#0D9488"/>
+    <line x1="31" y1="17" x2="31" y2="-16" stroke="#FAF8F5" stroke-width="2"/>
+    <line x1="-49" y1="-48" x2="31" y2="-16" stroke="#FAF8F5" stroke-width="3"/>
+    <circle cx="105" cy="-17" r="6" fill="#E05A47"/>
+    <line x1="111" y1="-17" x2="111" y2="-45" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="-15" cy="0" r="3.5" fill="#FAF8F5"/>
+    <circle cx="65" cy="0" r="3.5" fill="#FAF8F5"/>
+  </g>
+
+  <!-- CONSTELLATION 5 (Lower-Center-Right): Open Book Morphing Into Constellation Wing -->
+  <g transform="translate(865, 480)">
+    <!-- Open book geometric pages -->
+    <path d="M 0 18 Q -34 2 -68 12 L -74 -26 Q -34 -36 0 -16 Z" fill="#0D9488" fill-opacity="0.28" stroke="#5EEAD4" stroke-width="2.2"/>
+    <path d="M 0 18 Q 34 2 68 12 L 74 -26 Q 34 -36 0 -16 Z" fill="#E05A47" fill-opacity="0.28" stroke="#FCA5A5" stroke-width="2.2"/>
+    <!-- Inner flutter pages -->
+    <path d="M 0 14 Q -28 -6 -52 -4 L -56 -36 Q -26 -42 0 -18" fill="none" stroke="#FAF8F5" stroke-width="1.6" opacity="0.85"/>
+    <path d="M 0 14 Q 28 -6 52 -4 L 56 -36 Q 26 -42 0 -18" fill="none" stroke="#FDE68A" stroke-width="1.6" opacity="0.85"/>
+    <line x1="0" y1="-16" x2="0" y2="20" stroke="#F59E0B" stroke-width="2.6"/>
+    <!-- Rising geometric sparks from open book -->
+    <polygon points="0,-54 5,-44 15,-42 7,-35 9,-25 0,-30 -9,-25 -7,-35 -15,-42 -5,-44" fill="#F59E0B" opacity="0.9"/>
+    <circle cx="-26" cy="-54" r="3.5" fill="#5EEAD4"/>
+    <circle cx="30" cy="-58" r="3.5" fill="#FAF8F5"/>
+    <circle cx="0" cy="18" r="4" fill="#FDE68A"/>
+  </g>
+
+  <!-- ARCHITECTURAL ARCHED LIBRARY OBSERVATORY FOREGROUND (Left & Framing Arch) -->
+  <!-- Warm Left Library Interior Wall -->
+  <path d="M 0 0 L 455 0 L 455 620 L 0 620 Z" fill="url(#warmWall)"/>
+
+  <!-- Grand Outer Observatory Arch Cutout Frame -->
+  <path d="M 440 0 L 1280 0 L 1280 720 L 1245 720 L 1245 265 C 1245 95 1090 28 845 28 C 600 28 455 112 455 275 L 455 625 L 440 625 Z" fill="#0F1E36"/>
+  <!-- Warm Cream Architectural Arch Molding Trim -->
+  <path d="M 455 625 L 455 275 C 455 112 600 28 845 28 C 1090 28 1245 95 1245 265 L 1245 625" fill="none" stroke="#D97706" stroke-width="5"/>
+  <path d="M 468 625 L 468 278 C 468 122 608 42 845 42 C 1082 42 1232 106 1232 268 L 1232 625" fill="none" stroke="#FAF8F5" stroke-width="1.8" opacity="0.5"/>
+
+  <!-- Warm Hanging Brass Library Pendant Lamp -->
+  <circle cx="374" cy="138" r="115" fill="url(#lampGlow)"/>
+  <line x1="374" y1="0" x2="374" y2="112" stroke="#0F1E36" stroke-width="3"/>
+  <path d="M 339 138 Q 374 96 409 138 Z" fill="url(#brassGrad)"/>
+  <ellipse cx="374" cy="138" rx="35" ry="6" fill="#FDE68A"/>
+
+  <!-- Arched Built-In Library Bookshelf Niche (Far Left) -->
+  <path d="M 38 615 L 38 178 A 118 118 0 0 1 274 178 L 274 615 Z" fill="#182B47"/>
+  <path d="M 48 615 L 48 182 A 108 108 0 0 1 264 182 L 264 615 Z" fill="#0F1E36"/>
+  <path d="M 38 615 L 38 178 A 118 118 0 0 1 274 178 L 274 615" fill="none" stroke="#D97706" stroke-width="4"/>
+
+  <!-- Bookshelf Horizontal Shelves & Colorful Geometric Book Spines -->
+  <g>
+    <!-- Shelf 1 (Arch Top) -->
+    <rect x="64" y="212" width="184" height="9" fill="#D97706"/>
+    <rect x="82" y="156" width="16" height="56" rx="2" fill="#E05A47"/>
+    <rect x="101" y="142" width="19" height="70" rx="2" fill="#0D9488"/>
+    <rect x="123" y="150" width="14" height="62" rx="2" fill="#FAF8F5"/>
+    <rect x="140" y="138" width="20" height="74" rx="2" fill="#D97706"/>
+    <rect x="163" y="154" width="17" height="58" rx="2" fill="#475569"/>
+    <rect x="183" y="146" width="15" height="66" rx="2" fill="#E05A47"/>
+    <rect x="202" y="160" width="18" height="52" rx="2" fill="#0D9488" transform="rotate(-10 211 212)"/>
+
+    <!-- Shelf 2 -->
+    <rect x="50" y="314" width="212" height="10" fill="#D97706"/>
+    <rect x="62" y="242" width="18" height="72" rx="2" fill="#0D9488"/>
+    <rect x="83" y="252" width="15" height="62" rx="2" fill="#FAF8F5"/>
+    <rect x="101" y="236" width="22" height="78" rx="2" fill="#E05A47"/>
+    <rect x="126" y="248" width="16" height="66" rx="2" fill="#D97706"/>
+    <rect x="145" y="240" width="19" height="74" rx="2" fill="#334155"/>
+    <rect x="167" y="254" width="14" height="60" rx="2" fill="#0D9488"/>
+    <rect x="184" y="244" width="20" height="70" rx="2" fill="#FAF8F5"/>
+    <rect x="207" y="250" width="17" height="64" rx="2" fill="#E05A47"/>
+    <rect x="227" y="240" width="19" height="74" rx="2" fill="#D97706"/>
+
+    <!-- Shelf 3 -->
+    <rect x="50" y="422" width="212" height="10" fill="#D97706"/>
+    <rect x="64" y="352" width="21" height="70" rx="2" fill="#E05A47"/>
+    <rect x="88" y="364" width="15" height="58" rx="2" fill="#D97706"/>
+    <rect x="106" y="348" width="19" height="74" rx="2" fill="#0D9488"/>
+    <!-- Stacked horizontal books -->
+    <rect x="134" y="408" width="64" height="14" rx="2" fill="#FAF8F5"/>
+    <rect x="140" y="394" width="54" height="14" rx="2" fill="#E05A47"/>
+    <rect x="146" y="381" width="42" height="13" rx="2" fill="#0D9488"/>
+    <!-- Brass armillary sphere on shelf -->
+    <circle cx="228" cy="382" r="24" fill="none" stroke="#F59E0B" stroke-width="2.2"/>
+    <ellipse cx="228" cy="382" rx="24" ry="9" fill="none" stroke="#FDE68A" stroke-width="1.6" transform="rotate(-25 228 382)"/>
+    <ellipse cx="228" cy="382" rx="9" ry="24" fill="none" stroke="#5EEAD4" stroke-width="1.4" transform="rotate(20 228 382)"/>
+    <rect x="216" y="410" width="24" height="12" rx="2" fill="#D97706"/>
+    <line x1="228" y1="406" x2="228" y2="412" stroke="#D97706" stroke-width="3"/>
+
+    <!-- Shelf 4 -->
+    <rect x="50" y="532" width="212" height="10" fill="#D97706"/>
+    <rect x="62" y="458" width="19" height="74" rx="2" fill="#FAF8F5"/>
+    <rect x="84" y="466" width="17" height="66" rx="2" fill="#0D9488"/>
+    <rect x="104" y="452" width="22" height="80" rx="2" fill="#D97706"/>
+    <rect x="129" y="468" width="15" height="64" rx="2" fill="#E05A47"/>
+    <rect x="147" y="460" width="18" height="72" rx="2" fill="#334155"/>
+    <rect x="168" y="454" width="21" height="78" rx="2" fill="#0D9488"/>
+    <rect x="192" y="466" width="16" height="66" rx="2" fill="#FAF8F5"/>
+    <rect x="211" y="458" width="20" height="74" rx="2" fill="#E05A47"/>
+    <rect x="234" y="470" width="16" height="62" rx="2" fill="#D97706"/>
+  </g>
+
+  <!-- Observatory Floor & Warm Window Ledge -->
+  <rect x="0" y="612" width="1280" height="108" fill="url(#floorGrad)"/>
+  <rect x="0" y="608" width="1280" height="10" fill="#D97706"/>
+  <!-- Architectural Perspective Floor Tile Lines -->
+  <g stroke="#FAF8F5" stroke-width="1" opacity="0.16">
+    <line x1="0" y1="646" x2="1280" y2="646"/>
+    <line x1="0" y1="686" x2="1280" y2="686"/>
+    <line x1="180" y1="618" x2="80" y2="720"/>
+    <line x1="360" y1="618" x2="290" y2="720"/>
+    <line x1="540" y1="618" x2="520" y2="720"/>
+    <line x1="720" y1="618" x2="760" y2="720"/>
+    <line x1="900" y1="618" x2="990" y2="720"/>
+    <line x1="1080" y1="618" x2="1200" y2="720"/>
+  </g>
+
+  <!-- Subtle Library Pilaster Divider -->
+  <rect x="305" y="0" width="22" height="608" fill="#E5D8C7"/>
+  <rect x="323" y="0" width="5" height="608" fill="#D1C0AA"/>
+
+  <!-- Small Reading Side Table with Open Book & Warm Stack -->
+  <rect x="315" y="510" width="76" height="10" rx="3" fill="#0F1E36"/>
+  <rect x="325" y="520" width="7" height="88" fill="#0F1E36"/>
+  <rect x="374" y="520" width="7" height="88" fill="#0F1E36"/>
+  <!-- Open book on side table -->
+  <path d="M 353 508 Q 338 500 322 505 L 325 496 Q 340 492 353 500 Z" fill="#FAF8F5"/>
+  <path d="M 353 508 Q 368 500 384 505 L 381 496 Q 366 492 353 500 Z" fill="#FDE68A"/>
+
+  <!-- BRASS PRISM-TELESCOPE ON TRIPOD -->
+  <g>
+    <!-- Tripod Legs -->
+    <line x1="524" y1="400" x2="462" y2="624" stroke="#0F1E36" stroke-width="11" stroke-linecap="round"/>
+    <line x1="524" y1="400" x2="462" y2="624" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+    <line x1="524" y1="400" x2="588" y2="624" stroke="#0F1E36" stroke-width="11" stroke-linecap="round"/>
+    <line x1="524" y1="400" x2="588" y2="624" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+    <line x1="524" y1="400" x2="524" y2="636" stroke="#0F1E36" stroke-width="11" stroke-linecap="round"/>
+    <line x1="524" y1="400" x2="524" y2="636" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+    <!-- Tripod Cross Brace -->
+    <line x1="487" y1="532" x2="561" y2="532" stroke="#D97706" stroke-width="4"/>
+    <!-- Brass Equatorial Mount Hub -->
+    <circle cx="524" cy="396" r="16" fill="#0F1E36" stroke="#F59E0B" stroke-width="4"/>
+    <circle cx="524" cy="396" r="6" fill="#FDE68A"/>
+
+    <!-- Telescope Tube angled gently upward toward constellations -->
+    <g transform="translate(524, 376) rotate(-18)">
+      <!-- Eyepiece section -->
+      <rect x="-86" y="-8" width="26" height="16" rx="3" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+      <!-- Main tapered brass tube -->
+      <polygon points="-60,-12 72,-20 72,20 -60,12" fill="url(#brassGrad)" stroke="#0F1E36" stroke-width="2.5"/>
+      <!-- Accent teal optical band -->
+      <rect x="-12" y="-15" width="22" height="30" fill="#0D9488" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="44" y="-18" width="12" height="36" fill="#0F1E36"/>
+      <!-- Faceted Triangular Crystal Prism Mounted at Objective Lens -->
+      <circle cx="80" cy="0" r="42" fill="url(#prismGlow)"/>
+      <polygon points="72,-28 112,0 72,28" fill="url(#prismGrad)" stroke="#FAF8F5" stroke-width="2.5"/>
+      <line x1="72" y1="0" x2="112" y2="0" stroke="#FAF8F5" stroke-width="1.5" opacity="0.8"/>
+      <polygon points="72,-28 88,0 72,28" fill="#FAF8F5" opacity="0.25"/>
+    </g>
+  </g>
+
+  <!-- YOUNG EXPLORER FIGURE (Warm Monocle/HBR Editorial Geometric Style) -->
+  <g>
+    <!-- Back leg & shoes -->
+    <path d="M 382 510 L 352 616 L 372 622 L 404 516 Z" fill="#0F1E36"/>
+    <!-- Front leg stepping forward -->
+    <path d="M 412 510 L 432 618 L 456 618 L 434 510 Z" fill="#1E3A5F"/>
+    <!-- Shoes -->
+    <path d="M 346 616 L 380 616 Q 384 626 376 628 L 344 628 Z" fill="#D97706"/>
+    <path d="M 426 618 L 466 618 Q 470 628 462 630 L 424 630 Z" fill="#D97706"/>
+
+    <!-- Warm Coral-Terracotta Tailored Explorer Coat -->
+    <path d="M 374 378 Q 396 362 426 372 L 444 522 L 366 522 Z" fill="#E05A47"/>
+    <!-- Coat lapel shadow & fold -->
+    <path d="M 405 372 L 426 372 L 444 522 L 414 522 Z" fill="#C94735"/>
+    <!-- Cream Scarf trailing gently -->
+    <path d="M 386 368 Q 408 362 426 374 L 418 392 Q 396 382 378 390 Z" fill="#FAF8F5"/>
+    <path d="M 384 376 Q 362 406 350 434 L 368 438 Q 380 412 396 388 Z" fill="#F2EAE0"/>
+
+    <!-- Forward arm reaching to adjust telescope brass dial -->
+    <path d="M 412 392 L 462 418 L 494 396 L 486 382 L 458 400 L 422 378 Z" fill="#E05A47"/>
+    <!-- Hand on telescope -->
+    <circle cx="494" cy="389" r="7.5" fill="#D49A7A"/>
+
+    <!-- Head leaning gently toward eyepiece -->
+    <circle cx="424" cy="342" r="24" fill="#D49A7A"/>
+    <!-- Stylized swept dark navy hair -->
+    <path d="M 402 348 C 394 324, 412 308, 436 314 C 446 317, 452 326, 449 336 C 436 326, 418 328, 412 346 Z" fill="#0F1E36"/>
+    <!-- Subtle round eyeglasses catching golden prism light -->
+    <circle cx="440" cy="343" r="6.5" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle Brass Corner Frame Accent -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.35"/>
+</svg>

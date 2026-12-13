@@ -1,0 +1,74 @@
+{
+  "chapterNumber": 2,
+  "partNumber": 1,
+  "partTitle": "Understanding the New Human Advantage",
+  "slug": "ch-02-the-great-shift-from-knowledge-worker-to-capability",
+  "title": "The Great Shift: From Knowledge Worker to Capability Creator",
+  "subtitle": "Why problem definition, human judgment, and visible proof are replacing credentials and routine execution as the true currency of modern careers",
+  "status": "complete",
+  "wordCount": 2757,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When AI commoditizes information recall and routine execution, how do you evolve from a Knowledge Worker who completes tasks into a Capability Creator who defines outcomes and delivers team-scale value?",
+  "capabilityStackLayers": [
+    "Level 1: Learning & Execution (Learn & Deliver)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Level 3: Systems & Problem Thinking (Understand & Solve)",
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 5: Vision & Purpose (Imagine & Direct)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "2. Think",
+    "3. Build",
+    "4. Demonstrate",
+    "6. Create Opportunities"
+  ],
+  "keyTakeaways": [
+    "AI does not erase human value—it relocates value from isolated information recall and task execution toward problem definition, human judgment, cross-functional orchestration, and measurable outcomes.",
+    "Across the Jagged Technological Frontier (HBS/BCG, 2026), AI delivers massive inside-frontier gains (+12.2% tasks, 25.1% faster, +40% quality) yet causes a -19 percentage point accuracy drop outside the frontier when people over-rely on fluent outputs.",
+    "Individuals paired with AI can now match two-person human teams and bridge legacy functional silos (HBS/Procter & Gamble 'Cybernetic Teammate', 2025/2026).",
+    "High performers combine Centaur workflows (strategic division of labor) and Cyborg workflows (continuous subtask co-creation) anchored in strong foundational craft.",
+    "Removing degree requirements alone rarely changes hiring practice (HBS/Burning Glass, 2024)—students, job seekers, and professionals win by crossing from AI consumer to creator and shipping undeniable, inspectable proof."
+  ],
+  "featuredQuote": {
+    "text": "The effectiveness of AI in knowledge work will critically depend on human judgment—particularly to discern which tasks within the workflow are suited to leveraging AI augmentation and where human expertise should be prioritized.",
+    "author": "Fabrizio Dell'Acqua et al.",
+    "source": "Navigating the Jagged Technological Frontier, Organization Science (March 2026)"
+  },
+  "outlineTopics": [
+    "What traditionally made someone valuable in the workplace.",
+    "Credentials, experience, expertise, and specialized knowledge.",
+    "Why AI challenges traditional professional advantages.",
+    "The transition from executing tasks to defining outcomes.",
+    "The rise of individuals who can accomplish the work of entire teams.",
+    "Why problem definition becomes more valuable than task execution.",
+    "The emergence of the AI-native professional.",
+    "How to move from being a consumer of technology to a creator of value."
+  ],
+  "tags": [
+    "knowledge-worker",
+    "capability-creator",
+    "jagged-technological-frontier",
+    "cybernetic-teammate",
+    "centaur-and-cyborg-workflows",
+    "problem-definition",
+    "skills-based-hiring",
+    "ai-native-professional",
+    "proof-of-work",
+    "human-judgment"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch02-hero-capability-creator.jpg",
+      "images/ch02-concept-jagged-frontier.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch02-knowledge-to-capability-shift.svg",
+      "diagrams/ch02-jagged-frontier-workflow.svg"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "letter": "N",
+  "slug": "appendix-n-video-demonstration-framework",
+  "title": "Video Demonstration Framework",
+  "status": "complete",
+  "wordCount": 1409,
+  "estimatedMinutes": 45,
+  "linkedChapters": [
+    26,
+    29
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3: Cognitive Depth",
+    "L4: Human Judgment",
+    "L5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "demo-storyboard-planner",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

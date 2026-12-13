@@ -1,0 +1,77 @@
+{
+  "chapterNumber": 20,
+  "partNumber": 4,
+  "partTitle": "Becoming an AI-Amplified Individual",
+  "slug": "ch-20-from-ai-user-to-ai-orchestrator",
+  "title": "From AI User to AI Orchestrator",
+  "subtitle": "How to move beyond single chat threads—decomposing complex work across isolated specialist agents, adversarial verifiers, repeatable workflows, and human approval gates that keep accountability where it belongs",
+  "status": "complete",
+  "wordCount": 2747,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "As artificial intelligence shifts from chat assistants to multi-step autonomous agents, how do you orchestrate specialized workflows, tools, memory, adversarial evaluators, and human escalation gates so AI operates like a reliable team rather than an unsupervised risk?",
+  "capabilityStackLayers": [
+    "Level 2: AI Orchestration",
+    "Level 3: Systems & Problem Thinking",
+    "Level 4: Human Judgment",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "3. Build",
+    "7. Improve"
+  ],
+  "outlineTopics": [
+    "What AI orchestration means.",
+    "Understanding agents, tools, memory, and workflows.",
+    "Decomposing work into subtasks and assigning specialized agents.",
+    "Coordinating multiple agents.",
+    "Human approval and escalation mechanisms.",
+    "Evaluating agent performance.",
+    "Building repeatable workflows.",
+    "Knowing which decisions must remain human.",
+    "Managing AI systems like a team."
+  ],
+  "keyTakeaways": [
+    "Anthropic's Building Effective Agents taxonomy separates deterministic workflows (predefined code paths) from dynamic agents—proving the strongest production systems start with simple, composable patterns and dial Andrej Karpathy's Autonomy Slider upward only as verification earns trust.",
+    "Across 2025–2026, enterprise agent exploration surged (79% adoption in PwC 2025; 89% regular AI usage in McKinsey State of AI 2026), yet only 37% capture positive EBIT impact because disciplined orchestration, evaluation harnesses, and governance lag behind raw model power.",
+    "Anthropic's 2025–2026 multi-agent and long-running harness research proves isolated parallel subagents can lift research quality by 90.2% (at ~15x token cost)—while exposing three failure modes of unbounded single loops: agentic laziness, self-preferential bias, and goal drift.",
+    "Never let a generator grade its own homework: independent adversarial verifier agents with clean context windows, explicit sprint contracts, external state files, and SRE retry circuit breakers stop premature victory and silent regressions.",
+    "Guided by IBM's timeless 1979 accountability rule ('A computer can never be held accountable, therefore a computer must never make a management decision'), AI orchestrators delegate reversible sandboxed work while locking irreversible, ethical, financial, and strategic calls behind mandatory human approval gates."
+  ],
+  "featuredQuote": {
+    "text": "Workflows are systems where LLMs and tools are orchestrated through predefined code paths. Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks.",
+    "author": "Anthropic",
+    "source": "Building Effective Agents (December 2024)"
+  },
+  "tags": [
+    "ai-orchestration",
+    "multi-agent-systems",
+    "anthropic-composable-patterns",
+    "autonomy-slider",
+    "adversarial-verification",
+    "human-in-the-loop",
+    "agent-evaluation",
+    "site-reliability-engineering",
+    "capability-stack-level-2",
+    "capability-stack-level-3",
+    "capability-stack-level-4",
+    "flywheel-stages-3-7"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch20-hero-ai-conductor.png",
+      "images/ch20-concept-agent-guardrails.png",
+      "images/ch20-hero-ai-conductor.svg",
+      "images/ch20-concept-agent-guardrails.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch20-multi-agent-orchestration-architecture.svg",
+      "diagrams/ch20-autonomy-slider-and-failure-modes.svg"
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <linearGradient id="navyBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B3459"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 Z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 Z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" fill="url(#bgCream)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="1052" height="58" rx="8" fill="url(#navyBar)"/>
+  <text x="56" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+    OUTCOMES-FIRST PROFESSIONAL POSITIONING ARCHITECTURE
+  </text>
+  <text x="56" y="73" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400" fill="#CBD5E1">
+    Clarity over vanity hype: translate domain depth + AI craft into 3 consistent bios &amp; a non-linear bridge (Chapters 23–25, 28)
+  </text>
+  <rect x="932" y="42" width="136" height="30" rx="15" fill="#0D9488"/>
+  <text x="1000" y="61" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+    APPENDIX I
+  </text>
+
+  <!-- Section 1: 4-Part Outcomes-First Formula -->
+  <text x="36" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.9">
+    PART 1 · THE 4-BLOCK OUTCOMES-FIRST POSITIONING FORMULA
+  </text>
+
+  <g filter="url(#cardShadow)">
+    <!-- Block 1 -->
+    <rect x="36" y="122" width="242" height="110" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="36" y="122" width="242" height="28" rx="8" fill="#0D9488"/>
+    <rect x="36" y="140" width="242" height="10" fill="#0D9488"/>
+    <text x="50" y="141" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">1. AUDIENCE / DOMAIN</text>
+    <text x="50" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">"I help [specific group]..."</text>
+    <text x="50" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Name the real humans, teams,</text>
+    <text x="50" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">or industry you serve.</text>
+
+    <!-- + connector -->
+    <text x="292" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0F1E36">+</text>
+
+    <!-- Block 2 -->
+    <rect x="306" y="122" width="242" height="110" rx="8" fill="#FFFFFF" stroke="#1B3459" stroke-width="1.6"/>
+    <rect x="306" y="122" width="242" height="28" rx="8" fill="#1B3459"/>
+    <rect x="306" y="140" width="242" height="10" fill="#1B3459"/>
+    <text x="320" y="141" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">2. CONCRETE OUTCOME</text>
+    <text x="320" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">"...solve [specific knot]..."</text>
+    <text x="320" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">State the measurable pain</text>
+    <text x="320" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">removed or result delivered.</text>
+
+    <!-- + connector -->
+    <text x="562" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0F1E36">+</text>
+
+    <!-- Block 3 -->
+    <rect x="576" y="122" width="242" height="110" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+    <rect x="576" y="122" width="242" height="28" rx="8" fill="#D97706"/>
+    <rect x="576" y="140" width="242" height="10" fill="#D97706"/>
+    <text x="590" y="141" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">3. DEPTH × AI CRAFT</text>
+    <text x="590" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">"...by combining [X + Y]..."</text>
+    <text x="590" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Fuse lived domain judgment</text>
+    <text x="590" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">with practical AI/systems skill.</text>
+
+    <!-- = connector -->
+    <text x="832" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#E05A47">→</text>
+
+    <!-- Block 4 -->
+    <rect x="846" y="122" width="238" height="110" rx="8" fill="#0F1E36" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="846" y="122" width="238" height="28" rx="8" fill="#E05A47"/>
+    <rect x="846" y="140" width="238" height="10" fill="#E05A47"/>
+    <text x="860" y="141" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">4. VERIFIABLE PROOF</text>
+    <text x="860" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">"...proven by [artifact]."</text>
+    <text x="860" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#CBD5E1">Link 1 live tool, repo, or</text>
+    <text x="860" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#99F6E4">case study readers can inspect.</text>
+  </g>
+
+  <!-- Lower Split: Left = 3-Length Bio Builder | Right = Anti-Buzzword Audit + Career-Switcher Bridge -->
+  <!-- Left Column: 3-Length Bio Builder -->
+  <text x="36" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.9">
+    PART 2 · THE 3-LENGTH BIO STACK (ONE UNIFIED VOICE ACROSS SURFACES)
+  </text>
+
+  <g filter="url(#cardShadow)">
+    <!-- 1-Line Bio -->
+    <rect x="36" y="274" width="516" height="90" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="36" y="274" width="118" height="90" rx="8" fill="#0D9488"/>
+    <rect x="142" y="274" width="12" height="90" fill="#0D9488"/>
+    <text x="95" y="311" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">1-LINE</text>
+    <text x="95" y="330" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#CCFBF1">12–20 words</text>
+    <text x="170" y="300" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Headline &amp; Social Bio</text>
+    <text x="170" y="320" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#475569">Use on: LinkedIn headline, GitHub bio, email signature.</text>
+    <text x="170" y="340" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#0F766E">Craft · Helping [Audience] [Outcome] via [Capability]</text>
+
+    <!-- 60-Word Bio -->
+    <rect x="36" y="378" width="516" height="96" rx="8" fill="#FFFFFF" stroke="#1B3459" stroke-width="1.5"/>
+    <rect x="36" y="378" width="118" height="96" rx="8" fill="#1B3459"/>
+    <rect x="142" y="378" width="12" height="96" fill="#1B3459"/>
+    <text x="95" y="418" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">60-WORD</text>
+    <text x="95" y="437" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#CBD5E1">Elevator / Lead</text>
+    <text x="170" y="405" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Spoken Intro &amp; LinkedIn About Opener</text>
+    <text x="170" y="425" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#475569">Use on: Warm outreach, interviews, profile opening.</text>
+    <text x="170" y="445" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">Positioning sentence + 1 real proof + what you are</text>
+    <text x="170" y="460" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">building next.</text>
+
+    <!-- 150-Word Bio -->
+    <rect x="36" y="488" width="516" height="98" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <rect x="36" y="488" width="118" height="98" rx="8" fill="#D97706"/>
+    <rect x="142" y="488" width="12" height="98" fill="#D97706"/>
+    <text x="95" y="529" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">150-WORD</text>
+    <text x="95" y="548" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#FEF3C7">Hub / Speaker</text>
+    <text x="170" y="514" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Personal Website /about &amp; Speaker Bio</text>
+    <text x="170" y="534" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#475569">Use on: Owned hub, portfolio header, podcast intros.</text>
+    <text x="170" y="554" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">Origin of curiosity + 2 chapters of impact + guiding</text>
+    <text x="170" y="569" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">values/philosophy + direct link to flagship work.</text>
+  </g>
+
+  <!-- Right Column: Anti-Buzzword Audit + Career-Switcher Bridge -->
+  <text x="576" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.9">
+    PART 3 &amp; 4 · ANTI-BUZZWORD FILTER &amp; CAREER-SWITCHER BRIDGE
+  </text>
+
+  <g filter="url(#cardShadow)">
+    <!-- Anti-Buzzword Card -->
+    <rect x="576" y="274" width="508" height="148" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.5"/>
+    <rect x="576" y="274" width="508" height="30" rx="8" fill="#E05A47"/>
+    <rect x="576" y="294" width="508" height="10" fill="#E05A47"/>
+    <text x="592" y="294" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+      ANTI-BUZZWORD AUDIT (DELETE FLUFF → REPLACE WITH PROOF)
+    </text>
+
+    <text x="592" y="326" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#E05A47">✕ "Passionate visionary"</text>
+    <text x="760" y="326" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">→ Name the exact problem you study/build</text>
+
+    <text x="592" y="350" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#E05A47">✕ "Results-driven leader"</text>
+    <text x="760" y="350" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">→ Cite 1 real metric or handoff cut</text>
+
+    <text x="592" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#E05A47">✕ "AI enthusiast / expert"</text>
+    <text x="760" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">→ Name the verified workflow/tool built</text>
+
+    <text x="592" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#E05A47">✕ "Strategic change agent"</text>
+    <text x="760" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#0F1E36">→ Say in plain speech what you fix</text>
+
+    <!-- Career-Switcher Bridge Card -->
+    <rect x="576" y="438" width="508" height="148" rx="8" fill="#0F1E36"/>
+    <text x="594" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.8" font-weight="700" fill="#FDE68A" letter-spacing="0.5">
+      CAREER-SWITCHER BRIDGE SCRIPT (ARCHITECTURAL FUSION · CH. 24)
+    </text>
+
+    <!-- 3 Horizontal Bridge Steps -->
+    <rect x="594" y="478" width="146" height="86" rx="6" fill="#1B3459" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="606" y="497" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#99F6E4">1. INHERITED CRAFT</text>
+    <text x="606" y="515" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">Durable human</text>
+    <text x="606" y="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">judgment earned</text>
+    <text x="606" y="545" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">in prior domain</text>
+
+    <line x1="742" y1="521" x2="754" y2="521" stroke="#0D9488" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+    <rect x="758" y="478" width="146" height="86" rx="6" fill="#1B3459" stroke="#D97706" stroke-width="1.2"/>
+    <text x="770" y="497" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#FDE68A">2. MODERN BRIDGE</text>
+    <text x="770" y="515" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">New AI, data, or</text>
+    <text x="770" y="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">systems skills</text>
+    <text x="770" y="545" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#E2E8F0">fused deliberately</text>
+
+    <line x1="906" y1="521" x2="918" y2="521" stroke="#0D9488" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+    <rect x="922" y="478" width="144" height="86" rx="6" fill="#0D9488"/>
+    <text x="934" y="497" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#FAF8F5">3. PRESENT PROOF</text>
+    <text x="934" y="515" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#F0FDFA">Public project or</text>
+    <text x="934" y="530" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#F0FDFA">case study URL</text>
+    <text x="934" y="545" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#F0FDFA">inspectable today</text>
+  </g>
+</svg>

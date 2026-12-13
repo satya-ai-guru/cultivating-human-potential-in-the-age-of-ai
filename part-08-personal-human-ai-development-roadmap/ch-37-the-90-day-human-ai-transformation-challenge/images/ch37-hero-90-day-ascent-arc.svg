@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="55%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3ECE0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#D97706" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#13314A"/>
+      <stop offset="100%" stop-color="#0D5C63"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="52%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="beaconGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival Warm Cream Background -->
+  <rect width="1280" height="720" fill="url(#skyGrad)"/>
+  <rect width="1280" height="720" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Architectural Framing Border -->
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Geometric Rising Sun & Concentric Dawn Rings (Upper Right) -->
+  <g transform="translate(990, 195)">
+    <circle r="215" fill="none" stroke="#D97706" stroke-opacity="0.12" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle r="158" fill="none" stroke="#D97706" stroke-opacity="0.20" stroke-width="1.5"/>
+    <circle r="106" fill="#D97706" fill-opacity="0.14"/>
+    <circle r="68" fill="#D97706" fill-opacity="0.88"/>
+    <circle r="48" fill="#F59E0B" fill-opacity="0.65"/>
+    <!-- Geometric Sun Rays -->
+    <g stroke="#D97706" stroke-opacity="0.28" stroke-width="1.5">
+      <line x1="0" y1="-130" x2="0" y2="-185"/>
+      <line x1="92" y1="-92" x2="132" y2="-132"/>
+      <line x1="-92" y1="-92" x2="-132" y2="-132"/>
+      <line x1="130" y1="0" x2="185" y2="0"/>
+      <line x1="-130" y1="0" x2="-185" y2="0"/>
+      <line x1="118" y1="-50" x2="164" y2="-70"/>
+      <line x1="-118" y1="-50" x2="-164" y2="-70"/>
+    </g>
+  </g>
+
+  <!-- Distant Layered Architectural Hills -->
+  <path d="M 24 510 Q 210 420 430 465 T 870 405 T 1256 355 L 1256 696 L 24 696 Z" fill="#475569" fill-opacity="0.12"/>
+  <path d="M 24 545 Q 270 485 520 505 T 960 445 T 1256 415 L 1256 696 L 24 696 Z" fill="#0F1E36" fill-opacity="0.10"/>
+
+  <!-- Calm Horizon Water Band at Bottom -->
+  <rect x="24" y="612" width="1232" height="84" fill="url(#waterGrad)"/>
+  <g stroke="#FAF8F5" stroke-opacity="0.18" stroke-width="1.5">
+    <line x1="110" y1="636" x2="265" y2="636"/>
+    <line x1="340" y1="654" x2="520" y2="654"/>
+    <line x1="610" y1="634" x2="775" y2="634"/>
+    <line x1="875" y1="652" x2="1135" y2="652"/>
+    <line x1="190" y1="674" x2="310" y2="674"/>
+    <line x1="720" y1="676" x2="940" y2="676"/>
+  </g>
+  <!-- Golden Reflections on Water -->
+  <g fill="#D97706" fill-opacity="0.32">
+    <rect x="942" y="624" width="96" height="4" rx="2"/>
+    <rect x="960" y="638" width="64" height="3.5" rx="1.75"/>
+    <rect x="972" y="652" width="40" height="3" rx="1.5"/>
+    <rect x="980" y="666" width="24" height="2.5" rx="1.25"/>
+  </g>
+
+  <!-- Sweeping 90-Day Ascent Orbital Arc (Connecting All 3 Terraces) -->
+  <path d="M 165 455 C 330 295, 515 245, 650 250 C 795 255, 920 210, 1060 155" fill="none" stroke="url(#arcGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 165 470 C 335 315, 520 265, 652 270 C 798 275, 924 228, 1064 174" fill="none" stroke="#0F1E36" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="5 7"/>
+
+  <!-- 30-Day / 60-Day / 66-Day Automaticity / 90-Day Geometric Nodes along the Arc -->
+  <!-- Node 1: Phase 1 Anchor -->
+  <g transform="translate(260, 385)">
+    <circle r="15" fill="#FAF8F5" stroke="#0D9488" stroke-width="3"/>
+    <circle r="6" fill="#0D9488"/>
+  </g>
+  <!-- Node 2: Phase 2 Anchor -->
+  <g transform="translate(620, 250)">
+    <circle r="16" fill="#FAF8F5" stroke="#D97706" stroke-width="3"/>
+    <circle r="6.5" fill="#D97706"/>
+  </g>
+  <!-- Node 3: Day-66 Habit Automaticity Star Diamond -->
+  <g transform="translate(835, 232)">
+    <circle r="24" fill="#E05A47" fill-opacity="0.16"/>
+    <polygon points="0,-16 12,0 0,16 -12,0" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+    <circle r="4" fill="#FAF8F5"/>
+  </g>
+  <!-- Node 4: Day-90 Summit Star -->
+  <g transform="translate(1060, 155)">
+    <circle r="22" fill="#D97706" fill-opacity="0.22"/>
+    <circle r="13" fill="#FAF8F5" stroke="#D97706" stroke-width="3"/>
+    <circle r="5.5" fill="#E05A47"/>
+  </g>
+
+  <!-- Connecting Architectural Bridges Between Terraces -->
+  <!-- Bridge 1 to 2 -->
+  <path d="M 390 540 Q 455 488 518 475 L 518 500 Q 455 512 390 564 Z" fill="#0D9488"/>
+  <path d="M 390 564 Q 455 512 518 500 L 518 612 L 390 612 Z" fill="#0F1E36" fill-opacity="0.16"/>
+  <!-- Arch cut under Bridge 1 -->
+  <path d="M 412 612 A 42 54 0 0 1 496 612 Z" fill="#FAF8F5" fill-opacity="0.55"/>
+
+  <!-- Bridge 2 to 3 -->
+  <path d="M 796 475 Q 856 420 912 396 L 912 422 Q 856 446 796 500 Z" fill="#D97706"/>
+  <path d="M 796 500 Q 856 446 912 422 L 912 612 L 796 612 Z" fill="#0F1E36" fill-opacity="0.18"/>
+  <path d="M 816 612 A 38 66 0 0 1 892 612 Z" fill="#FAF8F5" fill-opacity="0.45"/>
+
+  <!-- ==================== TERRACE 1 (LEFT): LEARN & DEVELOP (DAYS 1–30) ==================== -->
+  <g id="terrace-learn">
+    <!-- Stepped Navy Plinth -->
+    <rect x="78" y="540" width="312" height="72" fill="#0F1E36"/>
+    <rect x="64" y="576" width="340" height="36" fill="#162B4D"/>
+    <rect x="78" y="534" width="312" height="8" fill="#0D9488"/>
+    <!-- Arched Foundation Niches -->
+    <path d="M 118 612 L 118 572 A 22 22 0 0 1 162 572 L 162 612 Z" fill="#FAF8F5" fill-opacity="0.12"/>
+    <path d="M 208 612 L 208 572 A 22 22 0 0 1 252 572 L 252 612 Z" fill="#FAF8F5" fill-opacity="0.12"/>
+    <path d="M 298 612 L 298 572 A 22 22 0 0 1 342 572 L 342 612 Z" fill="#FAF8F5" fill-opacity="0.12"/>
+
+    <!-- Classical Study Pavilion / Kurnool Library Echo -->
+    <rect x="112" y="424" width="166" height="110" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Pediment & Roof -->
+    <polygon points="100,424 195,382 290,424" fill="#0F1E36"/>
+    <polygon points="122,418 195,392 268,418" fill="#0D9488" fill-opacity="0.75"/>
+    <!-- Three Library Arches -->
+    <path d="M 130 534 L 130 462 A 16 16 0 0 1 162 462 L 162 534 Z" fill="#0F1E36"/>
+    <path d="M 179 534 L 179 456 A 16 16 0 0 1 211 456 L 211 534 Z" fill="#0D9488"/>
+    <path d="M 228 534 L 228 462 A 16 16 0 0 1 260 462 L 260 534 Z" fill="#0F1E36"/>
+    <!-- Warm Interior Lamp Glow in Center Arch -->
+    <circle cx="195" cy="482" r="9" fill="#F59E0B"/>
+    <circle cx="195" cy="482" r="18" fill="#F59E0B" fill-opacity="0.28"/>
+
+    <!-- Stylized Geometric Books & Open Notebook on Terrace -->
+    <rect x="292" y="514" width="44" height="10" rx="2" fill="#E05A47"/>
+    <rect x="296" y="502" width="38" height="10" rx="2" fill="#D97706"/>
+    <rect x="300" y="492" width="32" height="8" rx="2" fill="#0D9488"/>
+
+    <!-- Minimalist Human Silhouette Studying / Reflecting -->
+    <g transform="translate(348, 474)">
+      <circle cx="0" cy="0" r="9.5" fill="#0F1E36"/>
+      <path d="M -11 13 C -11 10, 11 10, 11 13 L 14 42 L 7 42 L 6 60 L -2 60 L -2 44 L -6 60 L -13 60 L -10 38 Z" fill="#0F1E36"/>
+      <!-- Holding glowing teal tablet/book -->
+      <polygon points="8,24 23,19 25,31 10,36" fill="#0D9488"/>
+      <line x1="11" y1="26" x2="21" y2="23" stroke="#FAF8F5" stroke-width="1.5"/>
+    </g>
+
+    <!-- Cypress Trees Flanking Left -->
+    <path d="M 86 534 C 76 490, 82 444, 92 426 C 102 444, 108 490, 98 534 Z" fill="#0D9488" fill-opacity="0.78"/>
+    <rect x="90" y="516" width="4" height="18" fill="#0F1E36"/>
+  </g>
+
+  <!-- ==================== TERRACE 2 (CENTER): BUILD & EXPERIMENT (DAYS 31–60) ==================== -->
+  <g id="terrace-build">
+    <!-- Elevated Stepped Plinth -->
+    <rect x="518" y="475" width="278" height="137" fill="#0F1E36"/>
+    <rect x="506" y="518" width="302" height="94" fill="#152B49"/>
+    <rect x="518" y="467" width="278" height="9" fill="#D97706"/>
+    <!-- Geometric Grid Pattern on Plinth -->
+    <g stroke="#FAF8F5" stroke-opacity="0.14" stroke-width="1.2">
+      <line x1="550" y1="490" x2="550" y2="612"/>
+      <line x1="600" y1="490" x2="600" y2="612"/>
+      <line x1="650" y1="490" x2="650" y2="612"/>
+      <line x1="700" y1="490" x2="700" y2="612"/>
+      <line x1="750" y1="490" x2="750" y2="612"/>
+      <line x1="518" y1="538" x2="796" y2="538"/>
+      <line x1="518" y1="576" x2="796" y2="576"/>
+    </g>
+
+    <!-- Modern Glass & Navy Maker Studio / Prototype Frame -->
+    <rect x="548" y="346" width="218" height="121" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Sawtooth Modern Workshop Roof -->
+    <polygon points="548,346 602,312 602,346" fill="#0D9488"/>
+    <polygon points="602,346 656,312 656,346" fill="#0F1E36"/>
+    <polygon points="656,346 710,312 710,346" fill="#0D9488"/>
+    <polygon points="710,346 766,312 766,346" fill="#0F1E36"/>
+
+    <!-- Blueprint Grid & Interlocking Modular Workflow Nodes Inside Studio -->
+    <rect x="564" y="362" width="186" height="88" fill="#0F1E36" fill-opacity="0.06"/>
+    <!-- Modular Connected Blocks (AI Agents & Prototype) -->
+    <rect x="582" y="380" width="38" height="38" rx="6" fill="#0D9488"/>
+    <rect x="640" y="372" width="44" height="44" rx="6" fill="#D97706"/>
+    <rect x="702" y="388" width="34" height="34" rx="6" fill="#E05A47"/>
+    <!-- Connecting Circuit Lines -->
+    <path d="M 620 399 L 640 394 M 684 394 L 702 405" stroke="#0F1E36" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="601" cy="399" r="7" fill="#FAF8F5"/>
+    <circle cx="662" cy="394" r="9" fill="#FAF8F5"/>
+    <circle cx="719" cy="405" r="6" fill="#FAF8F5"/>
+
+    <!-- Two Collaborating Builder Silhouettes on Terrace 2 -->
+    <!-- Builder Left -->
+    <g transform="translate(534, 408)">
+      <circle cx="0" cy="0" r="9" fill="#0F1E36"/>
+      <path d="M -9 12 C -9 9, 9 9, 9 12 L 12 38 L 6 38 L 5 59 L -1 59 L -1 42 L -6 59 L -12 59 L -9 36 Z" fill="#0F1E36"/>
+      <line x1="7" y1="20" x2="26" y2="12" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Builder Right -->
+    <g transform="translate(776, 408)">
+      <circle cx="0" cy="0" r="9" fill="#0F1E36"/>
+      <path d="M -9 12 C -9 9, 9 9, 9 12 L 10 38 L 5 38 L 6 59 L 0 59 L -2 42 L -6 59 L -12 59 L -11 36 Z" fill="#0F1E36"/>
+      <line x1="-7" y1="20" x2="-24" y2="14" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ==================== TERRACE 3 (RIGHT): PUBLISH & DEMONSTRATE (DAYS 61–90) ==================== -->
+  <g id="terrace-publish">
+    <!-- Grand Summit Plinth -->
+    <rect x="912" y="396" width="290" height="216" fill="#0F1E36"/>
+    <rect x="900" y="446" width="314" height="166" fill="#142947"/>
+    <rect x="912" y="388" width="290" height="9" fill="#E05A47"/>
+    <!-- Tall Grand Gallery Arches on Plinth -->
+    <path d="M 946 612 L 946 492 A 28 28 0 0 1 1002 492 L 1002 612 Z" fill="#0D9488" fill-opacity="0.35"/>
+    <path d="M 1028 612 L 1028 492 A 28 28 0 0 1 1084 492 L 1084 612 Z" fill="#D97706" fill-opacity="0.35"/>
+    <path d="M 1110 612 L 1110 492 A 28 28 0 0 1 1166 492 L 1166 612 Z" fill="#E05A47" fill-opacity="0.32"/>
+
+    <!-- Minimalist Beacon / Showcase Lighthouse Tower -->
+    <polygon points="1032,388 1044,234 1080,234 1092,388" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <rect x="1040" y="294" width="44" height="14" fill="#0D9488"/>
+    <rect x="1036" y="344" width="52" height="14" fill="#0F1E36"/>
+    <!-- Lantern Chamber -->
+    <rect x="1044" y="200" width="36" height="34" fill="#F59E0B"/>
+    <polygon points="1036,200 1062,176 1088,200" fill="#0F1E36"/>
+    <!-- Radiating Broadcast / Showcase Beams -->
+    <polygon points="1080,206 1245,142 1245,264 1080,228" fill="url(#beaconGlow)"/>
+    <path d="M 1106 196 A 54 54 0 0 1 1106 242" fill="none" stroke="#E05A47" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 1126 184 A 78 78 0 0 1 1126 254" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+
+    <!-- Showcase Gallery Frame Left of Tower -->
+    <rect x="936" y="308" width="76" height="80" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.2"/>
+    <rect x="946" y="318" width="56" height="36" fill="#0D9488"/>
+    <!-- Minimalist Play Triangle inside Showcase Frame (Demo Video Metaphor) -->
+    <polygon points="969,328 969,344 983,336" fill="#FAF8F5"/>
+    <rect x="946" y="362" width="34" height="5" rx="2.5" fill="#0F1E36" fill-opacity="0.45"/>
+    <rect x="946" y="372" width="48" height="4" rx="2" fill="#D97706" fill-opacity="0.7"/>
+
+    <!-- Two Silhouettes Celebrating & Connecting at Summit -->
+    <g transform="translate(1134, 326)">
+      <circle cx="0" cy="0" r="9.5" fill="#0F1E36"/>
+      <path d="M -10 13 C -10 10, 10 10, 10 13 L 12 40 L 6 40 L 5 62 L -1 62 L -2 43 L -7 62 L -13 62 L -10 38 Z" fill="#0F1E36"/>
+      <!-- Raised arm holding golden spark -->
+      <line x1="8" y1="18" x2="22" y2="-4" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="24" cy="-8" r="7" fill="#D97706"/>
+      <circle cx="24" cy="-8" r="14" fill="#D97706" fill-opacity="0.25"/>
+    </g>
+    <g transform="translate(1174, 332)">
+      <circle cx="0" cy="0" r="8.5" fill="#E05A47"/>
+      <path d="M -9 12 C -9 9, 9 9, 9 12 L 10 36 L 5 36 L 5 56 L -1 56 L -2 40 L -6 56 L -11 56 L -9 34 Z" fill="#0F1E36"/>
+    </g>
+  </g>
+
+  <!-- Floating Editorial Geometric Motes / Sparks -->
+  <g fill="#D97706" fill-opacity="0.55">
+    <circle cx="330" cy="245" r="4"/>
+    <circle cx="448" cy="196" r="3"/>
+    <circle cx="545" cy="176" r="4.5"/>
+    <circle cx="755" cy="166" r="3.5"/>
+    <circle cx="912" cy="142" r="4"/>
+  </g>
+  <g fill="#0D9488" fill-opacity="0.45">
+    <circle cx="205" cy="310" r="3.5"/>
+    <circle cx="495" cy="225" r="3"/>
+    <circle cx="885" cy="295" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "letter": "L",
+  "slug": "appendix-l-github-portfolio-checklist",
+  "title": "GitHub Portfolio Checklist",
+  "status": "complete",
+  "wordCount": 1479,
+  "estimatedMinutes": 60,
+  "linkedChapters": [
+    21,
+    26,
+    28,
+    29,
+    31
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L2: AI Orchestration",
+    "L3: Cognitive Depth",
+    "L4: Human Judgment"
+  ],
+  "flywheelStages": [
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect"
+  ],
+  "interactiveToolType": "github-portfolio-auditor",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

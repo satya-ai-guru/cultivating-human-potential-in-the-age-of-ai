@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Architectural diagram of the AI-Amplified T-Shaped and Key-Shaped Professional Profile showing how to grow horizontal cross-disciplinary breadth with AI without sawing off deep vertical human judgment">
+  <defs>
+    <linearGradient id="hdrNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A3256"/>
+    </linearGradient>
+    <linearGradient id="crossbarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="stemNavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <filter id="softDrop" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="10" y="10" width="1100" height="600" rx="10" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="24" y="22" width="1072" height="70" rx="8" fill="url(#hdrNavy)"/>
+  <text x="46" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#FAF8F5" letter-spacing="0.3">THE AI-AMPLIFIED T-SHAPED &amp; KEY-SHAPED PROFESSIONAL PROFILE</text>
+  <text x="46" y="75" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">"Grow the top of your T without sawing off the stem" — Combining deep vertical judgment with AI-expanded cross-boundary breadth</text>
+
+  <!-- HORIZONTAL TOP CROSSBAR OF THE T (BREADTH + EMPATHY + AI AMPLIFICATION) -->
+  <g filter="url(#softDrop)">
+    <rect x="30" y="114" width="1060" height="114" rx="12" fill="url(#crossbarGrad)"/>
+
+    <!-- Left Wing of Crossbar: Empathy & Cross-Boundary Collaboration -->
+    <rect x="44" y="128" width="334" height="86" rx="8" fill="#FAF8F5" fill-opacity="0.96"/>
+    <text x="58" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E" letter-spacing="0.5">HORIZONTAL STROKE · HUMAN EMPATHY</text>
+    <text x="58" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F1E36">Cross-Boundary Translation (Tim Brown)</text>
+    <text x="58" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#475569">• Genuine curiosity for adjacent teams' constraints</text>
+    <text x="58" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#475569">• Bridges Product, Ops, Finance, Design &amp; Clients</text>
+
+    <!-- Center Hub of Crossbar: Human Judgment Core -->
+    <rect x="392" y="124" width="336" height="94" rx="10" fill="#0F1E36" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="560" y="146" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#F59E0B" letter-spacing="0.7">INTERSECTION CORE · STACK L4 &amp; L5</text>
+    <text x="560" y="168" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">HUMAN JUDGMENT &amp; PURPOSE</text>
+    <text x="560" y="188" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Problem Framing · Quality Bar · Ethical Trade-offs</text>
+    <text x="560" y="205" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#14B8A6">Accountable Ownership of Real-World Outcomes</text>
+
+    <!-- Right Wing of Crossbar: AI Breadth Multiplier -->
+    <rect x="742" y="128" width="334" height="86" rx="8" fill="#FAF8F5" fill-opacity="0.96"/>
+    <text x="756" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#B45309" letter-spacing="0.5">HORIZONTAL STROKE · AI AMPLIFIER</text>
+    <text x="756" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F1E36">AI-Expanded Adjacent Fluency (L1–L2)</text>
+    <text x="756" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#475569">• Prototypes, models &amp; drafts in adjacent domains</text>
+    <text x="756" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#475569">• Cuts handoff friction across specialized silos</text>
+  </g>
+
+  <!-- CENTRAL VERTICAL STEM OF THE T (DEEP DOMAIN MASTERY) -->
+  <g filter="url(#softDrop)">
+    <rect x="404" y="228" width="312" height="314" rx="0" fill="url(#stemNavy)" stroke="#D97706" stroke-width="2"/>
+    <rect x="404" y="522" width="312" height="24" rx="8" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+    <rect x="406" y="514" width="308" height="16" fill="#0F1E36"/>
+
+    <text x="560" y="253" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F59E0B" letter-spacing="0.6">VERTICAL STEM · NEVER SAW OFF</text>
+    <text x="560" y="274" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">DEEP DOMAIN CRAFT (STACK L3–L4)</text>
+
+    <!-- Three Stacked Depth Layers Inside the Stem -->
+    <rect x="420" y="290" width="280" height="68" rx="6" fill="#1E3A5F" stroke="#14B8A6" stroke-width="1.2"/>
+    <text x="434" y="311" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#14B8A6">1. First-Principles Mental Models</text>
+    <text x="434" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">Deeply understands why systems work —</text>
+    <text x="434" y="346" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">not merely which button to press.</text>
+
+    <rect x="420" y="370" width="280" height="68" rx="6" fill="#1E3A5F" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="434" y="391" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F59E0B">2. Failure-Mode &amp; Edge-Case Radar</text>
+    <text x="434" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">Spots subtle AI hallucinations, regulatory</text>
+    <text x="434" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">traps, and silent production risks early.</text>
+
+    <rect x="420" y="450" width="280" height="74" rx="6" fill="#1E3A5F" stroke="#E05A47" stroke-width="1.2"/>
+    <text x="434" y="471" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FCA5A5">3. Demonstrated Scar Tissue &amp; Trust</text>
+    <text x="434" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">Earned through real stakes, high-pressure</text>
+    <text x="434" y="506" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#E2E8F0">decisions, and verifiable shipped outcomes.</text>
+  </g>
+
+  <!-- LEFT PANEL: TWO WARNINGS & TRANSFERABLE ANCHORS -->
+  <g filter="url(#softDrop)">
+    <!-- Warning Card: The Shallow-T Trap -->
+    <rect x="30" y="250" width="350" height="134" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="30" y="250" width="350" height="28" rx="8" fill="#E05A47"/>
+    <rect x="30" y="266" width="350" height="12" fill="#E05A47"/>
+    <text x="46" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">THE "SAWED-OFF STEM" WARNING</text>
+
+    <text x="46" y="299" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">AI Breadth Without Depth = Fragile Generalist</text>
+    <text x="46" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">• Generating decks, code &amp; copy in 5 fields looks</text>
+    <text x="56" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">impressive until an edge case breaks trust.</text>
+    <text x="46" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">• Without a deep vertical stem, you cannot verify</text>
+    <text x="56" y="370" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">whether AI output is brilliant or subtly wrong.</text>
+  </g>
+
+  <!-- Left Lower Card: The 100-Year Life Reality -->
+  <g filter="url(#softDrop)">
+    <rect x="30" y="400" width="350" height="142" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+    <rect x="30" y="400" width="350" height="28" rx="8" fill="#475569"/>
+    <rect x="30" y="416" width="350" height="12" fill="#475569"/>
+    <text x="46" y="419" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">MULTI-STAGE LONGEVITY (GRATTON &amp; SCOTT)</text>
+
+    <text x="46" y="448" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-style="italic" fill="#0F1E36">"No single specialization is likely to be sufficient</text>
+    <text x="46" y="464" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-style="italic" fill="#0F1E36">to support productivity over long working careers."</text>
+    <text x="46" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">• Deepen one stem at a time, then add adjacent</text>
+    <text x="56" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#475569">specialties over a 40–60 year career arc.</text>
+    <text x="46" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#0D9488" font-weight="700">→ Sets up Chapter 24: Reinventing Yourself</text>
+  </g>
+
+  <!-- RIGHT PANEL: KEY-SHAPED PROFILE TEETH & VALUE PROPOSITION -->
+  <!-- Key-Teeth Connectors extending from Vertical Stem -->
+  <rect x="716" y="274" width="28" height="18" fill="#D97706"/>
+  <rect x="716" y="346" width="28" height="18" fill="#0D9488"/>
+  <rect x="716" y="418" width="28" height="18" fill="#E05A47"/>
+
+  <g filter="url(#softDrop)">
+    <rect x="742" y="250" width="348" height="292" rx="8" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <rect x="742" y="250" width="348" height="28" rx="8" fill="#0F1E36"/>
+    <rect x="742" y="266" width="348" height="12" fill="#0F1E36"/>
+    <text x="756" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F59E0B" letter-spacing="0.3">KEY-SHAPED ANCHORS &amp; VALUE PROPOSITION</text>
+
+    <!-- Key Tooth 1 -->
+    <rect x="756" y="290" width="320" height="58" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+    <text x="768" y="309" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">Key Notch 1 · Primary Domain Depth</text>
+    <text x="768" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#475569">e.g., Clinical Ops, SRE Resilience, Supply Chain,</text>
+    <text x="768" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#475569">Financial Modeling, or Product Design</text>
+
+    <!-- Key Tooth 2 -->
+    <rect x="756" y="360" width="320" height="58" rx="6" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="768" y="379" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Key Notch 2 · Adjacent / AI Capability</text>
+    <text x="768" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#475569">Bridgstock's multidisciplinary "key teeth":</text>
+    <text x="768" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#475569">Workflow AI, Data Storytelling &amp; Team Alignment</text>
+
+    <!-- Key Tooth 3 -->
+    <rect x="756" y="430" width="320" height="98" rx="6" fill="#0F1E36"/>
+    <text x="768" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#FCA5A5">Key Notch 3 · Unique Value Proposition</text>
+    <text x="768" y="470" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF">"I combine [Deep Domain] + [AI Systems]</text>
+    <text x="768" y="487" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF">to deliver [Measurable Outcome] across</text>
+    <text x="768" y="504" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#14B8A6">[Organizational Boundaries]."</text>
+    <text x="768" y="521" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#CBD5E1">Outcome positioning replaces vague job-title labels.</text>
+  </g>
+
+  <!-- FOOTER CITATION STRIP -->
+  <rect x="24" y="560" width="1072" height="36" rx="6" fill="#EDE7DC"/>
+  <text x="560" y="582" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#334155">Sources: Tim Brown (IDEO) on T-shaped empathy &amp; depth · Ruth Bridgstock on key-shaped multidisciplinary graduates · Lynda Gratton &amp; Andrew Scott, The 100-Year Life</text>
+</svg>

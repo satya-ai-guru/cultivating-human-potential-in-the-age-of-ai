@@ -1,0 +1,36 @@
+{
+  "letter": "F",
+  "slug": "appendix-f-ai-literacy-and-ai-tools-learning-roadmap",
+  "title": "AI Literacy and AI Tools Learning Roadmap",
+  "status": "complete",
+  "wordCount": 1596,
+  "estimatedMinutes": 25,
+  "linkedChapters": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1: AI Literacy",
+    "L2: AI Orchestration",
+    "L3: Cognitive Depth",
+    "L4: Human Judgment"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build"
+  ],
+  "interactiveToolType": "interactive-roadmap-tracker",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

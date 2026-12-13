@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="54" font-size="12" font-weight="700" letter-spacing="2.2" fill="#D97706">APPENDIX R · DIGITAL INFRASTRUCTURE &amp; DISCOVERABILITY</text>
+  <text x="52" y="84" font-size="25" font-weight="800" fill="#0F1E36">Personal Brand &amp; Discoverability Checklist</text>
+  <text x="52" y="106" font-size="13.5" fill="#475569">Cross-Platform Consistency, 10-Second Clarity Test, Authenticity Gate &amp; Quarterly Refresh (Ch. 25, 27, 28, 30, 31)</text>
+
+  <!-- LEFT PANEL: Cross-Platform Consistency Hub + Search / AI Answer Engine Layer -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="124" width="516" height="450" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+    <rect x="52" y="124" width="516" height="44" rx="14" fill="url(#navyGrad)"/>
+    <rect x="52" y="152" width="516" height="16" fill="url(#navyGrad)"/>
+    <text x="74" y="152" font-size="13.5" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">1. CROSS-PLATFORM CONSISTENCY HUB (JSON-LD sameAs)</text>
+  </g>
+
+  <!-- Connecting lines from Hub to 3 Platforms -->
+  <line x1="310" y1="274" x2="152" y2="338" stroke="#0D9488" stroke-width="2"/>
+  <line x1="310" y1="274" x2="310" y2="338" stroke="#0D9488" stroke-width="2"/>
+  <line x1="310" y1="274" x2="468" y2="338" stroke="#0D9488" stroke-width="2"/>
+
+  <!-- Center Top Node: Personal Site Hub -->
+  <rect x="148" y="186" width="324" height="90" rx="12" fill="#0F1E36"/>
+  <rect x="164" y="198" width="88" height="22" rx="5" fill="#D97706"/>
+  <text x="208" y="213" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">ANCHOR HUB</text>
+  <text x="262" y="214" font-size="13.5" font-weight="800" fill="#FFFFFF">Personal Website</text>
+  <text x="164" y="239" font-size="11" fill="#CBD5E1">Canonical Name · 1-Line Positioning · /now</text>
+  <text x="164" y="257" font-size="11" font-weight="600" fill="#5EEAD4">JSON-LD Person Schema + Open Graph Cards</text>
+
+  <!-- 3 Connected Platform Cards -->
+  <!-- LinkedIn -->
+  <rect x="74" y="338" width="146" height="94" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="147" y="361" text-anchor="middle" font-size="13" font-weight="800" fill="#0F1E36">LinkedIn</text>
+  <text x="147" y="381" text-anchor="middle" font-size="10.5" fill="#475569">Unified headline,</text>
+  <text x="147" y="397" text-anchor="middle" font-size="10.5" fill="#475569">Featured proofs,</text>
+  <text x="147" y="413" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">custom hub link</text>
+
+  <!-- GitHub -->
+  <rect x="237" y="338" width="146" height="94" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="310" y="361" text-anchor="middle" font-size="13" font-weight="800" fill="#0F1E36">GitHub</text>
+  <text x="310" y="381" text-anchor="middle" font-size="10.5" fill="#475569">3–4 pinned repos,</text>
+  <text x="310" y="397" text-anchor="middle" font-size="10.5" fill="#475569">crisp READMEs,</text>
+  <text x="310" y="413" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">profile README</text>
+
+  <!-- YouTube -->
+  <rect x="400" y="338" width="146" height="94" rx="10" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="473" y="361" text-anchor="middle" font-size="13" font-weight="800" fill="#0F1E36">YouTube</text>
+  <text x="473" y="381" text-anchor="middle" font-size="10.5" fill="#475569">2–5 min live demos,</text>
+  <text x="473" y="397" text-anchor="middle" font-size="10.5" fill="#475569">clear chapters,</text>
+  <text x="473" y="413" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F1E36">hub link in bio</text>
+
+  <!-- Arrow down to Discovery Layer -->
+  <line x1="147" y1="432" x2="250" y2="462" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="310" y1="432" x2="310" y2="462" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="473" y1="432" x2="370" y2="462" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Bottom Discovery Output Box -->
+  <rect x="74" y="464" width="472" height="88" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="92" y="486" font-size="11.5" font-weight="800" fill="#0F766E">UNIFIED HUMAN + SEARCH + AI ANSWER ENGINE AUDIT</text>
+  <text x="92" y="506" font-size="11" fill="#0F1E36">• Incognito Google: Top 5 links belong to YOU with zero dead 404s.</text>
+  <text x="92" y="524" font-size="11" fill="#0F1E36">• AI Answer Engines: Accurately cite your domain focus &amp; signature work.</text>
+  <text x="92" y="542" font-size="11" fill="#0F1E36">• Dark Social (Slack/DM): Crisp preview cards peers proudly forward.</text>
+
+  <!-- RIGHT PANEL: 10-Second Clarity Test + Authenticity Gate + Quarterly Refresh -->
+  <g filter="url(#shadow)">
+    <rect x="590" y="124" width="478" height="450" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="590" y="124" width="478" height="44" rx="14" fill="#0D9488"/>
+    <rect x="590" y="152" width="478" height="16" fill="#0D9488"/>
+    <text x="612" y="152" font-size="13" font-weight="800" letter-spacing="0.4" fill="#FFFFFF">2. CLARITY TEST, SIGNAL GATE &amp; QUARTERLY REFRESH</text>
+  </g>
+
+  <!-- 10-Second Clarity Test (4 compact tiles) -->
+  <text x="612" y="191" font-size="11" font-weight="800" letter-spacing="1" fill="#475569">THE 10-SECOND CLARITY TEST (PEER MEMORY PLAYBACK)</text>
+
+  <rect x="612" y="201" width="212" height="54" rx="8" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.16"/>
+  <text x="626" y="221" font-size="12" font-weight="800" fill="#0F1E36">1. Real Problem Domain</text>
+  <text x="626" y="239" font-size="10.5" fill="#475569">Plain words — zero jargon fog</text>
+
+  <rect x="834" y="201" width="212" height="54" rx="8" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.16"/>
+  <text x="848" y="221" font-size="12" font-weight="800" fill="#0F1E36">2. Who You Help</text>
+  <text x="848" y="239" font-size="10.5" fill="#475569">Clear value &amp; human impact</text>
+
+  <rect x="612" y="263" width="212" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="626" y="283" font-size="12" font-weight="800" fill="#0F766E">3. Clickable Proof First</text>
+  <text x="626" y="301" font-size="10.5" fill="#0F1E36">1–2 live artifacts above fold</text>
+
+  <rect x="834" y="263" width="212" height="54" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="848" y="283" font-size="12" font-weight="800" fill="#92400E">4. Warm Porch Light</text>
+  <text x="848" y="301" font-size="10.5" fill="#0F1E36">Easy, non-salesy contact path</text>
+
+  <!-- Signal-vs-Noise Authenticity Gate -->
+  <text x="612" y="344" font-size="11" font-weight="800" letter-spacing="1" fill="#475569">SIGNAL-VS-NOISE AUTHENTICITY GATE (ZINSSER VOICE RULE)</text>
+
+  <rect x="612" y="354" width="212" height="92" rx="9" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="626" y="375" font-size="11.5" font-weight="800" fill="#0F766E">KEEP · HUMAN SIGNAL</text>
+  <text x="626" y="395" font-size="10.5" fill="#0F1E36">✓ Claims backed by links</text>
+  <text x="626" y="413" font-size="10.5" fill="#0F1E36">✓ "What Broke First" honesty</text>
+  <text x="626" y="431" font-size="10.5" fill="#0F1E36">✓ Calm, helpful teaching</text>
+
+  <rect x="834" y="354" width="212" height="92" rx="9" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.3"/>
+  <text x="848" y="375" font-size="11.5" font-weight="800" fill="#B91C1C">CUT · SYNTHETIC NOISE</text>
+  <text x="848" y="395" font-size="10.5" fill="#0F1E36">✕ Hollow superlatives / hype</text>
+  <text x="848" y="413" font-size="10.5" fill="#0F1E36">✕ Robotic LLM cliché openers</text>
+  <text x="848" y="431" font-size="10.5" fill="#0F1E36">✕ Clout-chasing rage bait</text>
+
+  <!-- Quarterly Refresh Strip -->
+  <rect x="612" y="464" width="434" height="88" rx="10" fill="#0F1E36"/>
+  <text x="630" y="486" font-size="11" font-weight="800" letter-spacing="0.6" fill="#FBBF24">30-MIN QUARTERLY REFRESH (Q1 · Q2 · Q3 · Q4)</text>
+  <text x="630" y="507" font-size="11" fill="#FFFFFF">1. Incognito + AI Engine Audit (8m)   ·   2. Rotate Top 2 Proofs (8m)</text>
+  <text x="630" y="526" font-size="11" fill="#FFFFFF">3. Verify Zero 404s &amp; OG Cards (7m)   ·   4. Update /now Page (7m)</text>
+  <text x="630" y="544" font-size="10.5" fill="#5EEAD4">Small quarterly hygiene beats frantic career-crisis overhauls.</text>
+
+  <!-- Bottom Attribution -->
+  <text x="560" y="592" text-anchor="middle" font-size="11" fill="#64748B">Cultivating Human Potential in the Age of AI · Satya Gunampalli · Appendix R Reference Sheet</text>
+</svg>

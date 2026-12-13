@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of a traveler stepping from a sunlit historic library archway onto a terraced bridge of three ascending horizons toward a radiant golden sunrise and a thriving community skyline">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="52%" stop-color="#F6EFE2"/>
+      <stop offset="100%" stop-color="#FBE7C6"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="34%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="48%" stop-color="#15324E"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="bridgeTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="bridgeAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bridgeCoral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#F07B67"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Cream Paper Background & Framing -->
+  <rect width="1280" height="720" fill="url(#skyGrad)"/>
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.18"/>
+
+  <!-- Soft Radiant Sun Glow & Geometric Rays -->
+  <circle cx="972" cy="245" r="290" fill="url(#sunGlow)"/>
+  <g stroke="#D97706" stroke-width="1.2" stroke-opacity="0.22" fill="none">
+    <circle cx="972" cy="245" r="102"/>
+    <circle cx="972" cy="245" r="144" stroke-dasharray="6 8"/>
+    <circle cx="972" cy="245" r="196" stroke-dasharray="3 10"/>
+    <line x1="972" y1="70" x2="972" y2="122"/>
+    <line x1="846" y1="118" x2="884" y2="156"/>
+    <line x1="1098" y1="118" x2="1060" y2="156"/>
+    <line x1="794" y1="245" x2="848" y2="245"/>
+    <line x1="1096" y1="245" x2="1152" y2="245"/>
+    <line x1="882" y1="86" x2="906" y2="134"/>
+    <line x1="1062" y1="86" x2="1038" y2="134"/>
+  </g>
+  <!-- Crisp Rising Sun Disc -->
+  <circle cx="972" cy="245" r="74" fill="#D97706"/>
+  <circle cx="972" cy="245" r="56" fill="#F59E0B" fill-opacity="0.72"/>
+
+  <!-- Distant Layered Horizon Hills -->
+  <path d="M24 446 Q 210 382 410 426 T 820 398 T 1256 362 L 1256 696 L 24 696 Z" fill="#E9E2D4"/>
+  <path d="M24 476 Q 280 428 520 462 T 960 408 T 1256 392 L 1256 696 L 24 696 Z" fill="#DCE4E6"/>
+
+  <!-- Distant Community Skyline & Civic Amphitheater (Right Horizon) -->
+  <g transform="translate(815, 294)">
+    <!-- Domed Civic Hall / Learning Center -->
+    <path d="M126 112 L126 74 A 42 36 0 0 1 210 74 L210 112 Z" fill="#0F1E36" fill-opacity="0.86"/>
+    <rect x="116" y="106" width="104" height="10" fill="#0F1E36"/>
+    <g fill="#FAF8F5" fill-opacity="0.75">
+      <rect x="140" y="78" width="8" height="24" rx="4"/>
+      <rect x="156" y="78" width="8" height="24" rx="4"/>
+      <rect x="172" y="78" width="8" height="24" rx="4"/>
+      <rect x="188" y="78" width="8" height="24" rx="4"/>
+    </g>
+    <!-- Modern Studio & Community Towers -->
+    <rect x="228" y="64" width="38" height="52" fill="#1B3256"/>
+    <rect x="274" y="46" width="46" height="70" fill="#0D9488"/>
+    <rect x="328" y="76" width="54" height="40" fill="#0F1E36"/>
+    <polygon points="274,46 297,28 320,46" fill="#D97706"/>
+    <!-- Architectural Windows -->
+    <g fill="#FAF8F5" fill-opacity="0.82">
+      <rect x="236" y="74" width="8" height="8"/>
+      <rect x="250" y="74" width="8" height="8"/>
+      <rect x="236" y="90" width="8" height="8"/>
+      <rect x="250" y="90" width="8" height="8"/>
+      <rect x="284" y="58" width="10" height="10"/>
+      <rect x="300" y="58" width="10" height="10"/>
+      <rect x="284" y="76" width="10" height="10"/>
+      <rect x="300" y="76" width="10" height="10"/>
+      <rect x="284" y="94" width="10" height="10"/>
+      <rect x="300" y="94" width="10" height="10"/>
+    </g>
+    <!-- Community Amphitheater Steps -->
+    <path d="M22 116 A 54 24 0 0 1 112 116" fill="none" stroke="#E05A47" stroke-width="5"/>
+    <path d="M34 116 A 42 18 0 0 1 100 116" fill="none" stroke="#D97706" stroke-width="4"/>
+    <path d="M46 116 A 30 12 0 0 1 88 116" fill="none" stroke="#0D9488" stroke-width="4"/>
+    <!-- Geometric Cypress / Trees -->
+    <ellipse cx="398" cy="96" rx="11" ry="20" fill="#0D9488"/>
+    <rect x="396" y="108" width="4" height="12" fill="#0F1E36"/>
+    <ellipse cx="418" cy="100" rx="9" ry="16" fill="#0F1E36" fill-opacity="0.78"/>
+    <rect x="416" y="108" width="4" height="12" fill="#0F1E36"/>
+  </g>
+
+  <!-- Calm Deep River / Sea Band Across Lower Horizon -->
+  <rect x="24" y="520" width="1232" height="176" fill="url(#waterGrad)"/>
+  <!-- Subtle Water Reflections -->
+  <g stroke="#FAF8F5" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round">
+    <line x1="870" y1="542" x2="1075" y2="542"/>
+    <line x1="900" y1="558" x2="1044" y2="558"/>
+    <line x1="924" y1="574" x2="1018" y2="574"/>
+    <line x1="948" y1="590" x2="996" y2="590"/>
+  </g>
+  <g stroke="#F59E0B" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round">
+    <line x1="910" y1="534" x2="1034" y2="534"/>
+    <line x1="932" y1="550" x2="1012" y2="550"/>
+    <line x1="952" y1="566" x2="992" y2="566"/>
+  </g>
+
+  <!-- Left Heritage Archway & Quiet Library Pavilion (Kurnool Homage) -->
+  <g transform="translate(56, 260)">
+    <!-- Stone Promontory Base -->
+    <polygon points="-32,262 246,262 288,436 -32,436" fill="#0F1E36"/>
+    <polygon points="184,262 246,262 288,436 226,436" fill="#1B3256"/>
+    <!-- Classic Warm-Stone Small-Town Library Building -->
+    <rect x="16" y="102" width="168" height="160" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Roof Pediment & Cornice -->
+    <polygon points="4,102 100,48 196,102" fill="#E05A47"/>
+    <polygon points="18,102 100,58 182,102" fill="#0F1E36"/>
+    <circle cx="100" cy="84" r="11" fill="#D97706"/>
+    <rect x="10" y="102" width="180" height="12" fill="#0F1E36"/>
+    <!-- Three Classic Arched Library Windows / Entryway -->
+    <path d="M36 262 L36 168 A 20 20 0 0 1 76 168 L76 262 Z" fill="#0F1E36"/>
+    <path d="M84 262 L84 156 A 24 24 0 0 1 132 156 L132 262 Z" fill="#D97706" fill-opacity="0.88"/>
+    <path d="M92 262 L92 162 A 16 16 0 0 1 124 162 L124 262 Z" fill="#FAF8F5" fill-opacity="0.35"/>
+    <path d="M140 262 L140 168 A 18 18 0 0 1 176 168 L176 262 Z" fill="#0F1E36"/>
+    <!-- Stylized Bookshelf Bars Inside Left & Right Windows -->
+    <g stroke="#FAF8F5" stroke-width="2" stroke-opacity="0.65">
+      <line x1="42" y1="196" x2="70" y2="196"/>
+      <line x1="42" y1="216" x2="70" y2="216"/>
+      <line x1="42" y1="236" x2="70" y2="236"/>
+      <line x1="146" y1="196" x2="170" y2="196"/>
+      <line x1="146" y1="216" x2="170" y2="216"/>
+      <line x1="146" y1="236" x2="170" y2="236"/>
+    </g>
+    <!-- Library Steps -->
+    <rect x="74" y="254" width="68" height="8" fill="#475569"/>
+    <rect x="184" y="246" width="62" height="16" fill="#0D9488"/>
+  </g>
+
+  <!-- Sweeping Three-Horizon Ascending Bridge (Days 1-90 -> 91-365 -> 366-1000) -->
+  <!-- Bridge Arch Piers -->
+  <g fill="#0F1E36">
+    <!-- Arch 1: Teal Horizon -->
+    <path d="M294 520 L294 494 Q 394 452 494 494 L494 560 L468 560 L468 510 Q 394 476 320 510 L320 560 L294 560 Z" fill="#0F1E36"/>
+    <!-- Arch 2: Amber Horizon -->
+    <path d="M494 560 L494 470 Q 618 418 742 470 L742 560 L714 560 L714 488 Q 618 446 522 488 L522 560 Z" fill="#1B3256"/>
+    <!-- Arch 3: Coral Horizon -->
+    <path d="M742 560 L742 442 Q 872 390 1002 436 L1002 528 L976 528 L976 456 Q 872 418 768 458 L768 560 Z" fill="#0F1E36"/>
+  </g>
+
+  <!-- Three Ascending Bridge Deck Segments -->
+  <!-- Segment 1: Ocean Teal -->
+  <path d="M268 506 Q 382 460 502 474 L502 492 Q 382 478 268 524 Z" fill="url(#bridgeTeal)"/>
+  <!-- Segment 2: Warm Amber -->
+  <path d="M502 474 Q 622 426 750 442 L750 460 Q 622 444 502 492 Z" fill="url(#bridgeAmber)"/>
+  <!-- Segment 3: Muted Coral rising to Community Terrace -->
+  <path d="M750 442 Q 886 394 1030 408 L1030 426 Q 886 412 750 460 Z" fill="url(#bridgeCoral)"/>
+
+  <!-- Illuminated Milestone Lantern Posts Along the Bridge -->
+  <g>
+    <!-- Milestone 1 -->
+    <line x1="498" y1="474" x2="498" y2="424" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="498" cy="418" r="9" fill="#0D9488"/>
+    <circle cx="498" cy="418" r="17" fill="#0D9488" fill-opacity="0.22"/>
+    <!-- Milestone 2 -->
+    <line x1="748" y1="442" x2="748" y2="390" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="748" cy="384" r="10" fill="#D97706"/>
+    <circle cx="748" cy="384" r="19" fill="#D97706" fill-opacity="0.24"/>
+    <!-- Milestone 3 -->
+    <line x1="924" y1="414" x2="924" y2="362" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="924" cy="356" r="10.5" fill="#E05A47"/>
+    <circle cx="924" cy="356" r="20" fill="#E05A47" fill-opacity="0.24"/>
+  </g>
+
+  <!-- Central Human Traveler Stepping Boldly Forward (On Segment 1 -> 2) -->
+  <g transform="translate(362, 404)">
+    <!-- Shadow -->
+    <ellipse cx="14" cy="84" rx="22" ry="5" fill="#0F1E36" fill-opacity="0.25"/>
+    <!-- Striding Legs -->
+    <path d="M12 46 L2 82 L10 82 L18 52 Z" fill="#0F1E36"/>
+    <path d="M18 46 L34 80 L25 82 L13 52 Z" fill="#1B3256"/>
+    <!-- Torso / Long Tailored Coat -->
+    <path d="M4 22 Q 16 18 26 24 L30 56 L0 56 Z" fill="#0F1E36"/>
+    <!-- Warm Amber Scarf Flowing Gently -->
+    <path d="M10 22 Q -4 26 -14 34 Q -2 36 12 28 Z" fill="#D97706"/>
+    <!-- Raised Forward Hand Holding Geometric Compass / Lantern -->
+    <path d="M22 26 L42 36 L39 42 L19 32 Z" fill="#0F1E36"/>
+    <polygon points="44,32 50,39 44,46 38,39" fill="#F59E0B"/>
+    <circle cx="44" cy="39" r="12" fill="#F59E0B" fill-opacity="0.24"/>
+    <!-- Head -->
+    <circle cx="16" cy="10" r="9.5" fill="#0F1E36"/>
+  </g>
+
+  <!-- Collaborating & Mentoring Silhouettes Ahead on Horizon 2 & 3 -->
+  <!-- Two Builders Collaborating on Horizon 2 -->
+  <g transform="translate(612, 390)">
+    <circle cx="10" cy="8" r="7" fill="#0F1E36"/>
+    <path d="M3 18 L17 18 L20 48 L0 48 Z" fill="#0D9488"/>
+    <rect x="4" y="48" width="5" height="19" fill="#0F1E36"/>
+    <rect x="11" y="48" width="5" height="19" fill="#0F1E36"/>
+
+    <circle cx="38" cy="10" r="6.5" fill="#0F1E36"/>
+    <path d="M32 19 L44 19 L47 46 L29 46 Z" fill="#0F1E36"/>
+    <rect x="33" y="46" width="4.5" height="18" fill="#1B3256"/>
+    <rect x="39" y="46" width="4.5" height="18" fill="#1B3256"/>
+
+    <!-- Shared Floating Geometric Prototype Between Them -->
+    <polygon points="24,18 30,24 24,30 18,24" fill="#D97706"/>
+  </g>
+
+  <!-- Mentor & Student Walking Together on Horizon 3 -->
+  <g transform="translate(868, 366)">
+    <circle cx="8" cy="6" r="6.5" fill="#0F1E36"/>
+    <path d="M2 15 L14 15 L17 42 L0 42 Z" fill="#E05A47"/>
+    <rect x="3" y="42" width="4" height="16" fill="#0F1E36"/>
+    <rect x="9" y="42" width="4" height="16" fill="#0F1E36"/>
+
+    <circle cx="28" cy="12" r="5.5" fill="#0F1E36"/>
+    <path d="M23 19 L33 19 L35 42 L21 42 Z" fill="#0D9488"/>
+    <rect x="24" y="42" width="3.5" height="14" fill="#0F1E36"/>
+    <rect x="29" y="42" width="3.5" height="14" fill="#0F1E36"/>
+  </g>
+
+  <!-- Minimalist Geometric Birds Rising Toward the Sun -->
+  <g fill="none" stroke="#0F1E36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.72">
+    <path d="M518 192 Q 528 182 536 192 Q 544 182 554 192"/>
+    <path d="M578 158 Q 586 150 592 158 Q 598 150 606 158"/>
+    <path d="M652 184 Q 659 177 665 184 Q 671 177 678 184"/>
+    <path d="M724 140 Q 730 134 735 140 Q 740 134 746 140"/>
+  </g>
+
+  <!-- Subtle Geometric Compass Rose Accent in Upper Left Sky -->
+  <g transform="translate(132, 118)" opacity="0.45">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#0F1E36" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#0D9488" stroke-width="1" stroke-dasharray="3 4"/>
+    <polygon points="0,-32 5,-5 32,0 5,5 0,32 -5,5 -32,0 -5,-5" fill="#0F1E36"/>
+    <polygon points="0,-24 3,-3 24,0 3,3 0,24 -3,3 -24,0 -3,-3" fill="#D97706"/>
+    <circle cx="0" cy="0" r="4" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Crisp Editorial Corner Accents -->
+  <rect x="24" y="24" width="1232" height="6" fill="#0F1E36"/>
+  <rect x="24" y="690" width="1232" height="6" fill="#0F1E36"/>
+</svg>

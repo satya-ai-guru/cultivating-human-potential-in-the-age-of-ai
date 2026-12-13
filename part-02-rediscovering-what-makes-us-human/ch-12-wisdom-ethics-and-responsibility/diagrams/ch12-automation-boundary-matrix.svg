@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Automation Boundary Matrix: 2x2 framework mapping Reversibility and Consequence Stakes against Moral and Human Dignity Impact across four zones from Automate Freely to Sacred Human-Only Zone">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .axis-label { font-size: 12px; font-weight: 800; letter-spacing: 1.2px; fill: #0F1E36; }
+      .axis-tick { font-size: 11px; font-weight: 600; fill: #475569; }
+      .zone-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1px; fill: #FFFFFF; }
+      .zone-title { font-size: 16px; font-weight: 800; fill: #0F1E36; }
+      .zone-sub { font-size: 11.5px; font-weight: 600; fill: #475569; }
+      .bullet { font-size: 12.2px; font-weight: 500; fill: #1E293B; }
+      .role-label { font-size: 11.5px; font-weight: 700; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="headerAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#headerAccent)"/>
+
+  <!-- Title Header -->
+  <text x="44" y="34" class="font-sans eyebrow">CHAPTER 12  •  ETHICAL BOUNDARY ARCHITECTURE</text>
+  <text x="44" y="61" class="font-sans title">The Automation Boundary Matrix: Knowing What Should Never Be Automated</text>
+  <text x="44" y="81" class="font-sans subtitle">Classifying work by Moral &amp; Human Dignity Impact (vertical) and Reversibility &amp; Consequence Stakes (horizontal)</text>
+
+  <!-- Vertical Axis (Left) -->
+  <g>
+    <!-- Axis line with upward arrow -->
+    <line x1="88" y1="518" x2="88" y2="112" stroke="#0F1E36" stroke-width="2.5"/>
+    <polygon points="88,102 81,116 95,116" fill="#0F1E36"/>
+    <!-- Rotated Vertical Axis Label -->
+    <text x="32" y="315" transform="rotate(-90 32 315)" text-anchor="middle" class="font-sans axis-label">MORAL &amp; HUMAN DIGNITY IMPACT</text>
+    <!-- Top & Bottom Vertical Ticks -->
+    <text x="74" y="138" text-anchor="end" class="font-sans axis-tick">High</text>
+    <text x="74" y="153" text-anchor="end" class="font-sans axis-tick">(Moral)</text>
+    <text x="74" y="486" text-anchor="end" class="font-sans axis-tick">Low</text>
+    <text x="74" y="501" text-anchor="end" class="font-sans axis-tick">(Routine)</text>
+  </g>
+
+  <!-- Horizontal Axis (Bottom) -->
+  <g>
+    <line x1="88" y1="518" x2="1076" y2="518" stroke="#0F1E36" stroke-width="2.5"/>
+    <polygon points="1088,518 1074,511 1074,525" fill="#0F1E36"/>
+    <text x="112" y="540" class="font-sans axis-tick">LOW STAKES / EASILY REVERSIBLE</text>
+    <text x="588" y="544" text-anchor="middle" class="font-sans axis-label">REVERSIBILITY &amp; CONSEQUENCE STAKES</text>
+    <text x="1064" y="540" text-anchor="end" class="font-sans axis-tick">HIGH STAKES / IRREVERSIBLE</text>
+  </g>
+
+  <!-- Subtle Matrix Crosshair Dividers -->
+  <line x1="590" y1="106" x2="590" y2="510" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="102" y1="308" x2="1076" y2="308" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- TOP-LEFT QUADRANT: ZONE 3 — HUMAN-IN-THE-LOOP CO-DECISION -->
+  <g filter="url(#cardShadow)">
+    <rect x="108" y="108" width="468" height="188" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <path d="M108 118 A10 10 0 0 1 118 108 L566 108 A10 10 0 0 1 576 118 L576 142 L108 142 Z" fill="#D97706"/>
+    <text x="126" y="130" class="font-sans zone-badge">ZONE 3  •  HUMAN-IN-THE-LOOP CO-DECISION</text>
+    <text x="558" y="130" text-anchor="end" class="font-sans zone-badge" opacity="0.92">ASSISTIVE ONLY</text>
+
+    <text x="126" y="166" class="font-sans zone-title">Co-Pilot With Active Human Voice</text>
+    <text x="126" y="185" class="font-sans zone-sub">High relational sensitivity, but outputs remain reviewable &amp; reversible</text>
+
+    <circle cx="134" cy="208" r="3.5" fill="#D97706"/>
+    <text x="146" y="212" class="font-sans bullet">Drafting feedback, coaching outlines, and stakeholder prep</text>
+    <circle cx="134" cy="230" r="3.5" fill="#D97706"/>
+    <text x="146" y="234" class="font-sans bullet">Accessibility support, customer triage, and research synthesis</text>
+
+    <rect x="124" y="252" width="436" height="30" rx="6" fill="#FEF3C7"/>
+    <text x="136" y="271" class="font-sans role-label">Human Mandate: Edit, verify context, and own the final voice.</text>
+  </g>
+
+  <!-- TOP-RIGHT QUADRANT: ZONE 4 — SACRED HUMAN-ONLY ZONE (NEVER AUTOMATE) -->
+  <g filter="url(#cardShadow)">
+    <rect x="604" y="108" width="472" height="188" rx="10" fill="#FFFDFB" stroke="#E05A47" stroke-width="3"/>
+    <!-- Inner golden sacred border accent -->
+    <rect x="609" y="113" width="462" height="178" rx="7" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"/>
+    <path d="M604 118 A10 10 0 0 1 614 108 L1066 108 A10 10 0 0 1 1076 118 L1076 142 L604 142 Z" fill="#E05A47"/>
+    <text x="622" y="130" class="font-sans zone-badge">ZONE 4  •  SACRED HUMAN-ONLY ZONE</text>
+    <text x="1058" y="130" text-anchor="end" class="font-sans zone-badge">NEVER AUTOMATE</text>
+
+    <text x="622" y="166" class="font-sans zone-title">Moral Agency, Dignity &amp; Final Verdicts</text>
+    <text x="622" y="185" class="font-sans zone-sub">Life-altering, irreversible stakes where human dignity is non-negotiable</text>
+
+    <circle cx="630" cy="208" r="3.5" fill="#E05A47"/>
+    <text x="642" y="212" class="font-sans bullet">Hiring, promotion, firing, discipline, and academic justice appeals</text>
+    <circle cx="630" cy="230" r="3.5" fill="#E05A47"/>
+    <text x="642" y="234" class="font-sans bullet">Medical ethics, grief, mentorship, sincere apology &amp; moral judgment</text>
+
+    <rect x="620" y="252" width="440" height="30" rx="6" fill="#FEE2E2"/>
+    <text x="632" y="271" class="font-sans role-label">Human Mandate: A named human must decide, explain, and be accountable.</text>
+  </g>
+
+  <!-- BOTTOM-LEFT QUADRANT: ZONE 1 — AUTOMATE FREELY -->
+  <g filter="url(#cardShadow)">
+    <rect x="108" y="320" width="468" height="184" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <path d="M108 330 A10 10 0 0 1 118 320 L566 320 A10 10 0 0 1 576 330 L576 354 L108 354 Z" fill="#0D9488"/>
+    <text x="126" y="342" class="font-sans zone-badge">ZONE 1  •  AUTOMATE FREELY</text>
+    <text x="558" y="342" text-anchor="end" class="font-sans zone-badge" opacity="0.92">HIGH LEVERAGE</text>
+
+    <text x="126" y="378" class="font-sans zone-title">Delegate Mechanical Friction to AI</text>
+    <text x="126" y="397" class="font-sans zone-sub">Low moral impact, fast feedback loops, cheap &amp; easy to roll back</text>
+
+    <circle cx="134" cy="420" r="3.5" fill="#0D9488"/>
+    <text x="146" y="424" class="font-sans bullet">Formatting, scheduling, data cleanup, and boilerplate scaffolding</text>
+    <circle cx="134" cy="442" r="3.5" fill="#0D9488"/>
+    <text x="146" y="446" class="font-sans bullet">Log parsing, routine translation, and syntax or layout checks</text>
+
+    <rect x="124" y="462" width="436" height="30" rx="6" fill="#CCFBF1"/>
+    <text x="136" y="481" class="font-sans role-label">Human Mandate: Reinvest saved hours into deeper craft &amp; care.</text>
+  </g>
+
+  <!-- BOTTOM-RIGHT QUADRANT: ZONE 2 — AUTOMATE WITH AUDIT -->
+  <g filter="url(#cardShadow)">
+    <rect x="604" y="320" width="472" height="184" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M604 330 A10 10 0 0 1 614 320 L1066 320 A10 10 0 0 1 1076 330 L1076 354 L604 354 Z" fill="#0F1E36"/>
+    <text x="622" y="342" class="font-sans zone-badge">ZONE 2  •  AUTOMATE WITH AUDIT</text>
+    <text x="1058" y="342" text-anchor="end" class="font-sans zone-badge" opacity="0.92">GUARDED VELOCITY</text>
+
+    <text x="622" y="378" class="font-sans zone-title">High-Stakes Systems Under Oversight</text>
+    <text x="622" y="397" class="font-sans zone-sub">Objective technical tasks where silent failure still causes real harm</text>
+
+    <circle cx="630" cy="420" r="3.5" fill="#475569"/>
+    <text x="642" y="424" class="font-sans bullet">Anomaly detection, fraud flagging, and security vulnerability scans</text>
+    <circle cx="630" cy="442" r="3.5" fill="#475569"/>
+    <text x="642" y="446" class="font-sans bullet">Infrastructure scaling, compliance checks, and telemetry alerts</text>
+
+    <rect x="620" y="462" width="440" height="30" rx="6" fill="#E2E8F0"/>
+    <text x="632" y="481" class="font-sans role-label">Human Mandate: Test edge cases, monitor drift, keep kill-switches live.</text>
+  </g>
+
+  <!-- Subtle diagonal progression pill near center intersection -->
+  <g>
+    <rect x="530" y="294" width="120" height="26" rx="13" fill="#0F1E36" stroke="#FAF8F5" stroke-width="2"/>
+    <text x="590" y="311" text-anchor="middle" class="font-sans" font-size="10" font-weight="800" fill="#FDE68A" letter-spacing="0.8">WISDOM GATE</text>
+  </g>
+
+  <!-- Grounded Evidence Footer Bar -->
+  <rect x="44" y="564" width="1032" height="38" rx="8" fill="#0F1E36"/>
+  <text x="560" y="587" text-anchor="middle" class="font-sans footer-txt">
+    IBM (1979): "A computer can never be held accountable"   •   UNESCO (194 Nations): Human accountability cannot be displaced   •   Stanford HAI 2026: 362 AI incidents (+55% YoY)
+  </text>
+</svg>

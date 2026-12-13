@@ -1,0 +1,69 @@
+{
+  "chapterNumber": 4,
+  "partNumber": 1,
+  "partTitle": "Understanding the New Human Advantage",
+  "slug": "ch-04-redefining-success-and-human-potential",
+  "title": "Redefining Success and Human Potential",
+  "subtitle": "Moving beyond borrowed titles and raw productivity toward portable independence, meaningful contribution, and human dignity",
+  "centralQuestion": "If artificial intelligence makes raw output abundant and traditional corporate ladders fragile, how should we redefine professional success—and build lives of agency, purpose, and human dignity?",
+  "status": "complete",
+  "wordCount": 2757,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 5: Vision & Purpose (Imagine & Direct)",
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "Stage 4: Demonstrate",
+    "Stage 5: Connect",
+    "Stage 6: Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Is professional success still measured by titles and compensation?",
+    "The difference between productivity and meaningful contribution.",
+    "Becoming independent of organizational structures.",
+    "Creating opportunities instead of waiting for them.",
+    "Building financial, intellectual, and professional independence.",
+    "The relationship between work, purpose, and fulfillment.",
+    "Using AI to expand human opportunity rather than diminish human dignity."
+  ],
+  "keyTakeaways": [
+    "Global workplace disengagement (80% not engaged or actively disengaged, costing ~$10T annually) and collapsing manager engagement (31% to 22%) prove traditional title-chasing no longer guarantees security or fulfillment.",
+    "Productivity measures output velocity, whereas meaningful contribution measures whether your work genuinely improves human lives, teams, or communities; multiplying speed without purpose creates Algorithmic Burnout.",
+    "True career resilience rests on the Three Pillars of Portable Independence—Financial Runway, Intellectual Sovereignty, and Professional Reputation—enabling you to create opportunities rather than wait for permission.",
+    "Grounded in Daniel Pink's Autonomy-Mastery-Purpose, Amartya Sen's Capability Approach, and Bob Chapman's Truly Human Leadership, AI should lift mechanical drudgery so human beings can reclaim mentorship, craft, and dignity."
+  ],
+  "featuredQuote": {
+    "text": "Business is far more than a profit machine. It is a vehicle for self-expression, for dreaming about and creating the future we desire, for accomplishing together what we cannot do alone.",
+    "author": "Bob Chapman & Raj Sisodia",
+    "source": "Everybody Matters: The Extraordinary Power of Caring for Your People Like Family (2015)"
+  },
+  "tags": [
+    "redefining-success",
+    "human-dignity",
+    "portable-independence",
+    "truly-human-leadership",
+    "purpose-and-fulfillment",
+    "autonomy-mastery-purpose",
+    "capability-approach",
+    "future-of-work",
+    "ai-ethics",
+    "career-agency"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch04-hero-redefining-success.jpg",
+      "images/ch04-concept-human-dignity-ai.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch04-three-pillars-independence.svg",
+      "diagrams/ch04-productivity-vs-contribution.svg"
+    ]
+  }
+}

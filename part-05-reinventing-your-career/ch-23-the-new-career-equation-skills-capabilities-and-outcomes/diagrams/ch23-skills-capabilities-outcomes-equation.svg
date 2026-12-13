@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Architectural diagram of The New Career Equation comparing the legacy Title Trap with the Skills to Capabilities to Measurable Outcomes progression powered by Domain Depth times AI Amplification">
+  <defs>
+    <linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A3256"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="amberCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="10" y="10" width="1100" height="600" rx="10" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="24" y="22" width="1072" height="72" rx="8" fill="url(#headerBg)"/>
+  <text x="46" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.3">THE NEW CAREER EQUATION: SKILLS  →  CAPABILITIES  →  OUTCOMES</text>
+  <text x="46" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">Why static job titles drown in a sea of 291 applicants — and how Domain Depth × AI Orchestration turns transferable skills into proof</text>
+
+  <!-- TOP CONTRAST STRIP: LEGACY TITLE TRAP vs. SKILLS-FIRST MARKET -->
+  <!-- Left Card: The Title Trap -->
+  <g filter="url(#cardShadow)">
+    <rect x="24" y="108" width="522" height="106" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="24" y="108" width="522" height="28" rx="8" fill="#E05A47"/>
+    <rect x="24" y="124" width="522" height="12" fill="#E05A47"/>
+    <text x="40" y="127" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">THE LEGACY TITLE TRAP (HIGH NOISE, LOW SIGNAL)</text>
+
+    <text x="40" y="156" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Static Title + Passive Tenure + Duty Lists = Commodity Queue</text>
+    <text x="40" y="177" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#475569">• 291 apps/hire (3× since 2021); only 3.6%–4.7% get interviews (Ashby 2026)</text>
+    <text x="40" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#475569">• Risk of "one year of experience repeated twenty times" (Andy Hargadon)</text>
+  </g>
+
+  <!-- Right Card: Skills-First Market Reality -->
+  <g filter="url(#cardShadow)">
+    <rect x="574" y="108" width="522" height="106" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="574" y="108" width="522" height="28" rx="8" fill="#0D9488"/>
+    <rect x="574" y="124" width="522" height="12" fill="#0D9488"/>
+    <text x="590" y="127" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">THE 2026 SKILLS-FIRST REALITY (HIGH SIGNAL, VERIFIED PROOF)</text>
+
+    <text x="590" y="156" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Skills-First Screening Expands Eligible U.S. Talent Pool 15.9×</text>
+    <text x="590" y="177" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#475569">• 90% organize by task skills; 75% prize human adaptability (LinkedIn)</text>
+    <text x="590" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#475569">• 70% entry-level skills hiring (NACE 2026); 48% assessments (WEF 2025)</text>
+  </g>
+
+  <!-- MAIN 3-STAGE CAREER EQUATION PIPELINE -->
+  <!-- Stage 1: SKILLS -->
+  <g filter="url(#cardShadow)">
+    <rect x="24" y="236" width="292" height="266" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <rect x="24" y="236" width="292" height="44" rx="10" fill="#0F1E36"/>
+    <rect x="24" y="264" width="292" height="16" fill="#0F1E36"/>
+    <text x="40" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#14B8A6" letter-spacing="0.6">STAGE 1 · RAW BUILDING BLOCKS</text>
+    <text x="40" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">SKILLS (What You Know)</text>
+
+    <text x="40" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Discrete, Trainable Techniques</text>
+    <line x1="40" y1="313" x2="298" y2="313" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="40" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Domain tools (SQL, CAD, SRE, Excel)</text>
+    <text x="40" y="357" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Transferable foundations (writing,</text>
+    <text x="50" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">synthesis, interviewing, framing)</text>
+    <text x="40" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• AI literacy &amp; prompting (Stack L1)</text>
+    <text x="40" y="419" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Workflow automation basics (Stack L2)</text>
+
+    <rect x="38" y="442" width="264" height="46" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="50" y="461" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#475569">LIMITATION ALONE:</text>
+    <text x="50" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#475569">Isolated skills decay &amp; commoditize fast.</text>
+  </g>
+
+  <!-- Connector 1 -> 2 with Multiplier Badge -->
+  <line x1="316" y1="368" x2="386" y2="368" stroke="#0F1E36" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+  <circle cx="352" cy="368" r="18" fill="#0D9488" stroke="#FAF8F5" stroke-width="3"/>
+  <text x="352" y="374" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">×</text>
+  <text x="352" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700" fill="#0F766E">AI +</text>
+  <text x="352" y="337" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700" fill="#0F766E">CONTEXT</text>
+
+  <!-- Stage 2: CAPABILITIES -->
+  <g filter="url(#cardShadow)">
+    <rect x="394" y="236" width="322" height="266" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="394" y="236" width="322" height="44" rx="10" fill="url(#tealCard)"/>
+    <rect x="394" y="264" width="322" height="16" fill="#0F766E"/>
+    <text x="410" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#CCFBF1" letter-spacing="0.6">STAGE 2 · INTEGRATED EXECUTION</text>
+    <text x="410" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">CAPABILITIES (How You Combine)</text>
+
+    <text x="410" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Domain Expertise × AI Orchestration</text>
+    <line x1="410" y1="313" x2="698" y2="313" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="410" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Translating ambiguous goals into systems</text>
+    <text x="410" y="357" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Pairing AI breadth with deep craft (L3)</text>
+    <text x="410" y="379" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Catching failure modes &amp; trade-offs (L4)</text>
+    <text x="410" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Bridging silos: Engineering, Ops &amp; Sales</text>
+    <text x="410" y="423" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Demonstrated expertise over passive years</text>
+
+    <rect x="408" y="442" width="294" height="46" rx="6" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+    <text x="420" y="461" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E">PORTABLE LEVERAGE:</text>
+    <text x="420" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#134E4A">Transfers cleanly across teams &amp; industries.</text>
+  </g>
+
+  <!-- Connector 2 -> 3 with Equals Badge -->
+  <line x1="716" y1="368" x2="786" y2="368" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+  <circle cx="752" cy="368" r="18" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+  <text x="752" y="374" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">=</text>
+  <text x="752" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700" fill="#B45309">VERIFIED</text>
+  <text x="752" y="337" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700" fill="#B45309">PROOF</text>
+
+  <!-- Stage 3: MEASURABLE OUTCOMES -->
+  <g filter="url(#cardShadow)">
+    <rect x="794" y="236" width="302" height="266" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+    <rect x="794" y="236" width="302" height="44" rx="10" fill="url(#amberCard)"/>
+    <rect x="794" y="264" width="302" height="16" fill="#B45309"/>
+    <text x="810" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#FEF3C7" letter-spacing="0.6">STAGE 3 · MARKET CURRENCY</text>
+    <text x="810" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">OUTCOMES (What You Change)</text>
+
+    <text x="810" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Unmistakable Value Proposition</text>
+    <line x1="810" y1="313" x2="1078" y2="313" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="810" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Measurable impact: cost, speed, uptime,</text>
+    <text x="820" y="351" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">revenue, risk, or customer trust</text>
+    <text x="810" y="374" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Inspectable proof: shipped tools, repos,</text>
+    <text x="820" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">case studies &amp; before/after metrics</text>
+    <text x="810" y="413" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">• Vision &amp; purpose alignment (Stack L5)</text>
+
+    <rect x="808" y="442" width="274" height="46" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+    <text x="820" y="461" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#B45309">CAREER MOAT:</text>
+    <text x="820" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#78350F">Turns applications into inbound invitations.</text>
+  </g>
+
+  <!-- BOTTOM FRAMEWORK ALIGNMENT BAR -->
+  <rect x="24" y="520" width="1072" height="76" rx="8" fill="#0F1E36"/>
+  <text x="44" y="543" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F59E0B" letter-spacing="0.5">BOOK SIGNATURE FRAMEWORKS IN ACTION</text>
+
+  <text x="44" y="565" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Human-AI Capability Stack:</text>
+  <text x="236" y="565" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#CBD5E1">L1 Literacy + L2 Orchestration (Skills) → L3 Cognitive Depth + L4 Judgment (Capabilities) → L5 Vision (Outcomes)</text>
+
+  <text x="44" y="585" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#14B8A6">Opportunity Flywheel:</text>
+  <text x="236" y="585" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#CBD5E1">1. Learn Deeply → 2. Think Critically → 3. Build → 4. Demonstrate Proof → 5. Connect Across Silos → 6. Create Opportunities</text>
+</svg>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Five-stage Ethical AI Hiring Preparation and Opportunity Creation Workflow with Human-AI Capability Stack mapping and an Ethical Guardrail rejecting deceptive AI shortcuts">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EDE2"/>
+    </linearGradient>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; fill: #475569; }
+      .stage-title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+      .stage-num { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; fill: #FAF8F5; }
+      .body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; fill: #334155; }
+      .pill-text { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #FAF8F5; }
+      .guard-hdr { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; letter-spacing: 0.3px; }
+      .cap-tag { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+    </style>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" fill="url(#bgLight)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="14" fill="#FAF8F5" stroke="#DDD4C6" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="560" y="48" text-anchor="middle" class="title" font-size="21">THE 5-STAGE ETHICAL AI HIRING &amp; OPPORTUNITY WORKFLOW</text>
+  <text x="560" y="70" text-anchor="middle" class="subtitle" font-size="13.2">Use AI to sharpen research, clarity, and practice—while keeping judgment, voice, and proof 100% human</text>
+  <line x1="34" y1="84" x2="1086" y2="84" stroke="#E2D9CC" stroke-width="1.2"/>
+
+  <!-- Top Human-AI Capability Stack Alignment Ribbon -->
+  <rect x="34" y="94" width="1052" height="32" rx="6" fill="#0F1E36"/>
+  <text x="52" y="114" class="pill-text" font-size="11" fill="#FDE68A">HUMAN-AI CAPABILITY STACK:</text>
+  <text x="234" y="114" class="pill-text" font-size="11" fill="#99F6E4">L1 AI Literacy</text>
+  <text x="342" y="114" class="pill-text" font-size="11" fill="#94A3B8">→</text>
+  <text x="366" y="114" class="pill-text" font-size="11" fill="#99F6E4">L2 AI Orchestration</text>
+  <text x="514" y="114" class="pill-text" font-size="11" fill="#94A3B8">→</text>
+  <text x="538" y="114" class="pill-text" font-size="11" fill="#FDE68A">L3 Cognitive Depth</text>
+  <text x="684" y="114" class="pill-text" font-size="11" fill="#94A3B8">→</text>
+  <text x="708" y="114" class="pill-text" font-size="11" fill="#FDBA74">L4 Human Judgment</text>
+  <text x="862" y="114" class="pill-text" font-size="11" fill="#94A3B8">→</text>
+  <text x="886" y="114" class="pill-text" font-size="11" fill="#FCA5A5">L5 Vision &amp; Purpose</text>
+
+  <!-- ================================================================== -->
+  <!-- 5-STAGE HORIZONTAL WORKFLOW CARDS (y=142..398)                     -->
+  <!-- Card width=196, gap=18 -> 5*196 + 4*18 = 980 + 72 = 1052 (34..1086)-->
+  <!-- ================================================================== -->
+
+  <!-- STAGE 1: x=34..230 -->
+  <g id="stage-1">
+    <rect x="34" y="142" width="196" height="256" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <path d="M 34 152 Q 34 142 44 142 L 220 142 Q 230 142 230 152 L 230 156 L 34 156 Z" fill="#0D9488"/>
+    <circle cx="62" cy="180" r="15" fill="#0D9488"/>
+    <text x="62" y="185" text-anchor="middle" class="stage-num" font-size="13">1</text>
+    <text x="86" y="176" class="stage-title" font-size="13">Target Problem</text>
+    <text x="86" y="193" class="stage-title" font-size="13">Research</text>
+
+    <line x1="48" y1="208" x2="216" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="48" y="228" class="body" font-size="11.5">• Audit 10–15 target orgs</text>
+    <text x="48" y="248" class="body" font-size="11.5">• Read filings, product</text>
+    <text x="57" y="263" class="body" font-size="11.5">updates &amp; customer pain</text>
+    <text x="48" y="283" class="body" font-size="11.5">• Spot real team needs</text>
+    <text x="57" y="298" class="body" font-size="11.5">before ads are posted</text>
+
+    <rect x="46" y="320" width="172" height="30" rx="5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="132" y="339" text-anchor="middle" class="cap-tag" font-size="10.5" fill="#0F766E">AI: Synthesize public docs</text>
+    <rect x="46" y="356" width="172" height="30" rx="5" fill="#0F1E36"/>
+    <text x="132" y="375" text-anchor="middle" class="pill-text" font-size="10.5">YOU: Pick mission fit</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="234,262 245,270 234,278" fill="#0D9488"/>
+
+  <!-- STAGE 2: x=248..444 -->
+  <g id="stage-2">
+    <rect x="248" y="142" width="196" height="256" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+    <path d="M 248 152 Q 248 142 258 142 L 434 142 Q 444 142 444 152 L 444 156 L 248 156 Z" fill="#0F766E"/>
+    <circle cx="276" cy="180" r="15" fill="#0F766E"/>
+    <text x="276" y="185" text-anchor="middle" class="stage-num" font-size="13">2</text>
+    <text x="300" y="176" class="stage-title" font-size="13">Tailored 1-Page</text>
+    <text x="300" y="193" class="stage-title" font-size="13">Proof Brief</text>
+
+    <line x1="262" y1="208" x2="430" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="262" y="228" class="body" font-size="11.5">• Frame 1 concrete team</text>
+    <text x="271" y="243" class="body" font-size="11.5">bottleneck clearly</text>
+    <text x="262" y="263" class="body" font-size="11.5">• Attach a live prototype,</text>
+    <text x="271" y="278" class="body" font-size="11.5">teardown, or audit</text>
+    <text x="262" y="298" class="body" font-size="11.5">• Show evidence &gt; claims</text>
+
+    <rect x="260" y="320" width="172" height="30" rx="5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="346" y="339" text-anchor="middle" class="cap-tag" font-size="10.5" fill="#0F766E">AI: Stress-test logic</text>
+    <rect x="260" y="356" width="172" height="30" rx="5" fill="#0F1E36"/>
+    <text x="346" y="375" text-anchor="middle" class="pill-text" font-size="10.5">YOU: Build &amp; verify proof</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="448,262 459,270 448,278" fill="#D97706"/>
+
+  <!-- STAGE 3: x=462..658 -->
+  <g id="stage-3">
+    <rect x="462" y="142" width="196" height="256" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+    <path d="M 462 152 Q 462 142 472 142 L 648 142 Q 658 142 658 152 L 658 156 L 462 156 Z" fill="#D97706"/>
+    <circle cx="490" cy="180" r="15" fill="#D97706"/>
+    <text x="490" y="185" text-anchor="middle" class="stage-num" font-size="13">3</text>
+    <text x="514" y="176" class="stage-title" font-size="13">Warm Decision-</text>
+    <text x="514" y="193" class="stage-title" font-size="13">Maker Outreach</text>
+
+    <line x1="476" y1="208" x2="644" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="476" y="228" class="body" font-size="11.5">• Map hiring managers &amp;</text>
+    <text x="485" y="243" class="body" font-size="11.5">alumni / peer connectors</text>
+    <text x="476" y="263" class="body" font-size="11.5">• Send a 5-sentence note</text>
+    <text x="485" y="278" class="body" font-size="11.5">sharing your Proof Brief</text>
+    <text x="476" y="298" class="body" font-size="11.5">• Earn 10:1 referral odds</text>
+
+    <rect x="474" y="320" width="172" height="30" rx="5" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="560" y="339" text-anchor="middle" class="cap-tag" font-size="10.5" fill="#92400E">AI: Trim clutter &amp; jargon</text>
+    <rect x="474" y="356" width="172" height="30" rx="5" fill="#0F1E36"/>
+    <text x="560" y="375" text-anchor="middle" class="pill-text" font-size="10.5">YOU: Write 100% human</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <polygon points="662,262 673,270 662,278" fill="#0F1E36"/>
+
+  <!-- STAGE 4: x=676..872 -->
+  <g id="stage-4">
+    <rect x="676" y="142" width="196" height="256" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <path d="M 676 152 Q 676 142 686 142 L 862 142 Q 872 142 872 152 L 872 156 L 676 156 Z" fill="#0F1E36"/>
+    <circle cx="704" cy="180" r="15" fill="#0F1E36"/>
+    <text x="704" y="185" text-anchor="middle" class="stage-num" font-size="13">4</text>
+    <text x="728" y="176" class="stage-title" font-size="13">Live Portfolio &amp;</text>
+    <text x="728" y="193" class="stage-title" font-size="13">Thinking Interview</text>
+
+    <line x1="690" y1="208" x2="858" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="690" y="228" class="body" font-size="11.5">• Shine in AI voice screens</text>
+    <text x="699" y="243" class="body" font-size="11.5">&amp; extra human panels</text>
+    <text x="690" y="263" class="body" font-size="11.5">• Narrate trade-offs, dead</text>
+    <text x="699" y="278" class="body" font-size="11.5">ends &amp; real decisions</text>
+    <text x="690" y="298" class="body" font-size="11.5">• Ask incisive questions</text>
+
+    <rect x="688" y="320" width="172" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="774" y="339" text-anchor="middle" class="cap-tag" font-size="10.5">AI: Adversarial mock Q&amp;A</text>
+    <rect x="688" y="356" width="172" height="30" rx="5" fill="#0F1E36"/>
+    <text x="774" y="375" text-anchor="middle" class="pill-text" font-size="10.5">YOU: Think aloud live</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <polygon points="876,262 887,270 876,278" fill="#E05A47"/>
+
+  <!-- STAGE 5: x=890..1086 -->
+  <g id="stage-5">
+    <rect x="890" y="142" width="196" height="256" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.6"/>
+    <path d="M 890 152 Q 890 142 900 142 L 1076 142 Q 1086 142 1086 152 L 1086 156 L 890 156 Z" fill="#E05A47"/>
+    <circle cx="918" cy="180" r="15" fill="#E05A47"/>
+    <text x="918" y="185" text-anchor="middle" class="stage-num" font-size="13">5</text>
+    <text x="942" y="176" class="stage-title" font-size="13">Post-Interview</text>
+    <text x="942" y="193" class="stage-title" font-size="13">Value Follow-Up</text>
+
+    <line x1="904" y1="208" x2="1072" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="904" y="228" class="body" font-size="11.5">• Send 24-hour synthesis</text>
+    <text x="913" y="243" class="body" font-size="11.5">memo on panel themes</text>
+    <text x="904" y="263" class="body" font-size="11.5">• Share 30-60-90 day value</text>
+    <text x="913" y="278" class="body" font-size="11.5">or propose a new role</text>
+    <text x="904" y="298" class="body" font-size="11.5">• Compound into Part VI</text>
+
+    <rect x="902" y="320" width="172" height="30" rx="5" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+    <text x="988" y="339" text-anchor="middle" class="cap-tag" font-size="10.5" fill="#991B1B">AI: Structure notes cleanly</text>
+    <rect x="902" y="356" width="172" height="30" rx="5" fill="#0F1E36"/>
+    <text x="988" y="375" text-anchor="middle" class="pill-text" font-size="10.5">YOU: Own relationships</text>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- BOTTOM ETHICAL GUARDRAIL CALLOUT (y=416..592)                      -->
+  <!-- ================================================================== -->
+  <g id="ethical-guardrail">
+    <rect x="34" y="416" width="1052" height="176" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <!-- Left accent bar -->
+    <rect x="34" y="416" width="1052" height="34" rx="10" fill="#0F1E36"/>
+    <rect x="34" y="438" width="1052" height="12" fill="#0F1E36"/>
+    <text x="560" y="438" text-anchor="middle" class="guard-hdr" font-size="12.5" fill="#FDE68A">ETHICAL GUARDRAIL: USE AI FOR RIGOROUS PREPARATION, NEVER FOR DECEPTION</text>
+
+    <!-- Left Column: Ethical Amplification -->
+    <rect x="50" y="462" width="496" height="118" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="68" y="484" class="guard-hdr" font-size="12" fill="#0F766E">✓ ETHICAL AI AMPLIFICATION (EARNS HUMAN TRUST)</text>
+    <text x="68" y="505" class="body" font-size="11.5">• Research earnings calls, product changelogs, and user reviews fast</text>
+    <text x="68" y="524" class="body" font-size="11.5">• Run adversarial mock interviews to strengthen your own reasoning</text>
+    <text x="68" y="543" class="body" font-size="11.5">• Edit for concision while keeping every claim verified and verifiable</text>
+    <text x="68" y="562" class="body" font-size="11.5">• Respect recruiters' time: send 10 researched briefs, not 300 bots</text>
+
+    <!-- Right Column: Trust-Destroying Hacks -->
+    <rect x="574" y="462" width="496" height="118" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.2"/>
+    <text x="592" y="484" class="guard-hdr" font-size="12" fill="#991B1B">✕ DECEPTIVE AI HACKS (DESTROY CREDIBILITY)</text>
+    <text x="592" y="505" class="body" font-size="11.5">• 81% of employers caught candidates gaming AI screeners (Greenhouse 2026)</text>
+    <text x="592" y="524" class="body" font-size="11.5">• 49% caught claiming fake skills; 28% hid white-text prompt injections</text>
+    <text x="592" y="543" class="body" font-size="11.5">• 57% of employers added an extra human interview to expose shortcuts</text>
+    <text x="592" y="562" class="body" font-size="11.5">• Only 7% let AI make the final decision—humans hire trusted humans</text>
+  </g>
+</svg>

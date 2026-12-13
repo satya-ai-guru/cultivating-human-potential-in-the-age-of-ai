@@ -1,0 +1,85 @@
+{
+  "chapterNumber": 32,
+  "partNumber": 7,
+  "partTitle": "Human Leadership, Organizations, and Society",
+  "slug": "ch-32-leadership-when-ai-becomes-part-of-every-team",
+  "title": "Leadership When AI Becomes Part of Every Team",
+  "subtitle": "How to transform industrial 'span of control' task management into AI-native 'span of care' outcome stewardship—calibrating human-agent trust, delegating across four operational zones, upholding non-delegable human accountability, and cultivating psychological safety",
+  "status": "complete",
+  "wordCount": 2783,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do team leads, managers, aspiring leaders, and students steward human lives with dignity, clarity, and accountability when AI agents become part of every workflow?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "How leadership changes in an AI-native organization.",
+    "Moving from managing tasks to defining outcomes.",
+    "Building trust between humans and AI systems.",
+    "Delegation to people and agents.",
+    "Developing human-centered organizations.",
+    "Decision-making and accountability.",
+    "Leading through uncertainty.",
+    "Building cultures of experimentation.",
+    "Preserving human connection in automated workplaces."
+  ],
+  "keyTakeaways": [
+    "Leadership behavior—not software spend—is the decisive AI multiplier: Gallup's State of the Global Workplace 2026 shows global engagement sliding to 20% ($10T lost productivity) and manager engagement falling from 31% (2022) to 22% (2025), yet managers drive at least 70% of team engagement variance and unlock an 8.7x AI transformation multiplier when actively supporting AI use.",
+    "Rearchitect workflows instead of bolting AI onto broken task supervision: Microsoft's 2025–2026 Work Trend Index shows Frontier Firms running hybrid human-agent teams, yet only 19% of AI users sit in the Frontier sweet spot while 31% remain misaligned.",
+    "Lead from Bob Chapman's 'span of care' rather than 'span of control': measure success by lives touched, anchor hard transitions in shared dignity ('What would a caring family do?'), and uphold Fei-Fei Li's reminder that there is nothing artificial about AI—named humans always own real-world impact.",
+    "Delegate intentionally across four operational zones: Zone 1 (Automate to AI Agent), Zone 2 (Co-Pilot Human + Agent), Zone 3 (Human-Led with AI Support), and Zone 4 (Strictly Human Stewardship—never outsourcing 1:1 care, coaching, candid feedback, conflict healing, or crisis leadership).",
+    "Build cultures of safe AI experimentation through Amy Edmondson's three psychological safety practices—setting the stage, inviting participation, and responding productively—running blameless AI post-mortems and protecting human-only connection rituals to bridge directly into Chapter 33 (Rethinking Education)."
+  ],
+  "featuredQuote": {
+    "text": "Do not think of those you lead as being within your span of control but rather your span of care.",
+    "author": "Bob Chapman & Raj Sisodia",
+    "source": "Everybody Matters (10th Anniversary Edition, 2025)"
+  },
+  "tags": [
+    "ai-native-leadership",
+    "span-of-care",
+    "truly-human-leadership",
+    "outcome-stewardship",
+    "human-agent-delegation",
+    "calibrated-trust",
+    "non-delegable-accountability",
+    "psychological-safety",
+    "blameless-ai-postmortems",
+    "frontier-firms",
+    "manager-engagement-multiplier",
+    "leading-through-uncertainty",
+    "human-connection",
+    "part-7-opener",
+    "capability-stack-all-layers"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch32-hero-span-of-care-conductor.png",
+      "images/ch32-concept-human-agent-trust-circle.png",
+      "images/ch32-hero-span-of-care-conductor.svg",
+      "images/ch32-concept-human-agent-trust-circle.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch32-task-management-vs-outcome-stewardship.svg",
+      "diagrams/ch32-human-vs-agent-delegation-matrix.svg"
+    ]
+  }
+}

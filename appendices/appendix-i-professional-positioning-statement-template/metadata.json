@@ -1,0 +1,36 @@
+{
+  "letter": "I",
+  "slug": "appendix-i-professional-positioning-statement-template",
+  "title": "Professional Positioning Statement Template",
+  "status": "complete",
+  "wordCount": 1482,
+  "estimatedMinutes": 35,
+  "linkedChapters": [
+    23,
+    24,
+    25,
+    28
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3: Cognitive Depth",
+    "L4: Human Judgment",
+    "L5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "2. Think Critically",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "positioning-bio-generator",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural illustration of a warm stone lighthouse with a deep terraced foundation standing calm amid rolling midnight-navy storm waves, casting a steady amber beam across dark water while a small boat holds a disciplined course toward sunrise">
+  <defs>
+    <!-- Storm-to-Dawn Sky Gradient -->
+    <linearGradient id="skyStormDawn" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="32%" stop-color="#0F1E36"/>
+      <stop offset="62%" stop-color="#1E3A54"/>
+      <stop offset="84%" stop-color="#2F6670"/>
+      <stop offset="94%" stop-color="#D99B52"/>
+      <stop offset="100%" stop-color="#F6E2BE"/>
+    </linearGradient>
+
+    <!-- Dawn Horizon Glow (Right Side) -->
+    <radialGradient id="dawnSunGlow" cx="88%" cy="56%" r="32%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="62%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Lighthouse Amber Light Beam -->
+    <linearGradient id="lightBeamMain" x1="0%" y1="30%" x2="100%" y2="55%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.96"/>
+      <stop offset="18%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="88%" stop-color="#D97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="lightBeamCore" x1="0%" y1="35%" x2="100%" y2="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FEF3C7" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="32%" stop-color="#FEF3C7" stop-opacity="0.92"/>
+      <stop offset="68%" stop-color="#D97706" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Lighthouse Stone Gradients -->
+    <linearGradient id="stoneBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CFC2AE"/>
+      <stop offset="38%" stop-color="#EFE7D8"/>
+      <stop offset="72%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#FDE6B8"/>
+    </linearGradient>
+
+    <linearGradient id="stoneShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A8277"/>
+      <stop offset="100%" stop-color="#C8BCA8"/>
+    </linearGradient>
+
+    <!-- Terraced Rock Foundation -->
+    <linearGradient id="rockDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="rockWarmEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#27364B"/>
+    </linearGradient>
+
+    <!-- Storm Ocean Gradients -->
+    <linearGradient id="seaHorizon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B182C"/>
+      <stop offset="55%" stop-color="#113047"/>
+      <stop offset="85%" stop-color="#0D6E6E"/>
+      <stop offset="100%" stop-color="#D98A3C"/>
+    </linearGradient>
+
+    <linearGradient id="waveLayer1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#133852"/>
+      <stop offset="100%" stop-color="#0B1B31"/>
+    </linearGradient>
+
+    <linearGradient id="waveLayer2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E4B5B"/>
+      <stop offset="45%" stop-color="#0F2842"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+
+    <linearGradient id="waveLayer3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14324D"/>
+      <stop offset="100%" stop-color="#081222"/>
+    </linearGradient>
+
+    <!-- Sailboat Gradients -->
+    <linearGradient id="sailDawn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F6D7A7"/>
+    </linearGradient>
+
+    <linearGradient id="waterBeamReflect" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.05"/>
+      <stop offset="35%" stop-color="#FDE68A" stop-opacity="0.48"/>
+      <stop offset="72%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFBEB" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <filter id="softGlow16a" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="subtleShadow16a" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#07101E" flood-opacity="0.45"/>
+    </filter>
+
+    <clipPath id="frameClip16a">
+      <rect x="20" y="20" width="1240" height="680" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Cream Editorial Frame -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5"/>
+
+  <!-- Clipped Artwork Canvas -->
+  <g clip-path="url(#frameClip16a)">
+    <!-- Sky Backdrop -->
+    <rect x="20" y="20" width="1240" height="440" fill="url(#skyStormDawn)"/>
+    <rect x="20" y="20" width="1240" height="440" fill="url(#dawnSunGlow)"/>
+
+    <!-- Subtle Editorial Geometric Sky Bands / Storm Clouds (Smoothly Tapering Into Dawn) -->
+    <g opacity="0.52">
+      <path d="M 20 88 Q 170 64 330 90 Q 490 114 650 78 Q 790 48 940 20 L 20 20 Z" fill="#091323"/>
+      <path d="M 20 156 Q 190 124 360 152 Q 520 176 680 126 Q 795 90 910 20 L 660 20 Q 500 84 310 92 Q 160 98 20 112 Z" fill="#132642" opacity="0.72"/>
+      <path d="M 20 226 Q 155 200 300 218 Q 445 236 590 184 Q 680 152 760 98 Q 610 148 420 162 Q 210 174 20 178 Z" fill="#1A3352" opacity="0.54"/>
+    </g>
+
+    <!-- Diagonal Stylized Storm Rain / Wind Arcs (Left Quadrant) -->
+    <g stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round" opacity="0.22">
+      <line x1="78" y1="68" x2="46" y2="142"/>
+      <line x1="138" y1="54" x2="102" y2="138"/>
+      <line x1="205" y1="80" x2="174" y2="152"/>
+      <line x1="268" y1="48" x2="236" y2="120"/>
+      <line x1="94" y1="186" x2="62" y2="258"/>
+      <line x1="168" y1="176" x2="138" y2="244"/>
+      <line x1="464" y1="66" x2="436" y2="128"/>
+      <line x1="538" y1="90" x2="512" y2="148"/>
+      <line x1="612" y1="58" x2="588" y2="112"/>
+    </g>
+
+    <!-- Clearing Dawn Clouds & Sun Disc on Right Horizon -->
+    <g>
+      <circle cx="1115" cy="402" r="56" fill="#FFFBEB" opacity="0.92" filter="url(#softGlow16a)"/>
+      <circle cx="1115" cy="402" r="38" fill="#FFFFFF"/>
+      <path d="M 885 270 Q 955 246 1035 262 Q 1125 240 1205 262 Q 1240 272 1260 264 L 1260 286 Q 1165 294 1060 286 Q 960 278 885 288 Z" fill="#FAF8F5" opacity="0.24"/>
+      <path d="M 945 318 Q 1035 300 1125 314 Q 1195 304 1260 318 L 1260 334 Q 1160 338 1060 332 Q 995 328 945 332 Z" fill="#FDE68A" opacity="0.32"/>
+    </g>
+
+    <!-- Distant Calm Horizon Sea Band -->
+    <rect x="20" y="400" width="1240" height="300" fill="url(#seaHorizon)"/>
+
+    <!-- Sunrise Shimmer on Right Water -->
+    <g opacity="0.72">
+      <ellipse cx="1115" cy="414" rx="110" ry="6" fill="#FFFBEB" opacity="0.8"/>
+      <ellipse cx="1110" cy="429" rx="88" ry="5" fill="#FDE68A" opacity="0.65"/>
+      <ellipse cx="1100" cy="446" rx="72" ry="4" fill="#F59E0B" opacity="0.45"/>
+      <ellipse cx="1090" cy="465" rx="58" ry="3.5" fill="#FDE68A" opacity="0.35"/>
+    </g>
+
+    <!-- Lighthouse Amber Light Beam (Sweeping Across Storm to Guide Course) -->
+    <g>
+      <!-- Secondary left back-glow -->
+      <polygon points="326,184 20,122 20,238 326,204" fill="#FDE68A" opacity="0.14"/>
+      <!-- Main wide steady amber beam toward right-horizon and boat -->
+      <polygon points="366,176 1260,256 1260,468 366,214" fill="url(#lightBeamMain)"/>
+      <!-- Inner crisp luminous core beam -->
+      <polygon points="366,186 1260,318 1260,404 366,204" fill="url(#lightBeamCore)"/>
+      <!-- Subtle geometric beam rays -->
+      <line x1="366" y1="194" x2="1220" y2="358" stroke="#FFFBEB" stroke-width="1.2" opacity="0.38" stroke-dasharray="10 8"/>
+      <line x1="366" y1="190" x2="1240" y2="306" stroke="#FDE68A" stroke-width="1" opacity="0.25"/>
+      <line x1="366" y1="202" x2="1200" y2="412" stroke="#F59E0B" stroke-width="1" opacity="0.22"/>
+    </g>
+
+    <!-- Water Beam Reflection Path -->
+    <path d="M 480 468 Q 720 456 960 444 L 1140 486 Q 820 518 520 502 Z" fill="url(#waterBeamReflect)"/>
+
+    <!-- Midground Rolling Storm Wave Layer 1 -->
+    <path d="M 20 452 Q 110 426 210 448 Q 315 470 425 442 Q 540 412 650 444 Q 765 476 885 442 Q 1000 412 1120 434 Q 1195 448 1260 432 L 1260 700 L 20 700 Z" fill="url(#waveLayer1)"/>
+    <path d="M 435 441 Q 540 413 645 442" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.28"/>
+    <path d="M 790 456 Q 885 436 985 432" fill="none" stroke="#FDE68A" stroke-width="2" opacity="0.38"/>
+
+    <!-- =============================================================== -->
+    <!-- DISCIPLINED SMALL SAILBOAT HOLDING STEADY COURSE TOWARD DAWN    -->
+    <!-- =============================================================== -->
+    <g transform="translate(835, 428)" filter="url(#subtleShadow16a)">
+      <!-- Subtle Disciplined Course Arc (Golden Compass Guidance Line Ahead of Bow) -->
+      <path d="M 96 58 Q 168 42 252 14" fill="none" stroke="#FDE68A" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.82"/>
+      <circle cx="256" cy="12" r="4" fill="#FFFBEB"/>
+      <circle cx="256" cy="12" r="9" fill="none" stroke="#FDE68A" stroke-width="1.4" opacity="0.65"/>
+
+      <!-- Boat Wake -->
+      <path d="M -95 72 Q -46 66 -12 64" fill="none" stroke="#FAF8F5" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+      <path d="M -70 79 Q -32 74 -4 72" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+      <!-- Mast & Boom -->
+      <line x1="28" y1="-54" x2="28" y2="54" stroke="#FAF8F5" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="28" y1="42" x2="-28" y2="45" stroke="#FAF8F5" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Mainsail (Warm Cream catching Amber Beam) -->
+      <path d="M 26 -50 C 4 -18 -14 14 -26 42 L 26 40 Z" fill="url(#sailDawn)" stroke="#0F1E36" stroke-width="1.2"/>
+      <!-- Sail Reefing Lines -->
+      <path d="M 25 -12 Q 6 -6 -6 -2" fill="none" stroke="#D97706" stroke-width="1.2" opacity="0.55"/>
+      <path d="M 25 14 Q 2 20 -16 22" fill="none" stroke="#D97706" stroke-width="1.2" opacity="0.55"/>
+
+      <!-- Forward Jib Sail (Ocean Teal Accent) -->
+      <path d="M 31 -40 C 56 -12 72 16 82 46 L 31 44 Z" fill="#0D9488" stroke="#0F1E36" stroke-width="1.2"/>
+      <path d="M 31 -40 C 50 -10 62 18 68 45" fill="none" stroke="#5EEAD4" stroke-width="1.2" opacity="0.45"/>
+
+      <!-- Small Coral Pennant at Masthead -->
+      <polygon points="28,-54 44,-50 28,-46" fill="#E05A47"/>
+
+      <!-- Hull (Midnight Navy with Warm Amber Trim Stripe) -->
+      <path d="M -36 48 L 94 46 C 84 62 66 70 42 71 L -22 71 C -30 65 -35 58 -36 48 Z" fill="#0F1E36" stroke="#FAF8F5" stroke-width="1.2"/>
+      <path d="M -33 55 L 88 53" stroke="#D97706" stroke-width="3.2"/>
+
+      <!-- Calm Sailor Silhouette at Helm -->
+      <circle cx="-2" cy="36" r="5.5" fill="#FAF8F5"/>
+      <path d="M -9 48 C -9 41 5 41 5 48 Z" fill="#E05A47"/>
+      <!-- Small Glowing Lantern at Bow -->
+      <circle cx="88" cy="43" r="4" fill="#FFFBEB" filter="url(#softGlow16a)"/>
+    </g>
+
+    <!-- Mid-Foreground Rolling Wave Layer 2 (Teal-Navy Swell) -->
+    <path d="M 20 520 Q 130 478 245 516 Q 375 558 515 512 Q 650 468 785 516 Q 920 562 1065 510 Q 1165 476 1260 506 L 1260 700 L 20 700 Z" fill="url(#waveLayer2)"/>
+    <!-- Crisp Editorial Wave Crests -->
+    <path d="M 520 510 Q 650 468 780 514" fill="none" stroke="#5EEAD4" stroke-width="2.4" opacity="0.42" stroke-linecap="round"/>
+    <path d="M 965 534 Q 1068 504 1175 496" fill="none" stroke="#FDE68A" stroke-width="2.2" opacity="0.48" stroke-linecap="round"/>
+    <path d="M 65 504 Q 145 482 225 510" fill="none" stroke="#FAF8F5" stroke-width="2.2" opacity="0.34" stroke-linecap="round"/>
+
+    <!-- =============================================================== -->
+    <!-- DEEP TERRACED STONE FOUNDATION & CALM WARM STONE LIGHTHOUSE     -->
+    <!-- =============================================================== -->
+    <g filter="url(#subtleShadow16a)">
+      <!-- Deep Submerged & Terraced Basalt Foundation Tiers (Anchoring Against Waves) -->
+      <!-- Tier 4 (Widest Base) -->
+      <polygon points="105,660 155,564 535,564 590,660" fill="#0C1729"/>
+      <polygon points="155,564 535,564 560,602 132,602" fill="url(#rockDark)"/>
+      <!-- Tier 3 (Stepped Masonry Promontory) -->
+      <polygon points="168,566 202,508 488,508 522,566" fill="url(#rockWarmEdge)" stroke="#0F1E36" stroke-width="1.5"/>
+      <polygon points="346,508 488,508 522,566 346,566" fill="#334155" opacity="0.55"/>
+      <!-- Tier 2 (Cut Stone Seawall Terrace) -->
+      <polygon points="206,508 228,464 464,464 486,508" fill="#475569" stroke="#0F1E36" stroke-width="1.5"/>
+      <rect x="228" y="464" width="236" height="9" fill="#CBD5E1" opacity="0.45"/>
+      <!-- Tier 1 (Upper Plinth & Courtyard Terrace) -->
+      <polygon points="242,464 256,434 436,434 450,464" fill="#D6CBB8" stroke="#0F1E36" stroke-width="1.5"/>
+      <polygon points="242,464 256,434 346,434 346,464" fill="#B5A894"/>
+
+      <!-- Keeper's Warm Stone Cottage Nestled on Terrace -->
+      <rect x="380" y="392" width="60" height="42" fill="#EFE7D8" stroke="#0F1E36" stroke-width="1.5"/>
+      <polygon points="374,392 410,368 446,392" fill="#E05A47" stroke="#0F1E36" stroke-width="1.5"/>
+      <!-- Warm Lit Cottage Windows -->
+      <rect x="394" y="405" width="11" height="14" rx="2" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.2"/>
+      <rect x="415" y="405" width="11" height="14" rx="2" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.2"/>
+
+      <!-- Lighthouse Octagonal Tapered Stone Tower -->
+      <polygon points="282,434 304,234 388,234 410,434" fill="url(#stoneBody)" stroke="#0F1E36" stroke-width="1.8"/>
+      <!-- Left Shaded Facet of Octagonal Tower -->
+      <polygon points="282,434 304,234 330,234 316,434" fill="url(#stoneShadow)" opacity="0.72"/>
+      <!-- Right Warm Dawn-Lit Edge Highlight -->
+      <polygon points="370,234 388,234 410,434 384,434" fill="#FFFBEB" opacity="0.48"/>
+
+      <!-- Architectural Horizontal Stone Masonry Courses & Coral-Amber Accent Band -->
+      <polygon points="296,304 396,304 399,332 293,332" fill="#E05A47" opacity="0.92"/>
+      <polygon points="296,304 326,304 324,332 293,332" fill="#B93B2A" opacity="0.7"/>
+      <line x1="301" y1="268" x2="391" y2="268" stroke="#94A3B8" stroke-width="1.2" opacity="0.55"/>
+      <line x1="291" y1="364" x2="401" y2="364" stroke="#94A3B8" stroke-width="1.2" opacity="0.55"/>
+      <line x1="286" y1="398" x2="406" y2="398" stroke="#94A3B8" stroke-width="1.2" opacity="0.55"/>
+
+      <!-- Vertical Tower Windows (Warm Amber Inner Glow) -->
+      <rect x="340" y="274" width="12" height="20" rx="6" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.5"/>
+      <rect x="340" y="340" width="12" height="20" rx="6" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.5"/>
+      <!-- Arched Entrance Door -->
+      <path d="M 336 434 L 336 408 A 10 10 0 0 1 356 408 L 356 434 Z" fill="#0F1E36"/>
+      <path d="M 340 434 L 340 411 A 6 6 0 0 1 352 411 L 352 434 Z" fill="#D97706" opacity="0.85"/>
+
+      <!-- Upper Gallery Cornice & Iron Railing -->
+      <polygon points="294,234 398,234 392,222 300,222" fill="#0F1E36"/>
+      <rect x="292" y="216" width="108" height="8" rx="3" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+      <!-- Gallery Railing Posts -->
+      <g stroke="#0F1E36" stroke-width="1.8">
+        <line x1="298" y1="204" x2="394" y2="204"/>
+        <line x1="298" y1="204" x2="298" y2="216"/>
+        <line x1="314" y1="204" x2="314" y2="216"/>
+        <line x1="330" y1="204" x2="330" y2="216"/>
+        <line x1="362" y1="204" x2="362" y2="216"/>
+        <line x1="378" y1="204" x2="378" y2="216"/>
+        <line x1="394" y1="204" x2="394" y2="216"/>
+      </g>
+
+      <!-- Lantern Room & Fresnel Lens Halo -->
+      <circle cx="346" cy="194" r="54" fill="url(#lanternGlow)"/>
+      <rect x="318" y="172" width="56" height="44" rx="4" fill="#FFFBEB" stroke="#0F1E36" stroke-width="2"/>
+      <!-- Fresnel Lens Geometric Rings -->
+      <circle cx="346" cy="194" r="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+      <circle cx="346" cy="194" r="7" fill="#FDE68A"/>
+      <!-- Lantern Mullions -->
+      <line x1="332" y1="172" x2="332" y2="216" stroke="#0F1E36" stroke-width="1.6"/>
+      <line x1="360" y1="172" x2="360" y2="216" stroke="#0F1E36" stroke-width="1.6"/>
+
+      <!-- Domed Teal-Navy Copper Roof & Lightning Spire -->
+      <path d="M 312 172 C 312 146 380 146 380 172 Z" fill="#0D9488" stroke="#0F1E36" stroke-width="2"/>
+      <path d="M 346 150 C 362 150 374 159 378 172 L 346 172 Z" fill="#2DD4BF" opacity="0.35"/>
+      <circle cx="346" cy="146" r="5" fill="#D97706" stroke="#0F1E36" stroke-width="1.5"/>
+      <line x1="346" y1="141" x2="346" y2="120" stroke="#FAF8F5" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Stylized Wave Splash Breaking Harmlessly Against Terraced Foundation -->
+    <g>
+      <path d="M 134 556 Q 156 520 186 534 Q 204 512 224 540 Q 214 562 186 574 Q 152 574 134 556 Z" fill="#FAF8F5" opacity="0.72"/>
+      <path d="M 488 552 Q 518 526 544 544 Q 560 558 532 572 Q 502 572 488 552 Z" fill="#FAF8F5" opacity="0.58"/>
+      <circle cx="170" cy="508" r="4" fill="#FAF8F5" opacity="0.68"/>
+      <circle cx="194" cy="496" r="3" fill="#FAF8F5" opacity="0.55"/>
+      <circle cx="152" cy="518" r="2.8" fill="#FAF8F5" opacity="0.62"/>
+      <circle cx="536" cy="524" r="3.5" fill="#FAF8F5" opacity="0.55"/>
+    </g>
+
+    <!-- Foreground Deep Midnight-Navy Storm Waves -->
+    <path d="M 20 604 Q 115 554 225 596 Q 350 644 480 584 Q 615 524 755 588 Q 895 648 1035 582 Q 1148 534 1260 578 L 1260 700 L 20 700 Z" fill="url(#waveLayer3)"/>
+    <!-- Foreground Stylized Foam & Teal Swell Lines -->
+    <path d="M 20 604 Q 115 554 225 596" fill="none" stroke="#FAF8F5" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+    <path d="M 485 582 Q 615 524 745 584" fill="none" stroke="#0D9488" stroke-width="3.2" opacity="0.65" stroke-linecap="round"/>
+    <path d="M 522 570 Q 615 538 708 572" fill="none" stroke="#FAF8F5" stroke-width="2" opacity="0.42" stroke-linecap="round"/>
+    <path d="M 960 610 Q 1068 564 1185 560" fill="none" stroke="#FDE68A" stroke-width="2.4" opacity="0.48" stroke-linecap="round"/>
+
+    <!-- Lowest Dark Foreground Crest -->
+    <path d="M 20 658 Q 180 618 350 654 Q 520 688 700 644 Q 880 602 1060 648 Q 1165 674 1260 646 L 1260 700 L 20 700 Z" fill="#07101E"/>
+    <path d="M 650 656 Q 820 612 990 644" fill="none" stroke="#0D9488" stroke-width="2.2" opacity="0.42" stroke-linecap="round"/>
+  </g>
+
+  <!-- Crisp Editorial Frame Border -->
+  <rect x="20" y="20" width="1240" height="680" rx="16" fill="none" stroke="#0F1E36" stroke-width="2" opacity="0.22"/>
+</svg>

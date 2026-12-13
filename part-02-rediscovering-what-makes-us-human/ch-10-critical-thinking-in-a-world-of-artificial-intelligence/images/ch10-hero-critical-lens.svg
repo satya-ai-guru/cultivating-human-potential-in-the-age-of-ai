@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Background gradients -->
+    <linearGradient id="bgSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="48%" stop-color="#162B4D"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="creamZone" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#FAF8F5" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="tealTorrent" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="mirageCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="mirageCardSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="prismGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="brassFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="40%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="amberBeam" x1="0" y1="0.5" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#FDE68A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="goldLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="goldRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="coralCoat" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#B83E2E"/>
+    </linearGradient>
+    <linearGradient id="navyCoat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="shadowDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="prismHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#071120" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Base editorial backdrop: left navy algorithmic dusk, right warm sunlit cream gallery -->
+  <rect width="1280" height="720" fill="url(#bgSky)"/>
+  <path d="M 590 0 L 1280 0 L 1280 720 L 470 720 C 520 510 555 240 590 0 Z" fill="#FAF8F5"/>
+
+  <!-- Subtle architectural geometry on cream side -->
+  <g opacity="0.16" stroke="#0F1E36" stroke-width="1" fill="none">
+    <circle cx="995" cy="360" r="275"/>
+    <circle cx="995" cy="360" r="195" stroke-dasharray="6 8"/>
+    <line x1="650" y1="90" x2="1240" y2="90"/>
+    <line x1="650" y1="630" x2="1240" y2="630"/>
+    <line x1="995" y1="30" x2="995" y2="690"/>
+  </g>
+
+  <!-- Subtle dark geometric arcs on left navy side -->
+  <g opacity="0.14" stroke="#5EEAD4" stroke-width="1.2" fill="none">
+    <circle cx="140" cy="180" r="240"/>
+    <circle cx="140" cy="180" r="340" stroke-dasharray="5 9"/>
+    <circle cx="140" cy="180" r="440"/>
+  </g>
+
+  <!-- Flowing torrent ribbon from top-left toward center prism -->
+  <path d="M -40 40 C 160 110, 310 190, 560 320 L 545 435 C 290 325, 130 275, -40 230 Z" fill="url(#tealTorrent)"/>
+  <path d="M -30 95 C 180 150, 340 225, 555 348" stroke="#5EEAD4" stroke-width="2.5" fill="none" opacity="0.55"/>
+  <path d="M -30 165 C 170 215, 325 275, 548 388" stroke="#2DD4BF" stroke-width="1.8" fill="none" opacity="0.45" stroke-dasharray="12 8"/>
+
+  <!-- Torrent of polished glowing teal mirage-cards (abstract geometric layouts, zero text) -->
+  <g filter="url(#cardShadow)">
+    <!-- Card 1 (upper far left) -->
+    <g transform="translate(46, 84) rotate(14)">
+      <rect width="128" height="82" rx="10" fill="url(#mirageCard)" stroke="#99F6E4" stroke-width="1.5"/>
+      <rect x="14" y="14" width="44" height="8" rx="4" fill="#FAF8F5" opacity="0.82"/>
+      <rect x="14" y="30" width="96" height="5" rx="2.5" fill="#CCFBF1" opacity="0.6"/>
+      <rect x="14" y="42" width="76" height="5" rx="2.5" fill="#CCFBF1" opacity="0.45"/>
+      <rect x="14" y="56" width="22" height="14" rx="3" fill="#FAF8F5" opacity="0.72"/>
+      <rect x="42" y="52" width="22" height="18" rx="3" fill="#99F6E4" opacity="0.78"/>
+      <rect x="70" y="60" width="22" height="10" rx="3" fill="#CCFBF1" opacity="0.58"/>
+      <circle cx="106" cy="20" r="7" fill="#FAF8F5" opacity="0.85"/>
+    </g>
+
+    <!-- Card 2 (mid-left upper) -->
+    <g transform="translate(198, 128) rotate(22)">
+      <rect width="136" height="88" rx="10" fill="url(#mirageCard)" stroke="#CCFBF1" stroke-width="1.6"/>
+      <circle cx="28" cy="28" r="14" fill="none" stroke="#FAF8F5" stroke-width="4" opacity="0.82"/>
+      <path d="M 28 14 A 14 14 0 0 1 42 28" fill="none" stroke="#FDE68A" stroke-width="4"/>
+      <rect x="54" y="18" width="66" height="7" rx="3.5" fill="#FAF8F5" opacity="0.82"/>
+      <rect x="54" y="31" width="52" height="5" rx="2.5" fill="#CCFBF1" opacity="0.58"/>
+      <polyline points="16,70 42,56 68,64 96,46 120,54" fill="none" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.86"/>
+    </g>
+
+    <!-- Card 3 (lower left stream) -->
+    <g transform="translate(88, 224) rotate(8)">
+      <rect width="122" height="76" rx="10" fill="url(#mirageCardSoft)" stroke="#5EEAD4" stroke-width="1.4"/>
+      <rect x="14" y="16" width="56" height="7" rx="3.5" fill="#FAF8F5" opacity="0.72"/>
+      <rect x="14" y="32" width="90" height="5" rx="2.5" fill="#CCFBF1" opacity="0.52"/>
+      <rect x="14" y="44" width="74" height="5" rx="2.5" fill="#CCFBF1" opacity="0.44"/>
+      <rect x="14" y="56" width="44" height="6" rx="3" fill="#FDE68A" opacity="0.65"/>
+    </g>
+
+    <!-- Card 4 (closer to prism, glossy bright mirage) -->
+    <g transform="translate(334, 212) rotate(16)">
+      <rect width="142" height="92" rx="11" fill="url(#mirageCard)" stroke="#FAF8F5" stroke-width="1.8"/>
+      <rect x="16" y="16" width="78" height="9" rx="4.5" fill="#FAF8F5" opacity="0.88"/>
+      <rect x="16" y="34" width="108" height="5" rx="2.5" fill="#CCFBF1" opacity="0.65"/>
+      <rect x="16" y="46" width="94" height="5" rx="2.5" fill="#CCFBF1" opacity="0.55"/>
+      <polygon points="18,78 46,60 72,68 104,52 126,78" fill="#FAF8F5" opacity="0.28"/>
+      <polyline points="18,76 46,60 72,68 104,52 126,62" fill="none" stroke="#FAF8F5" stroke-width="2.6" opacity="0.88"/>
+      <!-- Gloss diagonal shine -->
+      <polygon points="94,0 120,0 78,92 56,92" fill="#FFFFFF" opacity="0.14"/>
+    </g>
+
+    <!-- Card 5 (under stream approaching sieve) -->
+    <g transform="translate(226, 304) rotate(12)">
+      <rect width="128" height="80" rx="10" fill="url(#mirageCard)" stroke="#99F6E4" stroke-width="1.5"/>
+      <rect x="16" y="16" width="40" height="40" rx="8" fill="#FAF8F5" opacity="0.24"/>
+      <polygon points="28,46 36,28 46,46" fill="#FAF8F5" opacity="0.82"/>
+      <rect x="66" y="20" width="48" height="7" rx="3.5" fill="#FAF8F5" opacity="0.8"/>
+      <rect x="66" y="34" width="42" height="5" rx="2.5" fill="#CCFBF1" opacity="0.6"/>
+      <rect x="66" y="46" width="32" height="5" rx="2.5" fill="#CCFBF1" opacity="0.45"/>
+      <rect x="16" y="64" width="96" height="4" rx="2" fill="#99F6E4" opacity="0.5"/>
+    </g>
+
+    <!-- Card 6 (right at the prism threshold, shimmering) -->
+    <g transform="translate(410, 326) rotate(9)">
+      <rect width="126" height="78" rx="10" fill="url(#mirageCard)" stroke="#FDE68A" stroke-width="1.6"/>
+      <rect x="14" y="14" width="64" height="8" rx="4" fill="#FAF8F5" opacity="0.88"/>
+      <rect x="14" y="30" width="94" height="5" rx="2.5" fill="#CCFBF1" opacity="0.65"/>
+      <rect x="14" y="42" width="84" height="5" rx="2.5" fill="#CCFBF1" opacity="0.5"/>
+      <circle cx="102" cy="58" r="10" fill="#FDE68A" opacity="0.72"/>
+      <rect x="14" y="54" width="68" height="8" rx="4" fill="#FAF8F5" opacity="0.4"/>
+    </g>
+  </g>
+
+  <!-- Sparkle motes in teal stream -->
+  <g fill="#99F6E4" opacity="0.75">
+    <circle cx="176" cy="202" r="3.5"/>
+    <circle cx="310" cy="186" r="4"/>
+    <circle cx="378" cy="316" r="3"/>
+    <circle cx="478" cy="264" r="4.5"/>
+    <circle cx="145" cy="336" r="3"/>
+    <circle cx="290" cy="408" r="3.5"/>
+  </g>
+
+  <!-- Warm refracted light beam exiting prism toward solid golden evidence blocks -->
+  <polygon points="596,266 1190,115 1230,445 616,422" fill="url(#amberBeam)"/>
+  <circle cx="595" cy="346" r="150" fill="url(#prismHalo)"/>
+
+  <!-- DOWNWARD REJECTED STREAM: Hollow dissolving shadow-cards falling & fracturing below the prism -->
+  <g opacity="0.92">
+    <!-- Downward faint red-slate discharge arc -->
+    <path d="M 555 435 C 515 510, 460 580, 390 695" stroke="#E05A47" stroke-width="2" stroke-dasharray="6 8" fill="none" opacity="0.55"/>
+    <path d="M 580 442 C 555 530, 520 605, 480 710" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 7" fill="none" opacity="0.5"/>
+
+    <!-- Dissolving Card A (cracked hollow wireframe) -->
+    <g transform="translate(465, 486) rotate(-14)" opacity="0.82">
+      <rect width="106" height="66" rx="8" fill="#0F1E36" fill-opacity="0.35" stroke="#E05A47" stroke-width="2" stroke-dasharray="8 5"/>
+      <line x1="16" y1="18" x2="62" y2="18" stroke="#E05A47" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+      <line x1="16" y1="32" x2="86" y2="32" stroke="#94A3B8" stroke-width="3" stroke-dasharray="10 6" opacity="0.65"/>
+      <path d="M 46 0 L 58 26 L 44 46 L 62 66" stroke="#E05A47" stroke-width="2.2" fill="none"/>
+    </g>
+
+    <!-- Dissolving Card B (fragmenting mid-fall) -->
+    <g transform="translate(362, 566) rotate(-26)" opacity="0.64">
+      <rect width="94" height="58" rx="7" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="6 6"/>
+      <rect x="12" y="14" width="38" height="5" rx="2.5" fill="#E05A47" opacity="0.65"/>
+      <rect x="12" y="28" width="60" height="4" rx="2" fill="#64748B" opacity="0.5"/>
+      <polygon points="74,8 92,16 82,34" fill="#E05A47" opacity="0.55"/>
+    </g>
+
+    <!-- Dissolving Card C (ghostly outline near bottom) -->
+    <g transform="translate(490, 614) rotate(18)" opacity="0.45">
+      <rect width="84" height="50" rx="6" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 6"/>
+      <line x1="14" y1="18" x2="54" y2="18" stroke="#E05A47" stroke-width="3" opacity="0.6"/>
+      <line x1="14" y1="32" x2="66" y2="32" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- Drifting dissolved geometric shards -->
+    <g fill="#E05A47" opacity="0.58">
+      <polygon points="442,540 454,536 449,549"/>
+      <polygon points="418,628 430,624 424,638"/>
+      <rect x="546" y="576" width="9" height="9" transform="rotate(24 550 580)"/>
+      <rect x="336" y="644" width="7" height="7" transform="rotate(-18 340 648)"/>
+      <circle cx="472" cy="672" r="4"/>
+    </g>
+    <g fill="#64748B" opacity="0.55">
+      <polygon points="566,530 578,524 574,538"/>
+      <rect x="434" y="662" width="8" height="8" transform="rotate(40 438 666)"/>
+      <circle cx="520" cy="558" r="3.5"/>
+      <circle cx="386" cy="686" r="3"/>
+    </g>
+  </g>
+
+  <!-- RIGHT SIDE: Sturdy Architectural Foundation Plinth & Solid Golden Evidence Blocks -->
+  <!-- Ground architectural steps -->
+  <polygon points="680,586 1245,586 1245,720 640,720" fill="#0F1E36" opacity="0.06"/>
+  <rect x="850" y="544" width="350" height="36" rx="4" fill="#0F1E36"/>
+  <rect x="866" y="528" width="318" height="18" rx="3" fill="#1E3A5F"/>
+  <rect x="850" y="544" width="350" height="5" fill="#D97706"/>
+
+  <!-- Isometric Solid Golden Evidence Blocks (stacked neatly with precision) -->
+  <g filter="url(#cardShadow)">
+    <!-- Bottom Row Block 1 (Left) -->
+    <g transform="translate(894, 444)">
+      <polygon points="52,0 104,24 52,48 0,24" fill="url(#goldTop)"/>
+      <polygon points="0,24 52,48 52,90 0,66" fill="url(#goldLeft)"/>
+      <polygon points="52,48 104,24 104,66 52,90" fill="url(#goldRight)"/>
+      <polyline points="0,24 52,48 104,24" fill="none" stroke="#FEF3C7" stroke-width="1.6"/>
+      <line x1="52" y1="48" x2="52" y2="90" stroke="#FEF3C7" stroke-width="1.2" opacity="0.75"/>
+    </g>
+
+    <!-- Bottom Row Block 2 (Center) -->
+    <g transform="translate(998, 444)">
+      <polygon points="52,0 104,24 52,48 0,24" fill="url(#goldTop)"/>
+      <polygon points="0,24 52,48 52,90 0,66" fill="url(#goldLeft)"/>
+      <polygon points="52,48 104,24 104,66 52,90" fill="url(#goldRight)"/>
+      <polyline points="0,24 52,48 104,24" fill="none" stroke="#FEF3C7" stroke-width="1.6"/>
+      <line x1="52" y1="48" x2="52" y2="90" stroke="#FEF3C7" stroke-width="1.2" opacity="0.75"/>
+    </g>
+
+    <!-- Bottom Row Block 3 (Right, cream-gold keystone accent) -->
+    <g transform="translate(1078, 466)">
+      <polygon points="44,0 88,20 44,40 0,20" fill="#FAF8F5" stroke="#D97706" stroke-width="1.5"/>
+      <polygon points="0,20 44,40 44,72 0,52" fill="#D97706"/>
+      <polygon points="44,40 88,20 88,52 44,72" fill="#F59E0B"/>
+    </g>
+
+    <!-- Second Tier Block 4 -->
+    <g transform="translate(946, 382)">
+      <polygon points="52,0 104,24 52,48 0,24" fill="url(#goldTop)"/>
+      <polygon points="0,24 52,48 52,90 0,66" fill="url(#goldLeft)"/>
+      <polygon points="52,48 104,24 104,66 52,90" fill="url(#goldRight)"/>
+      <polyline points="0,24 52,48 104,24" fill="none" stroke="#FEF3C7" stroke-width="1.6"/>
+      <circle cx="52" cy="24" r="9" fill="#FAF8F5" opacity="0.55"/>
+    </g>
+
+    <!-- Second Tier Block 5 (Right) -->
+    <g transform="translate(1050, 398)">
+      <polygon points="46,0 92,21 46,42 0,21" fill="url(#goldTop)"/>
+      <polygon points="0,21 46,42 46,78 0,57" fill="#0F1E36"/>
+      <polygon points="46,42 92,21 92,57 46,78" fill="#1E3A5F"/>
+      <polyline points="0,21 46,42 92,21" fill="none" stroke="#FDE68A" stroke-width="1.5"/>
+    </g>
+
+    <!-- Third Tier Block 6 (Crowning Golden Cube) -->
+    <g transform="translate(992, 316)">
+      <polygon points="48,0 96,22 48,44 0,22" fill="#FEF3C7"/>
+      <polygon points="0,22 48,44 48,84 0,62" fill="url(#goldLeft)"/>
+      <polygon points="48,44 96,22 96,62 48,84" fill="url(#goldRight)"/>
+      <polyline points="0,22 48,44 96,22" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    </g>
+
+    <!-- Emerging newly crystallized evidence blocks floating out of the prism beam -->
+    <g transform="translate(792, 232) rotate(-6)">
+      <polygon points="34,0 68,16 34,32 0,16" fill="#FEF3C7"/>
+      <polygon points="0,16 34,32 34,60 0,44" fill="#D97706"/>
+      <polygon points="34,32 68,16 68,44 34,60" fill="#F59E0B"/>
+    </g>
+    <g transform="translate(918, 198) rotate(5)">
+      <polygon points="38,0 76,18 38,36 0,18" fill="#FEF3C7"/>
+      <polygon points="0,18 38,36 38,68 0,50" fill="#D97706"/>
+      <polygon points="38,36 76,18 76,50 38,68" fill="#F59E0B"/>
+    </g>
+    <g transform="translate(1056, 230) rotate(-3)">
+      <polygon points="32,0 64,15 32,30 0,15" fill="#FDE68A"/>
+      <polygon points="0,15 32,30 32,56 0,41" fill="#0D9488"/>
+      <polygon points="32,30 64,15 64,41 32,56" fill="#14B8A6"/>
+    </g>
+  </g>
+
+  <!-- Crisp geometric golden trajectory arcs guiding blocks from prism to stack -->
+  <g fill="none" stroke="#D97706" stroke-width="1.8" opacity="0.55">
+    <path d="M 650 300 Q 820 220 960 232" stroke-dasharray="6 6"/>
+    <path d="M 656 336 Q 820 315 990 342"/>
+    <path d="M 652 372 Q 800 412 910 462" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- CENTER HERO: Calm Thinker holding the Precision Brass-and-Amber Prism/Sieve -->
+  <!-- Platform beneath thinker -->
+  <rect x="650" y="582" width="168" height="22" rx="3" fill="#0F1E36"/>
+  <rect x="662" y="572" width="144" height="10" rx="2" fill="#475569"/>
+
+  <!-- Stylized Geometric Calm Thinker (profile facing left toward the torrent) -->
+  <g id="calmThinker">
+    <!-- Legs / poised stance -->
+    <path d="M 716 458 L 704 572 L 728 572 L 736 462 Z" fill="#0F1E36"/>
+    <path d="M 744 458 L 758 572 L 782 572 L 766 458 Z" fill="#1E3A5F"/>
+    <!-- Shoes -->
+    <path d="M 696 572 L 728 572 L 728 580 L 692 580 Q 692 572 696 572 Z" fill="#0F1E36"/>
+    <path d="M 754 572 L 786 572 L 786 580 L 750 580 Q 750 572 754 572 Z" fill="#0F1E36"/>
+
+    <!-- Long architectural coat / torso -->
+    <path d="M 706 312 C 708 292, 728 282, 748 286 C 770 290, 782 310, 784 344 L 792 478 L 698 478 L 704 352 Z" fill="url(#navyCoat)"/>
+    <!-- Warm coral-terracotta editorial scarf / lapel accent -->
+    <path d="M 712 292 L 748 286 L 760 326 L 732 346 L 706 322 Z" fill="url(#coralCoat)"/>
+    <path d="M 748 292 L 766 368 L 750 374 L 736 312 Z" fill="#E05A47"/>
+
+    <!-- Back arm (steadying lower handle of brass instrument) -->
+    <path d="M 730 330 L 672 384 L 620 404 L 624 418 L 682 400 L 742 348 Z" fill="#162B4D"/>
+    <circle cx="618" cy="411" r="9" fill="#E8B89A"/>
+
+    <!-- Head & serene calm profile -->
+    <rect x="726" y="264" width="18" height="26" rx="6" fill="#E8B89A"/>
+    <circle cx="732" cy="242" r="28" fill="#E8B89A"/>
+    <!-- Sculpted navy hair sweep -->
+    <path d="M 714 222 C 722 206, 756 208, 762 232 C 765 248, 758 264, 744 268 C 748 252, 746 236, 730 232 C 720 230, 712 228, 714 222 Z" fill="#0F1E36"/>
+    <!-- Subtle calm gaze line / eyebrow & glasses bridge -->
+    <line x1="704" y1="240" x2="718" y2="240" stroke="#0F1E36" stroke-width="2.2"/>
+    <circle cx="714" cy="242" r="7" fill="none" stroke="#D97706" stroke-width="2.2"/>
+
+    <!-- Front arm (reaching steadily to hold upper brass prism ring) -->
+    <path d="M 728 312 L 664 316 L 614 304 L 612 320 L 664 334 L 736 332 Z" fill="#1E3A5F"/>
+    <!-- Coral cuff detail -->
+    <rect x="622" y="303" width="10" height="19" rx="2" fill="#E05A47" transform="rotate(8 627 312)"/>
+    <!-- Hand gripping brass handle -->
+    <circle cx="610" cy="312" r="9.5" fill="#E8B89A"/>
+  </g>
+
+  <!-- PRECISION BRASS-AND-AMBER PRISM / SIEVE INSTRUMENT -->
+  <g id="precisionPrism" filter="url(#softGlow)">
+    <!-- Outer machined brass calibration ring -->
+    <circle cx="585" cy="348" r="96" fill="none" stroke="url(#brassFrame)" stroke-width="8"/>
+    <circle cx="585" cy="348" r="84" fill="none" stroke="#FEF3C7" stroke-width="1.6" opacity="0.85"/>
+
+    <!-- Brass grip lugs connecting to thinker's hands -->
+    <rect x="612" y="302" width="18" height="14" rx="4" fill="url(#brassFrame)"/>
+    <rect x="606" y="400" width="22" height="14" rx="4" fill="url(#brassFrame)"/>
+
+    <!-- Precision sieve mesh lines inside left half of lens -->
+    <g stroke="#FDE68A" stroke-width="1.2" opacity="0.65">
+      <line x1="510" y1="306" x2="660" y2="306"/>
+      <line x1="500" y1="334" x2="670" y2="334"/>
+      <line x1="500" y1="362" x2="670" y2="362"/>
+      <line x1="510" y1="390" x2="660" y2="390"/>
+      <line x1="542" y1="264" x2="542" y2="432"/>
+      <line x1="585" y1="254" x2="585" y2="442"/>
+      <line x1="628" y1="264" x2="628" y2="432"/>
+    </g>
+
+    <!-- Faceted Central Amber Crystal Prism -->
+    <polygon points="585,264 656,348 585,432 514,348" fill="url(#prismGlass)" stroke="#FEF3C7" stroke-width="2.5"/>
+    <polygon points="585,264 624,348 585,432 546,348" fill="#FEF3C7" opacity="0.32"/>
+    <polygon points="585,264 656,348 585,348" fill="#FFFFFF" opacity="0.28"/>
+    <polygon points="585,348 656,348 585,432" fill="#D97706" opacity="0.36"/>
+
+    <!-- Brass cardinal tick marks on outer optical ring -->
+    <g stroke="#FAF8F5" stroke-width="2.5" stroke-linecap="round">
+      <line x1="585" y1="242" x2="585" y2="254"/>
+      <line x1="585" y1="442" x2="585" y2="454"/>
+      <line x1="479" y1="348" x2="491" y2="348"/>
+      <line x1="679" y1="348" x2="691" y2="348"/>
+    </g>
+
+    <!-- Central luminous focus point -->
+    <circle cx="585" cy="348" r="10" fill="#FAF8F5"/>
+    <circle cx="585" cy="348" r="5" fill="#D97706"/>
+  </g>
+
+  <!-- Crisp golden sparkles near the verified stack -->
+  <g fill="#D97706">
+    <polygon points="1038,148 1042,158 1052,162 1042,166 1038,176 1034,166 1024,162 1034,158"/>
+    <polygon points="866,184 869,191 876,194 869,197 866,204 863,197 856,194 863,191" opacity="0.8"/>
+    <polygon points="1166,310 1169,317 1176,320 1169,323 1166,330 1163,323 1156,320 1163,317" opacity="0.7"/>
+  </g>
+
+  <!-- Editorial clean frame border -->
+  <rect x="18" y="18" width="1244" height="684" rx="4" fill="none" stroke="#D97706" stroke-width="1" opacity="0.35"/>
+</svg>

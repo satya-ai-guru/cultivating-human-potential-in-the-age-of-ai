@@ -1,0 +1,76 @@
+{
+  "chapterNumber": 8,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-08-agency-becoming-the-person-who-makes-things-happen",
+  "title": "Agency: Becoming the Person Who Makes Things Happen",
+  "subtitle": "Unlearning passivity, taking permissionless ownership, and earning confidence downstream of 48-hour experiments in an AI-enabled economy",
+  "centralQuestion": "When artificial intelligence collapses the cost of execution toward zero, how do we overcome learned helplessness and cultivate the personal agency to initiate, build, and create opportunities without waiting for permission?",
+  "status": "complete",
+  "wordCount": 2763,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 5: Vision & Purpose (Imagine & Direct)",
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "Stage 3: Build",
+    "Stage 4: Demonstrate",
+    "Stage 6: Create Opportunities"
+  ],
+  "outlineTopics": [
+    "What personal agency means; reactive versus proactive behavior.",
+    "Taking ownership without waiting for permission.",
+    "Moving from ideas to experiments.",
+    "Self-direction and initiative.",
+    "Overcoming learned helplessness.",
+    "Developing the courage to start.",
+    "Building confidence through action.",
+    "Becoming a creator rather than a passive consumer.",
+    "Why agency is essential in an AI-enabled economy."
+  ],
+  "keyTakeaways": [
+    "Agency is not an innate personality trait—it is a learnable capability built downstream of action through Albert Bandura's mastery experiences rather than upstream through passive waiting.",
+    "When AI collapses execution friction toward zero, 70% of employers embrace skills-based hiring (NACE 2026) and 77% of leaders expect earlier ownership (Microsoft Work Trend Index)—turning high agency into an exponential career multiplier.",
+    "Repeated rejections and rubric-driven schooling condition learned helplessness (Seligman) and an external locus of control (Rotter); shipping one small 48-hour prototype breaks the spiral and restores internal momentum.",
+    "True agency pairs relentless resourcefulness (Paul Graham) with conscientiousness and compassion (Katharine Greenaway, Cate Hall)—acknowledging real systemic barriers while deliberately choosing high-agency environments and shipping unsolicited proof of work."
+  ],
+  "featuredQuote": {
+    "text": "Expectations of personal efficacy determine whether coping behavior will be initiated, how much effort will be expended, and how long it will be sustained.",
+    "author": "Albert Bandura",
+    "source": "Self-Efficacy: Toward a Unifying Theory of Behavioral Change, Psychological Review (1977)"
+  },
+  "tags": [
+    "personal-agency",
+    "high-agency",
+    "self-efficacy",
+    "learned-helplessness",
+    "locus-of-control",
+    "bias-for-action",
+    "permissionless-building",
+    "proof-of-work",
+    "ai-leverage",
+    "career-initiative"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch08-hero-high-agency-builder.png",
+      "images/ch08-concept-action-confidence-loop.png"
+    ],
+    "svgIllustrations": [
+      "images/ch08-hero-high-agency-builder.svg",
+      "images/ch08-concept-action-confidence-loop.svg"
+    ],
+    "imagePrompts": "images/image-prompts.md",
+    "svgDiagrams": [
+      "diagrams/ch08-passive-vs-high-agency.svg",
+      "diagrams/ch08-action-to-efficacy-engine.svg"
+    ]
+  }
+}

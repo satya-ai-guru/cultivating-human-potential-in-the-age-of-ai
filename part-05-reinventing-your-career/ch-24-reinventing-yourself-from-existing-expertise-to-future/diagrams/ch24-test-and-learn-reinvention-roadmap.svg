@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="90-Day Possible Selves Reinvention Loop showing five stages: Stage 1 Audit Days 1 to 14, Stage 2 Adjacent Bridge Days 15 to 30, Stage 3 Micro-Experiment Days 31 to 60, Stage 4 Public Proof Days 61 to 75, and Stage 5 Identity Update Days 76 to 90, connected by a Permanent Beta iteration feedback loop">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #0D9488; }
+      .title { font-size: 21px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 12px; font-weight: 400; fill: #475569; }
+      .step-num { font-size: 10px; font-weight: 800; letter-spacing: 0.7px; fill: #FFFFFF; }
+      .days-lbl { font-size: 10px; font-weight: 700; fill: #475569; }
+      .card-title { font-size: 13.5px; font-weight: 800; fill: #0F1E36; }
+      .card-title-light { font-size: 13.5px; font-weight: 800; fill: #FFFFFF; }
+      .bullet { font-size: 10.2px; font-weight: 500; fill: #334155; }
+      .bullet-light { font-size: 10.2px; font-weight: 500; fill: #E2E8F0; }
+      .out-lbl { font-size: 9.8px; font-weight: 700; fill: #0F1E36; }
+      .out-lbl-light { font-size: 9.8px; font-weight: 700; fill: #FDE68A; }
+      .loop-txt { font-size: 11px; font-weight: 700; fill: #0F1E36; }
+      .band-title { font-size: 11px; font-weight: 800; letter-spacing: 0.8px; fill: #D97706; }
+      .band-txt { font-size: 10.6px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar24b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="stage5Navy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19335A"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="loopBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+
+    <filter id="drop24b" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+
+    <marker id="arrDark24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrTeal24b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrAmber24b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar24b)"/>
+
+  <!-- Header -->
+  <text x="36" y="32" class="font-sans eyebrow">CHAPTER 24  •  HERMINIA IBARRA'S "TEST-AND-LEARN" APPLIED TO THE AI ERA</text>
+  <text x="36" y="57" class="font-sans title">The 90-Day "Possible Selves" Reinvention Loop</text>
+  <text x="36" y="76" class="font-sans subtitle">Act your way into a new working identity through five low-stakes sprints—never quit blindly, and never wait for certainty before pivoting</text>
+
+  <!-- Progress Timeline Rail Above Cards -->
+  <line x1="128" y1="108" x2="992" y2="108" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="128" cy="108" r="8" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+  <circle cx="344" cy="108" r="8" fill="#0D9488" stroke="#FAF8F5" stroke-width="2.5"/>
+  <circle cx="560" cy="108" r="8" fill="#D97706" stroke="#FAF8F5" stroke-width="2.5"/>
+  <circle cx="776" cy="108" r="8" fill="#0D9488" stroke="#FAF8F5" stroke-width="2.5"/>
+  <circle cx="992" cy="108" r="8" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+
+  <!-- 5 Stage Cards: width=192 each, gap=24 => 5*192 + 4*24 = 960 + 96 = 1056; x starts at 32 -->
+  <!-- Card centers: 128, 344, 560, 776, 992 -->
+
+  <!-- STAGE 1: AUDIT (x=32..224, y=132..424, h=292) -->
+  <g filter="url(#drop24b)">
+    <rect x="32" y="132" width="192" height="292" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <rect x="44" y="146" width="76" height="20" rx="10" fill="#E05A47"/>
+    <text x="82" y="159.5" text-anchor="middle" class="font-sans step-num">STAGE 1</text>
+    <text x="212" y="159.5" text-anchor="end" class="font-sans days-lbl">DAYS 1–14</text>
+
+    <text x="44" y="190" class="font-sans card-title">Capability Audit</text>
+    <line x1="44" y1="200" x2="212" y2="200" stroke="#FEE2E2" stroke-width="1.5"/>
+
+    <text x="44" y="222" class="font-sans bullet">• Unbundle your last 14</text>
+    <text x="52" y="237" class="font-sans bullet">days into atomic tasks</text>
+    <text x="44" y="261" class="font-sans bullet">• Flag commoditizing</text>
+    <text x="52" y="276" class="font-sans bullet">chores vs. core wisdom</text>
+    <text x="44" y="300" class="font-sans bullet">• Inventory scar-tissue</text>
+    <text x="52" y="315" class="font-sans bullet">wins &amp; domain intuition</text>
+
+    <rect x="44" y="352" width="168" height="58" rx="7" fill="#FFF5F3" stroke="#E05A47" stroke-width="1"/>
+    <text x="54" y="370" class="font-sans out-lbl">OUTPUT ARTIFACT:</text>
+    <text x="54" y="386" class="font-sans bullet">1-page Skill Portfolio</text>
+    <text x="54" y="400" class="font-sans bullet">Audit &amp; Keep/Automate Map</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="224" y1="278" x2="244" y2="278" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#arrDark24)"/>
+
+  <!-- STAGE 2: ADJACENT BRIDGE (x=248..440) -->
+  <g filter="url(#drop24b)">
+    <rect x="248" y="132" width="192" height="292" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="260" y="146" width="76" height="20" rx="10" fill="#0D9488"/>
+    <text x="298" y="159.5" text-anchor="middle" class="font-sans step-num">STAGE 2</text>
+    <text x="428" y="159.5" text-anchor="end" class="font-sans days-lbl">DAYS 15–30</text>
+
+    <text x="260" y="190" class="font-sans card-title">Adjacent Bridge</text>
+    <line x1="260" y1="200" x2="428" y2="200" stroke="#CCFBF1" stroke-width="1.5"/>
+
+    <text x="260" y="222" class="font-sans bullet">• Identify 2–3 adjacent</text>
+    <text x="268" y="237" class="font-sans bullet">roles valuing your roots</text>
+    <text x="260" y="261" class="font-sans bullet">• Pair old mastery with</text>
+    <text x="268" y="276" class="font-sans bullet">AI orchestration skills</text>
+    <text x="260" y="300" class="font-sans bullet">• Shift framing from</text>
+    <text x="268" y="315" class="font-sans bullet">specialist → systems view</text>
+
+    <rect x="260" y="352" width="168" height="58" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+    <text x="270" y="370" class="font-sans out-lbl">OUTPUT ARTIFACT:</text>
+    <text x="270" y="386" class="font-sans bullet">3 "Possible Selves"</text>
+    <text x="270" y="400" class="font-sans bullet">Bridge Hypotheses</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="440" y1="278" x2="460" y2="278" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#arrDark24)"/>
+
+  <!-- STAGE 3: MICRO-EXPERIMENT (x=464..656) -->
+  <g filter="url(#drop24b)">
+    <rect x="464" y="132" width="192" height="292" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+    <rect x="476" y="146" width="76" height="20" rx="10" fill="#D97706"/>
+    <text x="514" y="159.5" text-anchor="middle" class="font-sans step-num">STAGE 3</text>
+    <text x="644" y="159.5" text-anchor="end" class="font-sans days-lbl">DAYS 31–60</text>
+
+    <text x="476" y="190" class="font-sans card-title">Micro-Experiment</text>
+    <line x1="476" y1="200" x2="644" y2="200" stroke="#FEF3C7" stroke-width="1.5"/>
+
+    <text x="476" y="222" class="font-sans bullet">• Run small, low-stakes</text>
+    <text x="484" y="237" class="font-sans bullet">real-world sprints</text>
+    <text x="476" y="261" class="font-sans bullet">• Hold 5 cross-domain</text>
+    <text x="484" y="276" class="font-sans bullet">discovery conversations</text>
+    <text x="476" y="300" class="font-sans bullet">• Build one working AI</text>
+    <text x="484" y="315" class="font-sans bullet">prototype or diagnostic</text>
+
+    <rect x="476" y="352" width="168" height="58" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+    <text x="486" y="370" class="font-sans out-lbl">OUTPUT ARTIFACT:</text>
+    <text x="486" y="386" class="font-sans bullet">Live Prototype + Field</text>
+    <text x="486" y="400" class="font-sans bullet">Feedback Log</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="656" y1="278" x2="676" y2="278" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#arrDark24)"/>
+
+  <!-- STAGE 4: PUBLIC PROOF (x=680..872) -->
+  <g filter="url(#drop24b)">
+    <rect x="680" y="132" width="192" height="292" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="692" y="146" width="76" height="20" rx="10" fill="#0D9488"/>
+    <text x="730" y="159.5" text-anchor="middle" class="font-sans step-num">STAGE 4</text>
+    <text x="860" y="159.5" text-anchor="end" class="font-sans days-lbl">DAYS 61–75</text>
+
+    <text x="692" y="190" class="font-sans card-title">Public Proof</text>
+    <line x1="692" y1="200" x2="860" y2="200" stroke="#CCFBF1" stroke-width="1.5"/>
+
+    <text x="692" y="222" class="font-sans bullet">• Publish teardowns,</text>
+    <text x="700" y="237" class="font-sans bullet">workflow demos &amp; repos</text>
+    <text x="692" y="261" class="font-sans bullet">• Replace age/title bias</text>
+    <text x="700" y="276" class="font-sans bullet">with undeniable results</text>
+    <text x="692" y="300" class="font-sans bullet">• Share before/after</text>
+    <text x="700" y="315" class="font-sans bullet">system outcome metrics</text>
+
+    <rect x="692" y="352" width="168" height="58" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+    <text x="702" y="370" class="font-sans out-lbl">OUTPUT ARTIFACT:</text>
+    <text x="702" y="386" class="font-sans bullet">2–3 Shareable Case</text>
+    <text x="702" y="400" class="font-sans bullet">Proofs (Flywheel Stage 4)</text>
+  </g>
+
+  <!-- Connector 4 -> 5 -->
+  <line x1="872" y1="278" x2="892" y2="278" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#arrDark24)"/>
+
+  <!-- STAGE 5: IDENTITY UPDATE (x=896..1088) -->
+  <g filter="url(#drop24b)">
+    <rect x="896" y="132" width="192" height="292" rx="10" fill="url(#stage5Navy)" stroke="#D97706" stroke-width="2.4"/>
+    <rect x="908" y="146" width="76" height="20" rx="10" fill="#D97706"/>
+    <text x="946" y="159.5" text-anchor="middle" class="font-sans step-num">STAGE 5</text>
+    <text x="1076" y="159.5" text-anchor="end" class="font-sans out-lbl-light">DAYS 76–90</text>
+
+    <text x="908" y="190" class="font-sans card-title-light">Identity Update</text>
+    <line x1="908" y1="200" x2="1076" y2="200" stroke="#334155" stroke-width="1.5"/>
+
+    <text x="908" y="222" class="font-sans bullet-light">• Rewrite story around</text>
+    <text x="916" y="237" class="font-sans bullet-light">future outcomes solved</text>
+    <text x="908" y="261" class="font-sans bullet-light">• Cultivate mentors &amp;</text>
+    <text x="916" y="276" class="font-sans bullet-light">multigenerational peers</text>
+    <text x="908" y="300" class="font-sans bullet-light">• Launch Ch. 25 Brand</text>
+    <text x="916" y="315" class="font-sans bullet-light">&amp; next 90-day beta loop</text>
+
+    <rect x="908" y="352" width="168" height="58" rx="7" fill="#0D9488"/>
+    <text x="918" y="370" class="font-sans out-lbl-light">OUTPUT ARTIFACT:</text>
+    <text x="918" y="386" class="font-sans bullet-light">Updated Working Identity</text>
+    <text x="918" y="400" class="font-sans bullet-light">&amp; Career Positioning</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- PERMANENT BETA FEEDBACK LOOP RETURN PATH (STAGE 5 -> STAGE 1)           -->
+  <!-- ======================================================================= -->
+  <path d="M 992 424 L 992 478 Q 992 492 978 492 L 142 492 Q 128 492 128 478 L 128 431" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#arrAmber24b)"/>
+
+  <!-- Centered Pill on Return Loop -->
+  <rect x="304" y="472" width="512" height="36" rx="18" fill="url(#loopBand)" stroke="#D97706" stroke-width="2"/>
+  <text x="560" y="494" text-anchor="middle" class="font-sans loop-txt">PERMANENT BETA LOOP  •  "Never stop starting" — Iterate Every 90 Days</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM INTEGRATION BAR (FRAMEWORKS & CHAPTER BRIDGE)                    -->
+  <!-- ======================================================================= -->
+  <rect x="32" y="534" width="1056" height="62" rx="9" fill="#0F1E36"/>
+  <!-- Left Framework Note -->
+  <text x="54" y="556" class="font-sans band-title">HUMAN-AI CAPABILITY STACK</text>
+  <text x="54" y="576" class="font-sans band-txt">L1 Literacy + L2 Orchestration elevate L3 Systems Depth, L4 Judgment &amp; L5 Purpose</text>
+
+  <line x1="560" y1="544" x2="560" y2="586" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Right Flywheel & Chapter Bridge -->
+  <text x="582" y="556" class="font-sans band-title">OPPORTUNITY FLYWHEEL &amp; BRIDGE</text>
+  <text x="582" y="576" class="font-sans band-txt">Ch. 23 Equation → Ch. 24 Reinvention (Learn • Build • Demonstrate) → Ch. 25 Brand</text>
+</svg>

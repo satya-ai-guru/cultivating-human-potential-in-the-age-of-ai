@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="56%" stop-color="#F3ECE0"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+    <linearGradient id="deepWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3554"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <radialGradient id="lensHalo" cx="50%" cy="27%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="38%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="72%" stop-color="#0D9488" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftBeam" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.46"/>
+      <stop offset="48%" stop-color="#0D9488" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightBeam" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.46"/>
+      <stop offset="48%" stop-color="#E05A47" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topBeam" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="towerCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#1C3456"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="goldCore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F1E36" stroke-width="0.6" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <!-- Sky & Editorial Blueprint Grid -->
+  <rect width="1280" height="720" fill="url(#dawnSky)"/>
+  <rect width="1280" height="720" fill="url(#subtleGrid)"/>
+
+  <!-- Atmospheric Halo Around Crown Lantern -->
+  <circle cx="640" cy="192" r="290" fill="url(#lensHalo)"/>
+
+  <!-- Three Harmonious Signal Beams (Representing LinkedIn, Personal Hub, Essays) -->
+  <!-- Left Sweeping Beam -->
+  <polygon points="586,182 40,86 40,262 586,216" fill="url(#leftBeam)"/>
+  <!-- Right Sweeping Beam -->
+  <polygon points="694,182 1240,86 1240,262 694,216" fill="url(#rightBeam)"/>
+  <!-- Upward Zenith Arc Glow -->
+  <polygon points="614,160 510,20 770,20 666,160" fill="url(#topBeam)"/>
+
+  <!-- Architectural Compass Rings Behind Tower -->
+  <g fill="none">
+    <circle cx="640" cy="196" r="118" stroke="#D97706" stroke-width="1.4" stroke-opacity="0.38" stroke-dasharray="6 6"/>
+    <circle cx="640" cy="196" r="176" stroke="#0D9488" stroke-width="1.2" stroke-opacity="0.28" stroke-dasharray="3 9"/>
+    <circle cx="640" cy="196" r="240" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.12"/>
+  </g>
+
+  <!-- Calm Horizon & Sea -->
+  <rect x="0" y="534" width="1280" height="186" fill="url(#deepWater)"/>
+  <!-- Distant Islands & Welcoming Bridges (Left & Right) -->
+  <!-- Left Harbor Island: Reading / Library Pavilion -->
+  <g>
+    <path d="M 0 534 Q 130 486 280 514 Q 338 526 376 534 Z" fill="#334155"/>
+    <path d="M 0 534 Q 112 504 242 522 L 298 534 Z" fill="#1E3554"/>
+    <!-- Tiny Classical Library Silhouette on Left Island -->
+    <rect x="116" y="476" width="84" height="36" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.6"/>
+    <polygon points="108,476 158,452 208,476" fill="#0F1E36"/>
+    <rect x="128" y="484" width="10" height="28" fill="#0D9488"/>
+    <rect x="153" y="484" width="10" height="28" fill="#D97706"/>
+    <rect x="178" y="484" width="10" height="28" fill="#0D9488"/>
+    <!-- Left Arched Stone Bridge Leading Toward Center -->
+    <path d="M 272 534 Q 345 486 418 534" fill="none" stroke="#FAF8F5" stroke-width="6"/>
+    <path d="M 272 534 Q 345 486 418 534" fill="none" stroke="#0F1E36" stroke-width="1.5"/>
+  </g>
+
+  <!-- Right Harbor Island: Open Courtyard & Workshop -->
+  <g>
+    <path d="M 904 534 Q 980 516 1068 500 Q 1185 482 1280 508 L 1280 534 Z" fill="#334155"/>
+    <path d="M 982 534 Q 1100 506 1280 520 L 1280 534 Z" fill="#1E3554"/>
+    <!-- Tiny Modern Studio Silhouette on Right Island -->
+    <rect x="1078" y="468" width="90" height="38" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.6"/>
+    <rect x="1072" y="462" width="102" height="8" fill="#0F1E36"/>
+    <rect x="1092" y="478" width="22" height="18" fill="#D97706"/>
+    <rect x="1124" y="478" width="32" height="18" fill="#0D9488"/>
+    <!-- Right Arched Stone Bridge Leading Toward Center -->
+    <path d="M 862 534 Q 935 486 1008 534" fill="none" stroke="#FAF8F5" stroke-width="6"/>
+    <path d="M 862 534 Q 935 486 1008 534" fill="none" stroke="#0F1E36" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating Geometric Nodes Caught in the Three Beams (Left, Top, Right) -->
+  <!-- Left Beam Emblem: Network Constellation (Discovery / LinkedIn Metaphor) -->
+  <g transform="translate(228,176)">
+    <circle cx="0" cy="0" r="42" fill="#FAF8F5" fill-opacity="0.88" stroke="#0D9488" stroke-width="2"/>
+    <line x1="-18" y1="-12" x2="18" y2="-14" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="-18" y1="-12" x2="-4" y2="18" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="18" y1="-14" x2="-4" y2="18" stroke="#0D9488" stroke-width="1.8"/>
+    <line x1="18" y1="-14" x2="22" y2="14" stroke="#0F1E36" stroke-width="1.4"/>
+    <circle cx="-18" cy="-12" r="7" fill="#0F1E36"/>
+    <circle cx="18" cy="-14" r="8" fill="#0D9488"/>
+    <circle cx="-4" cy="18" r="7.5" fill="#D97706"/>
+    <circle cx="22" cy="14" r="5" fill="#E05A47"/>
+  </g>
+
+  <!-- Right Beam Emblem: Architectural Folio / Essay Pages (Publishing Metaphor) -->
+  <g transform="translate(1052,176)">
+    <circle cx="0" cy="0" r="42" fill="#FAF8F5" fill-opacity="0.88" stroke="#E05A47" stroke-width="2"/>
+    <!-- Open Book / Manuscript Geometry -->
+    <path d="M -24,-12 Q -12,-18 0,-12 L 0,18 Q -12,12 -24,18 Z" fill="#0F1E36"/>
+    <path d="M 24,-12 Q 12,-18 0,-12 L 0,18 Q 12,12 24,18 Z" fill="#0D9488"/>
+    <line x1="-18" y1="-4" x2="-6" y2="-4" stroke="#FAF8F5" stroke-width="2"/>
+    <line x1="-18" y1="3" x2="-6" y2="3" stroke="#D97706" stroke-width="2"/>
+    <line x1="6" y1="-4" x2="18" y2="-4" stroke="#FAF8F5" stroke-width="2"/>
+    <line x1="6" y1="3" x2="18" y2="3" stroke="#FAF8F5" stroke-width="2"/>
+    <line x1="6" y1="10" x2="15" y2="10" stroke="#FEF3C7" stroke-width="2"/>
+  </g>
+
+  <!-- Upper Zenith Emblem: Personal Hub / Architectural Compass House -->
+  <g transform="translate(640,62)">
+    <circle cx="0" cy="0" r="34" fill="#FAF8F5" fill-opacity="0.92" stroke="#D97706" stroke-width="2"/>
+    <polygon points="0,-19 20,-3 -20,-3" fill="#0F1E36"/>
+    <rect x="-14" y="-3" width="28" height="19" fill="#0D9488"/>
+    <rect x="-5" y="4" width="10" height="12" fill="#FEF3C7"/>
+  </g>
+
+  <!-- Dashed Orbital Connector Arcs Linking Emblems to Lighthouse Crown -->
+  <path d="M 272 178 Q 430 164 576 192" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="5 6"/>
+  <path d="M 1008 178 Q 850 164 704 192" fill="none" stroke="#E05A47" stroke-width="1.8" stroke-dasharray="5 6"/>
+  <line x1="640" y1="98" x2="640" y2="136" stroke="#D97706" stroke-width="2" stroke-dasharray="4 5"/>
+
+  <!-- Central Bedrock Foundation & Submerged Piers (Layer 1 Anchor) -->
+  <g>
+    <!-- Deep Underwater Stone Base -->
+    <polygon points="418,720 468,534 812,534 862,720" fill="#0A1526"/>
+    <!-- Architectural Bedrock Cutaway Showing Anchored Foundation Vault -->
+    <polygon points="452,690 486,534 794,534 828,690" fill="#132540" stroke="#475569" stroke-width="1.5"/>
+    <!-- Submerged Pilings -->
+    <rect x="498" y="676" width="22" height="44" fill="#0F1E36" stroke="#0D9488" stroke-width="1.2"/>
+    <rect x="562" y="676" width="22" height="44" fill="#0F1E36" stroke="#0D9488" stroke-width="1.2"/>
+    <rect x="696" y="676" width="22" height="44" fill="#0F1E36" stroke="#0D9488" stroke-width="1.2"/>
+    <rect x="760" y="676" width="22" height="44" fill="#0F1E36" stroke="#0D9488" stroke-width="1.2"/>
+
+    <!-- LAYER 1 CUTAWAY CHAMBER: Core Philosophy & Values (Glowing Compass Hearth) -->
+    <path d="M 526 676 L 526 574 A 114 48 0 0 1 754 574 L 754 676 Z" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+    <!-- Warm Golden Compass Rose Inside Foundation Chamber -->
+    <circle cx="640" cy="616" r="44" fill="#1C3456" stroke="#D97706" stroke-width="1.8"/>
+    <circle cx="640" cy="616" r="30" fill="none" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <polygon points="640,574 649,607 682,616 649,625 640,658 631,625 598,616 631,607" fill="#D97706"/>
+    <polygon points="640,590 645,611 666,616 645,621 640,642 635,621 614,616 635,611" fill="#FAF8F5"/>
+    <circle cx="640" cy="616" r="7" fill="#E05A47"/>
+    <!-- Foundation Side Masonry Accents -->
+    <rect x="494" y="566" width="20" height="92" rx="2" fill="#1E3A5F"/>
+    <rect x="766" y="566" width="20" height="92" rx="2" fill="#1E3A5F"/>
+  </g>
+
+  <!-- Main Ascending Lighthouse Tower (4 Architectural Tiers) -->
+  <g>
+    <!-- Tier Plinth Separating Sea Level from Upper Tower -->
+    <rect x="466" y="518" width="348" height="18" rx="2" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="476" y="523" width="328" height="5" fill="#0D9488"/>
+
+    <!-- LAYER 2: Distinctive Strengths Masonry Tier (Interlocking Disciplines & Craft) -->
+    <polygon points="512,518 532,374 748,374 768,518" fill="url(#towerCore)" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Architectural Cutaway Window Showing Interlocking Geometric Strengths -->
+    <rect x="556" y="394" width="168" height="106" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Interlocking Veneer of Teal, Amber, Coral & Navy Craft Blocks (Intersection Motif) -->
+    <circle cx="614" cy="447" r="34" fill="#0D9488" fill-opacity="0.72"/>
+    <circle cx="666" cy="447" r="34" fill="#D97706" fill-opacity="0.72"/>
+    <circle cx="640" cy="422" r="28" fill="#0F1E36" fill-opacity="0.75"/>
+    <!-- Bright Central Diamond of Rare Intersection -->
+    <polygon points="640,425 654,443 640,461 626,443" fill="#FAF8F5" stroke="#E05A47" stroke-width="2.2"/>
+    <circle cx="640" cy="443" r="5" fill="#E05A47"/>
+    <!-- Subtle Vertical Fluting on Tower Sides -->
+    <line x1="534" y1="384" x2="520" y2="510" stroke="#475569" stroke-width="1.4"/>
+    <line x1="746" y1="384" x2="760" y2="510" stroke="#475569" stroke-width="1.4"/>
+
+    <!-- Tier Cornice Between Layer 2 & Layer 3 -->
+    <rect x="518" y="362" width="244" height="14" rx="2" fill="#E5DDD0" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="526" y="366" width="228" height="4" fill="#D97706"/>
+
+    <!-- LAYER 3: Positioning Statement Focusing Chamber (Prism & Converging Rays) -->
+    <polygon points="544,362 562,258 718,258 736,362" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Teal Masonry Side Piers -->
+    <polygon points="544,362 562,258 584,258 574,362" fill="#0D9488"/>
+    <polygon points="736,362 718,258 696,258 706,362" fill="#0D9488"/>
+    <!-- Central Optical Prism Focusing Scattered Ideas into One Clear Vertical Beam -->
+    <polygon points="640,274 684,344 596,344" fill="#1E3A5F" stroke="#0F1E36" stroke-width="2"/>
+    <polygon points="640,286 672,338 608,338" fill="#0D9488" fill-opacity="0.45"/>
+    <!-- Converging Scattered Lines Entering Bottom, Single Focused Amber Beam Rising Out -->
+    <line x1="604" y1="358" x2="640" y2="318" stroke="#475569" stroke-width="2"/>
+    <line x1="622" y1="358" x2="640" y2="318" stroke="#0D9488" stroke-width="2"/>
+    <line x1="658" y1="358" x2="640" y2="318" stroke="#E05A47" stroke-width="2"/>
+    <line x1="676" y1="358" x2="640" y2="318" stroke="#475569" stroke-width="2"/>
+    <line x1="640" y1="318" x2="640" y2="246" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="640" cy="318" r="7" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+
+    <!-- Balcony Gallery Deck & Iron Railing -->
+    <rect x="536" y="246" width="208" height="14" rx="2" fill="#0F1E36"/>
+    <rect x="546" y="232" width="188" height="14" fill="none" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="566" y1="232" x2="566" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="590" y1="232" x2="590" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="614" y1="232" x2="614" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="666" y1="232" x2="666" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="690" y1="232" x2="690" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="714" y1="232" x2="714" y2="246" stroke="#0F1E36" stroke-width="1.8"/>
+
+    <!-- LAYER 4: Crown Lantern Room (Public Surface Radiating Trust) -->
+    <rect x="582" y="156" width="116" height="90" rx="4" fill="url(#goldCore)" stroke="#0F1E36" stroke-width="3"/>
+    <!-- Cut-Glass Fresnel Lens Rings -->
+    <ellipse cx="640" cy="200" rx="34" ry="34" fill="#FAF8F5" fill-opacity="0.72" stroke="#D97706" stroke-width="2"/>
+    <ellipse cx="640" cy="200" rx="22" ry="22" fill="#FEF3C7" stroke="#E05A47" stroke-width="1.6"/>
+    <circle cx="640" cy="200" r="10" fill="#FAF8F5"/>
+    <!-- Lantern Mullions -->
+    <line x1="606" y1="156" x2="606" y2="246" stroke="#0F1E36" stroke-width="2.2"/>
+    <line x1="674" y1="156" x2="674" y2="246" stroke="#0F1E36" stroke-width="2.2"/>
+    <line x1="582" y1="200" x2="698" y2="200" stroke="#0F1E36" stroke-width="1.6" stroke-opacity="0.6"/>
+
+    <!-- Architectural Dome Cupola & Finial -->
+    <path d="M 570 156 Q 640 108 710 156 Z" fill="#0F1E36"/>
+    <path d="M 588 154 Q 640 120 692 154 Z" fill="#0D9488" fill-opacity="0.45"/>
+    <circle cx="640" cy="126" r="7" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle Water Reflections & Two Approaching Vessels -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 30 572 Q 120 562 210 572 T 390 572" stroke="#0D9488" stroke-width="1.6" stroke-opacity="0.45"/>
+    <path d="M 880 572 Q 970 562 1060 572 T 1240 572" stroke="#D97706" stroke-width="1.6" stroke-opacity="0.45"/>
+    <path d="M 80 622 Q 180 610 280 622 T 430 622" stroke="#475569" stroke-width="1.5" stroke-opacity="0.45"/>
+    <path d="M 850 622 Q 950 610 1050 622 T 1200 622" stroke="#475569" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Left Sailing Boat Navigating Calmly Toward Bridge -->
+  <g transform="translate(182,588)">
+    <polygon points="0,14 48,14 38,22 10,22" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.4"/>
+    <polygon points="22,14 22,-18 42,12" fill="#0D9488"/>
+    <polygon points="20,14 20,-10 6,12" fill="#D97706"/>
+  </g>
+  <!-- Right Sailing Boat Navigating Calmly Toward Bridge -->
+  <g transform="translate(1038,592)">
+    <polygon points="0,14 48,14 38,22 10,22" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.4"/>
+    <polygon points="26,14 26,-18 6,12" fill="#E05A47"/>
+    <polygon points="28,14 28,-10 42,12" fill="#0D9488"/>
+  </g>
+
+  <!-- Crisp Editorial Frame Border -->
+  <rect x="16" y="16" width="1248" height="688" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.16"/>
+</svg>

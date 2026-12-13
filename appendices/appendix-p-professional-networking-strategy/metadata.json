@@ -1,0 +1,30 @@
+{
+  "letter": "P",
+  "slug": "appendix-p-professional-networking-strategy",
+  "title": "Professional Networking Strategy",
+  "status": "complete",
+  "wordCount": 1328,
+  "estimatedMinutes": 45,
+  "linkedChapters": [15, 27, 31, 38],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3 Cognitive Depth",
+    "L4 Human Judgment",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "relationship-map-and-cadence-planner",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

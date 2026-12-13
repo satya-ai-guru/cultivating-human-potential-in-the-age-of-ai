@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F1E36" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="10" y="10" width="1100" height="600" rx="10" fill="none" stroke="#E2DDD4" stroke-width="1.5"/>
+
+  <!-- Header Section -->
+  <text x="28" y="34" font-size="11" font-weight="700" letter-spacing="1.4" fill="#0D9488">CHAPTER 32 · AI-NATIVE LEADERSHIP TRANSFORMATION</text>
+  <text x="28" y="59" font-size="22" font-weight="800" fill="#0F1E36">From "Span of Control" Task Management to "Span of Care" Outcome Stewardship</text>
+  <text x="28" y="79" font-size="12.5" fill="#475569">Why bolting AI onto industrial supervision stalls teams—and how human-centered stewardship unlocks the 8.7× transformation multiplier</text>
+
+  <!-- LEFT COLUMN HEADER: INDUSTRIAL SPAN OF CONTROL -->
+  <g>
+    <rect x="28" y="94" width="440" height="44" rx="8" fill="#475569"/>
+    <rect x="28" y="94" width="7" height="44" rx="3" fill="#E05A47"/>
+    <text x="48" y="114" font-size="13.5" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">INDUSTRIAL "SPAN OF CONTROL"</text>
+    <text x="48" y="130" font-size="11" fill="#E2E8F0">Task Manager · Command, Compliance &amp; Activity Surveillance</text>
+  </g>
+
+  <!-- RIGHT COLUMN HEADER: AI-NATIVE SPAN OF CARE -->
+  <g>
+    <rect x="652" y="94" width="440" height="44" rx="8" fill="#0F1E36"/>
+    <rect x="652" y="94" width="7" height="44" rx="3" fill="#0D9488"/>
+    <text x="672" y="114" font-size="13.5" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">AI-NATIVE "SPAN OF CARE"</text>
+    <text x="672" y="130" font-size="11" fill="#5EEAD4">Outcome Steward · Truly Human Leadership &amp; Hybrid Agency</text>
+  </g>
+
+  <!-- CENTER FLOW ARROWS (Behind Badges) -->
+  <g stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4" fill="none" opacity="0.65">
+    <line x1="474" y1="184" x2="644" y2="184" marker-end="url(#arrowTeal)"/>
+    <line x1="474" y1="266" x2="644" y2="266" marker-end="url(#arrowTeal)"/>
+    <line x1="474" y1="348" x2="644" y2="348" marker-end="url(#arrowTeal)"/>
+    <line x1="474" y1="430" x2="644" y2="430" marker-end="url(#arrowTeal)"/>
+    <line x1="474" y1="512" x2="644" y2="512" marker-end="url(#arrowTeal)"/>
+  </g>
+
+  <!-- LEFT COLUMN CARDS (5 Rows) -->
+  <!-- Row 1 Left -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="148" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="28" y="148" width="5" height="72" rx="2" fill="#E05A47"/>
+    <text x="45" y="167" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E05A47">1. CORE FOCUS</text>
+    <text x="45" y="186" font-size="13.5" font-weight="700" fill="#0F1E36">Assigning &amp; Tracking Micro-Tasks</text>
+    <text x="45" y="205" font-size="11.5" fill="#475569">Measures ticket counts, busyness, and step-by-step compliance</text>
+  </g>
+
+  <!-- Row 2 Left -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="230" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="28" y="230" width="5" height="72" rx="2" fill="#E05A47"/>
+    <text x="45" y="249" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E05A47">2. TEAM STRUCTURE</text>
+    <text x="45" y="268" font-size="13.5" font-weight="700" fill="#0F1E36">Rigid Hierarchy &amp; Top-Down Directives</text>
+    <text x="45" y="287" font-size="11.5" fill="#475569">Control flows downward; human judgment stays tightly boxed</text>
+  </g>
+
+  <!-- Row 3 Left -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="312" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="28" y="312" width="5" height="72" rx="2" fill="#E05A47"/>
+    <text x="45" y="331" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E05A47">3. AI INTEGRATION</text>
+    <text x="45" y="350" font-size="13.5" font-weight="700" fill="#0F1E36">Bolted-On Mandates Without Support</text>
+    <text x="45" y="369" font-size="11.5" fill="#475569">Sparks anxiety and shadow AI—31% of users misaligned (MS '26)</text>
+  </g>
+
+  <!-- Row 4 Left -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="394" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="28" y="394" width="5" height="72" rx="2" fill="#E05A47"/>
+    <text x="45" y="413" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E05A47">4. ERRORS &amp; LEARNING</text>
+    <text x="45" y="432" font-size="13.5" font-weight="700" fill="#0F1E36">Blame Culture &amp; Hidden Agent Failures</text>
+    <text x="45" y="451" font-size="11.5" fill="#475569">People conceal AI mistakes rather than surfacing drift early</text>
+  </g>
+
+  <!-- Row 5 Left -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="476" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="28" y="476" width="5" height="72" rx="2" fill="#E05A47"/>
+    <text x="45" y="495" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E05A47">5. HUMAN MEASURE</text>
+    <text x="45" y="514" font-size="13.5" font-weight="700" fill="#0F1E36">Headcount Controlled &amp; Hours Logged</text>
+    <text x="45" y="533" font-size="11.5" fill="#475569">Fuels manager burnout (22%) &amp; $10T global disengagement</text>
+  </g>
+
+  <!-- RIGHT COLUMN CARDS (5 Rows) -->
+  <!-- Row 1 Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="148" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="652" y="148" width="5" height="72" rx="2" fill="#0D9488"/>
+    <text x="669" y="167" font-size="10" font-weight="700" letter-spacing="0.8" fill="#0D9488">1. CORE FOCUS</text>
+    <text x="669" y="186" font-size="13.5" font-weight="700" fill="#0F1E36">Defining Clear Outcomes &amp; Purpose</text>
+    <text x="669" y="205" font-size="11.5" fill="#334155">Clarifies human goals, quality bars, and ethical constraints</text>
+  </g>
+
+  <!-- Row 2 Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="230" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="652" y="230" width="5" height="72" rx="2" fill="#0D9488"/>
+    <text x="669" y="249" font-size="10" font-weight="700" letter-spacing="0.8" fill="#0D9488">2. TEAM STRUCTURE</text>
+    <text x="669" y="268" font-size="13.5" font-weight="700" fill="#0F1E36">Hybrid Human-Agent Frontier Teams</text>
+    <text x="669" y="287" font-size="11.5" fill="#334155">Calibrates trust between human judgment and agent velocity</text>
+  </g>
+
+  <!-- Row 3 Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="312" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="652" y="312" width="5" height="72" rx="2" fill="#0D9488"/>
+    <text x="669" y="331" font-size="10" font-weight="700" letter-spacing="0.8" fill="#0D9488">3. AI INTEGRATION</text>
+    <text x="669" y="350" font-size="13.5" font-weight="700" fill="#0F1E36">Rearchitected Workflows + Active Coaching</text>
+    <text x="669" y="369" font-size="11.5" fill="#334155">Aligns org capability with individual readiness and agency</text>
+  </g>
+
+  <!-- Row 4 Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="394" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="652" y="394" width="5" height="72" rx="2" fill="#D97706"/>
+    <text x="669" y="413" font-size="10" font-weight="700" letter-spacing="0.8" fill="#D97706">4. ERRORS &amp; LEARNING</text>
+    <text x="669" y="432" font-size="13.5" font-weight="700" fill="#0F1E36">Psychological Safety &amp; Blameless Reviews</text>
+    <text x="669" y="451" font-size="11.5" fill="#334155">Sets stage, invites voice, responds productively (Edmondson)</text>
+  </g>
+
+  <!-- Row 5 Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="476" width="440" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="652" y="476" width="5" height="72" rx="2" fill="#D97706"/>
+    <text x="669" y="495" font-size="10" font-weight="700" letter-spacing="0.8" fill="#D97706">5. HUMAN MEASURE</text>
+    <text x="669" y="514" font-size="13.5" font-weight="700" fill="#0F1E36">Lives Touched &amp; Human Potential Grown</text>
+    <text x="669" y="533" font-size="11.5" fill="#334155">Stewards people with dignity—"Span of Care" (Bob Chapman)</text>
+  </g>
+
+  <!-- CENTER EMPIRICAL CALLOUT BADGES -->
+  <!-- Top Badge: Gallup 70% Manager Variance -->
+  <g filter="url(#cardShadow)">
+    <rect x="488" y="150" width="144" height="66" rx="8" fill="#0D9488"/>
+    <text x="560" y="175" text-anchor="middle" font-size="19" font-weight="800" fill="#FFFFFF">70%+</text>
+    <text x="560" y="193" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E6FFFA">Team Engagement</text>
+    <text x="560" y="207" text-anchor="middle" font-size="10" fill="#CCFBF1">Driven by Managers</text>
+  </g>
+
+  <!-- Middle Hero Badge: Gallup 8.7x Multiplier -->
+  <g filter="url(#cardShadow)">
+    <rect x="484" y="256" width="152" height="148" rx="12" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <text x="560" y="299" text-anchor="middle" font-size="34" font-weight="800" fill="#F59E0B">8.7×</text>
+    <text x="560" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">AI Transformation</text>
+    <text x="560" y="337" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Multiplier</text>
+    <line x1="506" y1="350" x2="614" y2="350" stroke="#475569" stroke-width="1"/>
+    <text x="560" y="368" text-anchor="middle" font-size="10.5" fill="#CBD5E1">When managers actively</text>
+    <text x="560" y="382" text-anchor="middle" font-size="10.5" fill="#CBD5E1">support AI use</text>
+    <text x="560" y="396" text-anchor="middle" font-size="9.5" font-weight="600" fill="#5EEAD4">(Gallup 2026)</text>
+  </g>
+
+  <!-- Bottom Badge: Microsoft 19% Frontier Sweet Spot -->
+  <g filter="url(#cardShadow)">
+    <rect x="488" y="462" width="144" height="76" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <text x="560" y="487" text-anchor="middle" font-size="18" font-weight="800" fill="#92400E">19%</text>
+    <text x="560" y="504" text-anchor="middle" font-size="10.5" font-weight="700" fill="#78350F">Frontier Sweet Spot</text>
+    <text x="560" y="519" text-anchor="middle" font-size="9.5" fill="#92400E">Org + Individual Aligned</text>
+    <text x="560" y="531" text-anchor="middle" font-size="9" fill="#B45309">(Microsoft WTI 2026)</text>
+  </g>
+
+  <!-- BOTTOM CAPABILITY STACK ANCHOR BAR -->
+  <rect x="28" y="562" width="1064" height="38" rx="7" fill="#0F1E36"/>
+  <text x="560" y="585" text-anchor="middle" font-size="11.5" fill="#FFFFFF">
+    <tspan font-weight="800" fill="#F59E0B">HUMAN-AI CAPABILITY STACK:  </tspan>
+    <tspan>L1–L2 Orchestrate AI Agents  →  L3–L4 Hold Critical Depth &amp; Judgment  →  L5 Lead with Vision, Dignity &amp; Care</tspan>
+  </text>
+</svg>

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#193152"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+
+  <!-- Top Header Band -->
+  <rect x="0" y="0" width="1120" height="72" fill="url(#headerBg)"/>
+  <rect x="0" y="72" width="1120" height="3" fill="#D97706"/>
+  <text x="32" y="32" fill="#FAF8F5" font-size="20" font-weight="700" letter-spacing="0.8">THE 6-DIMENSION PERSONAL CAPABILITY MAP</text>
+  <text x="32" y="54" fill="#CBD5E1" font-size="13" font-weight="400">Evidence-Anchored Baseline vs. 90-Day Target Telemetry · Mapped to The Human-AI Capability Stack (L1–L5)</text>
+  <rect x="928" y="20" width="160" height="32" rx="16" fill="#0D9488"/>
+  <text x="1008" y="40" fill="#FAF8F5" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.6">PART VIII · CH. 36</text>
+
+  <!-- LEFT PANEL: 6-Axis Hexagonal Radar Architecture -->
+  <rect x="28" y="92" width="612" height="504" rx="10" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5" filter="url(#cardShadow)"/>
+
+  <!-- Radar Panel Subheader -->
+  <text x="50" y="120" fill="#0F1E36" font-size="13.5" font-weight="700" letter-spacing="0.5">SAMPLE BASELINE vs. 90-DAY TARGET RADAR</text>
+  <text x="618" y="120" fill="#475569" font-size="11.5" text-anchor="end">Scale: 1 (Novice) to 5 (Multiplier)</text>
+  <line x1="48" y1="130" x2="620" y2="130" stroke="#EDE8DE" stroke-width="1"/>
+
+  <!-- Radar Chart Group centered at (334, 354), Rmax = 150 (step = 30px per level) -->
+  <g transform="translate(334, 354)">
+    <!-- 5 Concentric Hexagons (r = 150, 120, 90, 60, 30) -->
+    <polygon points="0,-150 129.9,-75 129.9,75 0,150 -129.9,75 -129.9,-75" fill="#FAF8F5" stroke="#94A3B8" stroke-width="1.2"/>
+    <polygon points="0,-120 103.9,-60 103.9,60 0,120 -103.9,60 -103.9,-60" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <polygon points="0,-90 77.9,-45 77.9,45 0,90 -77.9,45 -77.9,-45" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.1"/>
+    <polygon points="0,-60 52.0,-30 52.0,30 0,60 -52.0,30 -52.0,-30" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <polygon points="0,-30 26.0,-15 26.0,15 0,30 -26.0,15 -26.0,-15" fill="#F1EFEA" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- 6 Radial Axes -->
+    <g stroke="#94A3B8" stroke-width="1.1">
+      <line x1="0" y1="-150" x2="0" y2="150"/>
+      <line x1="-129.9" y1="-75" x2="129.9" y2="75"/>
+      <line x1="-129.9" y1="75" x2="129.9" y2="-75"/>
+    </g>
+
+    <!-- Ring Scale Numbers along Top-Right slight offset -->
+    <g fill="#64748B" font-size="10" font-weight="600">
+      <text x="6" y="-26">1</text>
+      <text x="6" y="-56">2</text>
+      <text x="6" y="-86">3</text>
+      <text x="6" y="-116">4</text>
+      <text x="6" y="-146">5</text>
+    </g>
+
+    <!-- 90-Day Target Polygon (Warm Amber): [4.0, 4.5, 3.8, 4.0, 4.3, 3.8] * 30px -->
+    <!-- r = [120, 135, 114, 120, 129, 114] -->
+    <!-- pts: (0,-120), (116.9,-67.5), (98.7,57.0), (0,120), (-111.7,64.5), (-98.7,-57.0) -->
+    <polygon points="0,-120 116.9,-67.5 98.7,57.0 0,120 -111.7,64.5 -98.7,-57.0"
+             fill="#D97706" fill-opacity="0.13" stroke="#D97706" stroke-width="2.6" stroke-dasharray="8 5" stroke-linejoin="round"/>
+
+    <!-- Current Baseline Polygon (Ocean Teal): [3.5, 4.0, 3.0, 2.0, 4.0, 1.5] * 30px -->
+    <!-- r = [105, 120, 90, 60, 120, 45] -->
+    <!-- pts: (0,-105), (103.9,-60), (77.9,45), (0,60), (-103.9,60), (-39.0,-22.5) -->
+    <polygon points="0,-105 103.9,-60 77.9,45 0,60 -103.9,60 -39.0,-22.5"
+             fill="#0D9488" fill-opacity="0.24" stroke="#0D9488" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Top 2 Leverage Gap Highlight Vectors (Muted Coral) -->
+    <line x1="0" y1="60" x2="0" y2="116" stroke="#E05A47" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-39.0" y1="-22.5" x2="-94.5" y2="-54.6" stroke="#E05A47" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Target Vertices -->
+    <g fill="#D97706" stroke="#FFFFFF" stroke-width="1.8">
+      <circle cx="0" cy="-120" r="5"/>
+      <circle cx="116.9" cy="-67.5" r="5"/>
+      <circle cx="98.7" cy="57.0" r="5"/>
+      <circle cx="0" cy="120" r="5.5"/>
+      <circle cx="-111.7" cy="64.5" r="5"/>
+      <circle cx="-98.7" cy="-57.0" r="5.5"/>
+    </g>
+
+    <!-- Baseline Vertices -->
+    <g stroke="#FFFFFF" stroke-width="2">
+      <circle cx="0" cy="-105" r="5.5" fill="#0D9488"/>
+      <circle cx="103.9" cy="-60" r="5.5" fill="#0D9488"/>
+      <circle cx="77.9" cy="45" r="5.5" fill="#0D9488"/>
+      <circle cx="0" cy="60" r="6.5" fill="#E05A47"/>
+      <circle cx="-103.9" cy="60" r="5.5" fill="#0D9488"/>
+      <circle cx="-39.0" cy="-22.5" r="6.5" fill="#E05A47"/>
+    </g>
+
+    <!-- Gap Callout Badges positioned cleanly inside open sectors -->
+    <rect x="12" y="75" width="90" height="22" rx="4" fill="#E05A47"/>
+    <text x="57" y="90" fill="#FFFFFF" font-size="10.5" font-weight="700" text-anchor="middle">GAP #1: +2.0</text>
+
+    <rect x="-112" y="-102" width="90" height="22" rx="4" fill="#E05A47"/>
+    <text x="-67" y="-87" fill="#FFFFFF" font-size="10.5" font-weight="700" text-anchor="middle">GAP #2: +2.3</text>
+  </g>
+
+  <!-- 6 Axis Labels around the Radar (generous clearances, zero overlap) -->
+  <!-- 1. Top: Knowledge & Skills -->
+  <text x="334" y="162" fill="#0F1E36" font-size="12.5" font-weight="700" text-anchor="middle">1. KNOWLEDGE &amp; SKILLS</text>
+  <text x="334" y="178" fill="#475569" font-size="11" text-anchor="middle">Domain Depth (L3) · Base 3.5 → 4.0</text>
+
+  <!-- 2. Top-Right: Critical Thinking & Judgment -->
+  <text x="478" y="258" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="start">2. CRITICAL THINKING</text>
+  <text x="478" y="274" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="start">&amp; JUDGMENT</text>
+  <text x="478" y="290" fill="#475569" font-size="11" text-anchor="start">Decision Quality (L4)</text>
+  <text x="478" y="305" fill="#0D9488" font-size="11" font-weight="600" text-anchor="start">Base 4.0 → 4.5</text>
+
+  <!-- 3. Bottom-Right: Creativity & Curiosity -->
+  <text x="478" y="422" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="start">3. CREATIVITY &amp;</text>
+  <text x="478" y="438" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="start">CURIOSITY</text>
+  <text x="478" y="454" fill="#475569" font-size="11" text-anchor="start">Inquiry &amp; Synthesis (L3–L5)</text>
+  <text x="478" y="469" fill="#0D9488" font-size="11" font-weight="600" text-anchor="start">Base 3.0 → 3.8</text>
+
+  <!-- 4. Bottom: AI Proficiency -->
+  <text x="334" y="530" fill="#0F1E36" font-size="12.5" font-weight="700" text-anchor="middle">4. AI PROFICIENCY</text>
+  <text x="334" y="546" fill="#475569" font-size="11" text-anchor="middle">Literacy &amp; Orchestration (L1–L2)</text>
+  <text x="334" y="562" fill="#E05A47" font-size="11" font-weight="700" text-anchor="middle">Priority Gap: Base 2.0 → Target 4.0</text>
+
+  <!-- 5. Bottom-Left: Communication & Relationships -->
+  <text x="190" y="422" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="end">5. COMMUNICATION &amp;</text>
+  <text x="190" y="438" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="end">RELATIONSHIPS</text>
+  <text x="190" y="454" fill="#475569" font-size="11" text-anchor="end">Trust &amp; Influence (L4–L5)</text>
+  <text x="190" y="469" fill="#0D9488" font-size="11" font-weight="600" text-anchor="end">Base 4.0 → 4.3</text>
+
+  <!-- 6. Top-Left: Professional Visibility -->
+  <text x="190" y="258" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="end">6. PROFESSIONAL</text>
+  <text x="190" y="274" fill="#0F1E36" font-size="12" font-weight="700" text-anchor="end">VISIBILITY</text>
+  <text x="190" y="290" fill="#475569" font-size="11" text-anchor="end">Public Proof (Flywheel 4–6)</text>
+  <text x="190" y="305" fill="#E05A47" font-size="11" font-weight="700" text-anchor="end">Priority Gap: 1.5 → 3.8</text>
+
+  <!-- RIGHT PANEL: Legend, 1-5 Evidence Scale & SRE Principle -->
+  <!-- Card 1: Telemetry Legend -->
+  <rect x="658" y="92" width="434" height="104" rx="10" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="678" y="118" fill="#0F1E36" font-size="13" font-weight="700" letter-spacing="0.5">MAP LEGEND &amp; SAMPLE PROFILE SCORE</text>
+  <line x1="678" y1="128" x2="1072" y2="128" stroke="#EDE8DE" stroke-width="1"/>
+
+  <rect x="678" y="140" width="16" height="12" rx="3" fill="#0D9488" fill-opacity="0.35" stroke="#0D9488" stroke-width="2"/>
+  <text x="702" y="150" fill="#0F1E36" font-size="12" font-weight="600">Current Baseline (18.0 / 30)</text>
+
+  <rect x="886" y="140" width="16" height="12" rx="3" fill="#D97706" fill-opacity="0.2" stroke="#D97706" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="910" y="150" fill="#0F1E36" font-size="12" font-weight="600">90-Day Target (24.4 / 30)</text>
+
+  <line x1="678" y1="175" x2="698" y2="175" stroke="#E05A47" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="706" y="179" fill="#E05A47" font-size="12" font-weight="700">Top 2 Leverage Gaps:</text>
+  <text x="842" y="179" fill="#475569" font-size="12">AI Proficiency &amp; Visibility</text>
+
+  <!-- Card 2: Evidence-Anchored 1-5 Scoring Scale -->
+  <rect x="658" y="210" width="434" height="252" rx="10" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="678" y="236" fill="#0F1E36" font-size="13" font-weight="700" letter-spacing="0.5">EVIDENCE-ANCHORED 1–5 SCALE (NO GUT VIBES)</text>
+  <line x1="678" y1="246" x2="1072" y2="246" stroke="#EDE8DE" stroke-width="1"/>
+
+  <!-- Level 1 -->
+  <rect x="678" y="258" width="26" height="26" rx="6" fill="#E2E8F0"/>
+  <text x="691" y="276" fill="#0F1E36" font-size="13" font-weight="700" text-anchor="middle">1</text>
+  <text x="716" y="270" fill="#0F1E36" font-size="12" font-weight="700">Unverified / Novice</text>
+  <text x="716" y="285" fill="#475569" font-size="11">Awareness only; zero tangible work artifacts yet</text>
+
+  <!-- Level 2 -->
+  <rect x="678" y="298" width="26" height="26" rx="6" fill="#FEF3C7"/>
+  <text x="691" y="316" fill="#B45309" font-size="13" font-weight="700" text-anchor="middle">2</text>
+  <text x="716" y="310" fill="#0F1E36" font-size="12" font-weight="700">Guided Learner</text>
+  <text x="716" y="325" fill="#475569" font-size="11">Completed tutorials or exercises; relies on templates</text>
+
+  <!-- Level 3 -->
+  <rect x="678" y="338" width="26" height="26" rx="6" fill="#CCFBF1"/>
+  <text x="691" y="356" fill="#0F766E" font-size="13" font-weight="700" text-anchor="middle">3</text>
+  <text x="716" y="350" fill="#0F1E36" font-size="12" font-weight="700">Applied Practitioner</text>
+  <text x="716" y="365" fill="#475569" font-size="11">Applies consistently to real problems with solid results</text>
+
+  <!-- Level 4 -->
+  <rect x="678" y="378" width="26" height="26" rx="6" fill="#0D9488"/>
+  <text x="691" y="396" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">4</text>
+  <text x="716" y="390" fill="#0F1E36" font-size="12" font-weight="700">Verified Builder</text>
+  <text x="716" y="405" fill="#475569" font-size="11">Peer-audited or public artifacts proving reliable impact</text>
+
+  <!-- Level 5 -->
+  <rect x="678" y="418" width="26" height="26" rx="6" fill="#0F1E36"/>
+  <text x="691" y="436" fill="#D97706" font-size="13" font-weight="700" text-anchor="middle">5</text>
+  <text x="716" y="430" fill="#0F1E36" font-size="12" font-weight="700">Multiplier &amp; Mentor</text>
+  <text x="716" y="445" fill="#475569" font-size="11">Elevates others, shapes standards &amp; creates opportunities</text>
+
+  <!-- Card 3: SRE Baseline Telemetry Callout -->
+  <rect x="658" y="476" width="434" height="120" rx="10" fill="#0F1E36" filter="url(#cardShadow)"/>
+  <rect x="658" y="476" width="6" height="120" rx="3" fill="#D97706"/>
+  <text x="682" y="502" fill="#F59E0B" font-size="12" font-weight="700" letter-spacing="0.8">THE SRE BASELINE TELEMETRY PRINCIPLE</text>
+  <text x="682" y="525" fill="#FAF8F5" font-size="12.5">You never shame a system for its baseline metrics—you</text>
+  <text x="682" y="544" fill="#FAF8F5" font-size="12.5">measure honestly without ego so you know where the</text>
+  <text x="682" y="563" fill="#FAF8F5" font-size="12.5">highest-leverage upgrades live for your 90-Day Plan.</text>
+  <text x="682" y="584" fill="#5EEAD4" font-size="11" font-weight="600">Next Step → Feed Top 2 Gaps directly into Chapter 37</text>
+</svg>

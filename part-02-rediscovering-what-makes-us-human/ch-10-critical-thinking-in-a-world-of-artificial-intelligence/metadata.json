@@ -1,0 +1,76 @@
+{
+  "chapterNumber": 10,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-10-critical-thinking-in-a-world-of-artificial-intelligence",
+  "title": "Critical Thinking in a World of Artificial Intelligence",
+  "subtitle": "Separating fluency from truth, defending against hallucinations and cognitive offloading, and maintaining independent judgment amid algorithmic noise",
+  "centralQuestion": "When generative AI wraps fabricated citations, hidden assumptions, and persuasive bias in effortless fluency, how do we verify claims from bedrock up, disagree intelligently, and protect the sovereignty of our own thinking?",
+  "status": "complete",
+  "wordCount": 2589,
+  "readingTimeMinutes": 11,
+  "capabilityStackLayers": [
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 3: Systems & Problem Thinking (Understand & Solve)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Level 1: Learning & Execution (Learn & Deliver)"
+  ],
+  "flywheelStages": [
+    "Stage 2: Think",
+    "Stage 4: Demonstrate",
+    "Stage 7: Improve"
+  ],
+  "outlineTopics": [
+    "Distinguishing facts, assumptions, opinions, and interpretations.",
+    "Recognizing hallucinations and fabricated evidence.",
+    "Identifying logical fallacies and cognitive biases.",
+    "Evaluating sources and credibility.",
+    "Understanding probability and uncertainty.",
+    "Challenging AI-generated conclusions.",
+    "Constructing arguments supported by evidence.",
+    "Learning to disagree intelligently.",
+    "Maintaining independent thought amid algorithmically generated information."
+  ],
+  "keyTakeaways": [
+    "Fluency is no longer a signal of truth: polished AI prose triggers Daniel Kahneman's System 1 fluency illusion even when specialized RAG legal AI systems still hallucinate on 17% to 34% of benchmark queries (Stanford RegLab & HAI, 2025).",
+    "Unchecked reliance triggers automation bias and cognitive offloading—higher confidence in AI cuts critical thinking effort (β = −0.69; Microsoft/CMU CHI 2025), frequent AI use correlates negatively with critical performance (r = −0.75; Gerlich 2025), and 83% of LLM-assisted writers could not quote their own essay (MIT Media Lab EEG Study, 2025).",
+    "Auditing any claim bottom-up through the Four-Tier Claim Audit (Verified Facts → Explicit Assumptions → Probabilistic Interpretations → Subjective Opinions) and the 6-step V-E-R-I-F-Y Protocol turns skepticism into a fast, repeatable habit.",
+    "Adopting Adam Grant's Scientist Mode—thinking before prompting, using AI as an adversarial steel-man sparring partner, expressing uncertainty in probabilities, and practicing task conflict over relationship conflict—turns visible intellectual rigor into a durable career moat."
+  ],
+  "featuredQuote": {
+    "text": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "author": "Richard P. Feynman",
+    "source": "Caltech Commencement Address, 'Cargo Cult Science' (1974)"
+  },
+  "tags": [
+    "critical-thinking",
+    "ai-hallucinations",
+    "cognitive-offloading",
+    "automation-bias",
+    "epistemic-hygiene",
+    "logical-fallacies",
+    "probabilistic-thinking",
+    "intelligent-disagreement",
+    "verify-protocol",
+    "independent-thought"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch10-hero-critical-lens.png",
+      "images/ch10-concept-independent-mind.png"
+    ],
+    "svgIllustrations": [
+      "images/ch10-hero-critical-lens.svg",
+      "images/ch10-concept-independent-mind.svg"
+    ],
+    "imagePrompts": "images/image-prompts.md",
+    "svgDiagrams": [
+      "diagrams/ch10-four-layer-claim-audit.svg",
+      "diagrams/ch10-hallucination-defense-protocol.svg"
+    ]
+  }
+}

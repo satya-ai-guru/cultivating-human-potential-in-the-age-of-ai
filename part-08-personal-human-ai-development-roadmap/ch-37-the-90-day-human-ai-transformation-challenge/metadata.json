@@ -1,0 +1,80 @@
+{
+  "chapterNumber": 37,
+  "partNumber": 8,
+  "partTitle": "Your Personal Human + AI Development Roadmap",
+  "slug": "ch-37-the-90-day-human-ai-transformation-challenge",
+  "title": "The 90-Day Human + AI Transformation Challenge",
+  "subtitle": "Turning your Personal Capability Map into a joyful, zero-burnout 90-day sprint across three 30-day phases—Learn & Develop, Build & Experiment, and Publish & Demonstrate—in 45 to 60 minutes a day",
+  "status": "complete",
+  "wordCount": 2748,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How can a busy student, job seeker, or working professional turn insight from their Personal Capability Assessment into durable Human + AI habits, a real working prototype, and undeniable public proof in 90 days without burning out?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Days 1\u201330 \u2014 Learn and Develop: Study exceptional work; develop critical thinking; practice better questioning; build AI literacy; establish a daily learning habit; analyze problems and write your own conclusions.",
+    "Days 31\u201360 \u2014 Build and Experiment: Build AI-powered workflows; create an application or prototype; experiment with AI agents; solve a real-world problem; collaborate with others; document decisions and learning.",
+    "Days 61\u201390 \u2014 Publish and Demonstrate: Launch a personal portfolio; publish a meaningful project; create a demonstration video; publish an article; share work with relevant communities; build relationships in your target field."
+  ],
+  "keyTakeaways": [
+    "The 90-Day Challenge choreographs The Opportunity Flywheel one-to-one across three 30-day phases: Days 1\u201330 (Learn & Develop \u2192 Stages 1\u20132), Days 31\u201360 (Build & Experiment \u2192 Stage 3), and Days 61\u201390 (Publish & Demonstrate \u2192 Stages 4\u20136), exercising all five layers of The Human-AI Capability Stack.",
+    "Habit science explains why 90 days beats 21-day bootcamps: Phillippa Lally et al. (2009, UCL) tracked 96 participants over 12 weeks and found median habit automaticity takes 66 days (range 18\u2013254 days), and missing a single day does not derail long-term habit formation.",
+    "Systems and concrete cues outperform fragile willpower: Gollwitzer & Sheeran's (2006) meta-analysis of 94 studies (8,000+ participants, corroborated by a 2024 meta-analysis across 642 tests) shows 'If\u2013Then' implementation intentions deliver a medium-to-large effect size (d = 0.65) on goal attainment.",
+    "Weekly small wins sustain momentum through mid-sprint friction: Amabile & Kramer's (2011) analysis of nearly 12,000 diary entries from 238 workers across 26 teams shows meaningful progress is the top daily motivator while small setbacks hit 2\u20133x harder than equivalent wins.",
+    "A realistic 45-to-60-minute daily cadence paired with Friday Small-Win Checkpoints, a 10-Minute Minimum Viable Day, and 'Never Miss Twice' builds Bandura-style mastery experiences and public proof—bridging smoothly from Chapter 36's Personal Capability Map into Chapter 38's Lifelong Personal Operating System."
+  ],
+  "featuredQuote": {
+    "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear",
+    "source": "Atomic Habits (2018, p. 27)"
+  },
+  "tags": [
+    "90-day-transformation-challenge",
+    "opportunity-flywheel",
+    "capability-stack-l1-l5",
+    "habit-automaticity",
+    "implementation-intentions",
+    "progress-principle",
+    "small-wins",
+    "growth-mindset",
+    "mastery-experiences",
+    "zero-burnout-sprint",
+    "never-miss-twice",
+    "personal-portfolio",
+    "demo-video",
+    "college-semester-sprint",
+    "career-pivot",
+    "part-8-roadmap"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch37-hero-90-day-ascent-arc.png",
+      "images/ch37-concept-small-wins-staircase.png",
+      "images/ch37-hero-90-day-ascent-arc.svg",
+      "images/ch37-concept-small-wins-staircase.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch37-90-day-three-phase-roadmap.svg",
+      "diagrams/ch37-weekly-sprint-cadence-if-then.svg"
+    ]
+  }
+}

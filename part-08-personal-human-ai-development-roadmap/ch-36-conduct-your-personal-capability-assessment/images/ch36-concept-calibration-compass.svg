@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="creamCanvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F1EAE0"/>
+    </linearGradient>
+    <linearGradient id="fogLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="compassGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navyBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="tealRiver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival Background -->
+  <rect width="1280" height="720" fill="url(#creamCanvas)"/>
+  <rect x="28" y="28" width="1224" height="664" fill="none" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Left Subtle Fog Zone (Biased Intuition / Distorted Self-Perception) -->
+  <rect x="28" y="28" width="460" height="664" fill="url(#fogLeft)"/>
+
+  <!-- Right Dawn Horizon Glow (Evidence-Anchored Calibration) -->
+  <circle cx="910" cy="335" r="280" fill="url(#compassGlow)"/>
+
+  <!-- Background Geometric Horizon Arcs -->
+  <g fill="none">
+    <path d="M 36 530 Q 410 470 760 515 T 1244 480" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="1.5"/>
+    <path d="M 36 565 Q 480 520 900 545 T 1244 520" stroke="#0D9488" stroke-opacity="0.22" stroke-width="1.8" stroke-dasharray="6 8"/>
+  </g>
+
+  <!-- Ground Strata -->
+  <path d="M 28 560 L 1252 560 L 1252 692 L 28 692 Z" fill="url(#tealRiver)"/>
+  <rect x="28" y="556" width="1224" height="5" fill="#0F1E36" opacity="0.22"/>
+
+  <!-- LEFT ZONE: Two Distorting Perceptual Mirrors (Overconfidence Peak & Imposter Shadow Valley) -->
+  <g transform="translate(235, 365)">
+    <!-- Tilted unbalanced pedestal -->
+    <polygon points="-145,190 145,190 120,164 -120,164" fill="#475569" opacity="0.85"/>
+    <line x1="-130" y1="75" x2="130" y2="115" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="0,95 -20,164 20,164" fill="#0F1E36"/>
+
+    <!-- Left Distorted Tall Mirror (Inflated Overconfidence Illusion) -->
+    <g transform="translate(-86, -42) rotate(-7)">
+      <rect x="-46" y="-128" width="92" height="196" rx="46" fill="#E05A47" fill-opacity="0.16" stroke="#E05A47" stroke-width="3" stroke-dasharray="8 6"/>
+      <ellipse cx="0" cy="-30" rx="24" ry="72" fill="#E05A47" opacity="0.28"/>
+      <!-- Wavy distortion lines -->
+      <path d="M -28 -86 Q 0 -70 28 -86" fill="none" stroke="#E05A47" stroke-width="2" opacity="0.7"/>
+      <path d="M -30 -32 Q 0 -16 30 -32" fill="none" stroke="#E05A47" stroke-width="2" opacity="0.7"/>
+      <path d="M -26 22 Q 0 38 26 22" fill="none" stroke="#E05A47" stroke-width="2" opacity="0.7"/>
+    </g>
+
+    <!-- Right Shrunk Shadow Mirror (Imposter Underconfidence Illusion) -->
+    <g transform="translate(92, -6) rotate(8)">
+      <rect x="-42" y="-92" width="84" height="156" rx="42" fill="#475569" fill-opacity="0.14" stroke="#475569" stroke-width="3" stroke-dasharray="8 6"/>
+      <ellipse cx="0" cy="-14" rx="14" ry="30" fill="#475569" opacity="0.32"/>
+      <path d="M -24 -52 Q 0 -64 24 -52" fill="none" stroke="#475569" stroke-width="2" opacity="0.7"/>
+      <path d="M -24 12 Q 0 2 24 12" fill="none" stroke="#475569" stroke-width="2" opacity="0.7"/>
+    </g>
+
+    <!-- Stylized Fog Clouds drifting over Left Zone -->
+    <g fill="#FAF8F5" opacity="0.65">
+      <rect x="-165" y="-195" width="130" height="22" rx="11"/>
+      <rect x="-45" y="-168" width="150" height="18" rx="9"/>
+      <rect x="-140" y="130" width="120" height="16" rx="8"/>
+    </g>
+  </g>
+
+  <!-- CENTER TRANSITION: Stepped Architectural Bridge of Evidence & Calibration -->
+  <g>
+    <!-- Sweeping Ocean-Teal Bridge Arch from Left Fog into Right Clarity -->
+    <path d="M 380 556 Q 555 415 730 556" fill="none" stroke="#0F1E36" stroke-width="14"/>
+    <path d="M 380 556 Q 555 415 730 556" fill="none" stroke="#0D9488" stroke-width="5"/>
+    <!-- Vertical bridge suspension struts -->
+    <g stroke="#0F1E36" stroke-width="2.5" opacity="0.65">
+      <line x1="450" y1="506" x2="450" y2="556"/>
+      <line x1="502" y1="489" x2="502" y2="556"/>
+      <line x1="555" y1="484" x2="555" y2="556"/>
+      <line x1="608" y1="489" x2="608" y2="556"/>
+      <line x1="660" y1="506" x2="660" y2="556"/>
+    </g>
+    <!-- Three stacked Evidence Artifact Slabs crossing the bridge -->
+    <g transform="translate(555, 425)">
+      <!-- Glowing prism of evidence -->
+      <polygon points="0,-58 46,-18 0,22 -46,-18" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <polygon points="0,-58 46,-18 0,-6" fill="#0D9488" opacity="0.55"/>
+      <polygon points="0,-58 -46,-18 0,-6" fill="#D97706" opacity="0.62"/>
+      <!-- Precision light rays shooting from prism into right astrolabe -->
+      <line x1="48" y1="-18" x2="180" y2="-75" stroke="#D97706" stroke-width="2.8" stroke-dasharray="7 5"/>
+      <line x1="48" y1="-18" x2="190" y2="-18" stroke="#0D9488" stroke-width="2.8"/>
+      <line x1="48" y1="-18" x2="180" y2="38" stroke="#0F1E36" stroke-width="2.2" stroke-dasharray="7 5"/>
+    </g>
+  </g>
+
+  <!-- RIGHT ZONE: Precision Calibration Astrolabe & 3-Point Triangulation (Self + 2 Trusted Peers) -->
+  <g transform="translate(910, 330)">
+    <!-- Monumental Stepped Navy Observatory Plinth -->
+    <polygon points="-210,226 210,226 235,260 -235,260" fill="#0F1E36"/>
+    <polygon points="-175,198 175,198 196,226 -196,226" fill="#1B3258"/>
+    <rect x="-175" y="196" width="350" height="4" fill="#D97706"/>
+
+    <!-- Precision Astrolabe / Calibration Compass Rings -->
+    <circle cx="0" cy="-10" r="186" fill="#FAF8F5" fill-opacity="0.92" stroke="#0F1E36" stroke-width="3.2"/>
+    <circle cx="0" cy="-10" r="168" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="12 6"/>
+    <circle cx="0" cy="-10" r="134" fill="none" stroke="#0F1E36" stroke-opacity="0.32" stroke-width="1.6"/>
+    <circle cx="0" cy="-10" r="92" fill="#0D9488" fill-opacity="0.08" stroke="#0D9488" stroke-width="2"/>
+    <circle cx="0" cy="-10" r="46" fill="#D97706" fill-opacity="0.14" stroke="#D97706" stroke-width="2"/>
+
+    <!-- Crosshair & Plumb Line -->
+    <line x1="0" y1="-212" x2="0" y2="188" stroke="#0F1E36" stroke-width="1.6" stroke-opacity="0.45"/>
+    <line x1="-200" y1="-10" x2="200" y2="-10" stroke="#0F1E36" stroke-width="1.6" stroke-opacity="0.45"/>
+
+    <!-- True-North Amber Calibration Needle -->
+    <polygon points="0,-162 14,-10 0,8 -14,-10" fill="#D97706"/>
+    <polygon points="0,68 11,-10 0,-24 -11,-10" fill="#0F1E36"/>
+    <circle cx="0" cy="-10" r="12" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="0" cy="-10" r="5" fill="#E05A47"/>
+
+    <!-- Triangulation Triangle Linking 3 Calibration Points (Self + Peer 1 + Peer 2) -->
+    <polygon points="0,-134 116,57 -116,57" fill="none" stroke="#0D9488" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="0" cy="-134" r="9" fill="#D97706" stroke="#FAF8F5" stroke-width="2.5"/>
+    <circle cx="116" cy="57" r="9" fill="#0D9488" stroke="#FAF8F5" stroke-width="2.5"/>
+    <circle cx="-116" cy="57" r="9" fill="#0D9488" stroke="#FAF8F5" stroke-width="2.5"/>
+
+    <!-- Precision Caliper & Plumb Bob hanging cleanly on right edge -->
+    <line x1="168" y1="-10" x2="168" y2="112" stroke="#D97706" stroke-width="2"/>
+    <polygon points="168,132 158,112 178,112" fill="#D97706"/>
+
+    <!-- Three Minimalist Human Figures Standing in Balanced Alignment on the Observatory Terrace -->
+    <!-- Center Figure: The Self-Auditor holding a crisp ledger/blueprint -->
+    <g transform="translate(0, 196)">
+      <path d="M -8 -54 L -10 0 L -2 0 L 0 -46 L 4 -46 L 7 0 L 14 0 L 10 -54 Z" fill="#0F1E36"/>
+      <path d="M -15 -106 C -15 -114, 15 -114, 15 -106 L 17 -50 L -16 -50 Z" fill="#D97706"/>
+      <rect x="-12" y="-92" width="24" height="18" rx="2" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+      <circle cx="0" cy="-124" r="12" fill="#0F1E36"/>
+    </g>
+
+    <!-- Left Peer Figure (Trusted Manager / Mentor) -->
+    <g transform="translate(-112, 196)">
+      <path d="M -7 -50 L -9 0 L -2 0 L 0 -42 L 4 -42 L 6 0 L 13 0 L 9 -50 Z" fill="#0F1E36"/>
+      <path d="M -13 -98 C -13 -106, 13 -106, 13 -98 L 15 -46 L -14 -46 Z" fill="#0D9488"/>
+      <!-- Pointing gently toward center -->
+      <path d="M 10 -90 L 36 -82 L 34 -75 L 8 -82 Z" fill="#0D9488"/>
+      <circle cx="0" cy="-115" r="11" fill="#0F1E36"/>
+    </g>
+
+    <!-- Right Peer Figure (Collaborator / Teammate) -->
+    <g transform="translate(112, 196)">
+      <path d="M -7 -50 L -9 0 L -2 0 L 0 -42 L 4 -42 L 6 0 L 13 0 L 9 -50 Z" fill="#0F1E36"/>
+      <path d="M -13 -98 C -13 -106, 13 -106, 13 -98 L 15 -46 L -14 -46 Z" fill="#0F1E36"/>
+      <path d="M -10 -90 L -36 -82 L -34 -75 L -8 -82 Z" fill="#0F1E36"/>
+      <circle cx="0" cy="-115" r="11" fill="#0F1E36"/>
+    </g>
+  </g>
+
+  <!-- Subtle Floating Evidence Spark Motes Rising Toward the Dawn -->
+  <g>
+    <circle cx="725" cy="155" r="4" fill="#D97706" opacity="0.65"/>
+    <circle cx="760" cy="112" r="2.8" fill="#0D9488" opacity="0.7"/>
+    <circle cx="1075" cy="128" r="4.5" fill="#D97706" opacity="0.6"/>
+    <circle cx="1120" cy="175" r="3" fill="#E05A47" opacity="0.6"/>
+    <circle cx="555" cy="270" r="3.5" fill="#0D9488" opacity="0.55"/>
+    <circle cx="622" cy="215" r="2.5" fill="#D97706" opacity="0.65"/>
+  </g>
+
+  <!-- Editorial Corner Marks -->
+  <g stroke="#0F1E36" stroke-width="2" fill="none" opacity="0.5">
+    <path d="M 48 64 L 48 48 L 64 48"/>
+    <path d="M 1216 48 L 1232 48 L 1232 64"/>
+    <path d="M 48 656 L 48 672 L 64 672"/>
+    <path d="M 1216 672 L 1232 672 L 1232 656"/>
+  </g>
+</svg>

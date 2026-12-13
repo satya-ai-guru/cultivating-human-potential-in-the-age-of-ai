@@ -1,0 +1,30 @@
+{
+  "letter": "R",
+  "slug": "appendix-r-personal-brand-and-discoverability-checklist",
+  "title": "Personal Brand and Discoverability Checklist",
+  "status": "complete",
+  "wordCount": 1369,
+  "estimatedMinutes": 45,
+  "linkedChapters": [25, 27, 28, 30, 31],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3 Cognitive Depth",
+    "L4 Human Judgment",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "cross-platform-discoverability-auditor",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

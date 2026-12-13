@@ -1,0 +1,76 @@
+{
+  "chapterNumber": 9,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-09-curiosity-and-the-art-of-asking-better-questions",
+  "title": "Curiosity and the Art of Asking Better Questions",
+  "subtitle": "Moving beyond answer-memorization to first-principles thinking, cross-domain range, and Socratic AI partnership in an era where answers are free",
+  "centralQuestion": "When artificial intelligence makes Level 1–2 answers instantaneous and free, how do we cultivate the disciplined curiosity, first-principles rigor, and cross-domain range needed to ask the questions that unlock genuine breakthroughs and career advantage?",
+  "status": "complete",
+  "wordCount": 2772,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 5: Vision & Purpose (Imagine & Direct)",
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 3: Systems & Problem Thinking (Understand & Solve)",
+    "Level 1: Learning & Execution (Foundational Mental Models)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "Stage 1: Learn",
+    "Stage 2: Think",
+    "Stage 4: Demonstrate",
+    "Stage 5: Connect"
+  ],
+  "outlineTopics": [
+    "Why curiosity is a competitive advantage.",
+    "The importance of asking questions rather than memorizing answers.",
+    "First-principles thinking and question formulation.",
+    "Challenging assumptions and exploring unfamiliar disciplines.",
+    "Connecting ideas across industries.",
+    "Using AI as a thinking partner.",
+    "Developing a lifelong curiosity habit."
+  ],
+  "keyTakeaways": [
+    "When AI drives the cost of Level 1–2 answers toward zero, curiosity and lifelong learning rank among the fastest-rising strategic skills through 2030 (WEF 2025) as professionals add new skills 140% faster and 70% of job skills evolve (LinkedIn 2025).",
+    "George Loewenstein's Information-Gap Theory (1994) reveals an AI-era paradox: curiosity ignites only when you possess enough foundational mental models to notice a specific knowledge gap—making Level 1 craft essential rather than obsolete.",
+    "Combining Richard Feynman's first-principles intellectual honesty with David Epstein's cross-domain Range and Herminia Ibarra's test-and-learn loops allows humans to strip away stale assumptions and transfer breakthroughs across industries.",
+    "Inviting AI to the table as a Socratic thinking partner (Ethan Mollick)—via Assumption Strippers, Cross-Domain Analogy Engines, and Reverse-Socratic questioning—and publishing visible inquiry teardowns turns private curiosity into compounding career magnetism."
+  ],
+  "featuredQuote": {
+    "text": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "author": "Richard Feynman",
+    "source": "Caltech Commencement Address, Cargo Cult Science (1974)"
+  },
+  "tags": [
+    "curiosity",
+    "asking-better-questions",
+    "first-principles-thinking",
+    "information-gap-theory",
+    "cross-domain-range",
+    "socratic-ai",
+    "lifelong-learning",
+    "challenging-assumptions",
+    "question-elevation-ladder",
+    "career-differentiation"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch09-hero-curiosity-compass.png",
+      "images/ch09-concept-first-principles-tree.png"
+    ],
+    "svgIllustrations": [
+      "images/ch09-hero-curiosity-compass.svg",
+      "images/ch09-concept-first-principles-tree.svg"
+    ],
+    "imagePrompts": "images/image-prompts.md",
+    "svgDiagrams": [
+      "diagrams/ch09-question-elevation-ladder.svg",
+      "diagrams/ch09-first-principles-inquiry-engine.svg"
+    ]
+  }
+}

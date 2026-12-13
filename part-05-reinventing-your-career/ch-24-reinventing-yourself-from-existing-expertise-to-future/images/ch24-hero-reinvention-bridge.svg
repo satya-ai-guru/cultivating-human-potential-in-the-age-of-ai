@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural illustration of a sunlit suspension and arch bridge spanning from a grounded classical stone foundation of accumulated expertise on the left to a luminous glass-and-timber horizon of emerging multidisciplinary domains on the right, with a poised human figure walking across carrying glowing amber wisdom blocks guided by teal AI-amplification arcs">
+  <defs>
+    <!-- Sky & Horizon Gradients -->
+    <linearGradient id="skyCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="52%" stop-color="#FFF4DF"/>
+      <stop offset="100%" stop-color="#E7F3F1"/>
+    </linearGradient>
+    <radialGradient id="sunriseHalo" cx="78%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#D97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#153257"/>
+      <stop offset="55%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <linearGradient id="navySolid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B365D"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="tealSpan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="amberBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="coralWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EE7260"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="stoneLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B6B80"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="glassTower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCFBF1" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="softDrop" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F1E36" flood-opacity="0.18"/>
+    </filter>
+    <filter id="warmGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#skyCream)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sunriseHalo)"/>
+
+  <!-- Editorial Architectural Horizon Sunburst & Geometric Sky Rings -->
+  <g transform="translate(970, 210)">
+    <circle cx="0" cy="0" r="142" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="7 7" opacity="0.45"/>
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#0D9488" stroke-width="1.6" opacity="0.38"/>
+    <circle cx="0" cy="0" r="64" fill="#FDE68A" opacity="0.72"/>
+    <circle cx="0" cy="0" r="42" fill="#F59E0B" opacity="0.42"/>
+  </g>
+
+  <!-- Distant Layered Hills & Architectural Horizon -->
+  <path d="M 48 486 Q 260 412 480 458 T 940 434 T 1232 460 L 1232 548 L 48 548 Z" fill="#E6DEC9" opacity="0.72"/>
+  <path d="M 48 508 Q 340 458 640 492 T 1232 478 L 1232 560 L 48 560 Z" fill="#D5CCB6" opacity="0.58"/>
+
+  <!-- Harbor Water Beneath the Bridge -->
+  <rect x="48" y="538" width="1184" height="162" fill="url(#waterGrad)"/>
+  <!-- Subtle Water Reflections -->
+  <g opacity="0.35">
+    <rect x="190" y="562" width="180" height="4" rx="2" fill="#D97706"/>
+    <rect x="240" y="580" width="120" height="3" rx="1.5" fill="#FDE68A"/>
+    <rect x="485" y="570" width="290" height="4" rx="2" fill="#14B8A6"/>
+    <rect x="540" y="592" width="210" height="3" rx="1.5" fill="#0D9488"/>
+    <rect x="860" y="566" width="220" height="4" rx="2" fill="#F59E0B"/>
+    <rect x="910" y="586" width="150" height="3" rx="1.5" fill="#CCFBF1"/>
+    <rect x="370" y="620" width="490" height="2.5" rx="1.2" fill="#475569"/>
+    <rect x="440" y="646" width="340" height="2.5" rx="1.2" fill="#475569"/>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- LEFT BANK: EXISTING EXPERTISE (CLASSICAL MASONRY, ARCHIVE & FOUNDATIONS)-->
+  <!-- ======================================================================= -->
+  <g filter="url(#softDrop)">
+    <!-- Solid Left Cliff / Embankment -->
+    <path d="M 48 446 L 352 446 L 392 538 L 392 700 L 48 700 Z" fill="url(#navySolid)"/>
+    <path d="M 48 446 L 352 446 L 368 474 L 48 474 Z" fill="#334155"/>
+
+    <!-- Classical Archive & Industrial Craft Buildings (Warm Masonry & Slate) -->
+    <!-- Tall Library/Archive Tower -->
+    <rect x="86" y="214" width="96" height="232" fill="url(#stoneLeft)"/>
+    <polygon points="80,214 134,174 188,214" fill="#0F1E36"/>
+    <rect x="86" y="212" width="96" height="6" fill="#D97706"/>
+    <!-- Arched Windows on Left Tower (Books & Heritage) -->
+    <g fill="#FDE68A" opacity="0.88">
+      <path d="M 104 256 A 10 10 0 0 1 124 256 L 124 282 L 104 282 Z"/>
+      <path d="M 144 256 A 10 10 0 0 1 164 256 L 164 282 L 144 282 Z"/>
+      <path d="M 104 314 A 10 10 0 0 1 124 314 L 124 340 L 104 340 Z"/>
+      <path d="M 144 314 A 10 10 0 0 1 164 314 L 164 340 L 144 340 Z"/>
+      <path d="M 104 372 A 10 10 0 0 1 124 372 L 124 398 L 104 398 Z"/>
+      <path d="M 144 372 A 10 10 0 0 1 164 372 L 164 398 L 144 398 Z"/>
+    </g>
+
+    <!-- Heritage Brick/Coral Craft Workshop Block -->
+    <rect x="192" y="294" width="114" height="152" fill="url(#coralWarm)"/>
+    <rect x="192" y="290" width="114" height="8" fill="#0F1E36"/>
+    <!-- Precision Gear Motif Embedded in Left Foundation (Deep Craft) -->
+    <g transform="translate(249, 366)" stroke="#FAF8F5" fill="none" opacity="0.9">
+      <circle cx="0" cy="0" r="24" stroke-width="5" stroke-dasharray="10 6"/>
+      <circle cx="0" cy="0" r="14" stroke-width="3"/>
+      <circle cx="0" cy="0" r="5" fill="#FDE68A" stroke="none"/>
+    </g>
+    <!-- Stacked Stone Wisdom Blocks Ready on Left Pier -->
+    <rect x="314" y="404" width="28" height="20" rx="3" fill="#D97706"/>
+    <rect x="318" y="382" width="24" height="19" rx="3" fill="#F59E0B"/>
+    <rect x="322" y="426" width="26" height="18" rx="3" fill="#0D9488"/>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- RIGHT BANK: EMERGING FUTURE HORIZON (GLASS, TIMBER & SYSTEMS NODES)     -->
+  <!-- ======================================================================= -->
+  <g filter="url(#softDrop)">
+    <!-- Right Terraced Promontory -->
+    <path d="M 928 446 L 1232 446 L 1232 700 L 888 700 L 888 538 Z" fill="url(#navySolid)"/>
+    <path d="M 912 474 L 928 446 L 1232 446 L 1232 474 Z" fill="#0D9488"/>
+
+    <!-- Terraced Glass-and-Timber Future Pavilion -->
+    <rect x="976" y="270" width="94" height="176" rx="4" fill="url(#glassTower)" stroke="#0F1E36" stroke-width="2.5"/>
+    <line x1="976" y1="312" x2="1070" y2="312" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+    <line x1="976" y1="354" x2="1070" y2="354" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+    <line x1="976" y1="396" x2="1070" y2="396" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+    <line x1="1023" y1="270" x2="1023" y2="446" stroke="#FAF8F5" stroke-width="1.5" opacity="0.5"/>
+    <!-- Curved Timber Canopy Roof -->
+    <path d="M 962 272 Q 1023 236 1084 272 Z" fill="#D97706"/>
+
+    <!-- Tall Sleek Future Observatory Spire -->
+    <rect x="1084" y="182" width="84" height="264" rx="6" fill="#0F1E36"/>
+    <rect x="1096" y="200" width="60" height="226" rx="3" fill="url(#glassTower)"/>
+    <rect x="1084" y="176" width="84" height="8" rx="2" fill="#14B8A6"/>
+    <!-- Diagonal Glass Reflections -->
+    <polygon points="1096,240 1156,204 1156,232 1096,268" fill="#FAF8F5" opacity="0.28"/>
+    <polygon points="1096,320 1156,284 1156,306 1096,342" fill="#FAF8F5" opacity="0.22"/>
+
+    <!-- Connected Systems Constellation Floating Above Right Horizon -->
+    <g stroke="#0D9488" stroke-width="2" fill="none" opacity="0.88">
+      <line x1="924" y1="214" x2="998" y2="162"/>
+      <line x1="998" y1="162" x2="1076" y2="128"/>
+      <line x1="998" y1="162" x2="1050" y2="210"/>
+      <line x1="1076" y1="128" x2="1158" y2="144"/>
+      <line x1="1050" y1="210" x2="1158" y2="144"/>
+    </g>
+    <g>
+      <circle cx="924" cy="214" r="9" fill="#FAF8F5" stroke="#0D9488" stroke-width="3"/>
+      <circle cx="998" cy="162" r="12" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+      <circle cx="1076" cy="128" r="10" fill="#0D9488" stroke="#FAF8F5" stroke-width="3"/>
+      <circle cx="1050" cy="210" r="8" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+      <circle cx="1158" cy="144" r="11" fill="#0F1E36" stroke="#F59E0B" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- CENTERPIECE: THE REINVENTION BRIDGE (SPANNING PAST MASTERY TO FUTURE)   -->
+  <!-- ======================================================================= -->
+  <g>
+    <!-- Two Architectural Bridge Pylons -->
+    <!-- Left Pylon (Grounded Navy + Amber Crown) -->
+    <rect x="358" y="218" width="26" height="330" rx="3" fill="url(#navySolid)" filter="url(#softDrop)"/>
+    <rect x="353" y="212" width="36" height="10" rx="2" fill="#D97706"/>
+    <circle cx="371" cy="200" r="8" fill="#F59E0B"/>
+
+    <!-- Right Pylon (Navy + Teal Crown) -->
+    <rect x="896" y="218" width="26" height="330" rx="3" fill="url(#navySolid)" filter="url(#softDrop)"/>
+    <rect x="891" y="212" width="36" height="10" rx="2" fill="#14B8A6"/>
+    <circle cx="909" cy="200" r="8" fill="#14B8A6"/>
+
+    <!-- Sweeping Under-Deck Structural Arch (Teal Steel) -->
+    <path d="M 384 536 Q 640 356 896 536" fill="none" stroke="url(#tealSpan)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 384 536 Q 640 384 896 536" fill="none" stroke="#0F1E36" stroke-width="4" opacity="0.65"/>
+
+    <!-- Vertical Spandrel Struts under Bridge Deck -->
+    <g stroke="#0D9488" stroke-width="3" opacity="0.85">
+      <line x1="436" y1="454" x2="436" y2="500"/>
+      <line x1="490" y1="454" x2="490" y2="472"/>
+      <line x1="544" y1="454" x2="544" y2="458"/>
+      <line x1="736" y1="454" x2="736" y2="458"/>
+      <line x1="790" y1="454" x2="790" y2="472"/>
+      <line x1="844" y1="454" x2="844" y2="500"/>
+    </g>
+
+    <!-- Upper Suspension Cables (Golden Amber Main Curve + Teal Radiating AI Arcs) -->
+    <path d="M 190 446 Q 285 330 371 224 Q 640 398 909 224 Q 995 330 1090 446" fill="none" stroke="url(#amberBeam)" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Secondary Luminous Teal Amplification Arc Overhead -->
+    <path d="M 371 224 Q 640 120 909 224" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.85"/>
+    <path d="M 410 388 Q 640 245 870 388" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+
+    <!-- Vertical Suspension Hanger Cables -->
+    <g stroke="#475569" stroke-width="1.8" opacity="0.65">
+      <line x1="422" y1="264" x2="422" y2="442"/>
+      <line x1="474" y1="297" x2="474" y2="442"/>
+      <line x1="526" y1="319" x2="526" y2="442"/>
+      <line x1="578" y1="331" x2="578" y2="442"/>
+      <line x1="640" y1="335" x2="640" y2="442"/>
+      <line x1="702" y1="331" x2="702" y2="442"/>
+      <line x1="754" y1="319" x2="754" y2="442"/>
+      <line x1="806" y1="297" x2="806" y2="442"/>
+      <line x1="858" y1="264" x2="858" y2="442"/>
+    </g>
+
+    <!-- Bridge Deck Roadway (Crisp Navy & Cream with Amber Edge) -->
+    <rect x="330" y="440" width="620" height="16" rx="3" fill="#0F1E36"/>
+    <rect x="330" y="438" width="620" height="4" rx="2" fill="#D97706"/>
+    <!-- Subtle Deck Railing -->
+    <line x1="358" y1="426" x2="922" y2="426" stroke="#475569" stroke-width="2" opacity="0.7"/>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- FOCAL HUMAN FIGURE CROSSING THE BRIDGE (CARRYING GLOWING WISDOM BLOCKS) -->
+  <!-- ======================================================================= -->
+  <!-- Glowing Aura Behind the Traveler -->
+  <circle cx="640" cy="368" r="72" fill="#FDE68A" opacity="0.22" filter="url(#warmGlow)"/>
+  <circle cx="640" cy="368" r="46" fill="none" stroke="#14B8A6" stroke-width="2" stroke-dasharray="6 5" opacity="0.8"/>
+
+  <!-- Luminous Teal AI Companion Ribbon Swirling Gracefully Ahead of the Traveler -->
+  <path d="M 480 412 C 540 390 595 344 654 336 C 724 326 785 280 865 258" fill="none" stroke="#14B8A6" stroke-width="4" stroke-linecap="round" opacity="0.92"/>
+  <path d="M 510 424 C 570 404 620 364 686 350 C 750 336 802 308 878 286" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="8 6" stroke-linecap="round" opacity="0.85"/>
+  <!-- Small Sparkling Guidance Nodes Along the Arc -->
+  <circle cx="716" cy="318" r="6" fill="#14B8A6" stroke="#FAF8F5" stroke-width="2"/>
+  <circle cx="786" cy="288" r="5" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+  <circle cx="852" cy="264" r="7" fill="#14B8A6" stroke="#FAF8F5" stroke-width="2"/>
+
+  <!-- Poised Mid-Stride Human Silhouette (Monocle Geometric Style) -->
+  <g transform="translate(620, 326)" filter="url(#softDrop)">
+    <!-- Forward Stride Legs -->
+    <path d="M 16 68 L 4 112 L 15 112 L 24 72 Z" fill="#0F1E36"/>
+    <path d="M 24 68 L 42 112 L 30 112 L 18 72 Z" fill="#1E3A5F"/>
+    <!-- Tailored Architectural Coat / Torso -->
+    <path d="M 6 26 Q 20 20 34 26 L 38 72 L 4 72 Z" fill="#0F1E36"/>
+    <!-- Warm Coral Scarf Flowing Slightly Back (Energy & Momentum) -->
+    <path d="M 12 26 Q 22 30 30 26 L 32 34 Q 14 38 -8 34 Q -14 33 -10 28 Q 2 28 12 26 Z" fill="#E05A47"/>
+    <!-- Head -->
+    <circle cx="22" cy="12" r="11.5" fill="#0F1E36"/>
+    <!-- Outstretched Arms Carrying Glowing Geometric Wisdom Core -->
+    <path d="M 26 32 L 48 44 L 44 52 L 22 42 Z" fill="#1E3A5F"/>
+    <!-- Glowing Interlocking Wisdom Cubes (Amber Expertise + Teal AI Fusion) -->
+    <g transform="translate(46, 30)">
+      <rect x="0" y="6" width="18" height="18" rx="3" fill="#F59E0B" stroke="#FAF8F5" stroke-width="2"/>
+      <rect x="12" y="-4" width="16" height="16" rx="3" fill="#14B8A6" stroke="#FAF8F5" stroke-width="2"/>
+      <circle cx="20" cy="4" r="3.5" fill="#FAF8F5"/>
+    </g>
+  </g>
+
+  <!-- Subtle Stepping-Stone Markers Along Bridge Deck Behind Traveler (Journey Progress) -->
+  <g>
+    <circle cx="430" cy="448" r="4" fill="#F59E0B"/>
+    <circle cx="485" cy="448" r="4" fill="#F59E0B"/>
+    <circle cx="540" cy="448" r="4" fill="#14B8A6"/>
+    <circle cx="595" cy="448" r="4" fill="#14B8A6"/>
+    <circle cx="715" cy="448" r="4" fill="#FAF8F5" opacity="0.6"/>
+    <circle cx="780" cy="448" r="4" fill="#FAF8F5" opacity="0.6"/>
+    <circle cx="845" cy="448" r="4" fill="#FAF8F5" opacity="0.6"/>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- EDITORIAL ARCHITECTURAL FRAME (UNIFIED BOOK SERIES SIGNATURE)           -->
+  <!-- ======================================================================= -->
+  <rect x="0" y="0" width="48" height="720" fill="#0F1E36"/>
+  <rect x="1232" y="0" width="48" height="720" fill="#0F1E36"/>
+  <rect x="0" y="0" width="1280" height="20" fill="#0F1E36"/>
+  <rect x="0" y="700" width="1280" height="20" fill="#0F1E36"/>
+  <rect x="48" y="20" width="4" height="680" fill="#D97706"/>
+  <rect x="1228" y="20" width="4" height="680" fill="#0D9488"/>
+  <rect x="48" y="20" width="1184" height="4" fill="#D97706"/>
+</svg>

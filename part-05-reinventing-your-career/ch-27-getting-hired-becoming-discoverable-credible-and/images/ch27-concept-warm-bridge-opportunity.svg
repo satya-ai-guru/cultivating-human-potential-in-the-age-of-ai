@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural concept illustration depicting three stepping-stone piers rising from calm midnight navy water: a teal signal beacon, an amber-lit proof workbench, and a sunlit dialogue pavilion opening into ascending opportunity paths">
+  <defs>
+    <linearGradient id="bgCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F1E9DC"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#17304F"/>
+      <stop offset="100%" stop-color="#0F3D4C"/>
+    </linearGradient>
+    <radialGradient id="beaconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#D97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pierStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="pierSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="doorWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="28" y="28" width="1224" height="664" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer cream frame -->
+  <rect width="1280" height="720" fill="#FAF8F5"/>
+  <rect x="28" y="28" width="1224" height="664" rx="16" fill="url(#bgCream)" stroke="#E2D9CC" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Subtle editorial architectural blueprint grid -->
+    <g stroke="#CBD5E1" stroke-width="0.7" opacity="0.42">
+      <line x1="28" y1="120" x2="1252" y2="120"/>
+      <line x1="28" y1="220" x2="1252" y2="220"/>
+      <line x1="28" y1="320" x2="1252" y2="320"/>
+      <line x1="28" y1="420" x2="1252" y2="420"/>
+      <line x1="250" y1="28" x2="250" y2="510"/>
+      <line x1="640" y1="28" x2="640" y2="510"/>
+      <line x1="1030" y1="28" x2="1030" y2="510"/>
+    </g>
+
+    <!-- Ascending golden opportunity curves arching behind all three piers -->
+    <path d="M 225 320 Q 430 165 640 245 T 1055 155" fill="none" stroke="#D97706" stroke-width="2.5" opacity="0.55"/>
+    <path d="M 225 345 Q 430 205 640 278 T 1055 190" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="7 6" opacity="0.55"/>
+
+    <!-- Calm Midnight Navy horizon sea -->
+    <rect x="28" y="495" width="1224" height="197" fill="url(#seaGrad)"/>
+    <g stroke="#FAF8F5" stroke-width="1" opacity="0.16">
+      <line x1="80" y1="530" x2="360" y2="530"/>
+      <line x1="480" y1="552" x2="780" y2="552"/>
+      <line x1="880" y1="538" x2="1190" y2="538"/>
+      <line x1="160" y1="615" x2="500" y2="615"/>
+      <line x1="720" y1="635" x2="1100" y2="635"/>
+    </g>
+
+    <!-- Connecting arched footbridges between the three piers -->
+    <!-- Bridge 1 -> 2 -->
+    <path d="M 332 456 Q 436 410 538 418 L 538 432 Q 436 426 332 472 Z" fill="#0F1E36"/>
+    <path d="M 332 450 Q 436 404 538 412 L 538 420 Q 436 412 332 458 Z" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.3"/>
+    <!-- Bridge 2 -> 3 -->
+    <path d="M 744 416 Q 846 370 946 382 L 946 396 Q 846 386 744 432 Z" fill="#0F1E36"/>
+    <path d="M 744 410 Q 846 364 946 376 L 946 384 Q 846 372 744 418 Z" fill="#FAF8F5" stroke="#D97706" stroke-width="1.3"/>
+
+    <!-- ============================================================== -->
+    <!-- PIER 1 (LEFT): DISCOVERABLE — Luminous Teal Signal Beacon      -->
+    <!-- ============================================================== -->
+    <g id="pier-discoverable">
+      <!-- Water reflection ripples -->
+      <ellipse cx="235" cy="575" rx="110" ry="15" fill="none" stroke="#14B8A6" stroke-width="1.5" opacity="0.45"/>
+      <ellipse cx="235" cy="575" rx="150" ry="22" fill="none" stroke="#14B8A6" stroke-width="1" opacity="0.25"/>
+
+      <!-- Stepped architectural pier base -->
+      <rect x="145" y="458" width="180" height="118" fill="url(#pierStone)" stroke="#0F1E36" stroke-width="1.8"/>
+      <rect x="135" y="446" width="200" height="16" rx="2" fill="#0F1E36"/>
+      <rect x="145" y="545" width="180" height="31" fill="#0D9488" opacity="0.22"/>
+      <!-- Arched pier niche -->
+      <path d="M 205 576 L 205 512 A 30 30 0 0 1 265 512 L 265 576 Z" fill="#0F1E36"/>
+
+      <!-- Signal Beacon Tower rising from Pier 1 -->
+      <circle cx="235" cy="238" r="105" fill="url(#beaconGlow)"/>
+      <!-- Concentric signal rings -->
+      <circle cx="235" cy="238" r="78" fill="none" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.65"/>
+      <circle cx="235" cy="238" r="52" fill="none" stroke="#0D9488" stroke-width="1.6" opacity="0.8"/>
+      <circle cx="235" cy="238" r="28" fill="none" stroke="#14B8A6" stroke-width="2"/>
+
+      <!-- Tower body -->
+      <polygon points="205,446 218,274 252,274 265,446" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+      <polygon points="218,274 252,274 248,256 222,256" fill="#0F1E36"/>
+      <!-- Lantern glass chamber -->
+      <rect x="220" y="218" width="30" height="38" rx="4" fill="#0D9488"/>
+      <circle cx="235" cy="237" r="10" fill="#FAF8F5"/>
+      <!-- Spire cap -->
+      <polygon points="214,218 256,218 235,192" fill="#0F1E36"/>
+      <line x1="235" y1="192" x2="235" y2="174" stroke="#0F1E36" stroke-width="2"/>
+      <circle cx="235" cy="171" r="4" fill="#D97706"/>
+      <!-- Tower architectural horizontal bands -->
+      <line x1="214" y1="330" x2="256" y2="330" stroke="#0D9488" stroke-width="3"/>
+      <line x1="210" y1="386" x2="260" y2="386" stroke="#0D9488" stroke-width="3"/>
+      <!-- Tower doorway -->
+      <path d="M 225 446 L 225 418 A 10 10 0 0 1 245 418 L 245 446 Z" fill="#0F1E36"/>
+    </g>
+
+    <!-- ============================================================== -->
+    <!-- PIER 2 (CENTER): CREDIBLE — Glass-and-Amber Proof Workbench    -->
+    <!-- ============================================================== -->
+    <g id="pier-credible">
+      <!-- Water reflection ripples -->
+      <ellipse cx="640" cy="585" rx="125" ry="17" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.45"/>
+      <ellipse cx="640" cy="585" rx="170" ry="25" fill="none" stroke="#D97706" stroke-width="1" opacity="0.25"/>
+
+      <!-- Taller stepped stone pier -->
+      <rect x="536" y="418" width="208" height="168" fill="url(#pierStone)" stroke="#0F1E36" stroke-width="1.8"/>
+      <rect x="524" y="404" width="232" height="16" rx="2" fill="#0F1E36"/>
+      <path d="M 604 586 L 604 504 A 36 36 0 0 1 676 504 L 676 586 Z" fill="#0F1E36"/>
+
+      <!-- Warm halo behind Proof Workbench -->
+      <circle cx="640" cy="285" r="122" fill="url(#amberHalo)"/>
+
+      <!-- Glass-and-navy studio canopy over workbench -->
+      <rect x="556" y="198" width="168" height="206" rx="6" fill="#FAF8F5" fill-opacity="0.72" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="546" y="186" width="188" height="14" rx="2" fill="#0F1E36"/>
+      <rect x="556" y="200" width="168" height="7" fill="#D97706"/>
+
+      <!-- Central Proof Folio / Architectural Blueprint Board -->
+      <rect x="578" y="228" width="124" height="92" rx="4" fill="#0F1E36"/>
+      <!-- Crisp teal & amber geometric proof artifacts on the board -->
+      <rect x="590" y="242" width="44" height="28" rx="2" fill="#0D9488"/>
+      <polyline points="596,262 606,252 615,258 628,246" fill="none" stroke="#FAF8F5" stroke-width="2"/>
+      <rect x="644" y="242" width="46" height="8" rx="2" fill="#D97706"/>
+      <rect x="644" y="256" width="36" height="5" rx="2" fill="#94A3B8"/>
+      <rect x="644" y="266" width="42" height="5" rx="2" fill="#94A3B8"/>
+      <!-- Lower proof bar matrix -->
+      <rect x="590" y="282" width="100" height="26" rx="2" fill="#1E293B"/>
+      <circle cx="604" cy="295" r="6" fill="#E05A47"/>
+      <circle cx="624" cy="295" r="6" fill="#D97706"/>
+      <circle cx="644" cy="295" r="6" fill="#0D9488"/>
+      <line x1="658" y1="295" x2="682" y2="295" stroke="#FAF8F5" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Workbench table and precision magnifying lens / prism -->
+      <rect x="572" y="344" width="136" height="10" rx="2" fill="#0F1E36"/>
+      <line x1="586" y1="354" x2="586" y2="404" stroke="#0F1E36" stroke-width="3.5"/>
+      <line x1="694" y1="354" x2="694" y2="404" stroke="#0F1E36" stroke-width="3.5"/>
+      <!-- Open 1-Page Brief folio resting on table -->
+      <polygon points="592,344 634,332 674,344 632,344" fill="#FAF8F5" stroke="#D97706" stroke-width="1.5"/>
+      <!-- Glowing Coral-Amber Seal / Stamp of Verification -->
+      <circle cx="688" cy="316" r="18" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+      <polyline points="680,316 686,322 697,310" fill="none" stroke="#FAF8F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- ============================================================== -->
+    <!-- PIER 3 (RIGHT): UNFORGETTABLE — Sunlit Dialogue & Open Archway -->
+    <!-- ============================================================== -->
+    <g id="pier-unforgettable">
+      <!-- Water reflection ripples -->
+      <ellipse cx="1055" cy="575" rx="125" ry="16" fill="none" stroke="#F59E0B" stroke-width="1.5" opacity="0.45"/>
+      <ellipse cx="1055" cy="575" rx="168" ry="24" fill="none" stroke="#14B8A6" stroke-width="1" opacity="0.3"/>
+
+      <!-- Highest monumental pier -->
+      <rect x="945" y="382" width="220" height="194" fill="url(#pierStone)" stroke="#0F1E36" stroke-width="1.8"/>
+      <rect x="932" y="368" width="246" height="16" rx="2" fill="#0F1E36"/>
+      <path d="M 1017 576 L 1017 480 A 38 38 0 0 1 1093 480 L 1093 576 Z" fill="#0F1E36"/>
+
+      <!-- Grand sunlit archway pavilion -->
+      <circle cx="1055" cy="235" r="130" fill="url(#amberHalo)"/>
+      <rect x="962" y="150" width="186" height="218" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+      <!-- Stepped crown roof -->
+      <polygon points="944,150 1166,150 1152,130 958,130" fill="#0F1E36"/>
+      <rect x="962" y="150" width="186" height="8" fill="#0D9488"/>
+
+      <!-- Tall golden arched portal opening outward -->
+      <path d="M 994 368 L 994 236 A 61 61 0 0 1 1116 236 L 1116 368 Z" fill="url(#doorWarm)"/>
+      <path d="M 1004 368 L 1004 240 A 51 51 0 0 1 1106 240 L 1106 368 Z" fill="#FEF3C7" opacity="0.88"/>
+
+      <!-- Ascending stepping-stone horizon stairs inside the golden portal -->
+      <path d="M 1020 368 L 1038 332 L 1072 332 L 1090 368 Z" fill="#D97706" opacity="0.25"/>
+      <path d="M 1034 332 L 1045 304 L 1065 304 L 1076 332 Z" fill="#D97706" opacity="0.35"/>
+
+      <!-- Two human silhouettes in engaged dialogue across a shared table -->
+      <!-- Shared dialogue table -->
+      <rect x="1028" y="330" width="54" height="7" rx="2" fill="#0F1E36"/>
+      <rect x="1052" y="337" width="6" height="31" fill="#0F1E36"/>
+      <!-- Glowing collaborative crystal/model floating above table -->
+      <polygon points="1055,296 1066,312 1055,323 1044,312" fill="#0D9488" stroke="#FAF8F5" stroke-width="1.5"/>
+
+      <!-- Left silhouette (Candidate leaning in) -->
+      <circle cx="1014" cy="296" r="8.5" fill="#0F1E36"/>
+      <path d="M 1004 307 C 1004 304 1024 304 1024 307 L 1026 340 L 1018 368 L 1010 368 L 1006 340 Z" fill="#0F1E36"/>
+      <path d="M 1021 314 L 1038 324" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Right silhouette (Decision-maker leaning in) -->
+      <circle cx="1096" cy="296" r="8.5" fill="#0F1E36"/>
+      <path d="M 1086 307 C 1086 304 1106 304 1106 307 L 1104 340 L 1100 368 L 1092 368 L 1084 340 Z" fill="#0F1E36"/>
+      <path d="M 1089 314 L 1072 324" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Ascending radiant rays / opportunity trajectories rising out of pavilion -->
+      <g stroke="#D97706" stroke-width="2" stroke-linecap="round" opacity="0.72">
+        <line x1="1158" y1="184" x2="1208" y2="146"/>
+        <line x1="1166" y1="212" x2="1220" y2="196"/>
+        <line x1="1162" y1="244" x2="1214" y2="244"/>
+      </g>
+      <circle cx="1212" cy="143" r="5" fill="#D97706"/>
+      <circle cx="1224" cy="195" r="4.5" fill="#0D9488"/>
+      <circle cx="1218" cy="244" r="4.5" fill="#E05A47"/>
+    </g>
+
+    <!-- Floating milestone nodes along the connecting bridges -->
+    <circle cx="436" cy="408" r="8" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="846" cy="368" r="8" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+</svg>

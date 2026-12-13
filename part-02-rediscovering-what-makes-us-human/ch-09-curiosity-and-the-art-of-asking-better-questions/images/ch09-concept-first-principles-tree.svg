@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of peeling back translucent geometric assumption curtains to reveal glowing amber bedrock axioms and cross-pollinating golden bridges linking three distinct landscape islands">
+  <defs>
+    <linearGradient id="skyCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F1E9DD"/>
+      <stop offset="100%" stop-color="#E2D5C3"/>
+    </linearGradient>
+    <linearGradient id="deepBedrock" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142946"/>
+      <stop offset="50%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#081120"/>
+    </linearGradient>
+    <linearGradient id="amberAxiom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="48%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="tealIsland" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="coralIsland" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EC705E"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="navyIsland" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#25416B"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="curtainLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.82"/>
+      <stop offset="70%" stop-color="#64748B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="curtainRight" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.82"/>
+      <stop offset="70%" stop-color="#64748B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="axiomHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Upper Warm Sky Background -->
+  <rect x="0" y="0" width="1280" height="445" fill="url(#skyCream)"/>
+
+  <!-- Soft Concentric Sunburst Arcs Behind the Three Islands -->
+  <g fill="none" stroke="#D97706" opacity="0.22">
+    <circle cx="640" cy="430" r="390" stroke-width="1.5"/>
+    <circle cx="640" cy="430" r="310" stroke-width="1.3" stroke-dasharray="8 8"/>
+    <circle cx="640" cy="430" r="225" stroke-width="1.2"/>
+  </g>
+  <circle cx="640" cy="185" r="78" fill="#FDE68A" opacity="0.45"/>
+  <circle cx="640" cy="185" r="46" fill="#F59E0B" opacity="0.55"/>
+
+  <!-- Lower Cross-Sectional Deep Bedrock Strata -->
+  <path d="M 0 438 L 1280 438 L 1280 720 L 0 720 Z" fill="url(#deepBedrock)"/>
+  <!-- Subtle horizontal geological strata lines -->
+  <path d="M 0 492 Q 320 475 640 498 T 1280 486" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path d="M 0 555 Q 340 578 640 552 T 1280 568" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path d="M 0 632 Q 300 612 640 638 T 1280 622" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+
+  <!-- GLOWING AMBER BEDROCK AXIOMS & LUMINOUS ROOTS (First Principles Foundation) -->
+  <ellipse cx="640" cy="595" rx="340" ry="115" fill="url(#axiomHalo)"/>
+
+  <!-- Three Luminous Geometric Bedrock Axiom Crystals -->
+  <!-- Center Primary Axiom Gem -->
+  <g transform="translate(640, 595)">
+    <polygon points="0,-64 62,-18 38,56 -38,56 -62,-18" fill="url(#amberAxiom)" stroke="#FAF8F5" stroke-width="2.5"/>
+    <polygon points="0,-64 62,-18 0,6 -62,-18" fill="#FDE68A" opacity="0.55"/>
+    <polygon points="0,6 62,-18 38,56 0,56" fill="#B45309" opacity="0.45"/>
+    <line x1="0" y1="-64" x2="0" y2="56" stroke="#FAF8F5" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  <!-- Left Bedrock Axiom -->
+  <g transform="translate(455, 618)">
+    <polygon points="0,-42 44,-10 26,38 -26,38 -44,-10" fill="url(#amberAxiom)" stroke="#FDE68A" stroke-width="2"/>
+    <polygon points="0,-42 44,-10 0,4 -44,-10" fill="#FAF8F5" opacity="0.45"/>
+  </g>
+  <!-- Right Bedrock Axiom -->
+  <g transform="translate(825, 618)">
+    <polygon points="0,-42 44,-10 26,38 -26,38 -44,-10" fill="url(#amberAxiom)" stroke="#FDE68A" stroke-width="2"/>
+    <polygon points="0,-42 44,-10 0,4 -44,-10" fill="#FAF8F5" opacity="0.45"/>
+  </g>
+
+  <!-- Luminous Golden Root Veins connecting Bedrock Axioms upward into all three Domain Islands -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Left root veins to Island 1 -->
+    <path d="M 455 576 C 430 520, 355 505, 315 442" stroke="#F59E0B" stroke-width="4.5"/>
+    <path d="M 595 568 C 510 535, 395 510, 345 442" stroke="#FDE68A" stroke-width="2.6" opacity="0.85"/>
+    <!-- Center root veins to Island 2 -->
+    <path d="M 640 532 L 640 436" stroke="#FDE68A" stroke-width="5"/>
+    <path d="M 615 540 C 608 498, 616 472, 618 438" stroke="#5EEAD4" stroke-width="2.5"/>
+    <path d="M 665 540 C 672 498, 664 472, 662 438" stroke="#E05A47" stroke-width="2.5"/>
+    <!-- Right root veins to Island 3 -->
+    <path d="M 825 576 C 850 520, 925 505, 965 442" stroke="#F59E0B" stroke-width="4.5"/>
+    <path d="M 685 568 C 770 535, 885 510, 935 442" stroke="#FDE68A" stroke-width="2.6" opacity="0.85"/>
+    <!-- Deep lateral axiom connections -->
+    <line x1="499" y1="612" x2="578" y2="598" stroke="#FDE68A" stroke-width="2.2" stroke-dasharray="5 5"/>
+    <line x1="702" y1="598" x2="781" y2="612" stroke="#FDE68A" stroke-width="2.2" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- THREE DISTINCT DISCIPLINARY LANDSCAPE ISLANDS ABOVE THE HORIZON -->
+
+  <!-- ISLAND 1 (Left — Ocean Teal Botanical / Scientific Terrace Island) -->
+  <g transform="translate(310, 440)">
+    <!-- Island base cliff -->
+    <polygon points="-135,0 135,0 92,46 -92,46" fill="#0B7A70"/>
+    <path d="M -135 0 Q -60 -52 10 -22 Q 70 -56 135 0 Z" fill="url(#tealIsland)"/>
+    <!-- Botanical stylized trees & greenhouse dome -->
+    <path d="M -42 -20 A 38 38 0 0 1 34 -20 Z" fill="#FAF8F5" fill-opacity="0.85" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M -22 -20 A 18 38 0 0 1 14 -20" fill="none" stroke="#0D9488" stroke-width="1.8"/>
+    <line x1="-4" y1="-58" x2="-4" y2="-20" stroke="#0D9488" stroke-width="1.8"/>
+    <!-- Stylized geometric cypress/pine trees -->
+    <polygon points="-86,-14 -72,-66 -58,-14" fill="#0F1E36"/>
+    <rect x="-74" y="-14" width="4" height="14" fill="#D97706"/>
+    <circle cx="72" cy="-50" r="20" fill="#F59E0B"/>
+    <rect x="70" y="-32" width="4" height="24" fill="#0F1E36"/>
+    <circle cx="96" cy="-34" r="13" fill="#E05A47"/>
+    <rect x="94" y="-22" width="4" height="16" fill="#0F1E36"/>
+  </g>
+
+  <!-- ISLAND 2 (Center — Deep Navy Architectural / Systems Citadel Island) -->
+  <g transform="translate(640, 440)">
+    <!-- Island stepped foundation -->
+    <polygon points="-148,0 148,0 104,52 -104,52" fill="#0A1526"/>
+    <path d="M -148 0 Q -72 -38 0 -30 Q 72 -38 148 0 Z" fill="url(#navyIsland)"/>
+    <!-- Classical-modern stepped observatory & arches -->
+    <rect x="-78" y="-86" width="156" height="62" rx="3" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Three inner teal/amber arches -->
+    <path d="M -58 -24 L -58 -58 A 14 14 0 0 1 -30 -58 L -30 -24 Z" fill="#0D9488"/>
+    <path d="M -16 -24 L -16 -64 A 16 16 0 0 1 16 -64 L 16 -24 Z" fill="#D97706"/>
+    <path d="M 30 -24 L 30 -58 A 14 14 0 0 1 58 -58 L 58 -24 Z" fill="#E05A47"/>
+    <!-- Upper golden dome & compass spire -->
+    <path d="M -42 -86 A 42 36 0 0 1 42 -86 Z" fill="#0F1E36"/>
+    <path d="M -32 -86 A 32 26 0 0 1 32 -86 Z" fill="url(#amberAxiom)"/>
+    <line x1="0" y1="-122" x2="0" y2="-152" stroke="#D97706" stroke-width="3.5"/>
+    <circle cx="0" cy="-156" r="7" fill="#E05A47" stroke="#0F1E36" stroke-width="2"/>
+  </g>
+
+  <!-- ISLAND 3 (Right — Muted Coral Arts / Engineering Terraced Island) -->
+  <g transform="translate(970, 440)">
+    <!-- Island base cliff -->
+    <polygon points="-135,0 135,0 92,46 -92,46" fill="#B84333"/>
+    <path d="M -135 0 Q -65 -54 0 -24 Q 65 -52 135 0 Z" fill="url(#coralIsland)"/>
+    <!-- Stylized aqueduct tower & windmill/gear wheel -->
+    <rect x="-56" y="-88" width="46" height="68" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.2"/>
+    <path d="M -45 -20 L -45 -50 A 12 12 0 0 1 -21 -50 L -21 -20 Z" fill="#0F1E36"/>
+    <polygon points="-64,-88 -33,-116 -2,-88" fill="#0D9488"/>
+    <!-- Geometric golden sail / precision wheel beside tower -->
+    <circle cx="38" cy="-58" r="28" fill="none" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="38" cy="-58" r="18" fill="none" stroke="#FDE68A" stroke-width="2.5"/>
+    <line x1="38" y1="-86" x2="38" y2="-30" stroke="#0F1E36" stroke-width="2.2"/>
+    <line x1="10" y1="-58" x2="66" y2="-58" stroke="#0F1E36" stroke-width="2.2"/>
+    <circle cx="38" cy="-58" r="6" fill="#D97706"/>
+    <rect x="35" y="-30" width="6" height="24" fill="#0F1E36"/>
+  </g>
+
+  <!-- CROSS-POLLINATING GOLDEN BRIDGES & IDEA ARCS CONNECTING THE THREE ISLANDS -->
+  <g>
+    <!-- Bridge 1: Left Island to Center Island -->
+    <path d="M 420 422 Q 475 352 530 422" fill="none" stroke="#0F1E36" stroke-width="9"/>
+    <path d="M 420 422 Q 475 352 530 422" fill="none" stroke="#F59E0B" stroke-width="4.5"/>
+    <!-- Bridge suspension verticals -->
+    <line x1="452" y1="395" x2="452" y2="432" stroke="#D97706" stroke-width="2"/>
+    <line x1="475" y1="387" x2="475" y2="432" stroke="#D97706" stroke-width="2"/>
+    <line x1="498" y1="395" x2="498" y2="432" stroke="#D97706" stroke-width="2"/>
+    <line x1="416" y1="432" x2="534" y2="432" stroke="#0F1E36" stroke-width="4"/>
+
+    <!-- Bridge 2: Center Island to Right Island -->
+    <path d="M 750 422 Q 805 352 860 422" fill="none" stroke="#0F1E36" stroke-width="9"/>
+    <path d="M 750 422 Q 805 352 860 422" fill="none" stroke="#0D9488" stroke-width="4.5"/>
+    <line x1="782" y1="395" x2="782" y2="432" stroke="#0D9488" stroke-width="2"/>
+    <line x1="805" y1="387" x2="805" y2="432" stroke="#0D9488" stroke-width="2"/>
+    <line x1="828" y1="395" x2="828" y2="432" stroke="#0D9488" stroke-width="2"/>
+    <line x1="746" y1="432" x2="864" y2="432" stroke="#0F1E36" stroke-width="4"/>
+
+    <!-- High Cross-Pollinating Synthesis Arc from Island 1 directly over Center to Island 3 -->
+    <path d="M 310 340 Q 640 120 970 340" fill="none" stroke="#E05A47" stroke-width="2.5" stroke-dasharray="7 7" opacity="0.8"/>
+    <!-- Floating glowing pollen / insight orbs traveling along the synthesis arc -->
+    <circle cx="430" cy="264" r="6" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="535" cy="236" r="5" fill="#F59E0B" stroke="#FAF8F5" stroke-width="1.8"/>
+    <circle cx="745" cy="236" r="5" fill="#E05A47" stroke="#FAF8F5" stroke-width="1.8"/>
+    <circle cx="850" cy="264" r="6" fill="#0F1E36" stroke="#FDE68A" stroke-width="2"/>
+  </g>
+
+  <!-- PEELING TRANSLUCENT GEOMETRIC ASSUMPTION CURTAINS (Left & Right Layered Drapes) -->
+  <!-- Left Outer Assumption Curtain (Deep Slate Translucent Layer 1) -->
+  <g>
+    <path d="M 0 0 L 285 0 C 260 155, 190 295, 132 455 C 102 535, 136 635, 175 720 L 0 720 Z" fill="url(#curtainLeft)"/>
+    <!-- Crisp geometric fold lines -->
+    <path d="M 285 0 C 260 155, 190 295, 132 455 C 102 535, 136 635, 175 720" fill="none" stroke="#FAF8F5" stroke-width="2.5" opacity="0.85"/>
+    <!-- Peeling Inner Translucent Layer 2 -->
+    <path d="M 0 0 L 210 0 C 175 180, 128 310, 82 475 C 62 555, 88 645, 118 720 L 0 720 Z" fill="#0F1E36" fill-opacity="0.42"/>
+    <path d="M 210 0 C 175 180, 128 310, 82 475 C 62 555, 88 645, 118 720" fill="none" stroke="#5EEAD4" stroke-width="2" opacity="0.7"/>
+    <!-- Subtle rigid grid pattern etched onto the assumption curtain (representing conventional scripts) -->
+    <g stroke="#FAF8F5" stroke-width="1" opacity="0.18">
+      <line x1="35" y1="0" x2="35" y2="720"/>
+      <line x1="75" y1="0" x2="75" y2="720"/>
+      <line x1="115" y1="0" x2="115" y2="490"/>
+      <line x1="0" y1="110" x2="245" y2="110"/>
+      <line x1="0" y1="220" x2="205" y2="220"/>
+      <line x1="0" y1="330" x2="165" y2="330"/>
+      <line x1="0" y1="440" x2="132" y2="440"/>
+      <line x1="0" y1="550" x2="122" y2="550"/>
+    </g>
+    <!-- Golden Curtain Pull-Back Tie -->
+    <path d="M 0 436 Q 82 456 132 455" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="132" cy="455" r="8" fill="#FDE68A" stroke="#0F1E36" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right Outer Assumption Curtain (Mirrored Peeling Layers) -->
+  <g>
+    <path d="M 1280 0 L 995 0 C 1020 155, 1090 295, 1148 455 C 1178 535, 1144 635, 1105 720 L 1280 720 Z" fill="url(#curtainRight)"/>
+    <path d="M 995 0 C 1020 155, 1090 295, 1148 455 C 1178 535, 1144 635, 1105 720" fill="none" stroke="#FAF8F5" stroke-width="2.5" opacity="0.85"/>
+    <!-- Inner Layer 2 -->
+    <path d="M 1280 0 L 1070 0 C 1105 180, 1152 310, 1198 475 C 1218 555, 1192 645, 1162 720 L 1280 720 Z" fill="#0F1E36" fill-opacity="0.42"/>
+    <path d="M 1070 0 C 1105 180, 1152 310, 1198 475 C 1218 555, 1192 645, 1162 720" fill="none" stroke="#5EEAD4" stroke-width="2" opacity="0.7"/>
+    <!-- Rigid conventional grid on right curtain -->
+    <g stroke="#FAF8F5" stroke-width="1" opacity="0.18">
+      <line x1="1245" y1="0" x2="1245" y2="720"/>
+      <line x1="1205" y1="0" x2="1205" y2="720"/>
+      <line x1="1165" y1="0" x2="1165" y2="490"/>
+      <line x1="1035" y1="110" x2="1280" y2="110"/>
+      <line x1="1075" y1="220" x2="1280" y2="220"/>
+      <line x1="1115" y1="330" x2="1280" y2="330"/>
+      <line x1="1148" y1="440" x2="1280" y2="440"/>
+      <line x1="1158" y1="550" x2="1280" y2="550"/>
+    </g>
+    <!-- Golden Curtain Pull-Back Tie -->
+    <path d="M 1280 436 Q 1198 456 1148 455" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1148" cy="455" r="8" fill="#FDE68A" stroke="#0F1E36" stroke-width="2.5"/>
+  </g>
+
+  <!-- Subtle Editorial Frame Border -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.4"/>
+</svg>

@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of a tangled storm of complex technical blueprints and swirling data clouds on the left passing through a calm human storyteller's warm golden prism bridge into a clear sunlit amphitheater where diverse listeners gather in understanding">
+  <defs>
+    <!-- Sky & Atmosphere Gradients -->
+    <linearGradient id="skySplit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="36%" stop-color="#132946"/>
+      <stop offset="52%" stop-color="#294866"/>
+      <stop offset="68%" stop-color="#DFAA68"/>
+      <stop offset="86%" stop-color="#F7D9A8"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+
+    <radialGradient id="sunGlow" cx="84%" cy="24%" r="36%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.98"/>
+      <stop offset="28%" stop-color="#FDE68A" stop-opacity="0.78"/>
+      <stop offset="62%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="prismAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.62"/>
+      <stop offset="72%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="stormMist" cx="20%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#1E3A5F" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="prismFaceLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="prismFaceRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="bridgeStone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3454"/>
+      <stop offset="45%" stop-color="#475569"/>
+      <stop offset="60%" stop-color="#D4B483"/>
+      <stop offset="100%" stop-color="#EFE5D5"/>
+    </linearGradient>
+
+    <linearGradient id="riverDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#091323"/>
+      <stop offset="52%" stop-color="#122742"/>
+      <stop offset="100%" stop-color="#22455D"/>
+    </linearGradient>
+
+    <linearGradient id="beamAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.88"/>
+      <stop offset="80%" stop-color="#D97706" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="beamCoral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#E05A47" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="beamTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CCFBF1" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#0D9488" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="hillRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5EBDC"/>
+      <stop offset="100%" stop-color="#DFC9AA"/>
+    </linearGradient>
+
+    <linearGradient id="hillLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172A47"/>
+      <stop offset="100%" stop-color="#0B1628"/>
+    </linearGradient>
+
+    <clipPath id="canvasClip">
+      <rect x="20" y="20" width="1240" height="680" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Paper Mat -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5"/>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Sky Backdrop -->
+    <rect x="20" y="20" width="1240" height="680" fill="url(#skySplit)"/>
+    <rect x="20" y="20" width="760" height="500" fill="url(#stormMist)"/>
+    <rect x="520" y="20" width="740" height="680" fill="url(#sunGlow)"/>
+
+    <!-- Subtle Technical Blueprint Grid on Left -->
+    <g stroke="#0D9488" stroke-opacity="0.14" stroke-width="1">
+      <line x1="60" y1="20" x2="60" y2="540"/>
+      <line x1="120" y1="20" x2="120" y2="540"/>
+      <line x1="180" y1="20" x2="180" y2="540"/>
+      <line x1="240" y1="20" x2="240" y2="540"/>
+      <line x1="300" y1="20" x2="300" y2="540"/>
+      <line x1="360" y1="20" x2="360" y2="540"/>
+      <line x1="420" y1="20" x2="420" y2="540"/>
+      <line x1="20" y1="80" x2="480" y2="80"/>
+      <line x1="20" y1="140" x2="480" y2="140"/>
+      <line x1="20" y1="200" x2="480" y2="200"/>
+      <line x1="20" y1="260" x2="480" y2="260"/>
+      <line x1="20" y1="320" x2="480" y2="320"/>
+      <line x1="20" y1="380" x2="480" y2="380"/>
+      <line x1="20" y1="440" x2="480" y2="440"/>
+    </g>
+
+    <!-- Sun Disc & Concentric Editorial Arcs on Right -->
+    <g>
+      <circle cx="1065" cy="175" r="56" fill="#FFFBEB"/>
+      <circle cx="1065" cy="175" r="76" fill="none" stroke="#FDE68A" stroke-width="1.5" stroke-opacity="0.8"/>
+      <circle cx="1065" cy="175" r="112" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="5 7" stroke-opacity="0.45"/>
+      <circle cx="1065" cy="175" r="158" fill="none" stroke="#D97706" stroke-width="1" stroke-opacity="0.24"/>
+    </g>
+
+    <!-- Swirling Storm Data Clouds (Left) -->
+    <g opacity="0.88">
+      <path d="M20 130 C90 95, 165 110, 225 145 C270 105, 355 112, 395 162 C430 142, 470 165, 455 208 C410 232, 325 224, 265 210 C190 225, 100 218, 20 198 Z" fill="#183254" opacity="0.85"/>
+      <path d="M20 215 C85 182, 168 195, 220 230 C275 198, 345 215, 378 258 C340 288, 250 284, 185 270 C115 288, 60 278, 20 264 Z" fill="#0D9488" opacity="0.22"/>
+      <path d="M55 98 C125 65, 215 72, 275 115 C320 88, 398 102, 425 148" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 6" stroke-opacity="0.45"/>
+      <path d="M35 285 C120 250, 200 325, 285 275 C355 235, 415 268, 465 302" fill="none" stroke="#0D9488" stroke-width="2" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Floating Tilted Blueprint Cards & Technical Schematics in Storm -->
+    <g transform="translate(86, 138) rotate(-11)">
+      <rect x="0" y="0" width="128" height="82" rx="6" fill="#0F1E36" fill-opacity="0.85" stroke="#0D9488" stroke-width="1.6"/>
+      <line x1="14" y1="18" x2="88" y2="18" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.8"/>
+      <line x1="14" y1="30" x2="110" y2="30" stroke="#94A3B8" stroke-width="1.4" stroke-opacity="0.6"/>
+      <polyline points="14,66 34,48 52,58 76,38 96,52 114,42" fill="none" stroke="#E05A47" stroke-width="2"/>
+      <circle cx="76" cy="38" r="3" fill="#F59E0B"/>
+    </g>
+
+    <g transform="translate(238, 102) rotate(8)">
+      <rect x="0" y="0" width="118" height="76" rx="6" fill="#132946" fill-opacity="0.88" stroke="#64748B" stroke-width="1.5"/>
+      <circle cx="34" cy="38" r="18" fill="none" stroke="#0D9488" stroke-width="2"/>
+      <circle cx="34" cy="38" r="8" fill="#0D9488" fill-opacity="0.45"/>
+      <rect x="64" y="20" width="40" height="6" rx="2" fill="#94A3B8" opacity="0.7"/>
+      <rect x="64" y="34" width="32" height="6" rx="2" fill="#5EEAD4" opacity="0.7"/>
+      <rect x="64" y="48" width="38" height="6" rx="2" fill="#E05A47" opacity="0.6"/>
+    </g>
+
+    <g transform="translate(154, 274) rotate(13)">
+      <rect x="0" y="0" width="112" height="72" rx="6" fill="#0F1E36" fill-opacity="0.82" stroke="#475569" stroke-width="1.4"/>
+      <rect x="14" y="44" width="12" height="16" fill="#0D9488"/>
+      <rect x="32" y="32" width="12" height="28" fill="#38BDF8" opacity="0.75"/>
+      <rect x="50" y="22" width="12" height="38" fill="#E05A47" opacity="0.8"/>
+      <rect x="68" y="36" width="12" height="24" fill="#D97706" opacity="0.75"/>
+      <rect x="86" y="18" width="12" height="42" fill="#5EEAD4"/>
+    </g>
+
+    <g transform="translate(328, 224) rotate(-7)">
+      <rect x="0" y="0" width="100" height="62" rx="5" fill="#172F4F" fill-opacity="0.86" stroke="#0D9488" stroke-width="1.4"/>
+      <circle cx="24" cy="24" r="5" fill="#5EEAD4"/>
+      <circle cx="54" cy="42" r="5" fill="#F59E0B"/>
+      <circle cx="78" cy="20" r="5" fill="#E05A47"/>
+      <line x1="24" y1="24" x2="54" y2="42" stroke="#94A3B8" stroke-width="1.5"/>
+      <line x1="54" y1="42" x2="78" y2="20" stroke="#94A3B8" stroke-width="1.5"/>
+      <line x1="24" y1="24" x2="78" y2="20" stroke="#5EEAD4" stroke-width="1.2" stroke-dasharray="3 3"/>
+    </g>
+
+    <!-- Distant Layered Mountains / Horizon Ridges -->
+    <path d="M20 475 Q175 412, 340 452 T630 468 L630 700 L20 700 Z" fill="url(#hillLeft)"/>
+    <path d="M620 460 Q820 392, 1020 416 Q1150 432, 1260 402 L1260 700 L620 700 Z" fill="#E7D7C1" opacity="0.72"/>
+
+    <!-- Deep Ravine Water Below Bridge -->
+    <rect x="20" y="575" width="1240" height="125" fill="url(#riverDeep)"/>
+    <g stroke="#FAF8F5" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round">
+      <line x1="120" y1="612" x2="290" y2="612"/>
+      <line x1="360" y1="642" x2="560" y2="642"/>
+      <line x1="650" y1="618" x2="860" y2="618"/>
+      <line x1="480" y1="668" x2="760" y2="668"/>
+    </g>
+    <!-- Golden Shimmer on Water Under Prism -->
+    <g stroke="#F59E0B" stroke-opacity="0.38" stroke-width="2" stroke-linecap="round">
+      <line x1="590" y1="600" x2="690" y2="600"/>
+      <line x1="610" y1="628" x2="710" y2="628"/>
+      <line x1="635" y1="655" x2="705" y2="655"/>
+    </g>
+
+    <!-- Left Rocky Cliff Supporting Bridge -->
+    <path d="M20 445 L268 465 L322 595 L20 620 Z" fill="#0F1E36"/>
+    <path d="M20 445 L268 465 L254 484 L20 468 Z" fill="#253E63"/>
+
+    <!-- Right Sunlit Amphitheater Hill & Stepped Terraces -->
+    <path d="M790 595 Q850 475, 965 445 L1260 422 L1260 700 L760 700 Z" fill="url(#hillRight)"/>
+
+    <!-- Classical Sunlit Curved Amphitheater Tiers -->
+    <g>
+      <!-- Outer Back Wall Arc -->
+      <path d="M845 458 Q1055 398, 1255 430 L1255 462 Q1055 432, 848 486 Z" fill="#FAF8F5" stroke="#D9C5A8" stroke-width="1.2"/>
+      <!-- Tier 3 (Top Seating Row) -->
+      <path d="M858 486 Q1058 438, 1252 468 L1252 500 Q1058 472, 862 516 Z" fill="#F2E6D5" stroke="#D2BA98" stroke-width="1.2"/>
+      <!-- Tier 2 (Middle Seating Row) -->
+      <path d="M874 516 Q1062 476, 1248 504 L1248 538 Q1062 512, 878 548 Z" fill="#FAF8F5" stroke="#D2BA98" stroke-width="1.2"/>
+      <!-- Tier 1 (Front Seating Row) -->
+      <path d="M894 548 Q1068 518, 1244 544 L1244 580 Q1068 556, 898 584 Z" fill="#EADAC2" stroke="#C9AE88" stroke-width="1.2"/>
+      <!-- Foreground Stage Courtyard -->
+      <path d="M895 584 Q1070 558, 1255 584 L1255 700 L840 700 Z" fill="#FAF8F5"/>
+      <ellipse cx="1075" cy="638" rx="135" ry="30" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.55"/>
+    </g>
+
+    <!-- Slender Mediterranean Cypress Trees Framing Amphitheater -->
+    <g>
+      <path d="M902 446 C894 420, 896 382, 905 362 C914 382, 916 420, 908 446 Z" fill="#1E3A5F"/>
+      <path d="M926 440 C920 420, 921 392, 928 378 C935 392, 936 420, 930 440 Z" fill="#0D9488"/>
+      <path d="M1212 426 C1204 396, 1206 355, 1215 334 C1224 355, 1226 396, 1218 426 Z" fill="#1E3A5F"/>
+      <path d="M1236 432 C1230 410, 1232 380, 1239 364 C1246 380, 1248 410, 1242 432 Z" fill="#0D9488"/>
+    </g>
+
+    <!-- Grand Arched Viaduct Bridge (Connecting Left Storm to Right Amphitheater) -->
+    <g>
+      <!-- Bridge Body & Arches -->
+      <path d="M230 462 Q580 398, 920 468 L920 595 L875 595 L875 524 A48 48 0 0 0 779 524 L779 595 L732 595 L732 512 A56 56 0 0 0 620 512 L620 595 L566 595 L566 512 A56 56 0 0 0 454 512 L454 595 L406 595 L406 524 A48 48 0 0 0 310 524 L310 595 L258 595 Z" fill="url(#bridgeStone)"/>
+      <!-- Brass Roadway Trim -->
+      <path d="M230 462 Q580 398, 920 468" fill="none" stroke="#D97706" stroke-width="4"/>
+      <path d="M230 452 Q580 388, 920 458" fill="none" stroke="#FDE68A" stroke-width="1.5" opacity="0.7"/>
+      <!-- Arch Keystone Highlights -->
+      <circle cx="676" cy="462" r="4" fill="#D97706"/>
+      <circle cx="510" cy="462" r="4" fill="#0D9488"/>
+      <circle cx="827" cy="478" r="3.5" fill="#D97706"/>
+      <circle cx="358" cy="478" r="3.5" fill="#0D9488"/>
+    </g>
+
+    <!-- Tangled Storm Wires & Data Streams Funneling Into Prism (Left -> Center) -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M20 175 C140 240, 210 120, 325 225 C415 305, 495 250, 594 275" stroke="#0D9488" stroke-width="2.6" opacity="0.88"/>
+      <path d="M20 250 C125 185, 225 350, 340 278 C430 222, 495 292, 594 282" stroke="#5EEAD4" stroke-width="2" opacity="0.72"/>
+      <path d="M20 335 C115 390, 205 235, 318 330 C410 408, 498 310, 594 290" stroke="#E05A47" stroke-width="2.2" opacity="0.75"/>
+      <path d="M40 110 C180 185, 250 320, 385 210 C455 154, 515 262, 594 270" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.75"/>
+      <path d="M60 398 C170 330, 275 415, 395 322 C470 264, 530 315, 594 296" stroke="#38BDF8" stroke-width="1.8" opacity="0.65"/>
+      <!-- Glowing Data Nodes Caught in the Storm -->
+      <circle cx="325" cy="225" r="4.5" fill="#5EEAD4"/>
+      <circle cx="425" cy="266" r="4" fill="#E05A47"/>
+      <circle cx="488" cy="296" r="3.5" fill="#F59E0B"/>
+      <circle cx="288" cy="306" r="4" fill="#38BDF8"/>
+    </g>
+
+    <!-- Three Clear, Harmonious Golden-Clarity Ribbons Emerging From Prism -> Amphitheater -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Top Clarity Ribbon -->
+      <path d="M664 268 C780 255, 910 345, 1110 436" stroke="url(#beamAmber)" stroke-width="12"/>
+      <path d="M664 268 C780 255, 910 345, 1110 436" stroke="#FFFBEB" stroke-width="2.2" opacity="0.88"/>
+      <!-- Middle Clarity Ribbon -->
+      <path d="M668 283 C790 296, 920 398, 1082 496" stroke="url(#beamCoral)" stroke-width="9"/>
+      <path d="M668 283 C790 296, 920 398, 1082 496" stroke="#FEF3C7" stroke-width="1.8" opacity="0.82"/>
+      <!-- Lower Clarity Ribbon -->
+      <path d="M664 298 C785 335, 915 445, 1052 542" stroke="url(#beamTeal)" stroke-width="8"/>
+      <path d="M664 298 C785 335, 915 445, 1052 542" stroke="#CCFBF1" stroke-width="1.6" opacity="0.78"/>
+    </g>
+
+    <!-- Warm Golden Prism Halo Behind Storyteller's Prism -->
+    <circle cx="630" cy="283" r="105" fill="url(#prismAura)"/>
+
+    <!-- Calm Human Storyteller Standing on Bridge Crest -->
+    <g>
+      <!-- Shadow on Bridge Deck -->
+      <ellipse cx="560" cy="434" rx="34" ry="7" fill="#0F1E36" opacity="0.35"/>
+      <!-- Long Tailored Navy Coat -->
+      <path d="M544 322 L576 322 L589 432 L531 432 Z" fill="#0F1E36"/>
+      <!-- Warm Cream Inner Tunic & Amber Scarf Trim -->
+      <path d="M554 322 L566 322 L571 432 L549 432 Z" fill="#FAF8F5"/>
+      <path d="M542 320 Q560 335, 578 320 L581 332 Q560 347, 539 332 Z" fill="#D97706"/>
+      <!-- Outstretched Calm Arms Framing the Prism -->
+      <path d="M572 328 L612 308" stroke="#0F1E36" stroke-width="11" stroke-linecap="round"/>
+      <path d="M548 332 L606 328" stroke="#1E3A5F" stroke-width="10" stroke-linecap="round"/>
+      <!-- Hands -->
+      <circle cx="614" cy="307" r="5.5" fill="#E3B38E"/>
+      <circle cx="609" cy="328" r="5.5" fill="#E3B38E"/>
+      <!-- Head & Subtle Serenity Ring -->
+      <circle cx="560" cy="292" r="20" fill="#E3B38E"/>
+      <path d="M541 289 C542 271, 578 270, 579 289 C572 281, 550 280, 541 289 Z" fill="#0F1E36"/>
+      <circle cx="560" cy="292" r="30" fill="none" stroke="#FDE68A" stroke-width="1.4" stroke-opacity="0.72"/>
+    </g>
+
+    <!-- Faceted Warm Golden Clarity Prism -->
+    <g>
+      <!-- Outer Diamond / Triangular Prism -->
+      <polygon points="630,224 588,283 630,342" fill="url(#prismFaceLeft)" stroke="#FFFBEB" stroke-width="1.6"/>
+      <polygon points="630,224 672,283 630,342" fill="url(#prismFaceRight)" stroke="#FFFBEB" stroke-width="1.6"/>
+      <!-- Inner Facet Geometry -->
+      <polygon points="630,248 606,283 630,318 654,283" fill="#FFFBEB" fill-opacity="0.58"/>
+      <line x1="630" y1="224" x2="630" y2="342" stroke="#FFFBEB" stroke-width="2" opacity="0.9"/>
+      <circle cx="630" cy="283" r="6" fill="#FFFBEB"/>
+      <!-- Subtle Sparkle Accents -->
+      <circle cx="630" cy="208" r="3" fill="#FEF3C7"/>
+      <circle cx="688" cy="260" r="2.5" fill="#FFFBEB"/>
+      <circle cx="678" cy="320" r="2.5" fill="#FDE68A"/>
+    </g>
+
+    <!-- Diverse Listeners Seated in Sunlit Amphitheater (Nodding & Engaged) -->
+    <g>
+      <!-- Back Tier Listeners -->
+      <!-- Listener 1 -->
+      <circle cx="965" cy="452" r="9" fill="#8D5B3E"/>
+      <path d="M953 482 C953 465, 977 465, 977 482 Z" fill="#0F1E36"/>
+      <!-- Listener 2 -->
+      <circle cx="1015" cy="442" r="9" fill="#E3B38E"/>
+      <path d="M1003 472 C1003 455, 1027 455, 1027 472 Z" fill="#0D9488"/>
+      <!-- Listener 3 -->
+      <circle cx="1078" cy="434" r="9" fill="#C68C64"/>
+      <path d="M1066 464 C1066 447, 1090 447, 1090 464 Z" fill="#E05A47"/>
+      <!-- Listener 4 -->
+      <circle cx="1142" cy="438" r="9" fill="#6F432A"/>
+      <path d="M1130 468 C1130 451, 1154 451, 1154 468 Z" fill="#D97706"/>
+      <!-- Listener 5 -->
+      <circle cx="1194" cy="446" r="9" fill="#E9C2A0"/>
+      <path d="M1182 476 C1182 459, 1206 459, 1206 476 Z" fill="#1E3A5F"/>
+
+      <!-- Middle Tier Listeners -->
+      <!-- Listener 6 -->
+      <circle cx="944" cy="500" r="10" fill="#C68C64"/>
+      <path d="M930 534 C930 515, 958 515, 958 534 Z" fill="#E05A47"/>
+      <!-- Listener 7 -->
+      <circle cx="1008" cy="488" r="10" fill="#6F432A"/>
+      <path d="M994 522 C994 503, 1022 503, 1022 522 Z" fill="#0F1E36"/>
+      <!-- Listener 8 -->
+      <circle cx="1076" cy="482" r="10" fill="#E9C2A0"/>
+      <path d="M1062 516 C1062 497, 1090 497, 1090 516 Z" fill="#0D9488"/>
+      <!-- Listener 9 -->
+      <circle cx="1138" cy="486" r="10" fill="#8D5B3E"/>
+      <path d="M1124 520 C1124 501, 1152 501, 1152 520 Z" fill="#475569"/>
+      <!-- Listener 10 -->
+      <circle cx="1198" cy="496" r="10" fill="#E3B38E"/>
+      <path d="M1184 530 C1184 511, 1212 511, 1212 530 Z" fill="#D97706"/>
+
+      <!-- Front Tier Listeners -->
+      <!-- Listener 11 -->
+      <circle cx="976" cy="542" r="11" fill="#E3B38E"/>
+      <path d="M960 580 C960 558, 992 558, 992 580 Z" fill="#0D9488"/>
+      <!-- Listener 12 -->
+      <circle cx="1050" cy="534" r="11" fill="#8D5B3E"/>
+      <path d="M1034 572 C1034 550, 1066 550, 1066 572 Z" fill="#0F1E36"/>
+      <!-- Listener 13 -->
+      <circle cx="1124" cy="536" r="11" fill="#C68C64"/>
+      <path d="M1108 574 C1108 552, 1140 552, 1140 574 Z" fill="#E05A47"/>
+      <!-- Listener 14 -->
+      <circle cx="1190" cy="544" r="11" fill="#6F432A"/>
+      <path d="M1174 582 C1174 560, 1206 560, 1206 582 Z" fill="#1E3A5F"/>
+
+      <!-- Subtle Golden Ripples of Understanding Around Listeners -->
+      <circle cx="1076" cy="482" r="24" fill="none" stroke="#D97706" stroke-width="1.3" opacity="0.45"/>
+      <circle cx="1050" cy="534" r="26" fill="none" stroke="#D97706" stroke-width="1.3" opacity="0.42"/>
+      <circle cx="1124" cy="536" r="22" fill="none" stroke="#E05A47" stroke-width="1.2" opacity="0.38"/>
+    </g>
+
+    <!-- Subtle Editorial Frame Border -->
+    <rect x="20" y="20" width="1240" height="680" rx="16" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="2"/>
+  </g>
+</svg>

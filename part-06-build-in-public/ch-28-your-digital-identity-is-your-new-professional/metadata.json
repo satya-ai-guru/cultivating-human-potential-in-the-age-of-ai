@@ -1,0 +1,84 @@
+{
+  "chapterNumber": 28,
+  "partNumber": 6,
+  "partTitle": "Build in Public: Making Your Capabilities Visible",
+  "slug": "ch-28-your-digital-identity-is-your-new-professional",
+  "title": "Your Digital Identity Is Your New Professional Infrastructure",
+  "subtitle": "How to move off fragile, AI-slop-crowded rented feeds onto an owned Hub-and-Spoke personal website—unifying positioning, portfolio architecture, LinkedIn, GitHub, YouTube, and a living record of evolution",
+  "status": "complete",
+  "wordCount": 2763,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do you build an owned, portable, unmistakably human digital identity that survives layoffs, platform shifts, and synthetic feed noise—so both humans and AI discovery systems recognize your real capability?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "The difference between an online profile and a professional identity.",
+    "Creating a personal website.",
+    "Your professional biography and positioning.",
+    "Developing a portfolio architecture.",
+    "Organizing projects, articles, videos, and presentations.",
+    "Connecting LinkedIn, GitHub, YouTube, and personal websites.",
+    "Searchability and discoverability.",
+    "Maintaining an authentic online presence.",
+    "Creating a digital record of your professional evolution."
+  ],
+  "keyTakeaways": [
+    "Treat your digital identity like resilient SRE infrastructure: eliminate single points of failure by anchoring your career on a personal domain and portable static repository that no platform outage, algorithm change, or corporate email cutoff can erase.",
+    "Design for dual discovery (humans and AI answer engines) plus dark social: 84% of B2B decision-makers use AI to summarize external thought leadership, 94% of buyers validate AI research against trusted human sources (Forrester 2026), and 89% share credible work privately via email, DMs, Slack, and Teams (Edelman-LinkedIn 2026).",
+    "Own the Hub and wire every Spoke bidirectionally: organize your 5-Page Hub (Home, Portfolio, Writing, Media, /now) around 2–3 capability pillars and connect LinkedIn, GitHub (225M+ developers), YouTube, and structured metadata into one coherent search footprint.",
+    "Guard authentic human voice against AI-slop erosion: with 40.5% of long-form LinkedIn posts fully AI-generated (Pangram 2026) and AI-slop views dropping 40% after 1M+ user flags (LinkedIn 2026), lived craft and honest trade-offs win attention and trust.",
+    "Build a living digital record of your evolution: pairing Shawn Wang's 'Learn in Public' spirit with Austin Kleon's 'Think process, not product' and a quarterly /now changelog proves compounding curiosity—opening Part VI and preparing directly for Chapter 29."
+  ],
+  "featuredQuote": {
+    "text": "Ultimately, the product that any writer has to sell is not the subject being written about, but who he or she is.",
+    "author": "William Zinsser",
+    "source": "On Writing Well"
+  },
+  "tags": [
+    "digital-identity",
+    "professional-infrastructure",
+    "personal-website",
+    "hub-and-spoke-architecture",
+    "owned-vs-rented-land",
+    "portfolio-architecture",
+    "dark-social-discoverability",
+    "dual-human-ai-search",
+    "anti-ai-slop",
+    "learn-in-public",
+    "evolution-log",
+    "part-6-opener",
+    "capability-stack-all-layers",
+    "opportunity-flywheel-full-loop"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch28-hero-digital-infrastructure-hub.png",
+      "images/ch28-concept-owned-vs-rented-land.png",
+      "images/ch28-hero-digital-infrastructure-hub.svg",
+      "images/ch28-concept-owned-vs-rented-land.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch28-hub-and-spoke-digital-infrastructure.svg",
+      "diagrams/ch28-static-profile-vs-living-record.svg"
+    ]
+  }
+}

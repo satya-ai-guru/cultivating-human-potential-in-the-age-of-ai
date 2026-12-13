@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="cardDrop" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="1120" height="620" rx="14" fill="#FAF8F5"/>
+  <rect x="1" y="1" width="1118" height="618" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1120" height="86" rx="14" fill="url(#headerGrad)"/>
+  <rect x="0" y="70" width="1120" height="16" fill="url(#headerGrad)"/>
+  <rect x="0" y="82" width="1120" height="4" fill="#D97706"/>
+
+  <text x="36" y="34" class="sans" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FDE68A">CHAPTER 10 ARCHITECTURAL MODEL · EPISTEMIC RIGOR</text>
+  <text x="36" y="64" class="sans" font-size="24" font-weight="800" fill="#FAF8F5">The Four-Tier Claim Audit: Separating Truth From Fluent Noise</text>
+  <rect x="862" y="25" width="222" height="34" rx="17" fill="#0D9488" fill-opacity="0.22" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="973" y="46" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#99F6E4">CAPABILITY STACK · LEVEL 4</text>
+
+  <!-- Left Column Title -->
+  <text x="36" y="114" class="sans" font-size="12.5" font-weight="800" letter-spacing="1.1" fill="#0F1E36">FOUR LAYERS OF ANY AI OR HUMAN CLAIM (AUDIT BOTTOM-UP)</text>
+  <line x1="36" y1="122" x2="726" y2="122" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Right Column Title -->
+  <text x="760" y="114" class="sans" font-size="12.5" font-weight="800" letter-spacing="1.1" fill="#E05A47">COGNITIVE &amp; AI FAILURE TRAPS</text>
+  <line x1="760" y1="122" x2="1084" y2="122" stroke="#FECACA" stroke-width="1.5"/>
+
+  <!-- TIER 4 (TOP): SUBJECTIVE OPINIONS & VALUES -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="138" width="690" height="96" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="36" y="138" width="12" height="96" rx="4" fill="#E05A47"/>
+    <rect x="64" y="152" width="76" height="24" rx="12" fill="#FEF2F2" stroke="#E05A47" stroke-width="1"/>
+    <text x="102" y="168" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#B91C1C">TIER 4</text>
+    <text x="152" y="169" class="sans" font-size="16" font-weight="800" fill="#0F1E36">Subjective Opinions &amp; Value Judgments</text>
+    <text x="64" y="194" class="sans" font-size="13" fill="#334155">Normative preferences, strategic taste, ethical priorities, and aesthetic choices.</text>
+    <text x="64" y="216" class="sans" font-size="11.8" font-weight="600" fill="#E05A47">Audit Test: "Whose priorities are embedded here—and how might a thoughtful critic weigh them?"</text>
+  </g>
+
+  <!-- TIER 3: PROBABILISTIC INTERPRETATIONS -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="248" width="690" height="96" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="36" y="248" width="12" height="96" rx="4" fill="#D97706"/>
+    <rect x="64" y="262" width="76" height="24" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+    <text x="102" y="278" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#B45309">TIER 3</text>
+    <text x="152" y="279" class="sans" font-size="16" font-weight="800" fill="#0F1E36">Probabilistic Interpretations &amp; Causal Claims</text>
+    <text x="64" y="304" class="sans" font-size="13" fill="#334155">Explanations of why something happened or forecasts of what happens next under uncertainty.</text>
+    <text x="64" y="326" class="sans" font-size="12.2" font-weight="600" fill="#B45309">Audit Test: "What is the confidence range, base rate, and strongest alternative causal explanation?"</text>
+  </g>
+
+  <!-- TIER 2: EXPLICIT ASSUMPTIONS -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="358" width="690" height="96" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="36" y="358" width="12" height="96" rx="4" fill="#0D9488"/>
+    <rect x="64" y="372" width="76" height="24" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+    <text x="102" y="388" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F766E">TIER 2</text>
+    <text x="152" y="389" class="sans" font-size="16" font-weight="800" fill="#0F1E36">Explicit Assumptions &amp; Hidden Premises</text>
+    <text x="64" y="414" class="sans" font-size="13" fill="#334155">Unstated scope limits, sample definitions, proxy metrics, and ceteris paribus conditions.</text>
+    <text x="64" y="436" class="sans" font-size="12.2" font-weight="600" fill="#0F766E">Audit Test: "What must be true for this reasoning to hold—and which data points were silently excluded?"</text>
+  </g>
+
+  <!-- TIER 1 (BEDROCK): VERIFIED FACTS & PRIMARY SOURCES -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="468" width="690" height="100" rx="10" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+    <rect x="36" y="468" width="12" height="100" rx="4" fill="#D97706"/>
+    <rect x="64" y="482" width="76" height="24" rx="12" fill="#D97706"/>
+    <text x="102" y="498" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">TIER 1</text>
+    <text x="152" y="499" class="sans" font-size="16" font-weight="800" fill="#FAF8F5">Verified Facts &amp; Primary Sources (Epistemic Bedrock)</text>
+    <text x="64" y="524" class="sans" font-size="13" fill="#E2E8F0">Independently checkable records: raw datasets, court filings, peer-reviewed papers, verbatim quotes.</text>
+    <text x="64" y="547" class="sans" font-size="12.2" font-weight="600" fill="#FDE68A">Audit Test: "Can I click or inspect the original source directly—not an AI summary of it?"</text>
+  </g>
+
+  <!-- Vertical Dependency Connectors between Tiers (Left side gutter arrows pointing upward) -->
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <line x1="736" y1="518" x2="754" y2="518" stroke="#D97706" stroke-dasharray="3 3"/>
+    <line x1="736" y1="406" x2="754" y2="406" stroke="#0D9488" stroke-dasharray="3 3"/>
+    <line x1="736" y1="296" x2="754" y2="296" stroke="#D97706" stroke-dasharray="3 3"/>
+    <line x1="736" y1="186" x2="754" y2="186" stroke="#E05A47" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- RIGHT RAIL: CORRESPONDING FALLACY & BIAS TRAPS -->
+  <!-- Trap 4 -->
+  <g filter="url(#cardDrop)">
+    <rect x="760" y="138" width="324" height="96" rx="10" fill="#FFF7F6" stroke="#FCA5A5" stroke-width="1.4"/>
+    <text x="778" y="162" class="sans" font-size="13.5" font-weight="800" fill="#991B1B">Trap: Sycophancy &amp; Confirmation Bias</text>
+    <text x="778" y="184" class="sans" font-size="12.2" fill="#475569">AI mirrors your prompt's slant and</text>
+    <text x="778" y="201" class="sans" font-size="12.2" fill="#475569">disguises an opinion as neutral consensus.</text>
+    <text x="778" y="220" class="sans" font-size="11.5" font-weight="700" fill="#E05A47">Antidote: Steel-man the rival viewpoint.</text>
+  </g>
+
+  <!-- Trap 3 -->
+  <g filter="url(#cardDrop)">
+    <rect x="760" y="248" width="324" height="96" rx="10" fill="#FFFDF5" stroke="#FCD34D" stroke-width="1.4"/>
+    <text x="778" y="272" class="sans" font-size="13.5" font-weight="800" fill="#92400E">Trap: False Precision &amp; Causation Leap</text>
+    <text x="778" y="294" class="sans" font-size="12.2" fill="#475569">Treating correlation as cause or stating</text>
+    <text x="778" y="311" class="sans" font-size="12.2" fill="#475569">uncertain forecasts with 100% authority.</text>
+    <text x="778" y="330" class="sans" font-size="11.5" font-weight="700" fill="#B45309">Antidote: Demand ranges &amp; base rates.</text>
+  </g>
+
+  <!-- Trap 2 -->
+  <g filter="url(#cardDrop)">
+    <rect x="760" y="358" width="324" height="96" rx="10" fill="#F2FBF9" stroke="#5EEAD4" stroke-width="1.4"/>
+    <text x="778" y="382" class="sans" font-size="13.5" font-weight="800" fill="#115E59">Trap: Survivorship &amp; Anchoring Bias</text>
+    <text x="778" y="404" class="sans" font-size="12.2" fill="#475569">Drawing rules only from visible winners</text>
+    <text x="778" y="421" class="sans" font-size="12.2" fill="#475569">or anchoring on the AI's first number.</text>
+    <text x="778" y="440" class="sans" font-size="11.5" font-weight="700" fill="#0D9488">Antidote: Ask what is missing from sample.</text>
+  </g>
+
+  <!-- Trap 1 -->
+  <g filter="url(#cardDrop)">
+    <rect x="760" y="468" width="324" height="100" rx="10" fill="#1E293B" stroke="#E05A47" stroke-width="1.6"/>
+    <text x="778" y="492" class="sans" font-size="13.5" font-weight="800" fill="#FCA5A5">Trap: Fluency Illusion &amp; Hallucination</text>
+    <text x="778" y="514" class="sans" font-size="12.2" fill="#E2E8F0">Polished prose triggers System 1 trust</text>
+    <text x="778" y="531" class="sans" font-size="12.2" fill="#E2E8F0">while hiding fabricated citations &amp; stats.</text>
+    <text x="778" y="551" class="sans" font-size="11.5" font-weight="700" fill="#FDE68A">Antidote: Never cite an unverified claim.</text>
+  </g>
+
+  <!-- Bottom Golden Principle Footer -->
+  <rect x="36" y="582" width="1048" height="26" rx="6" fill="#0F1E36" fill-opacity="0.06"/>
+  <text x="560" y="599" text-anchor="middle" class="sans" font-size="12.2" font-weight="700" fill="#0F1E36">Core Rule: If Tier 1 (Facts) collapses, Tiers 2–4 are castles built on air. Always verify bottom-up before debating top-down.</text>
+</svg>

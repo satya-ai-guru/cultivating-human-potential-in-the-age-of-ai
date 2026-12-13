@@ -1,0 +1,76 @@
+{
+  "chapterNumber": 12,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-12-wisdom-ethics-and-responsibility",
+  "title": "Wisdom, Ethics, and Responsibility",
+  "subtitle": "Why computational intelligence without practical wisdom accelerates harm—and how to protect human dignity, draw sacred automation boundaries, and keep moral accountability firmly human",
+  "status": "complete",
+  "wordCount": 2774,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When AI makes raw intelligence fast and abundant, how do humans exercise practical wisdom, balance efficiency with dignity, and decide what must never be automated?",
+  "capabilityStackLayers": [
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "2. Think",
+    "4. Demonstrate",
+    "7. Improve"
+  ],
+  "outlineTopics": [
+    "Intelligence without wisdom.",
+    "Ethical reasoning and moral responsibility.",
+    "Understanding human consequences.",
+    "Balancing efficiency with dignity.",
+    "Privacy, fairness, trust, and accountability.",
+    "The dangers of delegating moral decisions to machines.",
+    "Developing personal principles.",
+    "Knowing what should not be automated.",
+    "Building a responsible relationship with technology."
+  ],
+  "keyTakeaways": [
+    "Intelligence optimizes speed (Aristotle's techne), whereas practical wisdom (phronesis) discerns what is good, fair, and right for human beings in concrete situations.",
+    "Real-world AI harms are accelerating—documented AI incidents rose 55% year-over-year from 233 in 2024 to 362 in 2025 (Stanford HAI AI Index Report 2026)—proving ethical governance cannot lag behind deployment.",
+    "Delegating moral or management verdicts to software destroys accountability: the 1979 IBM principle ('A computer can never be held accountable, therefore a computer must never make a management decision') and UNESCO's 194-nation AI Ethics Recommendation both affirm that AI never displaces ultimate human responsibility.",
+    "Shannon Vallor's The AI Mirror warns that AI carries our historical blind spots, requiring honest fairness, privacy, and transparency audits (OECD 2024 & NIST AI RMF) alongside Bob Chapman's human-dignity ethos (Everybody Matters).",
+    "Writing a one-page Personal AI Ethics Charter, applying the four-zone Automation Boundary Matrix, and running 5-minute Consequence Audits turn principled integrity into a career-defining trust signal."
+  ],
+  "featuredQuote": {
+    "text": "A computer can never be held accountable, therefore a computer must never make a management decision.",
+    "author": "IBM Internal Training Principle",
+    "source": "IBM Management Training Slide (1979); IBM Think AI Governance Insights"
+  },
+  "tags": [
+    "practical-wisdom",
+    "phronesis",
+    "ai-ethics",
+    "moral-responsibility",
+    "human-dignity",
+    "automation-boundary",
+    "privacy-and-fairness",
+    "human-accountability",
+    "capability-stack-level-4",
+    "capability-stack-level-5",
+    "part-2-capstone"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch12-hero-wisdom-mirror.png",
+      "images/ch12-concept-automation-boundary.png",
+      "images/ch12-hero-wisdom-mirror.svg",
+      "images/ch12-concept-automation-boundary.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch12-automation-boundary-matrix.svg",
+      "diagrams/ch12-five-pillar-ethics-compass.svg"
+    ]
+  }
+}

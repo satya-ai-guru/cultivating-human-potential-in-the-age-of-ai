@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1120" height="84" fill="#0F1E36"/>
+  <rect x="0" y="80" width="1120" height="4" fill="#D97706"/>
+  <text x="36" y="36" fill="#FAF8F5" font-size="22" font-weight="700" letter-spacing="0.2">The 90-Day Human + AI Transformation Architecture</text>
+  <text x="36" y="62" fill="#CBD5E1" font-size="13.5" font-weight="400">Three 30-day phases choreographing The Opportunity Flywheel (Stages 1–6) and The Human-AI Capability Stack (L1–L5)</text>
+
+  <!-- Right Header Pill -->
+  <rect x="910" y="24" width="174" height="34" rx="17" fill="#0D9488"/>
+  <text x="997" y="46" fill="#FAF8F5" font-size="12.5" font-weight="700" text-anchor="middle">45–60 MIN / DAY SPRINT</text>
+
+  <!-- ==================== PHASE 1 CARD (LEFT) ==================== -->
+  <g transform="translate(32, 106)" filter="url(#cardShadow)">
+    <rect width="330" height="368" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="330" height="58" rx="12" fill="#0D9488"/>
+    <rect y="44" width="330" height="14" fill="#0D9488"/>
+    <text x="18" y="25" fill="#CCFBF1" font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 1 · DAYS 1–30</text>
+    <text x="18" y="47" fill="#FFFFFF" font-size="18.5" font-weight="700">Learn &amp; Develop</text>
+
+    <!-- Flywheel & Stack Pills -->
+    <rect x="16" y="72" width="298" height="28" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="165" y="90" fill="#0F766E" font-size="11.5" font-weight="700" text-anchor="middle">Flywheel 1–2: Learn Deeply &amp; Think Critically</text>
+
+    <rect x="16" y="108" width="298" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="165" y="124" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">Stack Focus: L1 AI Literacy · L3 Cognitive Depth</text>
+
+    <!-- Bullet Checklist -->
+    <g font-size="12.5" fill="#1E293B">
+      <circle cx="26" cy="158" r="4" fill="#0D9488"/>
+      <text x="38" y="162">Study exceptional work &amp; domain craft</text>
+
+      <circle cx="26" cy="186" r="4" fill="#0D9488"/>
+      <text x="38" y="190">Develop critical thinking &amp; verification</text>
+
+      <circle cx="26" cy="214" r="4" fill="#0D9488"/>
+      <text x="38" y="218">Practice sharper, structured questioning</text>
+
+      <circle cx="26" cy="242" r="4" fill="#0D9488"/>
+      <text x="38" y="246">Build AI literacy &amp; daily learning habit</text>
+
+      <circle cx="26" cy="270" r="4" fill="#0D9488"/>
+      <text x="38" y="274">Analyze problems &amp; write own conclusions</text>
+    </g>
+
+    <!-- Deliverable Box -->
+    <rect x="16" y="298" width="298" height="54" rx="8" fill="#0F1E36"/>
+    <text x="28" y="318" fill="#5EEAD4" font-size="10.5" font-weight="700" letter-spacing="0.6">DAY 30 CONCRETE DELIVERABLE</text>
+    <text x="28" y="339" fill="#FAF8F5" font-size="12.5" font-weight="600">4 Written Critiques + 1 Problem Brief</text>
+  </g>
+
+  <!-- Connector Arrow 1 -> 2 -->
+  <line x1="366" y1="290" x2="390" y2="290" stroke="#475569" stroke-width="2.5" marker-end="url(#arrowSlate)"/>
+
+  <!-- ==================== PHASE 2 CARD (CENTER) ==================== -->
+  <g transform="translate(395, 106)" filter="url(#cardShadow)">
+    <rect width="330" height="368" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="330" height="58" rx="12" fill="#D97706"/>
+    <rect y="44" width="330" height="14" fill="#D97706"/>
+    <text x="18" y="25" fill="#FEF3C7" font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 2 · DAYS 31–60</text>
+    <text x="18" y="47" fill="#FFFFFF" font-size="18.5" font-weight="700">Build &amp; Experiment</text>
+
+    <!-- Flywheel & Stack Pills -->
+    <rect x="16" y="72" width="298" height="28" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="165" y="90" fill="#B45309" font-size="11.5" font-weight="700" text-anchor="middle">Flywheel Stage 3: Build Real Artifacts</text>
+
+    <rect x="16" y="108" width="298" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="165" y="124" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">Stack Focus: L2 Orchestration · L4 Judgment</text>
+
+    <!-- Bullet Checklist -->
+    <g font-size="12.5" fill="#1E293B">
+      <circle cx="26" cy="158" r="4" fill="#D97706"/>
+      <text x="38" y="162">Build repeatable AI-powered workflows</text>
+
+      <circle cx="26" cy="186" r="4" fill="#D97706"/>
+      <text x="38" y="190">Create a working app or live prototype</text>
+
+      <circle cx="26" cy="214" r="4" fill="#D97706"/>
+      <text x="38" y="218">Experiment with AI agents &amp; guardrails</text>
+
+      <circle cx="26" cy="242" r="4" fill="#D97706"/>
+      <text x="38" y="246">Solve a real-world problem with peers</text>
+
+      <circle cx="26" cy="270" r="4" fill="#D97706"/>
+      <text x="38" y="274">Document trade-offs, decisions &amp; tests</text>
+    </g>
+
+    <!-- Deliverable Box -->
+    <rect x="16" y="298" width="298" height="54" rx="8" fill="#0F1E36"/>
+    <text x="28" y="318" fill="#FCD34D" font-size="10.5" font-weight="700" letter-spacing="0.6">DAY 60 CONCRETE DELIVERABLE</text>
+    <text x="28" y="339" fill="#FAF8F5" font-size="12.5" font-weight="600">Working Prototype + Decision Journal</text>
+  </g>
+
+  <!-- Connector Arrow 2 -> 3 -->
+  <line x1="729" y1="290" x2="753" y2="290" stroke="#475569" stroke-width="2.5" marker-end="url(#arrowSlate)"/>
+
+  <!-- ==================== PHASE 3 CARD (RIGHT) ==================== -->
+  <g transform="translate(758, 106)" filter="url(#cardShadow)">
+    <rect width="330" height="368" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect width="330" height="58" rx="12" fill="#E05A47"/>
+    <rect y="44" width="330" height="14" fill="#E05A47"/>
+    <text x="18" y="25" fill="#FEE2E2" font-size="11.5" font-weight="700" letter-spacing="0.8">PHASE 3 · DAYS 61–90</text>
+    <text x="18" y="47" fill="#FFFFFF" font-size="18.5" font-weight="700">Publish &amp; Demonstrate</text>
+
+    <!-- Flywheel & Stack Pills -->
+    <rect x="16" y="72" width="298" height="28" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+    <text x="165" y="90" fill="#B91C1C" font-size="11.5" font-weight="700" text-anchor="middle">Flywheel 4–6: Demonstrate, Connect &amp; Create</text>
+
+    <rect x="16" y="108" width="298" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="165" y="124" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">Stack Focus: L4 Judgment · L5 Vision &amp; Purpose</text>
+
+    <!-- Bullet Checklist -->
+    <g font-size="12.5" fill="#1E293B">
+      <circle cx="26" cy="158" r="4" fill="#E05A47"/>
+      <text x="38" y="162">Launch a focused personal portfolio</text>
+
+      <circle cx="26" cy="186" r="4" fill="#E05A47"/>
+      <text x="38" y="190">Publish your flagship project publicly</text>
+
+      <circle cx="26" cy="214" r="4" fill="#E05A47"/>
+      <text x="38" y="218">Record a crisp 3-minute demo video</text>
+
+      <circle cx="26" cy="242" r="4" fill="#E05A47"/>
+      <text x="38" y="246">Publish an original lessons article</text>
+
+      <circle cx="26" cy="270" r="4" fill="#E05A47"/>
+      <text x="38" y="274">Share in communities &amp; build relationships</text>
+    </g>
+
+    <!-- Deliverable Box -->
+    <rect x="16" y="298" width="298" height="54" rx="8" fill="#0F1E36"/>
+    <text x="28" y="318" fill="#FCA5A5" font-size="10.5" font-weight="700" letter-spacing="0.6">DAY 90 CONCRETE DELIVERABLE</text>
+    <text x="28" y="339" fill="#FAF8F5" font-size="12.5" font-weight="600">Portfolio + 3-Min Demo + Public Article</text>
+  </g>
+
+  <!-- ==================== BOTTOM RUNWAY: HABIT SCIENCE TIMELINE ==================== -->
+  <g transform="translate(32, 494)">
+    <rect width="1056" height="106" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <!-- Progress Track Line -->
+    <line x1="48" y1="44" x2="1008" y2="44" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round"/>
+    <!-- Colored Phase Segments along Track -->
+    <line x1="48" y1="44" x2="368" y2="44" stroke="#0D9488" stroke-width="8" stroke-linecap="round"/>
+    <line x1="368" y1="44" x2="688" y2="44" stroke="#D97706" stroke-width="8"/>
+    <line x1="688" y1="44" x2="1008" y2="44" stroke="#E05A47" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Day 1 Node -->
+    <circle cx="48" cy="44" r="9" fill="#0F1E36" stroke="#FAF8F5" stroke-width="2.5"/>
+    <text x="48" y="24" fill="#0F1E36" font-size="11.5" font-weight="700" text-anchor="middle">Day 1</text>
+    <text x="48" y="68" fill="#475569" font-size="11" text-anchor="middle">Ch. 36 Map</text>
+
+    <!-- Day 30 Node -->
+    <circle cx="368" cy="44" r="9" fill="#0D9488" stroke="#FAF8F5" stroke-width="2.5"/>
+    <text x="368" y="24" fill="#0F766E" font-size="11.5" font-weight="700" text-anchor="middle">Day 30</text>
+    <text x="368" y="68" fill="#475569" font-size="11" text-anchor="middle">Habit Foundation</text>
+
+    <!-- Day 60 Node -->
+    <circle cx="688" cy="44" r="9" fill="#D97706" stroke="#FAF8F5" stroke-width="2.5"/>
+    <text x="688" y="24" fill="#B45309" font-size="11.5" font-weight="700" text-anchor="middle">Day 60</text>
+    <text x="688" y="68" fill="#475569" font-size="11" text-anchor="middle">Prototype Ready</text>
+
+    <!-- Day 66 Automaticity Marker (x = 48 + (66/90)*960 = 752) -->
+    <polygon points="752,30 764,44 752,58 740,44" fill="#0F1E36" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="752" y="20" fill="#0F1E36" font-size="11.5" font-weight="800" text-anchor="middle">DAY 66</text>
+
+    <!-- Day 90 Node -->
+    <circle cx="1008" cy="44" r="10" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+    <text x="1008" y="24" fill="#B91C1C" font-size="11.5" font-weight="700" text-anchor="middle">Day 90</text>
+    <text x="1008" y="68" fill="#475569" font-size="11" text-anchor="middle">Ch. 38 OS Ready</text>
+
+    <!-- Research Callout Strip at Bottom of Runway Card -->
+    <rect x="20" y="76" width="1016" height="22" rx="4" fill="#F8FAFC"/>
+    <text x="528" y="91" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">Why 90 Days? Lally et al. (2009, UCL) found median habit automaticity takes 66 days (range 18–254)—giving 90 days the runway to lock in durable craft.</text>
+  </g>
+</svg>

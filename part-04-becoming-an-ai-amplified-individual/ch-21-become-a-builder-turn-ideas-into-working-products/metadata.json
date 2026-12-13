@@ -1,0 +1,77 @@
+{
+  "chapterNumber": 21,
+  "partNumber": 4,
+  "partTitle": "Becoming an AI-Amplified Individual",
+  "slug": "ch-21-become-a-builder-turn-ideas-into-working-products",
+  "title": "Become a Builder: Turn Ideas Into Working Products",
+  "subtitle": "How anyone can cross from passive consumer to high-trust builder—combining no-code, low-code, AI-assisted software development, APIs, databases, GitHub version control, and SRE verification to ship real-world products",
+  "status": "complete",
+  "wordCount": 2729,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "Now that AI and accessible modern software stacks allow anyone to build websites, tools, and applications, how do you turn everyday human friction into lean, tested, secure, deployed products that prove your capability to the world?",
+  "capabilityStackLayers": [
+    "Level 1: Core Craft & Domain Mastery",
+    "Level 2: AI Orchestration",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "outlineTopics": [
+    "Why everyone should develop a builder mindset.",
+    "No-code and low-code development.",
+    "AI-assisted software development.",
+    "Building websites and applications.",
+    "Creating prototypes and minimum viable products.",
+    "Working with GitHub and version control.",
+    "Understanding APIs, databases, and cloud platforms.",
+    "Testing and validating what AI builds.",
+    "Turning problems into products.",
+    "Developing a portfolio of real-world creations."
+  ],
+  "keyTakeaways": [
+    "Developing a builder mindset transforms passive observation into high agency—as Patrick Collison observes, making things under real-world uncertainty is fundamentally different from passive classroom learning.",
+    "GitHub Octoverse 2025–2026 captures an unprecedented global building wave (225M+ developers, 17.9B pushes—more than 2024 and 2025 combined—34.3B commits, 1.3B merged PRs, 2.5B public contributions, and 80% of new developers using Copilot in Week 1), while Harvard Business School's Cybernetic Teammate study proves a solo individual with AI matches a two-person team without AI and bridges technical and commercial silos.",
+    "Match tool complexity to the problem—starting with no-code or low-code for rapid demand validation and moving to AI-assisted TypeScript/Python custom code when you need bespoke workflows and full Git ownership—always scoping ruthlessly to a 1-feature MVP rather than an oversized unfinished dry-dock hulk.",
+    "Every modern builder needs plain-English fluency across the Accessible Modern Builder Stack (Frontend UI, APIs & AI Logic, Database & Auth, GitHub Version Control, and Cloud Deployment) backed by a non-negotiable SRE Testing & Security Verification Layer.",
+    "With GitHub logging 5.8 billion push-protection secret scans in 2026 (nearly 4x 2025's pace) and 30M+ Dependabot PRs, never ship AI-generated code without small atomic Git commits, automated edge-case tests, secret scanning, and human diff review—and showcase live deployed URLs in your portfolio to stand out in a 70% skills-based hiring market (NACE 2026)."
+  ],
+  "featuredQuote": {
+    "text": "Make things. Operating in a space with a lot of uncertainty is a very different experience to learning something.",
+    "author": "Patrick Collison",
+    "source": "Advice (patrickcollison.com/advice)"
+  },
+  "tags": [
+    "builder-mindset",
+    "no-code-low-code",
+    "ai-assisted-development",
+    "minimum-viable-product",
+    "github-version-control",
+    "apis-databases-cloud",
+    "testing-and-security-verification",
+    "portfolio-proof",
+    "skills-based-hiring",
+    "capability-stack-level-1",
+    "capability-stack-level-2",
+    "flywheel-stages-3-4"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch21-hero-builder-workshop.png",
+      "images/ch21-concept-mvp-ship-cycle.png",
+      "images/ch21-hero-builder-workshop.svg",
+      "images/ch21-concept-mvp-ship-cycle.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch21-modern-builder-stack.svg",
+      "diagrams/ch21-weekend-mvp-validation-loop.svg"
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EFE7DA"/>
+    </linearGradient>
+    <radialGradient id="summitSunrise" cx="84%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#E05A47" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <linearGradient id="navyWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173154"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgCream)"/>
+  <rect width="1280" height="720" fill="url(#summitSunrise)"/>
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Subtle Geometric Arch Background Motifs -->
+  <path d="M 110 696 A 380 380 0 0 1 870 696" fill="none" stroke="#475569" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <path d="M 380 696 A 460 460 0 0 1 1256 440" fill="none" stroke="#D97706" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Upper-Right Concentric Sunrise Emblem -->
+  <g transform="translate(1075, 162)">
+    <circle r="145" fill="none" stroke="#D97706" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="5 7"/>
+    <circle r="102" fill="none" stroke="#E05A47" stroke-opacity="0.18" stroke-width="1.5"/>
+    <circle r="66" fill="#D97706" fill-opacity="0.18"/>
+    <circle r="40" fill="#D97706" fill-opacity="0.90"/>
+    <circle r="24" fill="#FAF8F5" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Soft Layered Valley Ridges -->
+  <path d="M 24 590 Q 260 510 520 555 T 1010 475 T 1256 450 L 1256 696 L 24 696 Z" fill="#475569" fill-opacity="0.12"/>
+  <path d="M 24 640 Q 340 595 660 622 T 1256 565 L 1256 696 L 24 696 Z" fill="#0F1E36" fill-opacity="0.10"/>
+
+  <!-- Architectural Staircase Base Wall (12 Weekly Steps) -->
+  <!-- Steps 1–4 (Phase 1: Teal Treads) -->
+  <!-- Step 1 -->
+  <rect x="86" y="616" width="84" height="80" fill="url(#navyWall)"/>
+  <rect x="82" y="610" width="90" height="8" fill="#0D9488"/>
+  <!-- Step 2 -->
+  <rect x="170" y="582" width="84" height="114" fill="url(#navyWall)"/>
+  <rect x="166" y="576" width="90" height="8" fill="#0D9488"/>
+  <!-- Step 3 -->
+  <rect x="254" y="548" width="84" height="148" fill="url(#navyWall)"/>
+  <rect x="250" y="542" width="90" height="8" fill="#0D9488"/>
+  <!-- Step 4 -->
+  <rect x="338" y="514" width="84" height="182" fill="url(#navyWall)"/>
+  <rect x="334" y="508" width="90" height="8" fill="#0D9488"/>
+
+  <!-- Steps 5–8 (Phase 2: Warm Amber Treads, with a Gentle Resilience Bridge Over a Small Setback Dip at Step 6) -->
+  <!-- Step 5 -->
+  <rect x="422" y="480" width="84" height="216" fill="url(#navyWall)"/>
+  <rect x="418" y="474" width="90" height="8" fill="#D97706"/>
+  <!-- Step 6: Intentional Small Dip / Setback Arch Bridged Cleanly ("Never Miss Twice") -->
+  <rect x="506" y="466" width="84" height="230" fill="#1E3554"/>
+  <path d="M 502 474 Q 548 430 594 446" fill="none" stroke="#E05A47" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 506 474 Q 548 442 590 446" fill="none" stroke="#FAF8F5" stroke-width="2" stroke-dasharray="4 5"/>
+  <!-- Small crack/pebble below bridge symbolizing brief stumble overcome -->
+  <circle cx="548" cy="488" r="6" fill="#E05A47" fill-opacity="0.45"/>
+  <!-- Step 7 -->
+  <rect x="590" y="416" width="84" height="280" fill="url(#navyWall)"/>
+  <rect x="586" y="410" width="90" height="8" fill="#D97706"/>
+  <!-- Step 8 -->
+  <rect x="674" y="382" width="84" height="314" fill="url(#navyWall)"/>
+  <rect x="670" y="376" width="90" height="8" fill="#D97706"/>
+
+  <!-- Steps 9–12 (Phase 3: Coral & Gold Treads Leading to Summit Platform) -->
+  <!-- Step 9 (Day 66 Automaticity Threshold) -->
+  <rect x="758" y="348" width="84" height="348" fill="url(#navyWall)"/>
+  <rect x="754" y="342" width="90" height="8" fill="#E05A47"/>
+  <!-- Step 10 -->
+  <rect x="842" y="314" width="84" height="382" fill="url(#navyWall)"/>
+  <rect x="838" y="308" width="90" height="8" fill="#E05A47"/>
+  <!-- Step 11 -->
+  <rect x="926" y="280" width="84" height="416" fill="url(#navyWall)"/>
+  <rect x="922" y="274" width="90" height="8" fill="#E05A47"/>
+  <!-- Step 12 Summit Terrace -->
+  <rect x="1010" y="246" width="186" height="450" fill="#0F1E36"/>
+  <rect x="1004" y="238" width="198" height="10" fill="#D97706"/>
+
+  <!-- Architectural Arches Carved Into Staircase Side Wall -->
+  <g fill="#FAF8F5" fill-opacity="0.09">
+    <path d="M 358 696 L 358 612 A 22 22 0 0 1 402 612 L 402 696 Z"/>
+    <path d="M 526 696 L 526 572 A 24 24 0 0 1 574 572 L 574 696 Z"/>
+    <path d="M 692 696 L 692 522 A 26 26 0 0 1 744 522 L 744 696 Z"/>
+    <path d="M 858 696 L 858 472 A 28 28 0 0 1 914 472 L 914 696 Z"/>
+    <path d="M 1054 696 L 1054 410 A 48 48 0 0 1 1150 410 L 1150 696 Z"/>
+  </g>
+  <!-- Subtle Vertical Divider Lines Between Weekly Columns -->
+  <g stroke="#FAF8F5" stroke-opacity="0.12" stroke-width="1">
+    <line x1="170" y1="616" x2="170" y2="696"/>
+    <line x1="254" y1="582" x2="254" y2="696"/>
+    <line x1="338" y1="548" x2="338" y2="696"/>
+    <line x1="422" y1="514" x2="422" y2="696"/>
+    <line x1="506" y1="480" x2="506" y2="696"/>
+    <line x1="590" y1="466" x2="590" y2="696"/>
+    <line x1="674" y1="416" x2="674" y2="696"/>
+    <line x1="758" y1="382" x2="758" y2="696"/>
+    <line x1="842" y1="348" x2="842" y2="696"/>
+    <line x1="926" y1="314" x2="926" y2="696"/>
+    <line x1="1010" y1="280" x2="1010" y2="696"/>
+  </g>
+
+  <!-- Flowing Golden Ribbon Connecting All 12 Weekly Small Wins -->
+  <path d="M 128 588 L 212 554 L 296 520 L 380 486 L 464 452 Q 548 410 632 388 L 716 354 L 800 320 L 884 286 L 968 252 L 1075 204" fill="none" stroke="url(#ribbonGrad)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- 12 Weekly Small-Win Lanterns / Milestone Tokens -->
+  <!-- Phase 1 Tokens (Teal & Cream Lanterns) -->
+  <g>
+    <circle cx="128" cy="588" r="14" fill="#0D9488" fill-opacity="0.20"/>
+    <circle cx="128" cy="588" r="7" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+
+    <circle cx="212" cy="554" r="14" fill="#0D9488" fill-opacity="0.20"/>
+    <circle cx="212" cy="554" r="7" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+
+    <circle cx="296" cy="520" r="15" fill="#0D9488" fill-opacity="0.22"/>
+    <circle cx="296" cy="520" r="7.5" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+
+    <!-- Week 4 Checkpoint Prism -->
+    <circle cx="380" cy="486" r="20" fill="#0D9488" fill-opacity="0.24"/>
+    <polygon points="380,473 391,486 380,499 369,486" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- Phase 2 Tokens (Warm Amber Lanterns) -->
+  <g>
+    <circle cx="464" cy="452" r="15" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="464" cy="452" r="7.5" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+
+    <!-- Week 6 Recovery Arch Spark -->
+    <circle cx="548" cy="424" r="16" fill="#E05A47" fill-opacity="0.24"/>
+    <circle cx="548" cy="424" r="7" fill="#E05A47" stroke="#FAF8F5" stroke-width="2"/>
+
+    <circle cx="632" cy="388" r="16" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="632" cy="388" r="8" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+
+    <!-- Week 8 Checkpoint Prism -->
+    <circle cx="716" cy="354" r="21" fill="#D97706" fill-opacity="0.26"/>
+    <polygon points="716,340 728,354 716,368 704,354" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- Phase 3 Tokens (Coral & Gold Lanterns) -->
+  <g>
+    <!-- Week 9/10 Day 66 Automaticity Beacon -->
+    <circle cx="800" cy="320" r="24" fill="#E05A47" fill-opacity="0.24"/>
+    <polygon points="800,305 813,320 800,335 787,320" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.2"/>
+
+    <circle cx="884" cy="286" r="16" fill="#E05A47" fill-opacity="0.22"/>
+    <circle cx="884" cy="286" r="8" fill="#E05A47" stroke="#FAF8F5" stroke-width="2"/>
+
+    <circle cx="968" cy="252" r="17" fill="#D97706" fill-opacity="0.24"/>
+    <circle cx="968" cy="252" r="8.5" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- Three Minimalist Human Silhouettes Climbing Along the Staircase -->
+  <!-- Climber 1 (Early Phase — Lighting Step 2 Lantern) -->
+  <g transform="translate(194, 514)">
+    <circle cx="0" cy="0" r="9" fill="#0F1E36"/>
+    <path d="M -9 12 C -9 9, 9 9, 9 12 L 11 38 L 6 38 L 8 62 L 1 62 L -2 43 L -7 62 L -13 62 L -9 36 Z" fill="#0F1E36"/>
+    <line x1="8" y1="22" x2="20" y2="34" stroke="#0F1E36" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Climber 2 (Mid-Phase — Striding Confidently Across the Resilience Bridge) -->
+  <g transform="translate(560, 382)">
+    <circle cx="0" cy="0" r="9.5" fill="#0F1E36"/>
+    <path d="M -9 13 C -9 10, 9 10, 9 13 L 10 38 L 17 58 L 10 60 L 0 42 L -11 61 L -17 58 L -9 36 Z" fill="#0F1E36"/>
+    <!-- Carrying Warm Amber Lantern Forward -->
+    <line x1="8" y1="20" x2="22" y2="16" stroke="#0F1E36" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="20" y="16" width="9" height="13" rx="3" fill="#D97706"/>
+    <circle cx="24.5" cy="22.5" r="12" fill="#D97706" fill-opacity="0.26"/>
+  </g>
+
+  <!-- Climber 3 (Summit — Placing Golden Keystone Arch at Week 12) -->
+  <g transform="translate(1062, 174)">
+    <circle cx="0" cy="0" r="10" fill="#0F1E36"/>
+    <path d="M -10 14 C -10 11, 10 11, 10 14 L 12 42 L 6 42 L 6 64 L 0 64 L -2 45 L -7 64 L -13 64 L -10 40 Z" fill="#0F1E36"/>
+    <line x1="9" y1="20" x2="32" y2="6" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Summit Architectural Keystone Pedestal & Radiant Trophy Prism -->
+  <g transform="translate(1118, 166)">
+    <rect x="-24" y="46" width="48" height="26" fill="#0D9488"/>
+    <rect x="-32" y="64" width="64" height="8" fill="#0F1E36"/>
+    <polygon points="0,-16 20,16 0,46 -20,16" fill="#D97706" stroke="#FAF8F5" stroke-width="2.5"/>
+    <polygon points="0,-4 10,16 0,34 -10,16" fill="#FAF8F5" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Decorative Architectural Botanical Fronds (Left Margin) -->
+  <g fill="#0D9488" fill-opacity="0.40">
+    <path d="M 52 696 C 46 642, 54 590, 68 556 C 72 602, 68 652, 62 696 Z"/>
+    <path d="M 38 696 C 28 656, 32 618, 44 592 C 50 626, 48 662, 46 696 Z"/>
+  </g>
+
+  <!-- Floating Warm Editorial Sparks -->
+  <g fill="#D97706" fill-opacity="0.50">
+    <circle cx="242" cy="436" r="4"/>
+    <circle cx="426" cy="364" r="3.5"/>
+    <circle cx="654" cy="282" r="4.5"/>
+    <circle cx="852" cy="212" r="3.5"/>
+    <circle cx="988" cy="148" r="4"/>
+  </g>
+</svg>

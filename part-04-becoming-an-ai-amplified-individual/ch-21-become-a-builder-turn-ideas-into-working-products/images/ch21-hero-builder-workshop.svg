@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural illustration of a sunlit modern maker studio where a builder transforms sticky-note sketches and flowing teal code ribbons into a glowing working lighthouse-app connected by golden bridges to cloud nodes, precision gear modules, and real-world users">
+  <defs>
+    <linearGradient id="studioWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="58%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E5DCCB"/>
+    </linearGradient>
+
+    <linearGradient id="windowSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="45%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#D9F2EE"/>
+    </linearGradient>
+
+    <radialGradient id="beaconHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.98"/>
+      <stop offset="32%" stop-color="#FBBF24" stop-opacity="0.62"/>
+      <stop offset="68%" stop-color="#D97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="beaconBeamL" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#FBBF24" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beaconBeamR" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.78"/>
+      <stop offset="60%" stop-color="#FBBF24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="navyMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A3256"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="deskWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9681F"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9A4E0B"/>
+    </linearGradient>
+
+    <linearGradient id="tealRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="55%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <linearGradient id="goldBridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+
+    <linearGradient id="lighthouseBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="65%" stop-color="#EFE8DA"/>
+      <stop offset="100%" stop-color="#D6CCB8"/>
+    </linearGradient>
+
+    <linearGradient id="floorSlab" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#D4C7AD"/>
+    </linearGradient>
+
+    <filter id="softDrop" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F1E36" flood-opacity="0.14"/>
+    </filter>
+
+    <filter id="glowGold" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="paperGrain21a" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.025 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#studioWall)"/>
+
+  <!-- Tall Arched Atelier Windows -->
+  <g>
+    <path d="M 80 510 L 80 175 A 110 110 0 0 1 300 175 L 300 510 Z" fill="url(#windowSky)" stroke="#0F1E36" stroke-width="5"/>
+    <path d="M 355 510 L 355 155 A 125 125 0 0 1 605 155 L 605 510 Z" fill="url(#windowSky)" stroke="#0F1E36" stroke-width="5"/>
+    <path d="M 660 510 L 660 155 A 125 125 0 0 1 910 155 L 910 510 Z" fill="url(#windowSky)" stroke="#0F1E36" stroke-width="5"/>
+    <path d="M 965 510 L 965 175 A 110 110 0 0 1 1185 175 L 1185 510 Z" fill="url(#windowSky)" stroke="#0F1E36" stroke-width="5"/>
+
+    <!-- Window Mullions -->
+    <g stroke="#0F1E36" stroke-width="2.2" opacity="0.45">
+      <line x1="190" y1="65" x2="190" y2="510"/>
+      <line x1="80" y1="220" x2="300" y2="220"/>
+      <line x1="80" y1="355" x2="300" y2="355"/>
+      <line x1="480" y1="30" x2="480" y2="510"/>
+      <line x1="355" y1="220" x2="605" y2="220"/>
+      <line x1="355" y1="355" x2="605" y2="355"/>
+      <line x1="785" y1="30" x2="785" y2="510"/>
+      <line x1="660" y1="220" x2="910" y2="220"/>
+      <line x1="660" y1="355" x2="910" y2="355"/>
+      <line x1="1075" y1="65" x2="1075" y2="510"/>
+      <line x1="965" y1="220" x2="1185" y2="220"/>
+      <line x1="965" y1="355" x2="1185" y2="355"/>
+    </g>
+  </g>
+
+  <!-- Overhead Architectural Steel Truss Beams -->
+  <rect x="0" y="0" width="1280" height="28" fill="url(#navyMetal)"/>
+  <g stroke="#0F1E36" stroke-width="4" opacity="0.85">
+    <line x1="0" y1="54" x2="1280" y2="54"/>
+    <line x1="60" y1="28" x2="110" y2="54"/>
+    <line x1="160" y1="28" x2="110" y2="54"/>
+    <line x1="260" y1="28" x2="310" y2="54"/>
+    <line x1="360" y1="28" x2="310" y2="54"/>
+    <line x1="460" y1="28" x2="510" y2="54"/>
+    <line x1="560" y1="28" x2="510" y2="54"/>
+    <line x1="660" y1="28" x2="710" y2="54"/>
+    <line x1="760" y1="28" x2="710" y2="54"/>
+    <line x1="860" y1="28" x2="910" y2="54"/>
+    <line x1="960" y1="28" x2="910" y2="54"/>
+    <line x1="1060" y1="28" x2="1110" y2="54"/>
+    <line x1="1160" y1="28" x2="1110" y2="54"/>
+  </g>
+
+  <!-- Studio Floor & Perspective Lines -->
+  <rect x="0" y="510" width="1280" height="210" fill="url(#floorSlab)"/>
+  <line x1="0" y1="510" x2="1280" y2="510" stroke="#0F1E36" stroke-width="3"/>
+  <g stroke="#B8AA92" stroke-width="1.2" opacity="0.55">
+    <line x1="160" y1="510" x2="40" y2="720"/>
+    <line x1="380" y1="510" x2="310" y2="720"/>
+    <line x1="640" y1="510" x2="640" y2="720"/>
+    <line x1="900" y1="510" x2="970" y2="720"/>
+    <line x1="1120" y1="510" x2="1240" y2="720"/>
+    <line x1="0" y1="575" x2="1280" y2="575"/>
+    <line x1="0" y1="650" x2="1280" y2="650"/>
+  </g>
+
+  <!-- Lighthouse Beacon Radiance & Light Beams (behind foreground) -->
+  <polygon points="688,184 320,105 320,275" fill="url(#beaconBeamL)"/>
+  <polygon points="688,184 1230,85 1230,295" fill="url(#beaconBeamR)"/>
+  <circle cx="688" cy="184" r="145" fill="url(#beaconHalo)"/>
+
+  <!-- ================================================================== -->
+  <!-- LEFT ZONE: PINBOARD WITH STICKY-NOTE SKETCHES & WIREFRAMES         -->
+  <!-- ================================================================== -->
+  <g filter="url(#softDrop)">
+    <rect x="46" y="185" width="234" height="205" rx="8" fill="#0F1E36"/>
+    <rect x="56" y="195" width="214" height="185" rx="4" fill="#EFE7D6"/>
+
+    <!-- Sticky Note 1 (Amber wireframe) -->
+    <g transform="translate(72,212) rotate(-3)">
+      <rect x="0" y="0" width="54" height="54" rx="3" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+      <rect x="8" y="10" width="38" height="8" rx="2" fill="#D97706" opacity="0.55"/>
+      <line x1="8" y1="26" x2="44" y2="26" stroke="#92400E" stroke-width="2" stroke-linecap="round"/>
+      <line x1="8" y1="34" x2="34" y2="34" stroke="#92400E" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="27" cy="4" r="3" fill="#0F1E36"/>
+    </g>
+
+    <!-- Sticky Note 2 (Coral user-flow card) -->
+    <g transform="translate(138,208) rotate(2.5)">
+      <rect x="0" y="0" width="56" height="56" rx="3" fill="#FCD5CE" stroke="#E05A47" stroke-width="1.5"/>
+      <circle cx="17" cy="24" r="7" fill="none" stroke="#E05A47" stroke-width="2"/>
+      <rect x="30" y="17" width="17" height="14" rx="2" fill="none" stroke="#E05A47" stroke-width="2"/>
+      <line x1="24" y1="24" x2="30" y2="24" stroke="#E05A47" stroke-width="2"/>
+      <line x1="10" y1="42" x2="46" y2="42" stroke="#E05A47" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="28" cy="4" r="3" fill="#0F1E36"/>
+    </g>
+
+    <!-- Sticky Note 3 (Teal sketch) -->
+    <g transform="translate(204,218) rotate(-2)">
+      <rect x="0" y="0" width="52" height="52" rx="3" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+      <rect x="8" y="12" width="16" height="28" rx="2" fill="#0D9488" opacity="0.45"/>
+      <rect x="28" y="12" width="16" height="12" rx="2" fill="#0D9488" opacity="0.7"/>
+      <rect x="28" y="28" width="16" height="12" rx="2" fill="#0D9488" opacity="0.35"/>
+      <circle cx="26" cy="4" r="3" fill="#0F1E36"/>
+    </g>
+
+    <!-- Lower Blueprint Card -->
+    <g transform="translate(76,284)">
+      <rect x="0" y="0" width="174" height="80" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+      <rect x="10" y="10" width="60" height="60" rx="3" fill="#E6F4F2" stroke="#0D9488" stroke-width="1.5"/>
+      <polyline points="20,54 34,36 46,44 60,22" fill="none" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="82" y="12" width="80" height="14" rx="3" fill="#0F1E36" opacity="0.82"/>
+      <rect x="82" y="33" width="66" height="8" rx="2" fill="#CBD5E1"/>
+      <rect x="82" y="47" width="76" height="8" rx="2" fill="#CBD5E1"/>
+      <rect x="82" y="61" width="44" height="9" rx="4.5" fill="#D97706"/>
+    </g>
+
+    <!-- Red/Gold Connecting Pin Strings -->
+    <path d="M 99 216 Q 130 250 166 212" fill="none" stroke="#E05A47" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M 166 212 Q 198 248 230 222" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- MAKER'S DRAFTING WORKBENCH & STYLIZED BUILDER FIGURE               -->
+  <!-- ================================================================== -->
+  <!-- Workbench -->
+  <g filter="url(#softDrop)">
+    <rect x="84" y="468" width="292" height="18" rx="4" fill="url(#deskWood)"/>
+    <rect x="104" y="486" width="16" height="142" rx="3" fill="#0F1E36"/>
+    <rect x="342" y="486" width="16" height="142" rx="3" fill="#0F1E36"/>
+    <rect x="104" y="576" width="254" height="10" rx="2" fill="#334155"/>
+
+    <!-- Open Laptop / Drafting Pad on Workbench -->
+    <polygon points="150,468 236,468 228,458 158,458" fill="#475569"/>
+    <polygon points="160,458 224,458 216,406 152,406" fill="#0F1E36"/>
+    <polygon points="164,454 218,454 211,412 158,412" fill="#14B8A6" opacity="0.88"/>
+    <!-- Abstract code bars on screen -->
+    <rect x="166" y="420" width="26" height="4" rx="2" fill="#FAF8F5"/>
+    <rect x="172" y="429" width="32" height="4" rx="2" fill="#FEF3C7"/>
+    <rect x="168" y="438" width="22" height="4" rx="2" fill="#FAF8F5"/>
+
+    <!-- Brass Drafting Compass & Coffee Mug on Desk -->
+    <rect x="108" y="440" width="22" height="28" rx="4" fill="#E05A47"/>
+    <path d="M 130 447 C 138 447 138 461 130 461" fill="none" stroke="#E05A47" stroke-width="3"/>
+    <rect x="260" y="454" width="76" height="14" rx="2" fill="#FAF8F5" stroke="#475569" stroke-width="1.5"/>
+    <line x1="270" y1="461" x2="324" y2="461" stroke="#0D9488" stroke-width="2"/>
+  </g>
+
+  <!-- Stylized Geometric Builder Character (Standing beside desk) -->
+  <g filter="url(#softDrop)">
+    <!-- Legs -->
+    <path d="M 294 522 L 284 624 L 302 624 L 310 526 Z" fill="#0F1E36"/>
+    <path d="M 320 522 L 336 624 L 354 624 L 336 520 Z" fill="#1E3A5F"/>
+    <!-- Shoes -->
+    <rect x="278" y="620" width="28" height="10" rx="5" fill="#D97706"/>
+    <rect x="334" y="620" width="28" height="10" rx="5" fill="#D97706"/>
+    <!-- Torso / Tailored Studio Jacket -->
+    <path d="M 284 416 C 284 398 342 398 344 416 L 350 526 L 280 526 Z" fill="url(#navyMetal)"/>
+    <!-- Ocean-Teal Scarf / Collar Accent -->
+    <path d="M 298 404 L 328 404 L 320 448 L 302 440 Z" fill="#0D9488"/>
+    <!-- Head & Hair -->
+    <circle cx="314" cy="374" r="24" fill="#F2C6A0"/>
+    <path d="M 290 374 C 288 346 336 342 339 368 C 328 358 304 358 290 374 Z" fill="#0F1E36"/>
+    <!-- Left Arm Reaching to Laptop -->
+    <path d="M 288 424 L 244 446 L 222 444" fill="none" stroke="#1A3256" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="220" cy="444" r="7" fill="#F2C6A0"/>
+    <!-- Right Arm Guiding Teal Code Ribbon toward Lighthouse -->
+    <path d="M 340 424 L 392 400 L 426 374" fill="none" stroke="#1A3256" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="429" cy="371" r="7" fill="#F2C6A0"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- FLOWING GLOWING TEAL CODE RIBBONS (Workbench -> Lighthouse-App)    -->
+  <!-- ================================================================== -->
+  <g>
+    <!-- Primary Luminous Teal Ribbon sweeping cleanly below chin / along outstretched arm -->
+    <path d="M 222 436 C 280 468, 378 446, 444 378 C 502 318, 548 334, 616 322"
+          fill="none" stroke="url(#tealRibbon)" stroke-width="18" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 222 436 C 280 468, 378 446, 444 378 C 502 318, 548 334, 616 322"
+          fill="none" stroke="#CCFBF1" stroke-width="3.2" stroke-dasharray="14 10" stroke-linecap="round"/>
+
+    <!-- Secondary Fine Code Ribbon (from Pinboard Sketches arching over builder) -->
+    <path d="M 278 268 C 365 245, 440 232, 522 262 C 568 278, 594 268, 628 268"
+          fill="none" stroke="#0D9488" stroke-width="10" stroke-linecap="round" opacity="0.74"/>
+    <path d="M 278 268 C 365 245, 440 232, 522 262 C 568 278, 594 268, 628 268"
+          fill="none" stroke="#FEF3C7" stroke-width="2" stroke-dasharray="8 8" stroke-linecap="round"/>
+
+    <!-- Floating Geometric Code-Block Tiles Along Ribbon -->
+    <g filter="url(#softDrop)">
+      <rect x="444" y="294" width="44" height="30" rx="5" fill="#0F1E36" stroke="#14B8A6" stroke-width="2"/>
+      <rect x="452" y="302" width="18" height="4" rx="2" fill="#2DD4BF"/>
+      <rect x="452" y="310" width="28" height="4" rx="2" fill="#FBBF24"/>
+
+      <rect x="518" y="352" width="48" height="32" rx="5" fill="#FAF8F5" stroke="#0D9488" stroke-width="2"/>
+      <circle cx="530" cy="368" r="6" fill="#0D9488"/>
+      <rect x="541" y="362" width="18" height="4" rx="2" fill="#0F1E36"/>
+      <rect x="541" y="370" width="12" height="4" rx="2" fill="#D97706"/>
+    </g>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- CENTER-RIGHT: TANGIBLE SUNLIT WORKING LIGHTHOUSE-APP               -->
+  <!-- ================================================================== -->
+  <g filter="url(#softDrop)">
+    <!-- Stepped Architectural Pedestal -->
+    <rect x="572" y="558" width="232" height="22" rx="4" fill="#0F1E36"/>
+    <rect x="594" y="534" width="188" height="24" rx="4" fill="#1E3A5F"/>
+    <rect x="614" y="514" width="148" height="20" rx="3" fill="#D97706"/>
+
+    <!-- Tapered Modernist Lighthouse Tower -->
+    <polygon points="622,514 754,514 734,242 642,242" fill="url(#lighthouseBody)" stroke="#0F1E36" stroke-width="3.5"/>
+
+    <!-- Architectural Accent Bands (Teal & Coral Stripes) -->
+    <polygon points="628,448 748,448 744,412 632,412" fill="#0D9488"/>
+    <polygon points="638,312 738,312 735,286 641,286" fill="#E05A47"/>
+
+    <!-- Embedded Illuminated Working App Window Inside Tower -->
+    <rect x="646" y="328" width="84" height="106" rx="8" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <!-- App Window Top Dots -->
+    <circle cx="657" cy="339" r="3" fill="#E05A47"/>
+    <circle cx="667" cy="339" r="3" fill="#FBBF24"/>
+    <circle cx="677" cy="339" r="3" fill="#14B8A6"/>
+    <!-- App UI Inside Screen (pure geometric widgets) -->
+    <rect x="655" y="350" width="66" height="26" rx="4" fill="#14B8A6" opacity="0.9"/>
+    <polyline points="661,370 673,360 685,365 701,354 714,358" fill="none" stroke="#FAF8F5" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="655" y="384" width="30" height="18" rx="3" fill="#1E3A5F" stroke="#2DD4BF" stroke-width="1"/>
+    <rect x="691" y="384" width="30" height="18" rx="3" fill="#1E3A5F" stroke="#FBBF24" stroke-width="1"/>
+    <rect x="655" y="409" width="66" height="15" rx="7.5" fill="#D97706"/>
+
+    <!-- Arched Entrance Doorway -->
+    <path d="M 670 514 L 670 474 A 18 18 0 0 1 706 474 L 706 514 Z" fill="#0F1E36"/>
+    <circle cx="698" cy="494" r="2.5" fill="#FBBF24"/>
+
+    <!-- Lighthouse Gallery Deck & Brass Railing -->
+    <rect x="628" y="230" width="120" height="14" rx="4" fill="#0F1E36"/>
+    <line x1="636" y1="216" x2="740" y2="216" stroke="#D97706" stroke-width="3"/>
+    <g stroke="#D97706" stroke-width="2">
+      <line x1="642" y1="216" x2="642" y2="230"/>
+      <line x1="665" y1="216" x2="665" y2="230"/>
+      <line x1="688" y1="216" x2="688" y2="230"/>
+      <line x1="711" y1="216" x2="711" y2="230"/>
+      <line x1="734" y1="216" x2="734" y2="230"/>
+    </g>
+
+    <!-- Illuminated Glass Lantern Room -->
+    <rect x="654" y="156" width="68" height="74" rx="4" fill="#FEF3C7" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="688" cy="186" r="20" fill="#FBBF24" filter="url(#glowGold)"/>
+    <circle cx="688" cy="186" r="10" fill="#FFFFFF"/>
+    <line x1="676" y1="156" x2="676" y2="230" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="700" y1="156" x2="700" y2="230" stroke="#0F1E36" stroke-width="2"/>
+
+    <!-- Modernist Dome Cupola & Finial -->
+    <path d="M 644 156 A 44 40 0 0 1 732 156 Z" fill="#0F1E36"/>
+    <circle cx="688" cy="112" r="7" fill="#D97706"/>
+    <line x1="688" y1="90" x2="688" y2="108" stroke="#D97706" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- GOLDEN BRIDGES CONNECTING LIGHTHOUSE-APP TO CLOUD, GEARS & USERS   -->
+  <!-- ================================================================== -->
+  <g>
+    <!-- Upper Golden Bridge -> Cloud Nodes -->
+    <path d="M 738 258 C 815 215, 895 162, 976 168" fill="none" stroke="url(#goldBridge)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 738 258 C 815 215, 895 162, 976 168" fill="none" stroke="#FEF3C7" stroke-width="2" stroke-dasharray="7 7"/>
+
+    <!-- Middle Golden Bridge -> Precision Gear & API Modules -->
+    <path d="M 744 366 C 825 352, 875 344, 940 348" fill="none" stroke="url(#goldBridge)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="842" cy="352" r="6" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+
+    <!-- Lower Golden Arch Bridge -> Real-World Users Terrace -->
+    <path d="M 754 484 Q 878 424 1002 496" fill="none" stroke="url(#goldBridge)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 762 492 Q 878 438 994 504" fill="none" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Vertical Bridge Cables -->
+    <g stroke="#D97706" stroke-width="1.8" opacity="0.85">
+      <line x1="808" y1="464" x2="808" y2="496"/>
+      <line x1="844" y1="454" x2="844" y2="496"/>
+      <line x1="880" y1="450" x2="880" y2="496"/>
+      <line x1="916" y1="455" x2="916" y2="496"/>
+      <line x1="952" y1="468" x2="952" y2="496"/>
+    </g>
+    <line x1="754" y1="496" x2="1008" y2="496" stroke="#0F1E36" stroke-width="4"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- UPPER-RIGHT: ARCHITECTURAL CLOUD PLATFORM NODES                    -->
+  <!-- ================================================================== -->
+  <g filter="url(#softDrop)">
+    <!-- Cloud Pavilion 1 (Main) -->
+    <path d="M 976 190 L 1126 190 A 28 28 0 0 0 1120 135 A 42 42 0 0 0 1042 114 A 34 34 0 0 0 980 138 A 26 26 0 0 0 976 190 Z"
+          fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <!-- Server / Database Cylinder Dots inside Cloud -->
+    <rect x="1012" y="144" width="76" height="12" rx="6" fill="#0D9488"/>
+    <rect x="1012" y="162" width="76" height="12" rx="6" fill="#0F1E36"/>
+    <circle cx="1024" cy="150" r="3" fill="#FEF3C7"/>
+    <circle cx="1024" cy="168" r="3" fill="#2DD4BF"/>
+
+    <!-- Cloud Satellite Node 2 -->
+    <path d="M 1118 242 L 1220 242 A 20 20 0 0 0 1216 204 A 28 28 0 0 0 1164 190 A 22 22 0 0 0 1122 206 A 18 18 0 0 0 1118 242 Z"
+          fill="#E6F4F2" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="1170" cy="220" r="8" fill="#D97706"/>
+    <line x1="1086" y1="190" x2="1144" y2="212" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- MID-RIGHT: INTERLOCKING GEAR & API MODULES                         -->
+  <!-- ================================================================== -->
+  <g filter="url(#softDrop)">
+    <!-- Large Brass Gear -->
+    <g transform="translate(972,346)">
+      <circle cx="0" cy="0" r="34" fill="#D97706" stroke="#0F1E36" stroke-width="2.5"/>
+      <g fill="#D97706" stroke="#0F1E36" stroke-width="2">
+        <rect x="-7" y="-44" width="14" height="14" rx="2"/>
+        <rect x="-7" y="30" width="14" height="14" rx="2"/>
+        <rect x="-44" y="-7" width="14" height="14" rx="2"/>
+        <rect x="30" y="-7" width="14" height="14" rx="2"/>
+        <rect x="-7" y="-44" width="14" height="14" rx="2" transform="rotate(45)"/>
+        <rect x="-7" y="30" width="14" height="14" rx="2" transform="rotate(45)"/>
+        <rect x="-44" y="-7" width="14" height="14" rx="2" transform="rotate(45)"/>
+        <rect x="30" y="-7" width="14" height="14" rx="2" transform="rotate(45)"/>
+      </g>
+      <circle cx="0" cy="0" r="24" fill="#FBBF24"/>
+      <circle cx="0" cy="0" r="11" fill="#0F1E36"/>
+    </g>
+
+    <!-- Interlocking Teal Gear -->
+    <g transform="translate(1038,314)">
+      <circle cx="0" cy="0" r="22" fill="#0D9488" stroke="#0F1E36" stroke-width="2"/>
+      <g fill="#0D9488" stroke="#0F1E36" stroke-width="1.8">
+        <rect x="-5" y="-30" width="10" height="10" rx="2"/>
+        <rect x="-5" y="20" width="10" height="10" rx="2"/>
+        <rect x="-30" y="-5" width="10" height="10" rx="2"/>
+        <rect x="20" y="-5" width="10" height="10" rx="2"/>
+        <rect x="-5" y="-30" width="10" height="10" rx="2" transform="rotate(45)"/>
+        <rect x="-5" y="20" width="10" height="10" rx="2" transform="rotate(45)"/>
+        <rect x="-30" y="-5" width="10" height="10" rx="2" transform="rotate(45)"/>
+        <rect x="20" y="-5" width="10" height="10" rx="2" transform="rotate(45)"/>
+      </g>
+      <circle cx="0" cy="0" r="14" fill="#CCFBF1"/>
+      <circle cx="0" cy="0" r="6" fill="#0F1E36"/>
+    </g>
+
+    <!-- Hexagonal Database / API Module -->
+    <polygon points="1116,320 1148,338 1148,374 1116,392 1084,374 1084,338" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="1116" cy="346" rx="18" ry="6" fill="#14B8A6"/>
+    <path d="M 1098 346 L 1098 366 A 18 6 0 0 0 1134 366 L 1134 346" fill="none" stroke="#14B8A6" stroke-width="2.5"/>
+    <path d="M 1098 356 A 18 6 0 0 0 1134 356" fill="none" stroke="#FEF3C7" stroke-width="1.5"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- LOWER-RIGHT: REAL-WORLD USERS TERRACE                              -->
+  <!-- ================================================================== -->
+  <g filter="url(#softDrop)">
+    <!-- Sunlit Terrace Platform -->
+    <rect x="984" y="496" width="254" height="18" rx="4" fill="#0F1E36"/>
+    <rect x="996" y="514" width="230" height="104" rx="4" fill="#FAF8F5" stroke="#475569" stroke-width="2"/>
+    <rect x="1012" y="528" width="198" height="76" rx="4" fill="#E6F4F2"/>
+
+    <!-- User 1 (Teal outfit, holding glowing tablet) -->
+    <g transform="translate(1038,448)">
+      <circle cx="0" cy="-26" r="14" fill="#E6B89C"/>
+      <path d="M -14 -28 C -14 -44 14 -44 14 -28 Z" fill="#0F1E36"/>
+      <path d="M -16 -8 C -16 -16 16 -16 16 -8 L 20 48 L -20 48 Z" fill="#0D9488"/>
+      <!-- Glowing Tablet -->
+      <rect x="12" y="4" width="24" height="18" rx="3" fill="#0F1E36" stroke="#FBBF24" stroke-width="2"/>
+      <rect x="16" y="8" width="16" height="10" rx="1.5" fill="#FEF3C7"/>
+    </g>
+
+    <!-- User 2 (Coral jacket, celebrating / waving) -->
+    <g transform="translate(1112,442)">
+      <circle cx="0" cy="-28" r="15" fill="#D49A74"/>
+      <path d="M -15 -30 C -14 -48 16 -46 15 -28 Z" fill="#0F1E36"/>
+      <path d="M -17 -8 C -17 -16 17 -16 17 -8 L 21 54 L -21 54 Z" fill="#E05A47"/>
+      <path d="M 14 2 L 32 -18" stroke="#E05A47" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="34" cy="-20" r="5" fill="#D49A74"/>
+    </g>
+
+    <!-- User 3 (Navy coat, holding phone/card) -->
+    <g transform="translate(1182,450)">
+      <circle cx="0" cy="-26" r="14" fill="#F2C6A0"/>
+      <path d="M -14 -26 C -16 -44 16 -44 14 -26 Z" fill="#475569"/>
+      <path d="M -15 -8 C -15 -16 15 -16 15 -8 L 19 46 L -19 46 Z" fill="#1E3A5F"/>
+      <rect x="-24" y="6" width="16" height="22" rx="3" fill="#D97706" stroke="#FAF8F5" stroke-width="1.5"/>
+    </g>
+
+    <!-- Floating Golden Spark Stars above Users (Delight / Value) -->
+    <g fill="#D97706">
+      <polygon points="1076,386 1080,396 1090,400 1080,404 1076,414 1072,404 1062,400 1072,396"/>
+      <polygon points="1152,394 1155,401 1162,404 1155,407 1152,414 1149,407 1142,404 1149,401" fill="#0D9488"/>
+      <circle cx="1114" cy="378" r="4.5" fill="#E05A47"/>
+    </g>
+  </g>
+
+  <!-- Subtle Warm Paper Grain Overlay -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5" filter="url(#paperGrain21a)" opacity="0.45" pointer-events="none"/>
+</svg>

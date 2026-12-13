@@ -1,0 +1,35 @@
+{
+  "letter": "O",
+  "slug": "appendix-o-thought-leadership-content-planner",
+  "title": "Thought Leadership Content Planner",
+  "status": "complete",
+  "wordCount": 1495,
+  "estimatedMinutes": 60,
+  "linkedChapters": [
+    25,
+    28,
+    30
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3: Cognitive Depth",
+    "L4: Human Judgment",
+    "L5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "4. Demonstrate",
+    "5. Connect"
+  ],
+  "interactiveToolType": "thought-leadership-planner",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of two sailboats sailing side by side in a supportive flotilla across sunlit ocean water, exchanging golden compass medallions and shared wind charts in reciprocal mentorship">
+  <defs>
+    <!-- Morning Sky Gradients -->
+    <linearGradient id="skyHorizon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8F1F2"/>
+      <stop offset="32%" stop-color="#FAF8F5"/>
+      <stop offset="68%" stop-color="#FBE8C8"/>
+      <stop offset="100%" stop-color="#F5C78E"/>
+    </linearGradient>
+
+    <radialGradient id="morningSun" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="1"/>
+      <stop offset="28%" stop-color="#FDE68A" stop-opacity="0.88"/>
+      <stop offset="62%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ocean Water Gradients -->
+    <linearGradient id="seaDeep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E4D5C"/>
+      <stop offset="35%" stop-color="#14394E"/>
+      <stop offset="72%" stop-color="#0F2640"/>
+      <stop offset="100%" stop-color="#0A172B"/>
+    </linearGradient>
+
+    <linearGradient id="sunPathWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#FDE68A" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sail Gradients -->
+    <linearGradient id="sailCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E7DAC6"/>
+    </linearGradient>
+
+    <linearGradient id="sailAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="sailTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+
+    <linearGradient id="sailCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F28A7B"/>
+      <stop offset="60%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#B93B2A"/>
+    </linearGradient>
+
+    <!-- Boat Hull Gradients -->
+    <linearGradient id="hullNavy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="55%" stop-color="#193254"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="hullTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+
+    <radialGradient id="exchangeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.96"/>
+      <stop offset="40%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="boatShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#071120" flood-opacity="0.35"/>
+    </filter>
+
+    <filter id="warmHalo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip2">
+      <rect x="20" y="20" width="1240" height="680" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Editorial Paper Mat -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5"/>
+
+  <g clip-path="url(#frameClip2)">
+    <!-- Sky Layer -->
+    <rect x="20" y="20" width="1240" height="410" fill="url(#skyHorizon)"/>
+    <rect x="20" y="20" width="1240" height="420" fill="url(#morningSun)"/>
+
+    <!-- Subtle Editorial Nautical Chart Lines & Wind Arcs in Sky -->
+    <g fill="none" stroke="#D97706" stroke-width="1.2" opacity="0.18">
+      <circle cx="640" cy="360" r="190" stroke-dasharray="6 8"/>
+      <circle cx="640" cy="360" r="290" stroke-dasharray="12 10"/>
+      <path d="M 60 140 Q 320 92 640 132 T 1220 112" stroke="#0D9488" stroke-width="1.6"/>
+      <path d="M 90 198 Q 380 156 680 192 T 1210 176" stroke="#D97706" stroke-width="1.4"/>
+      <path d="M 40 258 Q 300 228 600 254 T 1240 238" stroke="#475569" stroke-width="1.1"/>
+    </g>
+
+    <!-- Soft Layered Geometric Cloud Bands -->
+    <g fill="#FFFFFF" opacity="0.58">
+      <path d="M 110 120 Q 150 96 196 112 Q 232 98 272 118 Q 304 114 316 128 L 96 128 Z"/>
+      <path d="M 936 108 Q 982 82 1034 98 Q 1080 86 1124 106 Q 1152 106 1168 120 L 920 120 Z"/>
+      <path d="M 540 84 Q 584 68 628 80 Q 666 70 704 86 L 526 86 Z" opacity="0.72"/>
+    </g>
+
+    <!-- Radiant Rising Sun Disc on Horizon -->
+    <circle cx="640" cy="396" r="68" fill="#FFFBEB" opacity="0.95"/>
+    <circle cx="640" cy="396" r="88" fill="#FDE68A" opacity="0.34"/>
+
+    <!-- Distant Flotilla Companion Sails on Horizon (Angela Duckworth's Flotilla) -->
+    <g opacity="0.58">
+      <!-- Far Left Companion Sailboat -->
+      <path d="M 132 414 L 164 414 L 158 422 L 138 422 Z" fill="#0F1E36"/>
+      <path d="M 148 370 Q 160 392 158 412 L 148 412 Z" fill="#FAF8F5"/>
+      <path d="M 146 382 Q 136 398 136 412 L 146 412 Z" fill="#0D9488"/>
+
+      <!-- Mid-Left Distant Sailboat -->
+      <path d="M 224 418 L 250 418 L 245 424 L 229 424 Z" fill="#475569"/>
+      <path d="M 237 386 Q 246 402 245 416 L 237 416 Z" fill="#FDE68A"/>
+
+      <!-- Far Right Companion Sailboat -->
+      <path d="M 1094 414 L 1130 414 L 1124 422 L 1100 422 Z" fill="#0F1E36"/>
+      <path d="M 1112 366 Q 1124 390 1123 412 L 1112 412 Z" fill="#FAF8F5"/>
+      <path d="M 1110 380 Q 1099 396 1099 412 L 1110 412 Z" fill="#E05A47"/>
+
+      <!-- Mid-Right Distant Sailboat -->
+      <path d="M 1012 418 L 1038 418 L 1033 424 L 1017 424 Z" fill="#475569"/>
+      <path d="M 1025 384 Q 1034 400 1033 416 L 1025 416 Z" fill="#FAF8F5"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- SUNLIT OPEN OCEAN WATER PLANES                                   -->
+    <!-- ================================================================ -->
+    <rect x="20" y="422" width="1240" height="278" fill="url(#seaDeep)"/>
+
+    <!-- Golden Sunlight Reflection Path on Water -->
+    <polygon points="560,422 720,422 860,700 420,700" fill="url(#sunPathWater)"/>
+
+    <!-- Geometric Layered Wave Ribbons (Monocle/HBR Editorial Style) -->
+    <path d="M 20 452 Q 180 436 340 452 T 660 452 T 980 452 T 1260 452 L 1260 486 L 20 486 Z" fill="#0D9488" opacity="0.28"/>
+    <path d="M 20 502 Q 210 484 400 502 T 780 502 T 1160 502 L 1260 502 L 1260 546 L 20 546 Z" fill="#1E4B63" opacity="0.46"/>
+    <path d="M 20 562 Q 190 544 380 562 T 760 562 T 1140 562 L 1260 562 L 1260 618 L 20 618 Z" fill="#0F1E36" opacity="0.62"/>
+    <path d="M 20 628 Q 220 610 440 628 T 880 628 T 1260 628 L 1260 700 L 20 700 Z" fill="#091323" opacity="0.72"/>
+
+    <!-- Shimmering Gold Horizon Water Highlights -->
+    <g stroke="#FDE68A" stroke-linecap="round" opacity="0.65">
+      <line x1="590" y1="436" x2="690" y2="436" stroke-width="3"/>
+      <line x1="564" y1="452" x2="716" y2="452" stroke-width="2.5"/>
+      <line x1="582" y1="470" x2="698" y2="470" stroke-width="2"/>
+      <line x1="548" y1="490" x2="732" y2="490" stroke-width="1.8" opacity="0.5"/>
+      <line x1="592" y1="516" x2="688" y2="516" stroke-width="1.5" opacity="0.4"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- LEFT SAILBOAT: SEASONED NAVIGATOR VESSEL (NAVY, CREAM & TEAL)    -->
+    <!-- ================================================================ -->
+    <g filter="url(#boatShadow)">
+      <!-- Water Reflection Below Left Boat -->
+      <ellipse cx="385" cy="586" rx="164" ry="16" fill="#071120" opacity="0.48"/>
+      <path d="M 218 578 Q 385 596 552 578" fill="none" stroke="#5EEAD4" stroke-width="2.2" opacity="0.45"/>
+
+      <!-- Mast & Boom -->
+      <line x1="382" y1="158" x2="382" y2="514" stroke="#0F1E36" stroke-width="6.5" stroke-linecap="round"/>
+      <line x1="382" y1="484" x2="520" y2="472" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+      <!-- Rigging Lines -->
+      <line x1="382" y1="168" x2="232" y2="514" stroke="#475569" stroke-width="1.4" opacity="0.7"/>
+      <line x1="382" y1="168" x2="536" y2="516" stroke="#475569" stroke-width="1.4" opacity="0.7"/>
+
+      <!-- Tall Mainsail (Cream with Subtle Golden Compass Rose Emblem) -->
+      <path d="M 386 172 Q 496 292 518 470 L 386 480 Z" fill="url(#sailCream)" stroke="#D8C7AE" stroke-width="1.5"/>
+      <!-- Subtle Brass Nautical Compass Motif on Mainsail -->
+      <g opacity="0.42" stroke="#D97706" fill="none" stroke-width="1.6">
+        <circle cx="436" cy="362" r="34"/>
+        <circle cx="436" cy="362" r="18" stroke-dasharray="3 3"/>
+        <polygon points="436,330 442,356 468,362 442,368 436,394 430,368 404,362 430,356" fill="#D97706" opacity="0.55"/>
+      </g>
+      <!-- Amber Trim Band along Mainsail Foot -->
+      <path d="M 386 458 L 515 449 L 518 470 L 386 480 Z" fill="#D97706" opacity="0.88"/>
+
+      <!-- Front Jib Sail (Ocean Teal) -->
+      <path d="M 374 196 Q 290 330 246 492 L 374 482 Z" fill="url(#sailTeal)"/>
+      <path d="M 374 466 L 250 476 L 246 492 L 374 482 Z" fill="#0F1E36" opacity="0.45"/>
+
+      <!-- Pennant Flag at Masthead -->
+      <polygon points="382,156 418,164 382,174" fill="#E05A47"/>
+
+      <!-- Stylized Sailor on Left Vessel (Leaning Toward Companion Boat) -->
+      <g>
+        <!-- Torso in Warm Amber Coat -->
+        <path d="M 462 516 C 464 494 476 488 486 494 L 494 516 Z" fill="#D97706"/>
+        <!-- Extended Arm Passing Compass Note -->
+        <path d="M 484 498 Q 508 490 526 484" fill="none" stroke="#D97706" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Head -->
+        <circle cx="480" cy="480" r="10.5" fill="#C98F63"/>
+        <path d="M 470 478 Q 478 466 490 476 Z" fill="#0F1E36"/>
+      </g>
+
+      <!-- Hull (Sleek Midnight Navy with Brass Shear Stripe & Cream Deck) -->
+      <path d="M 218 514 L 548 514 L 516 574 Q 382 586 254 572 Z" fill="url(#hullNavy)"/>
+      <path d="M 225 526 L 542 526 L 537 534 L 230 534 Z" fill="#D97706"/>
+      <path d="M 218 514 L 548 514 L 544 521 L 222 521 Z" fill="#FAF8F5"/>
+      <!-- Portholes -->
+      <circle cx="326" cy="548" r="6" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.5"/>
+      <circle cx="378" cy="550" r="6" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.5"/>
+      <circle cx="430" cy="548" r="6" fill="#FDE68A" stroke="#0F1E36" stroke-width="1.5"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- RIGHT SAILBOAT: CO-NAVIGATOR VESSEL (TEAL, AMBER & CORAL)        -->
+    <!-- ================================================================ -->
+    <g filter="url(#boatShadow)">
+      <!-- Water Reflection Below Right Boat -->
+      <ellipse cx="900" cy="586" rx="160" ry="16" fill="#071120" opacity="0.48"/>
+      <path d="M 738 578 Q 900 596 1062 578" fill="none" stroke="#FDE68A" stroke-width="2.2" opacity="0.45"/>
+
+      <!-- Mast & Boom -->
+      <line x1="896" y1="176" x2="896" y2="514" stroke="#0F1E36" stroke-width="6.5" stroke-linecap="round"/>
+      <line x1="896" y1="484" x2="1032" y2="472" stroke="#E05A47" stroke-width="5" stroke-linecap="round"/>
+      <!-- Rigging Lines -->
+      <line x1="896" y1="184" x2="748" y2="514" stroke="#475569" stroke-width="1.4" opacity="0.7"/>
+      <line x1="896" y1="184" x2="1044" y2="516" stroke="#475569" stroke-width="1.4" opacity="0.7"/>
+
+      <!-- Tall Mainsail (Luminous Warm Amber & Cream) -->
+      <path d="M 900 188 Q 1006 300 1030 470 L 900 480 Z" fill="url(#sailAmber)" stroke="#D97706" stroke-width="1.2"/>
+      <!-- Geometric Wind Wave Emblem on Right Mainsail -->
+      <g fill="none" stroke="#FAF8F5" stroke-width="2.6" opacity="0.72" stroke-linecap="round">
+        <path d="M 918 352 Q 954 332 988 352"/>
+        <path d="M 918 374 Q 958 354 996 374"/>
+        <path d="M 918 396 Q 960 376 1004 396"/>
+      </g>
+      <!-- Navy Trim Band -->
+      <path d="M 900 458 L 1026 449 L 1030 470 L 900 480 Z" fill="#0F1E36" opacity="0.88"/>
+
+      <!-- Front Jib Sail (Warm Cream with Coral Accent) -->
+      <path d="M 888 210 Q 804 336 762 492 L 888 482 Z" fill="url(#sailCream)" stroke="#E5D5BE" stroke-width="1.4"/>
+      <path d="M 888 462 L 767 472 L 762 492 L 888 482 Z" fill="url(#sailCoral)"/>
+
+      <!-- Pennant Flag at Masthead -->
+      <polygon points="896,174 932,182 896,192" fill="#0D9488"/>
+
+      <!-- Stylized Sailor on Right Vessel (Reaching Back With Wind Chart) -->
+      <g>
+        <!-- Torso in Midnight Navy Coat -->
+        <path d="M 812 516 C 804 494 794 488 784 494 L 776 516 Z" fill="#0F1E36"/>
+        <!-- Extended Arm Passing Wind Chart Back -->
+        <path d="M 788 498 Q 764 490 746 482" fill="none" stroke="#0F1E36" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Head -->
+        <circle cx="792" cy="480" r="10.5" fill="#8C5A3C"/>
+        <path d="M 782 476 Q 792 464 802 478 Z" fill="#E05A47"/>
+      </g>
+
+      <!-- Hull (Crisp Ocean Teal with Coral Stripe & Cream Deck) -->
+      <path d="M 736 514 L 1060 514 L 1028 574 Q 896 586 770 572 Z" fill="url(#hullTeal)"/>
+      <path d="M 743 526 L 1054 526 L 1049 534 L 748 534 Z" fill="#E05A47"/>
+      <path d="M 736 514 L 1060 514 L 1056 521 L 740 521 Z" fill="#FAF8F5"/>
+      <!-- Portholes -->
+      <circle cx="842" cy="548" r="6" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+      <circle cx="894" cy="550" r="6" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+      <circle cx="946" cy="548" r="6" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- RECIPROCAL EXCHANGE BETWEEN BOATS: COMPASS NOTES & WIND CHARTS   -->
+    <!-- ================================================================ -->
+    <g>
+      <!-- Central Warm Glow Halo -->
+      <circle cx="640" cy="422" r="96" fill="url(#exchangeGlow)"/>
+
+      <!-- Upper Arc: Left Boat -> Right Boat (Golden Compass & Insight) -->
+      <path d="M 526 462 Q 640 318 752 436" fill="none" stroke="#FDE68A" stroke-width="3.5" stroke-dasharray="8 6" filter="url(#warmHalo)"/>
+      <!-- Arrowhead pointing right -->
+      <polygon points="758,442 742,438 750,425" fill="#FDE68A"/>
+
+      <!-- Lower Arc: Right Boat -> Left Boat (Shared Wind Chart & Fresh Perspective) -->
+      <path d="M 748 486 Q 638 548 530 492" fill="none" stroke="#5EEAD4" stroke-width="3.2" stroke-dasharray="8 6" filter="url(#warmHalo)"/>
+      <!-- Arrowhead pointing left -->
+      <polygon points="522,488 538,487 532,501" fill="#5EEAD4"/>
+
+      <!-- Floating Brass Compass Medallion on Upper Arc -->
+      <g transform="translate(640, 366)">
+        <circle cx="0" cy="0" r="24" fill="#0F1E36" stroke="#FDE68A" stroke-width="3"/>
+        <circle cx="0" cy="0" r="17" fill="#FAF8F5"/>
+        <polygon points="0,-13 4,-3 13,0 4,3 0,13 -4,3 -13,0 -4,-3" fill="#D97706"/>
+        <polygon points="0,-13 4,-3 0,0 -4,-3" fill="#E05A47"/>
+        <circle cx="0" cy="0" r="3" fill="#0F1E36"/>
+      </g>
+
+      <!-- Floating Folded Golden Compass Note (Left-Center) -->
+      <g transform="translate(576, 408) rotate(-18)">
+        <rect x="-18" y="-13" width="36" height="26" rx="4" fill="#FAF8F5" stroke="#D97706" stroke-width="2"/>
+        <path d="M -18 -11 L 0 2 L 18 -11" fill="none" stroke="#D97706" stroke-width="1.8"/>
+        <circle cx="0" cy="2" r="4" fill="#E05A47"/>
+      </g>
+
+      <!-- Floating Unfurled Shared Wind Chart Scroll on Lower Arc -->
+      <g transform="translate(640, 506) rotate(4)">
+        <rect x="-34" y="-17" width="68" height="34" rx="5" fill="#FFFBEB" stroke="#0D9488" stroke-width="2.2"/>
+        <!-- Scroll Rods -->
+        <rect x="-38" y="-20" width="7" height="40" rx="3" fill="#D97706"/>
+        <rect x="31" y="-20" width="7" height="40" rx="3" fill="#D97706"/>
+        <!-- Stylized Wind Arrows Inside Scroll -->
+        <path d="M -22 -6 Q -6 -12 8 -6 T 24 -6" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round"/>
+        <path d="M -22 3 Q -4 -3 10 3 T 24 3" fill="none" stroke="#0F1E36" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M -16 10 Q 0 6 16 10" fill="none" stroke="#E05A47" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Floating Paper Folded Note (Right-Center) -->
+      <g transform="translate(706, 412) rotate(16)">
+        <rect x="-16" y="-12" width="32" height="24" rx="4" fill="#FAF8F5" stroke="#0D9488" stroke-width="2"/>
+        <line x1="-10" y1="-4" x2="10" y2="-4" stroke="#0F1E36" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="-10" y1="3" x2="6" y2="3" stroke="#D97706" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Foreground Crisp Wave Crest Accents & Sparkling Wake -->
+    <g fill="none" stroke="#FAF8F5" stroke-width="2" stroke-linecap="round" opacity="0.34">
+      <path d="M 164 606 Q 212 596 260 606"/>
+      <path d="M 432 632 Q 492 622 552 632"/>
+      <path d="M 744 636 Q 804 626 864 636"/>
+      <path d="M 980 604 Q 1034 594 1088 604"/>
+    </g>
+
+    <!-- Subtle Editorial Corner Registration Marks -->
+    <g stroke="#0F1E36" stroke-width="1.5" fill="none" opacity="0.22">
+      <path d="M 38 62 L 38 38 L 62 38"/>
+      <path d="M 1242 62 L 1242 38 L 1218 38"/>
+      <path d="M 38 658 L 38 682 L 62 682"/>
+      <path d="M 1242 658 L 1242 682 L 1218 682"/>
+    </g>
+  </g>
+
+  <!-- Crisp Editorial Frame Border -->
+  <rect x="20" y="20" width="1240" height="680" rx="16" fill="none" stroke="#0F1E36" stroke-width="1.5" opacity="0.18"/>
+</svg>

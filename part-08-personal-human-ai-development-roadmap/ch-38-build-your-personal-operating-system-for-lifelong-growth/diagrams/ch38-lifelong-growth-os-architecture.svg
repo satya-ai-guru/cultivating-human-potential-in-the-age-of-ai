@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#0F1E36" stroke-width="1.2" stroke-opacity="0.18"/>
+
+  <!-- Header Section -->
+  <rect x="34" y="28" width="174" height="22" rx="11" fill="#0F1E36"/>
+  <text x="121" y="43" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#FAF8F5">CHAPTER 38 BLUEPRINT</text>
+
+  <text x="34" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F1E36">The Lifelong Growth Operating System (6-Module Architecture)</text>
+  <text x="34" y="97" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569">Built for 10–30 year human capability compounding — distinct from Ch. 22's daily task-productivity stack</text>
+
+  <!-- Top-Right Distinction Pill -->
+  <rect x="826" y="30" width="260" height="56" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="826" y="30" width="6" height="56" rx="3" fill="#0D9488"/>
+  <text x="844" y="49" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F1E36">WHY AN OS, NOT RESOLUTIONS?</text>
+  <text x="844" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">WEF 2025: 39%–40% core skills shift by 2030;</text>
+  <text x="844" y="80" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">59% of workers need reskilling.</text>
+
+  <!-- Central Connecting Backbone Strip between Row 1 and Row 2 -->
+  <rect x="34" y="294" width="1052" height="36" rx="18" fill="#0F1E36"/>
+  <text x="560" y="316" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6" fill="#FAF8F5">COMPOUNDING ENGINE:  HUMAN-AI CAPABILITY STACK (L1–L5)  ×  OPPORTUNITY FLYWHEEL (LEARN → THINK → BUILD → SHOW → CONNECT → CREATE)</text>
+
+  <!-- ================= ROW 1: INPUT, SYNTHESIS & PRACTICE (Modules 1-3) ================= -->
+  <!-- Module 1: Personal Learning Rhythm -->
+  <g transform="translate(34, 118)">
+    <rect x="0" y="0" width="328" height="154" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#0D9488"/>
+    <rect x="0" y="20" width="328" height="14" fill="#0D9488"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">01 · PERSONAL LEARNING RHYTHM</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5" fill-opacity="0.9">DAILY</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: 20–30 min human-first study</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Curated primary sources over social feeds</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Stable daily cue (Lally 2009: 66-day curve)</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Protects L1 AI Literacy &amp; L3 Cognitive Depth</text>
+
+    <rect x="16" y="126" width="296" height="20" rx="5" fill="#F0FDFA"/>
+    <text x="26" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0D9488">Flywheel Stage 1: Learn Deeply</text>
+  </g>
+
+  <!-- Arrow M1 -> M2 -->
+  <line x1="364" y1="195" x2="392" y2="195" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+
+  <!-- Module 2: Knowledge Repository & Idea Journal -->
+  <g transform="translate(396, 118)">
+    <rect x="0" y="0" width="328" height="154" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#0F1E36"/>
+    <rect x="0" y="20" width="328" height="14" fill="#0F1E36"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">02 · IDEA JOURNAL &amp; VAULT</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">CAPTURE</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: Capture → Distill → Connect</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• One plain searchable home (notes / notebook)</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Log original questions, friction &amp; hypotheses</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Write in your own words before asking AI</text>
+
+    <rect x="16" y="126" width="296" height="20" rx="5" fill="#F1F5F9"/>
+    <text x="26" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F1E36">Flywheel Stage 2: Think Critically</text>
+  </g>
+
+  <!-- Arrow M2 -> M3 -->
+  <line x1="726" y1="195" x2="754" y2="195" stroke="#D97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Module 3: Deliberate Practice Engine -->
+  <g transform="translate(758, 118)">
+    <rect x="0" y="0" width="328" height="154" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#D97706"/>
+    <rect x="0" y="20" width="328" height="14" fill="#D97706"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">03 · DELIBERATE PRACTICE ENGINE</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">WEEKLY</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: 45–60 min stretch drill + feedback</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Push just past comfort zone (Ericsson, Peak)</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Avoid "1 year of experience repeated 20×"</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Builds L2 Orchestration &amp; L4 Human Judgment</text>
+
+    <rect x="16" y="126" width="296" height="20" rx="5" fill="#FFFBEB"/>
+    <text x="26" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#B45309">Flywheel Stage 3: Build &amp; Refine Craft</text>
+  </g>
+
+  <!-- Vertical Connectors Row 1 <-> Center Engine <-> Row 2 -->
+  <line x1="198" y1="272" x2="198" y2="292" stroke="#0D9488" stroke-width="2"/>
+  <line x1="560" y1="272" x2="560" y2="292" stroke="#0F1E36" stroke-width="2"/>
+  <line x1="922" y1="272" x2="922" y2="292" stroke="#D97706" stroke-width="2"/>
+  <line x1="198" y1="330" x2="198" y2="350" stroke="#E05A47" stroke-width="2"/>
+  <line x1="560" y1="330" x2="560" y2="350" stroke="#0D9488" stroke-width="2"/>
+  <line x1="922" y1="330" x2="922" y2="350" stroke="#0F1E36" stroke-width="2"/>
+
+  <!-- ================= ROW 2: PROOF, RELATIONSHIPS & RENEWAL (Modules 4-6) ================= -->
+  <!-- Module 4: Portfolio Development Pipeline -->
+  <g transform="translate(34, 352)">
+    <rect x="0" y="0" width="328" height="158" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#E05A47"/>
+    <rect x="0" y="20" width="328" height="14" fill="#E05A47"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">04 · PORTFOLIO PIPELINE</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">QUARTERLY</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: Spark → Prototype → Public Proof</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Promote 1 Idea Journal spark per quarter</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Ship 1 case study, tool, essay, or 3-min demo</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Keeps evidence current before you need it</text>
+
+    <rect x="16" y="128" width="296" height="20" rx="5" fill="#FEF2F2"/>
+    <text x="26" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C2410C">Flywheel Stage 4: Demonstrate Capability</text>
+  </g>
+
+  <!-- Arrow M4 -> M5 -->
+  <line x1="364" y1="431" x2="392" y2="431" stroke="#E05A47" stroke-width="2.2" marker-end="url(#arrowCoral)"/>
+
+  <!-- Module 5: Mentorship & Relationship CRM -->
+  <g transform="translate(396, 352)">
+    <rect x="0" y="0" width="328" height="158" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#0D9488"/>
+    <rect x="0" y="20" width="328" height="14" fill="#0D9488"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">05 · MENTORSHIP &amp; RELATIONSHIPS</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">MONTHLY</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: Warm human-first cadence</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• 3 genuine "no-ask" notes / thank-yous monthly</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Bidirectional circles: mentors, peers, mentees</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• AARP 2026: 86% say mentorship is vital</text>
+
+    <rect x="16" y="128" width="296" height="20" rx="5" fill="#F0FDFA"/>
+    <text x="26" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0D9488">Flywheel Stage 5: Connect &amp; Lift Others</text>
+  </g>
+
+  <!-- Arrow M5 -> M6 -->
+  <line x1="726" y1="431" x2="754" y2="431" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <!-- Module 6: Monthly Review, Goals & Identity Update -->
+  <g transform="translate(758, 352)">
+    <rect x="0" y="0" width="328" height="158" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="0" y="0" width="328" height="34" rx="10" fill="#0F1E36"/>
+    <rect x="0" y="20" width="328" height="14" fill="#0F1E36"/>
+    <text x="16" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">06 · REVIEW, GOALS &amp; IDENTITY LOOP</text>
+    <text x="312" y="21" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">GOVERN</text>
+
+    <text x="16" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Anchor: 60-Min Monthly Capability Review</text>
+    <text x="16" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Log meaningful wins (Amabile Progress Principle)</text>
+    <text x="16" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Rebalance personal + professional L1–L5 goals</text>
+    <text x="16" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">• Update professional identity beyond old titles</text>
+
+    <rect x="16" y="128" width="296" height="20" rx="5" fill="#F1F5F9"/>
+    <text x="26" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F1E36">Flywheel Stage 6: Create Opportunities (L5)</text>
+  </g>
+
+  <!-- Bottom SRE Reliability Foundation Strip -->
+  <rect x="34" y="528" width="1052" height="62" rx="10" fill="#F3EFE7" stroke="#0F1E36" stroke-width="1.2" stroke-opacity="0.25"/>
+  <rect x="34" y="528" width="8" height="62" rx="4" fill="#D97706"/>
+  <text x="56" y="551" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#0F1E36">SRE RELIABILITY GUARDRAILS FOR DECADES OF GROWTH</text>
+  <text x="56" y="571" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Low-friction tools over shiny apps  ·  Graceful Degradation ("Quiet Season Mode")  ·  Human purpose before AI speed</text>
+  <line x1="782" y1="538" x2="782" y2="580" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.22"/>
+  <text x="800" y="551" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">GRATTON &amp; SCOTT (THE 100-YEAR LIFE)</text>
+  <text x="800" y="571" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#475569">No single specialization lasts a long career</text>
+</svg>

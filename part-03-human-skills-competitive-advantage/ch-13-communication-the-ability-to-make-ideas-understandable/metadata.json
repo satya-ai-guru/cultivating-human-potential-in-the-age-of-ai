@@ -1,0 +1,74 @@
+{
+  "chapterNumber": 13,
+  "partNumber": 3,
+  "partTitle": "The Human Skills That Become Your Competitive Advantage",
+  "slug": "ch-13-communication-the-ability-to-make-ideas-understandable",
+  "title": "Communication: The Ability to Make Ideas Understandable",
+  "subtitle": "Why clear thinking, answer-first structure, diagnostic listening, cross-audience translation, and an authentic human voice become your sharpest competitive edge in an age of abundant synthetic prose",
+  "status": "complete",
+  "wordCount": 2787,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When AI makes fluent generic prose abundant and cheap, how do humans build clear thinking, translate complexity across audiences, listen deeply, and sharpen communication without losing their authentic voice?",
+  "capabilityStackLayers": [
+    "Level 3: Systems & Problem Thinking",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect"
+  ],
+  "outlineTopics": [
+    "Clear thinking and clear communication.",
+    "Writing as a tool for thinking.",
+    "Structured storytelling and explaining complex ideas simply.",
+    "Executive communication and persuasion through reasoning and evidence.",
+    "Listening and asking thoughtful questions.",
+    "Communicating across technical and nontechnical audiences.",
+    "Using AI to improve communication without losing your voice."
+  ],
+  "keyTakeaways": [
+    "Clear communication begins with clear thinking: as William Zinsser taught in On Writing Well (1976), 'Writing is thinking on paper' and 'Clear thinking becomes clear writing; one can't exist without the other.'",
+    "AI creates the fluency paradox: MIT's Noy & Zhang (Science, 2023) showed ChatGPT cuts writing time by 40% and boosts baseline quality by 18%, commoditizing generic drafts while elevating original argument, voice, editing, and verification.",
+    "Outsourcing Draft 1 creates cognitive debt: the 2025 MIT Media Lab EEG study found 83% of LLM-assisted writers could not quote from the essay they had just written, underscoring why humans must think and outline unaided first.",
+    "Market demand for human clarity is surging: 91% of L&D leaders emphasize human skills, C-suite human skills grew 31% since 2018 (LinkedIn 2025), communication remains the #1 cross-role competency, and 70% of NACE 2026 employers screen graduates on skills-based written and verbal clarity.",
+    "Combining Barbara Minto's Answer-First Pyramid Principle, the Technical-to-Non-Technical Translation Bridge, diagnostic listening, and the 5-Step Voice-Preserving Writing Loop turns clarity into visible career proof."
+  ],
+  "featuredQuote": {
+    "text": "Clear thinking becomes clear writing; one can't exist without the other.",
+    "author": "William Zinsser",
+    "source": "On Writing Well (1976)"
+  },
+  "tags": [
+    "communication",
+    "clear-thinking",
+    "writing-as-thinking",
+    "pyramid-principle",
+    "executive-communication",
+    "structured-storytelling",
+    "active-listening",
+    "technical-translation",
+    "authentic-voice",
+    "cognitive-debt",
+    "capability-stack-level-3",
+    "flywheel-stage-4",
+    "part-3-opener"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch13-hero-clarity-bridge.png",
+      "images/ch13-concept-authentic-voice.png",
+      "images/ch13-hero-clarity-bridge.svg",
+      "images/ch13-concept-authentic-voice.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch13-pyramid-and-translation-architecture.svg",
+      "diagrams/ch13-voice-preserving-ai-writing-loop.svg"
+    ]
+  }
+}

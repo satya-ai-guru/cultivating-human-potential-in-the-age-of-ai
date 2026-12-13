@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="6-Step Problem-to-Product Builder Loop cycling from Spot Real Friction through Scope 1-Feature MVP Spec, AI-Assisted Build with Git Commits, Test and Security-Scan Everything, Deploy Live URL, and Capture User Feedback and Publish Case Study">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #0D9488; }
+      .title { font-size: 20.5px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 12px; font-weight: 400; fill: #475569; }
+      .step-badge { font-size: 9.5px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .step-title { font-size: 14px; font-weight: 800; fill: #0F1E36; }
+      .step-title-lt { font-size: 14px; font-weight: 800; fill: #FFFFFF; }
+      .step-sub { font-size: 10.2px; font-weight: 700; fill: #0D9488; }
+      .step-sub-coral { font-size: 10.2px; font-weight: 700; fill: #E05A47; }
+      .step-sub-gold { font-size: 10.2px; font-weight: 700; fill: #FBBF24; }
+      .bullet { font-size: 10.4px; font-weight: 500; fill: #334155; }
+      .bullet-lt { font-size: 10.4px; font-weight: 500; fill: #E2E8F0; }
+      .gate-lbl { font-size: 9.2px; font-weight: 800; fill: #0F1E36; }
+      .loop-lbl { font-size: 9.6px; font-weight: 800; fill: #B45309; }
+      .footer-txt { font-size: 10.2px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar21b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="navyLoopCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#193257"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <filter id="loopShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+
+    <marker id="arrTeal21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrCoral21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+    <marker id="arrAmber21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrNavy21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar21b)"/>
+
+  <!-- Header -->
+  <text x="36" y="31" class="sans eyebrow">CHAPTER 21  •  THE 6-STEP PROBLEM-TO-PRODUCT BUILDER LOOP</text>
+  <text x="36" y="55" class="sans title">Weekend MVP Validation Loop: Ship Lean, Verify Ruthlessly, Iterate From Real Signal</text>
+  <text x="36" y="74" class="sans subtitle">Operationalizes Flywheel Stages 3 &amp; 4 (Build &amp; Demonstrate) and Eric Ries's validated-learning discipline in a repeatable 48-hour cycle</text>
+
+  <!-- ================================================================== -->
+  <!-- TOP ROW: STEPS 1 -> 2 -> 3 (y=100..286, h=186)                     -->
+  <!-- ================================================================== -->
+
+  <!-- STEP 1: SPOT REAL FRICTION (x=36..356, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="36" y="100" width="320" height="186" rx="10" fill="url(#navyLoopCard)" stroke="#D97706" stroke-width="2"/>
+    <rect x="52" y="113" width="144" height="21" rx="10.5" fill="#D97706"/>
+    <text x="124" y="127" text-anchor="middle" class="sans step-badge">STEP 1  •  DISCOVER</text>
+    <text x="340" y="127" text-anchor="end" class="sans step-sub-gold">Hours 0–4</text>
+
+    <text x="52" y="157" class="sans step-title-lt">Spot Real Friction</text>
+    <line x1="52" y1="168" x2="340" y2="168" stroke="#334155" stroke-width="1"/>
+    <text x="52" y="189" class="sans bullet-lt">• Hunt recurring manual pain (spreadsheets,</text>
+    <text x="61" y="204" class="sans bullet-lt">missed handoffs, messy forms, slow lookups)</text>
+    <text x="52" y="226" class="sans bullet-lt">• Interview 3–5 real people who feel it weekly</text>
+    <text x="52" y="248" class="sans bullet-lt">• Write a 2-sentence problem statement before</text>
+    <text x="61" y="263" class="sans bullet-lt">opening any no-code tool or IDE</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="356" y1="193" x2="394" y2="193" stroke="#0D9488" stroke-width="2.8" marker-end="url(#arrTeal21)"/>
+
+  <!-- STEP 2: SCOPE 1-FEATURE MVP SPEC (x=400..720, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="400" y="100" width="320" height="186" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="416" y="113" width="138" height="21" rx="10.5" fill="#0D9488"/>
+    <text x="485" y="127" text-anchor="middle" class="sans step-badge">STEP 2  •  SCOPE</text>
+    <text x="704" y="127" text-anchor="end" class="sans step-sub">Hours 4–8</text>
+
+    <text x="416" y="157" class="sans step-title">Scope 1-Feature MVP Spec</text>
+    <line x1="416" y1="168" x2="704" y2="168" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="416" y="189" class="sans bullet">• Cut 80% of wish-list features; ship ONE sharp</text>
+    <text x="425" y="204" class="sans bullet">end-to-end user workflow cleanly</text>
+    <text x="416" y="226" class="sans bullet">• Pick right stack: No-Code, Low-Code, or AI</text>
+    <text x="416" y="248" class="sans bullet">• Author 1-page spec.md with data model, UI</text>
+    <text x="425" y="263" class="sans bullet">states, and explicit "done" acceptance checks</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="720" y1="193" x2="758" y2="193" stroke="#0D9488" stroke-width="2.8" marker-end="url(#arrTeal21)"/>
+
+  <!-- STEP 3: AI-ASSISTED BUILD + GIT COMMITS (x=764..1084, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="764" y="100" width="320" height="186" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="780" y="113" width="138" height="21" rx="10.5" fill="#0D9488"/>
+    <text x="849" y="127" text-anchor="middle" class="sans step-badge">STEP 3  •  BUILD</text>
+    <text x="1068" y="127" text-anchor="end" class="sans step-sub">Hours 8–26</text>
+
+    <text x="780" y="157" class="sans step-title">AI-Assisted Build + Git Commits</text>
+    <line x1="780" y1="168" x2="1068" y2="168" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="780" y="189" class="sans bullet">• Build vertical slices (UI → API → DB) with AI</text>
+    <text x="789" y="204" class="sans bullet">coding assistants one feature branch at a time</text>
+    <text x="780" y="226" class="sans bullet">• Make small atomic Git commits after every</text>
+    <text x="789" y="241" class="sans bullet">working milestone for instant rollback safety</text>
+    <text x="780" y="263" class="sans bullet">• Keep secrets strictly in gitignored .env files</text>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- MIDDLE TRANSITION ZONE (y=286..348)                                -->
+  <!-- ================================================================== -->
+  <!-- Downward Arrow: Step 3 -> Step 4 (Right Side, x=924) -->
+  <line x1="924" y1="286" x2="924" y2="342" stroke="#E05A47" stroke-width="2.8" marker-end="url(#arrCoral21)"/>
+  <rect x="938" y="302" width="144" height="24" rx="12" fill="#FFF1EE" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="1010" y="317.5" text-anchor="middle" class="sans gate-lbl">PRE-SHIP QUALITY GATE</text>
+
+  <!-- Upward Feedback Arrow: Step 6 -> Step 1 (Left Side, x=196) -->
+  <line x1="196" y1="348" x2="196" y2="292" stroke="#D97706" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#arrAmber21)"/>
+  <rect x="210" y="302" width="196" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="308" y="317.5" text-anchor="middle" class="sans loop-lbl">REAL-WORLD SIGNAL → ITERATE v2</text>
+
+  <!-- Center Cycle Callout Pill -->
+  <rect x="466" y="302" width="188" height="24" rx="12" fill="#0F1E36"/>
+  <text x="560" y="317.5" text-anchor="middle" class="sans step-badge">48-HOUR SHIP CYCLE</text>
+
+  <!-- ================================================================== -->
+  <!-- BOTTOM ROW: STEPS 6 <- 5 <- 4 (y=348..534, h=186)                  -->
+  <!-- ================================================================== -->
+
+  <!-- STEP 4: TEST & SECURITY-SCAN EVERYTHING (x=764..1084, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="764" y="348" width="320" height="186" rx="10" fill="#FFF7F5" stroke="#E05A47" stroke-width="2.2"/>
+    <rect x="780" y="361" width="146" height="21" rx="10.5" fill="#E05A47"/>
+    <text x="853" y="375" text-anchor="middle" class="sans step-badge">STEP 4  •  VERIFY</text>
+    <text x="1068" y="375" text-anchor="end" class="sans step-sub-coral">Hours 26–34</text>
+
+    <text x="780" y="405" class="sans step-title">Test &amp; Security-Scan Everything</text>
+    <line x1="780" y1="416" x2="1068" y2="416" stroke="#F5C2BA" stroke-width="1"/>
+    <text x="780" y="437" class="sans bullet">• Run automated unit &amp; edge-case tests against</text>
+    <text x="789" y="452" class="sans bullet">empty, malformed, and unauthorized inputs</text>
+    <text x="780" y="474" class="sans bullet">• Run GitHub secret scanning &amp; Dependabot</text>
+    <text x="780" y="496" class="sans bullet">• Read every AI diff line-by-line; fix silent</text>
+    <text x="789" y="511" class="sans bullet">logic bugs before merging to main</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 (Right to Left) -->
+  <line x1="764" y1="441" x2="726" y2="441" stroke="#0F1E36" stroke-width="2.8" marker-end="url(#arrNavy21)"/>
+
+  <!-- STEP 5: DEPLOY LIVE URL (x=400..720, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="400" y="348" width="320" height="186" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="416" y="361" width="142" height="21" rx="10.5" fill="#0F1E36"/>
+    <text x="487" y="375" text-anchor="middle" class="sans step-badge">STEP 5  •  LAUNCH</text>
+    <text x="704" y="375" text-anchor="end" class="sans step-sub">Hours 34–40</text>
+
+    <text x="416" y="405" class="sans step-title">Deploy Live URL</text>
+    <line x1="416" y1="416" x2="704" y2="416" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="416" y="437" class="sans bullet">• Ship via Vercel, Netlify, Render, or Pages</text>
+    <text x="425" y="452" class="sans bullet">connected directly to your GitHub repo</text>
+    <text x="416" y="474" class="sans bullet">• Smoke-test production HTTPS URL on both</text>
+    <text x="425" y="489" class="sans bullet">desktop &amp; mobile with zero console errors</text>
+    <text x="416" y="511" class="sans bullet">• Hand live link to 5 target users immediately</text>
+  </g>
+
+  <!-- Arrow 5 -> 6 (Right to Left) -->
+  <line x1="400" y1="441" x2="362" y2="441" stroke="#D97706" stroke-width="2.8" marker-end="url(#arrAmber21)"/>
+
+  <!-- STEP 6: CAPTURE USER FEEDBACK & PUBLISH CASE STUDY (x=36..356, w=320) -->
+  <g filter="url(#loopShadow)">
+    <rect x="36" y="348" width="320" height="186" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+    <rect x="52" y="361" width="166" height="21" rx="10.5" fill="#D97706"/>
+    <text x="135" y="375" text-anchor="middle" class="sans step-badge">STEP 6  •  DEMONSTRATE</text>
+    <text x="340" y="375" text-anchor="end" class="sans loop-lbl">Hours 40–48</text>
+
+    <text x="52" y="405" class="sans step-title">Capture Feedback &amp; Publish Proof</text>
+    <line x1="52" y1="416" x2="340" y2="416" stroke="#FDE68A" stroke-width="1.2"/>
+    <text x="52" y="437" class="sans bullet">• Watch where users hesitate; log top 3 fixes</text>
+    <text x="52" y="459" class="sans bullet">• Ship one fast v1.1 iteration from real input</text>
+    <text x="52" y="481" class="sans bullet">• Publish clean README, architecture note &amp;</text>
+    <text x="61" y="496" class="sans bullet">2-minute demo video in your live portfolio</text>
+    <text x="52" y="517" class="sans bullet">• Feed validated signal back into Step 1 (v2)</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="36" y="556" width="1048" height="40" rx="8" fill="#0F1E36"/>
+  <text x="560" y="580" text-anchor="middle" class="sans footer-txt">Flywheel Stages 3 &amp; 4 (Build &amp; Demonstrate)  •  NACE 2026: 70% of employers use skills-based hiring  •  HBS/P&amp;G Study: AI + 1 builder matches a 2-person team</text>
+</svg>

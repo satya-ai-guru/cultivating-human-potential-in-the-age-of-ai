@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Systems Intervention Ladder adapted from Donella Meadows' 12 Leverage Points from Numbers and Parameters at the base up to Mental Models and Paradigms at the summit, paired with McKinsey State of AI 2026 data contrasting isolated task automation against end-to-end system redesign">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .rung-num { font-size: 11.5px; font-weight: 800; fill: #FFFFFF; }
+      .rung-title { font-size: 12.5px; font-weight: 800; fill: #0F1E36; }
+      .rung-title-light { font-size: 12.5px; font-weight: 800; fill: #FFFFFF; }
+      .rung-desc { font-size: 10.5px; font-weight: 500; fill: #475569; }
+      .rung-desc-light { font-size: 10.5px; font-weight: 500; fill: #E2E8F0; }
+      .pill-txt { font-size: 9.5px; font-weight: 800; letter-spacing: 0.6px; }
+      .stat-big { font-size: 28px; font-weight: 800; }
+      .stat-label { font-size: 10.8px; font-weight: 600; fill: #475569; }
+      .card-head { font-size: 12.5px; font-weight: 800; fill: #0F1E36; }
+      .card-body { font-size: 10.6px; font-weight: 500; fill: #334155; }
+      .axis-lbl { font-size: 10.2px; font-weight: 800; letter-spacing: 1.2px; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar17a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="leverageAxis" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="45%" stop-color="#0D9488"/>
+      <stop offset="78%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+
+    <linearGradient id="summitRung" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+
+    <filter id="cardShadow17a" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar17a)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 17  •  SYSTEMS LEVERAGE &amp; INTERVENTION HIERARCHY</text>
+  <text x="40" y="61" class="font-sans title">The Systems Intervention Ladder: Where Small Shifts Create Big Change</text>
+  <text x="40" y="81" class="font-sans subtitle">Adapted from Donella H. Meadows' 12 Leverage Points (1999) — why redesigning goals, rules, and loops beats tweaking surface numbers</text>
+
+  <!-- ================================================================ -->
+  <!-- LEFT PANEL: 7-RUNG MEADOWS LEVERAGE LADDER (x=40..716, y=98..552)-->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow17a)">
+    <rect x="40" y="98" width="676" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 108 A 10 10 0 0 1 50 98 L 706 98 A 10 10 0 0 1 716 108 L 716 130 L 40 130 Z" fill="#0F1E36"/>
+    <text x="56" y="119" class="font-sans panel-badge">1. ASCENDING LEVERAGE LADDER  •  FROM SURFACE TWEAKS TO PARADIGM SHIFTS</text>
+
+    <!-- Left Vertical Leverage Gradient Arrow -->
+    <rect x="64" y="156" width="12" height="366" rx="6" fill="url(#leverageAxis)"/>
+    <polygon points="70,140 58,160 82,160" fill="#E05A47"/>
+    <text x="56" y="342" text-anchor="middle" transform="rotate(-90 56 342)" class="font-sans axis-lbl" style="fill:#475569;">INCREASING SYSTEM LEVERAGE  →</text>
+
+    <!-- RUNG 7 (TOP / HIGHEST): Mental Models & Paradigms (y=142, h=50) -->
+    <g transform="translate(94, 142)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="url(#summitRung)" stroke="#D97706" stroke-width="2"/>
+      <circle cx="24" cy="25" r="13" fill="#D97706"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">7</text>
+      <text x="48" y="21" class="font-sans rung-title-light">Mental Models &amp; Paradigms</text>
+      <text x="48" y="38" class="font-sans rung-desc-light">The shared worldview &amp; unspoken assumptions creating the entire system</text>
+      <rect x="468" y="13" width="124" height="24" rx="12" fill="#D97706"/>
+      <text x="530" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">HIGHEST LEVERAGE</text>
+    </g>
+
+    <!-- RUNG 6: System Goals (y=200, h=50) -->
+    <g transform="translate(94, 200)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+      <circle cx="24" cy="25" r="13" fill="#D97706"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">6</text>
+      <text x="48" y="21" class="font-sans rung-title">System Goals &amp; Purpose</text>
+      <text x="48" y="38" class="font-sans rung-desc">What real outcome the system optimizes (e.g., solved problems vs. ticket volume)</text>
+      <rect x="504" y="14" width="88" height="22" rx="11" fill="#B45309"/>
+      <text x="548" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">DIRECTION</text>
+    </g>
+
+    <!-- RUNG 5: System Rules & Incentives (y=258, h=50) -->
+    <g transform="translate(94, 258)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#FFEDD5" stroke="#E05A47" stroke-width="1.5"/>
+      <circle cx="24" cy="25" r="13" fill="#E05A47"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">5</text>
+      <text x="48" y="21" class="font-sans rung-title">System Rules &amp; Incentives</text>
+      <text x="48" y="38" class="font-sans rung-desc">Rewards, constraints, promotion paths &amp; boundaries governing daily behavior</text>
+      <rect x="504" y="14" width="88" height="22" rx="11" fill="#E05A47"/>
+      <text x="548" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">INCENTIVES</text>
+    </g>
+
+    <!-- RUNG 4: Information Flows (y=316, h=50) -->
+    <g transform="translate(94, 316)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+      <circle cx="24" cy="25" r="13" fill="#0D9488"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">4</text>
+      <text x="48" y="21" class="font-sans rung-title">Information Flows</text>
+      <text x="48" y="38" class="font-sans rung-desc">Who sees real-time truth &amp; operational telemetry when decisions are made</text>
+      <rect x="504" y="14" width="88" height="22" rx="11" fill="#0D9488"/>
+      <text x="548" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">VISIBILITY</text>
+    </g>
+
+    <!-- RUNG 3: Feedback Loops (y=374, h=50) -->
+    <g transform="translate(94, 374)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#ECFEFF" stroke="#0F766E" stroke-width="1.4"/>
+      <circle cx="24" cy="25" r="13" fill="#0F766E"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">3</text>
+      <text x="48" y="21" class="font-sans rung-title">Feedback Loops (Reinforcing +R &amp; Balancing B)</text>
+      <text x="48" y="38" class="font-sans rung-desc">Self-correcting guardrails (circuit breakers, error budgets) &amp; runaway spirals</text>
+      <rect x="504" y="14" width="88" height="22" rx="11" fill="#0F766E"/>
+      <text x="548" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">DYNAMICS</text>
+    </g>
+
+    <!-- RUNG 2: Buffers & Delays (y=432, h=50) -->
+    <g transform="translate(94, 432)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.3"/>
+      <circle cx="24" cy="25" r="13" fill="#475569"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">2</text>
+      <text x="48" y="21" class="font-sans rung-title">Buffers, Queues &amp; Time Delays</text>
+      <text x="48" y="38" class="font-sans rung-desc">Slack capacity, review queues &amp; lag between local actions and system impact</text>
+      <rect x="504" y="14" width="88" height="22" rx="11" fill="#475569"/>
+      <text x="548" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">FLOW LAG</text>
+    </g>
+
+    <!-- RUNG 1 (BOTTOM / LOWEST): Numbers & Parameters (y=490, h=50) -->
+    <g transform="translate(94, 490)">
+      <rect x="0" y="0" width="604" height="50" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
+      <circle cx="24" cy="25" r="13" fill="#64748B"/>
+      <text x="24" y="29" text-anchor="middle" class="font-sans rung-num">1</text>
+      <text x="48" y="21" class="font-sans rung-title">Numbers &amp; Parameters</text>
+      <text x="48" y="38" class="font-sans rung-desc">Prompt tweaks, KPI quotas, or speed patches — easiest to tweak, weakest impact</text>
+      <rect x="488" y="14" width="104" height="22" rx="11" fill="#64748B"/>
+      <text x="540" y="28.5" text-anchor="middle" class="font-sans pill-txt" style="fill:#FFFFFF;">LOW LEVERAGE</text>
+    </g>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT PANEL: THE AI SYSTEMS ROI GAP (x=736..1080, y=98..552)     -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow17a)">
+    <rect x="736" y="98" width="344" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 736 108 A 10 10 0 0 1 746 98 L 1070 98 A 10 10 0 0 1 1080 108 L 1080 130 L 736 130 Z" fill="#0D9488"/>
+    <text x="752" y="119" class="font-sans panel-badge">2. THE AI SYSTEMS GAP (MCKINSEY 2026)</text>
+
+    <!-- Top Metric Comparison Card: 89% vs 37% -->
+    <rect x="754" y="142" width="308" height="152" rx="8" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.4"/>
+    <text x="770" y="164" class="font-sans card-head">Why Isolated Task Automation Stalls</text>
+
+    <!-- Bar 1: 89% AI Adoption -->
+    <text x="770" y="188" class="font-sans stat-label">Organizations using AI regularly</text>
+    <text x="1044" y="188" text-anchor="end" class="font-sans card-head" style="fill:#0F1E36;">89%</text>
+    <rect x="770" y="195" width="274" height="13" rx="6.5" fill="#E2E8F0"/>
+    <rect x="770" y="195" width="244" height="13" rx="6.5" fill="#0F1E36"/>
+
+    <!-- Bar 2: 37% EBIT Impact -->
+    <text x="770" y="227" class="font-sans stat-label">Reporting positive enterprise EBIT impact</text>
+    <text x="1044" y="227" text-anchor="end" class="font-sans card-head" style="fill:#E05A47;">37%</text>
+    <rect x="770" y="234" width="274" height="13" rx="6.5" fill="#E2E8F0"/>
+    <rect x="770" y="234" width="101" height="13" rx="6.5" fill="#E05A47"/>
+
+    <!-- Gap Callout Line -->
+    <text x="770" y="268" class="font-sans card-body" style="fill:#991B1B; font-weight:700;">52-point gap: speeding up local tasks without</text>
+    <text x="770" y="283" class="font-sans card-body" style="fill:#991B1B; font-weight:700;">fixing handoffs, rules, or incentives.</text>
+
+    <!-- Middle Comparison Card: What the Top 6% High Performers Do -->
+    <rect x="754" y="306" width="308" height="122" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="770" y="328" class="font-sans card-head" style="fill:#0F766E;">What Top 6% AI High Performers Do</text>
+    <text x="770" y="362" class="font-sans stat-big" style="fill:#0D9488;">~75%</text>
+    <text x="854" y="349" class="font-sans card-body" style="font-weight:700; fill:#0F1E36;">Fundamentally redesign</text>
+    <text x="854" y="364" class="font-sans card-body" style="font-weight:700; fill:#0F1E36;">end-to-end workflows</text>
+    <text x="770" y="388" class="font-sans card-body">vs. ~25% of peers — climbing from Rung 1</text>
+    <text x="770" y="403" class="font-sans card-body">(parameters) to Rungs 4–6 (information flows,</text>
+    <text x="770" y="418" class="font-sans card-body">incentives, and shared system goals).</text>
+
+    <!-- Bottom Insight Card: Power & Prediction -->
+    <rect x="754" y="442" width="308" height="96" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <text x="770" y="463" class="font-sans card-head" style="fill:#92400E;">Point Solution vs. System Solution</text>
+    <text x="770" y="482" class="font-sans card-body" style="fill:#78350F;">"The biggest gains from AI rarely come from</text>
+    <text x="770" y="497" class="font-sans card-body" style="fill:#78350F;">replacing a task; they come from rebuilding the</text>
+    <text x="770" y="512" class="font-sans card-body" style="fill:#78350F;">system that makes the task valuable."</text>
+    <text x="770" y="529" class="font-sans stat-label" style="fill:#92400E; font-weight:700;">— Agrawal, Gans &amp; Goldfarb (Power &amp; Prediction)</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="40" y="566" width="1040" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="588" text-anchor="middle" class="font-sans footer-txt">CORE PRINCIPLE:  Don't just automate Rung 1 tasks faster — climb the ladder to redesign flows, feedback loops, incentives, and goals.</text>
+</svg>

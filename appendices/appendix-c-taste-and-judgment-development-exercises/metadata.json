@@ -1,0 +1,31 @@
+{
+  "letter": "C",
+  "slug": "appendix-c-taste-and-judgment-development-exercises",
+  "title": "Taste and Judgment Development Exercises",
+  "status": "complete",
+  "wordCount": 1319,
+  "estimatedMinutes": 30,
+  "linkedChapters": [6, 7, 12, 19],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L3 Cognitive Depth",
+    "L4 Human Judgment",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "interactiveToolType": "taste-critique-and-decision-journal",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

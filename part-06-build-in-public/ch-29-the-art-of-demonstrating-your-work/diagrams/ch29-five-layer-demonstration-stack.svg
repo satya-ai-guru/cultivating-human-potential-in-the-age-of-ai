@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Five-Layer Proof Demonstration Stack diagram mapping Live Working Prototype, 3-Minute Video Walkthrough, Before-and-After Outcome Metrics, Architecture and Code Docs, and Decisions Trade-offs and Lessons Learned">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EDE2"/>
+    </linearGradient>
+    <linearGradient id="arrowUp" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="url(#bgCream)"/>
+  <rect x="18" y="18" width="1084" height="584" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="38" y="34" width="1044" height="72" rx="10" fill="#0F1E36"/>
+  <rect x="38" y="34" width="8" height="72" rx="4" fill="#D97706"/>
+  <text x="64" y="65" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#FAF8F5">The Five-Layer Proof Demonstration Stack</text>
+  <text x="64" y="90" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#CBD5E1">Why raw AI-generated code dumps fail—and how five compounding proof layers establish unmistakable human mastery</text>
+
+  <!-- Left Vertical Trust Gradient Column -->
+  <g id="trust-axis">
+    <rect x="38" y="128" width="62" height="444" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="53.5" y="164" width="5" height="384" rx="2.5" fill="url(#arrowUp)"/>
+    <polygon points="56,144 47,166 65,166" fill="#D97706"/>
+    <text x="82" y="356" transform="rotate(-90 82 356)" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#0F1E36">ESCALATING TRUST &amp; JUDGMENT SIGNAL</text>
+  </g>
+
+  <!-- FIVE ASCENDING LAYERS (Layer 5 Top -> Layer 1 Bottom) -->
+  <!-- Layer 5 (Summit): Decisions, Trade-offs & Lessons Learned -->
+  <g id="layer-5">
+    <rect x="114" y="128" width="668" height="78" rx="10" fill="#0F1E36"/>
+    <rect x="114" y="128" width="10" height="78" rx="4" fill="#E05A47"/>
+    <rect x="138" y="146" width="86" height="42" rx="6" fill="#E05A47"/>
+    <text x="181" y="164" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">LAYER 5</text>
+    <text x="181" y="180" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#FFE4DF">JUDGMENT</text>
+    <text x="240" y="156" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#FAF8F5">Decisions, Trade-Offs &amp; Lessons Learned</text>
+    <text x="240" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Architecture Decision Records (ADRs), what broke in Version 1, and alternatives rejected.</text>
+    <text x="240" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#FBBF24">Proves: Level 4 Human Judgment &amp; Level 5 Vision — cannot be faked by prompt dumps.</text>
+  </g>
+
+  <!-- Layer 4: Architecture & Code Documentation -->
+  <g id="layer-4">
+    <rect x="114" y="218" width="668" height="78" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="114" y="218" width="10" height="78" rx="4" fill="#D97706"/>
+    <rect x="138" y="236" width="86" height="42" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="181" y="254" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#92400E">LAYER 4</text>
+    <text x="181" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#B45309">CRAFT</text>
+    <text x="240" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F1E36">Architecture &amp; Code Documentation</text>
+    <text x="240" y="266" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Clean README, system diagram, reproducible setup, tests, and readable repository.</text>
+    <text x="240" y="284" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Proves: Level 3 Cognitive Depth — others can inspect, audit, and run your work.</text>
+  </g>
+
+  <!-- Layer 3: Before-and-After Outcome Metrics -->
+  <g id="layer-3">
+    <rect x="114" y="308" width="668" height="78" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="114" y="308" width="10" height="78" rx="4" fill="#0D9488"/>
+    <rect x="138" y="326" width="86" height="42" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="181" y="344" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#115E59">LAYER 3</text>
+    <text x="181" y="360" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#0F766E">IMPACT</text>
+    <text x="240" y="336" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F1E36">Before-and-After Outcome Metrics</text>
+    <text x="240" y="356" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Quantified delta in hours saved, error reduction, latency drop, or cost avoided.</text>
+    <text x="240" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">Proves: Real-world value creation — shifts focus from effort to measurable outcomes.</text>
+  </g>
+
+  <!-- Layer 2: 3-Minute Video Walkthrough -->
+  <g id="layer-2">
+    <rect x="114" y="398" width="668" height="78" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="114" y="398" width="10" height="78" rx="4" fill="#0D9488"/>
+    <rect x="138" y="416" width="86" height="42" rx="6" fill="#E6F7F5" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="181" y="434" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#115E59">LAYER 2</text>
+    <text x="181" y="450" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#0F766E">CLARITY</text>
+    <text x="240" y="426" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F1E36">3-Minute Video Walkthrough</text>
+    <text x="240" y="446" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Crisp 180-second screen-and-voice tour showing live inputs, execution, and edge cases.</text>
+    <text x="240" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">Proves: Human ownership &amp; communication fluency in under 3 busy minutes.</text>
+  </g>
+
+  <!-- Layer 1 (Foundation): Live Working Prototype -->
+  <g id="layer-1">
+    <rect x="114" y="488" width="668" height="84" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1.8"/>
+    <rect x="114" y="488" width="10" height="84" rx="4" fill="#475569"/>
+    <rect x="138" y="509" width="86" height="42" rx="6" fill="#0F1E36"/>
+    <text x="181" y="527" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">LAYER 1</text>
+    <text x="181" y="543" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">FOUNDATION</text>
+    <text x="240" y="518" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F1E36">Live Working Prototype</text>
+    <text x="240" y="538" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Published web app, interactive notebook, live dashboard, or runnable CLI sandbox.</text>
+    <text x="240" y="558" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Proves: Level 1–2 AI Literacy &amp; Orchestration — it runs outside a slide deck.</text>
+  </g>
+
+  <!-- RIGHT SIDEBAR: 2026 Empirical Reality Panel -->
+  <g id="evidence-panel">
+    <rect x="800" y="128" width="282" height="444" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <rect x="800" y="128" width="282" height="42" rx="10" fill="#173052"/>
+    <rect x="800" y="156" width="282" height="14" fill="#173052"/>
+    <text x="820" y="155" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">WHY ALL 5 LAYERS MATTER (2026)</text>
+
+    <!-- Metric Card 1 -->
+    <rect x="818" y="186" width="246" height="86" rx="8" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="832" y="214" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#E05A47">40%+ PRs</text>
+    <text x="832" y="234" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#0F1E36">Start as AI Agent Drafts</text>
+    <text x="832" y="251" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">34.3B commits in 2026 (8× with</text>
+    <text x="832" y="264" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">agents) — Octoverse Oct 2026</text>
+
+    <!-- Metric Card 2 -->
+    <rect x="818" y="286" width="246" height="86" rx="8" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="832" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0D9488">56% vs 14%</text>
+    <text x="832" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#0F1E36">Real-World Proof Beats Boasts</text>
+    <text x="832" y="351" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Decision-makers trust challenge</text>
+    <text x="832" y="364" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">clarity 4× more — Edelman 2026</text>
+
+    <!-- Metric Card 3 -->
+    <rect x="818" y="386" width="246" height="86" rx="8" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="832" y="414" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#D97706">81% Caught</text>
+    <text x="832" y="434" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#0F1E36">Fake Claims Driving Skills Proof</text>
+    <text x="832" y="451" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">70% skills-based hiring (NACE);</text>
+    <text x="832" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">48% work samples (WEF 2025)</text>
+
+    <!-- Bottom Opportunity Flywheel Callout -->
+    <rect x="818" y="486" width="246" height="72" rx="8" fill="#0F1E36"/>
+    <text x="832" y="508" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FBBF24">OPPORTUNITY FLYWHEEL STAGE 4</text>
+    <text x="832" y="527" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#FAF8F5">Code volume is now abundant.</text>
+    <text x="832" y="544" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#5EEAD4">Explained judgment is scarce.</text>
+  </g>
+</svg>

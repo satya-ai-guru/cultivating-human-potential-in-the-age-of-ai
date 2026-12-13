@@ -1,0 +1,86 @@
+{
+  "chapterNumber": 31,
+  "partNumber": 6,
+  "partTitle": "Build in Public: Making Your Capabilities Visible",
+  "slug": "ch-31-build-your-opportunity-network",
+  "title": "Build Your Opportunity Network",
+  "subtitle": "How to replace transactional business-card networking with contribution-first weak-tie bridges—combining open-source stewardship, peer communities, builder collaborations, and bidirectional mentoring to turn public visibility into earned opportunities",
+  "status": "complete",
+  "wordCount": 2777,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do students, introverts, and career rebuilders move beyond transactional networking mixers and cold portals to cultivate genuine, contribution-first relationships that carry their public work into meaningful opportunities?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why opportunity often flows through relationships.",
+    "Building a network before you need one.",
+    "Finding people working on problems you care about.",
+    "Participating in professional communities.",
+    "Contributing to open-source projects.",
+    "Collaborating with builders and entrepreneurs.",
+    "Mentoring and being mentored.",
+    "Sharing work with relevant communities.",
+    "Building relationships through demonstrated contribution.",
+    "Turning visibility into meaningful opportunities."
+  ],
+  "keyTakeaways": [
+    "Moderately weak bridge ties causally drive opportunity: a five-year randomized field experiment across 20M+ LinkedIn users, 2B new connections, and 600K accepted jobs (Science, 2022) proved weaker ties—peaking around ~10 mutual connections—generate higher job mobility than strong inner-circle ties, validating Granovetter's 1973 finding (27.8% of leads from contacts seen once a year or less).",
+    "Warm relationships change career math nearly thirtyfold: SHRM/ERIN enterprise referral data (2025) shows 1 in 10 warm referrals leads to a hire (10 referred → 8 respond → 6 apply → 4 interview → 1 hired), contrasting sharply with Ashby 2026's 291 applications per hire on cold portals.",
+    "Public visibility converts through private human trust: the 2026 Edelman-LinkedIn report shows 89% of decision-makers who share standout work do so in private channels (DMs, email, team chats, meetings)—explaining why Part VI public assets (Chapters 28–30) require trusted human bridges to unlock unposted roles.",
+    "Four contribution-first channels replace awkward networking mixers: participating generously in niche peer guilds, shipping documentation PRs and issue triage across GitHub's 225M+ developer ecosystem (Octoverse 2026: 34.3B commits, 1.3B merged PRs), co-building weekend prototypes with entrepreneurs, and practicing cross-generational bidirectional mentoring (AARP 2026: 86% vital; 87% of younger workers gain fresh perspective from older peers).",
+    "Dig your well early as a boundary-wise 'otherish giver': pair Adam Grant's sustainable generosity with ethical behind-the-scenes AI research (zero automated 'human spam') to complete Part VI's Visibility-to-Opportunity Engine and bridge directly into Part VII (Chapter 32: Leadership When AI Becomes Part of Every Team)."
+  ],
+  "featuredQuote": {
+    "text": "You can learn so much on the internet for the low, low price of your ego.",
+    "author": "Shawn \"swyx\" Wang",
+    "source": "Learn in Public / Chats with Kent (2019)"
+  },
+  "tags": [
+    "opportunity-network",
+    "strength-of-weak-ties",
+    "contribution-first-relationships",
+    "dig-your-well-before-youre-thirsty",
+    "otherish-giver",
+    "open-source-contributions",
+    "professional-communities",
+    "builder-collaborations",
+    "bidirectional-mentoring",
+    "dark-social-sharing",
+    "warm-referrals",
+    "anti-spam-ethical-ai",
+    "part-6-capstone",
+    "opportunity-flywheel-full-loop",
+    "capability-stack-all-layers"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch31-hero-weak-ties-constellation.png",
+      "images/ch31-concept-dig-the-well-ecosystem.png",
+      "images/ch31-hero-weak-ties-constellation.svg",
+      "images/ch31-concept-dig-the-well-ecosystem.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch31-weak-ties-opportunity-topology.svg",
+      "diagrams/ch31-visibility-to-opportunity-engine.svg"
+    ]
+  }
+}

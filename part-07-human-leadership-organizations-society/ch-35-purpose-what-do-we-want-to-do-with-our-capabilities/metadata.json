@@ -1,0 +1,86 @@
+{
+  "chapterNumber": 35,
+  "partNumber": 7,
+  "partTitle": "Human Leadership, Organizations, and Society",
+  "slug": "ch-35-purpose-what-do-we-want-to-do-with-our-capabilities",
+  "title": "Purpose: What Do We Want to Do With Our Capabilities?",
+  "subtitle": "Why capability is an engine, AI is a multiplier, and Level 5 Vision & Purpose is the compass—anchoring personal values, meaningful problem-solving, mentorship, community building, and intergenerational stewardship",
+  "status": "complete",
+  "wordCount": 2778,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "Now that human-AI collaboration dramatically multiplies what we can build and accomplish, how do we anchor our capabilities in personal values, human dignity, mentorship, and intergenerational impact rather than hollow speed or prestige?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why capability without purpose is incomplete.",
+    "Defining personal values.",
+    "Identifying meaningful problems.",
+    "Using technology to serve humanity.",
+    "Contributing beyond individual career success.",
+    "Mentorship and giving back.",
+    "Building communities.",
+    "Creating opportunities for others.",
+    "Measuring success through impact.",
+    "Cultivating human potential across generations."
+  ],
+  "keyTakeaways": [
+    "Capability is an engine and AI is a force multiplier, yet speed without direction accelerates emptiness: Gallup's State of the Global Workplace 2026 shows only 20% of employees globally are engaged at work and only 34% thrive in overall life wellbeing—revealing a crisis of meaning rather than productivity.",
+    "Access to frontier AI carries a stewardship invitation: UNESCO 2026 reports 74% of the world is online yet only 40% of primary schools and 50% of lower secondary schools globally have internet connectivity, while WEF's Future of Jobs 2025 projects 59% of the global workforce will need upskilling by 2030.",
+    "Human-centered AI and sustainable generosity reinforce one another: Dr. Fei-Fei Li reminds builders that AI is made by humans to impact human lives, and Adam Grant's Give and Take framework shows boundary-wise 'otherish givers' achieve both deeper fulfillment and higher long-term impact.",
+    "Intergenerational mentorship is proven mutual vitality: AARP's 2026 survey finds 86% of workers say mentorship is vital, while 87% of younger workers say collaborating with older colleagues brings fresh perspective and 85% say it teaches new skills.",
+    "Level 5 (Vision & Purpose) crowns The Human-AI Capability Stack and expands Stage 6 of The Opportunity Flywheel from creating opportunities for yourself to creating opportunities for others—closing Part VII (Ch. 32–35) with Bob Chapman's Truly Human Leadership Impact Scorecard and bridging directly into Part VIII (Ch. 36: Conduct Your Personal Capability Assessment)."
+  ],
+  "featuredQuote": {
+    "text": "Always measure success by the way you touch the lives of people.",
+    "author": "Bob Chapman & Raj Sisodia",
+    "source": "Everybody Matters"
+  },
+  "tags": [
+    "vision-and-purpose",
+    "capability-stack-level-5",
+    "personal-values-charter",
+    "meaningful-problems",
+    "human-centered-ai",
+    "truly-human-leadership",
+    "impact-scorecard",
+    "mentorship-and-giving-back",
+    "community-building",
+    "intergenerational-potential",
+    "sunrise-foundation",
+    "otherish-giver",
+    "create-opportunities-for-others",
+    "part-7-capstone",
+    "part-8-bridge"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch35-hero-capability-compass-sunrise.png",
+      "images/ch35-concept-intergenerational-lanterns.png",
+      "images/ch35-hero-capability-compass-sunrise.svg",
+      "images/ch35-concept-intergenerational-lanterns.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch35-capability-without-purpose-vs-compass.svg",
+      "diagrams/ch35-intergenerational-ripple-impact-model.svg"
+    ]
+  }
+}

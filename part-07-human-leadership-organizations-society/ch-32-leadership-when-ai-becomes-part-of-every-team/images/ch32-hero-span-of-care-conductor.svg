@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="62%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#EDE4D5"/>
+    </linearGradient>
+    <radialGradient id="sunriseGlow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#D97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealOrb" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </radialGradient>
+    <linearGradient id="navyFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182C4C"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="podiumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E2D9CB"/>
+    </linearGradient>
+    <linearGradient id="amberRibbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="tealArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="archWindowCenter">
+      <path d="M 460 440 L 460 190 A 180 180 0 0 1 820 190 L 820 440 Z"/>
+    </clipPath>
+    <clipPath id="archWindowLeft">
+      <path d="M 160 440 L 160 225 A 115 115 0 0 1 390 225 L 390 440 Z"/>
+    </clipPath>
+    <clipPath id="archWindowRight">
+      <path d="M 890 440 L 890 225 A 115 115 0 0 1 1120 225 L 1120 440 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Archival Cream Canvas -->
+  <rect width="1280" height="720" fill="url(#bgSky)"/>
+
+  <!-- Subtle architectural wall grid lines -->
+  <g stroke="#475569" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="90" x2="1280" y2="90"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="270" x2="1280" y2="270"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="120" y1="0" x2="120" y2="460"/>
+    <line x1="425" y1="0" x2="425" y2="460"/>
+    <line x1="855" y1="0" x2="855" y2="460"/>
+    <line x1="1160" y1="0" x2="1160" y2="460"/>
+  </g>
+
+  <!-- Architectural Atrium Back Wall Frame -->
+  <rect x="0" y="0" width="1280" height="450" fill="#F3ECE1" fill-opacity="0.55"/>
+
+  <!-- Left Arched Window -->
+  <g clip-path="url(#archWindowLeft)">
+    <rect x="160" y="100" width="230" height="350" fill="#E6EFEF"/>
+    <circle cx="275" cy="240" r="140" fill="#0D9488" fill-opacity="0.10"/>
+    <!-- Distant calm hills -->
+    <path d="M 150 380 Q 245 315 395 365 L 395 450 L 150 450 Z" fill="#0D9488" fill-opacity="0.22"/>
+    <path d="M 150 405 Q 290 350 395 395 L 395 450 L 150 450 Z" fill="#0F1E36" fill-opacity="0.14"/>
+    <!-- Mullions -->
+    <line x1="275" y1="110" x2="275" y2="440" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+    <line x1="160" y1="260" x2="390" y2="260" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+    <line x1="160" y1="350" x2="390" y2="350" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+  </g>
+  <path d="M 160 440 L 160 225 A 115 115 0 0 1 390 225 L 390 440" fill="none" stroke="#0F1E36" stroke-width="4" stroke-opacity="0.65"/>
+
+  <!-- Right Arched Window -->
+  <g clip-path="url(#archWindowRight)">
+    <rect x="890" y="100" width="230" height="350" fill="#E6EFEF"/>
+    <circle cx="1005" cy="240" r="140" fill="#0D9488" fill-opacity="0.10"/>
+    <!-- Distant calm hills -->
+    <path d="M 885 370 Q 1020 310 1130 375 L 1130 450 L 885 450 Z" fill="#0D9488" fill-opacity="0.22"/>
+    <path d="M 885 395 Q 985 348 1130 405 L 1130 450 L 885 450 Z" fill="#0F1E36" fill-opacity="0.14"/>
+    <!-- Mullions -->
+    <line x1="1005" y1="110" x2="1005" y2="440" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+    <line x1="890" y1="260" x2="1120" y2="260" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+    <line x1="890" y1="350" x2="1120" y2="350" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+  </g>
+  <path d="M 890 440 L 890 225 A 115 115 0 0 1 1120 225 L 1120 440" fill="none" stroke="#0F1E36" stroke-width="4" stroke-opacity="0.65"/>
+
+  <!-- Grand Central SunRise Arch Window -->
+  <g clip-path="url(#archWindowCenter)">
+    <rect x="460" y="10" width="360" height="440" fill="#FAF5EB"/>
+    <rect x="460" y="10" width="360" height="440" fill="url(#sunriseGlow)"/>
+    <!-- Golden Sunrise Disc -->
+    <circle cx="640" cy="285" r="118" fill="#F59E0B" fill-opacity="0.22"/>
+    <circle cx="640" cy="285" r="82" fill="#D97706" fill-opacity="0.34"/>
+    <circle cx="640" cy="285" r="52" fill="#D97706"/>
+    <!-- Delicate sun rays -->
+    <g stroke="#D97706" stroke-width="2" stroke-opacity="0.35">
+      <line x1="640" y1="125" x2="640" y2="185"/>
+      <line x1="528" y1="173" x2="570" y2="215"/>
+      <line x1="752" y1="173" x2="710" y2="215"/>
+      <line x1="485" y1="285" x2="545" y2="285"/>
+      <line x1="735" y1="285" x2="795" y2="285"/>
+    </g>
+    <!-- Distant Horizon Ridge -->
+    <path d="M 455 370 Q 550 325 640 350 Q 730 325 825 370 L 825 450 L 455 450 Z" fill="#0F1E36" fill-opacity="0.16"/>
+    <!-- Architectural Window Arches & Mullions -->
+    <path d="M 520 440 L 520 210 A 120 120 0 0 1 760 210 L 760 440" fill="none" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.22"/>
+    <line x1="640" y1="15" x2="640" y2="440" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.18"/>
+    <line x1="460" y1="285" x2="820" y2="285" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.18"/>
+  </g>
+  <path d="M 460 440 L 460 190 A 180 180 0 0 1 820 190 L 820 440" fill="none" stroke="#0F1E36" stroke-width="5" stroke-opacity="0.78"/>
+
+  <!-- Classical Pilasters flanking the arches -->
+  <g fill="#E7DED0" stroke="#0F1E36" stroke-opacity="0.22" stroke-width="1.5">
+    <rect x="92" y="80" width="38" height="365"/>
+    <rect x="406" y="70" width="38" height="375"/>
+    <rect x="836" y="70" width="38" height="375"/>
+    <rect x="1150" y="80" width="38" height="365"/>
+  </g>
+  <!-- Pilaster Capitals -->
+  <g fill="#0F1E36" fill-opacity="0.72">
+    <rect x="84" y="72" width="54" height="10" rx="2"/>
+    <rect x="398" y="62" width="54" height="10" rx="2"/>
+    <rect x="828" y="62" width="54" height="10" rx="2"/>
+    <rect x="1142" y="72" width="54" height="10" rx="2"/>
+  </g>
+
+  <!-- Semicircular Amphitheater Floor (Midnight Navy Architectural Base) -->
+  <path d="M 0 442 L 1280 442 L 1280 720 L 0 720 Z" fill="url(#navyFloor)"/>
+  <!-- Stepped Terraced Floor Rings (Span of Care Concentric Geometry) -->
+  <ellipse cx="640" cy="605" rx="690" ry="205" fill="#162B4A" stroke="#0D9488" stroke-opacity="0.25" stroke-width="2"/>
+  <ellipse cx="640" cy="605" rx="535" ry="152" fill="#1B3459" stroke="#D97706" stroke-opacity="0.32" stroke-width="2"/>
+  <ellipse cx="640" cy="605" rx="365" ry="102" fill="#142642" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Luminous Orbital Tracks for AI Agents (Upper Canopy Arcs) -->
+  <path d="M 155 460 C 260 195, 1020 195, 1125 460" fill="none" stroke="url(#tealArc)" stroke-width="2.5" stroke-dasharray="7 7"/>
+  <path d="M 225 488 C 350 265, 930 265, 1055 488" fill="none" stroke="url(#amberRibbon)" stroke-width="2.5"/>
+  <path d="M 310 520 C 430 335, 850 335, 970 520" fill="none" stroke="#0D9488" stroke-opacity="0.38" stroke-width="1.75" stroke-dasharray="4 6"/>
+
+  <!-- Warm Amber Care Arcs radiating from Central Steward to Every Human Collaborator -->
+  <g fill="none" stroke="#D97706" stroke-width="2.6" stroke-opacity="0.72" stroke-linecap="round">
+    <!-- Left outer collaborator -->
+    <path d="M 612 456 C 480 420, 315 442, 210 516"/>
+    <!-- Left inner collaborator -->
+    <path d="M 616 468 C 520 462, 430 486, 366 544"/>
+    <!-- Right inner collaborator -->
+    <path d="M 664 468 C 760 462, 850 486, 914 544"/>
+    <!-- Right outer collaborator -->
+    <path d="M 668 456 C 800 420, 965 442, 1070 516"/>
+  </g>
+
+  <!-- Ocean-Teal Harmonic Agent Threads linking AI Modules to Human Workbenches -->
+  <g fill="none" stroke="#5EEAD4" stroke-width="1.8" stroke-opacity="0.62" stroke-dasharray="4 4">
+    <path d="M 268 278 C 240 355, 220 420, 210 500"/>
+    <path d="M 455 212 C 420 315, 392 425, 376 525"/>
+    <path d="M 825 212 C 860 315, 888 425, 904 525"/>
+    <path d="M 1012 278 C 1040 355, 1060 420, 1070 500"/>
+  </g>
+
+  <!-- Four Harmonious AI Agent Prisms / Geometric Orbs along Upper Orbital Canopy -->
+  <!-- Agent 1 (Far Left) -->
+  <g transform="translate(268, 278)">
+    <circle r="34" fill="#0D9488" fill-opacity="0.14"/>
+    <circle r="22" fill="url(#tealOrb)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="0,-12 11,0 0,12 -11,0" fill="#FAF8F5" fill-opacity="0.88"/>
+    <circle r="4" fill="#0F1E36"/>
+  </g>
+  <!-- Agent 2 (Upper Mid-Left) -->
+  <g transform="translate(455, 212)">
+    <circle r="36" fill="#0D9488" fill-opacity="0.14"/>
+    <circle r="24" fill="url(#tealOrb)" stroke="#FAF8F5" stroke-width="2"/>
+    <polygon points="0,-13 12,7 -12,7" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle cy="2" r="4.5" fill="#FDE68A"/>
+  </g>
+  <!-- Agent 3 (Upper Mid-Right) -->
+  <g transform="translate(825, 212)">
+    <circle r="36" fill="#0D9488" fill-opacity="0.14"/>
+    <circle r="24" fill="url(#tealOrb)" stroke="#FAF8F5" stroke-width="2"/>
+    <rect x="-9" y="-9" width="18" height="18" rx="3" transform="rotate(45)" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle r="4.5" fill="#FDE68A"/>
+  </g>
+  <!-- Agent 4 (Far Right) -->
+  <g transform="translate(1012, 278)">
+    <circle r="34" fill="#0D9488" fill-opacity="0.14"/>
+    <circle r="22" fill="url(#tealOrb)" stroke="#FAF8F5" stroke-width="2"/>
+    <circle r="10" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle r="4" fill="#FDE68A"/>
+  </g>
+
+  <!-- Central Low Limestone Podium (Grounded Steward — NOT a tall pyramid) -->
+  <g transform="translate(640, 586)">
+    <ellipse cx="0" cy="24" rx="142" ry="34" fill="#091324" fill-opacity="0.55"/>
+    <path d="M -128 0 L -128 20 A 128 28 0 0 0 128 20 L 128 0 Z" fill="#C9BEB0"/>
+    <ellipse cx="0" cy="0" rx="128" ry="28" fill="url(#podiumGrad)" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="92" ry="18" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.55"/>
+  </g>
+
+  <!-- Warm Span-of-Care Aura Behind Central Leader -->
+  <circle cx="640" cy="458" r="96" fill="url(#amberHalo)"/>
+
+  <!-- Central Human Steward / Conductor Figure (Calm, Open Posture, Holding Luminous Compass Arc) -->
+  <g transform="translate(640, 440)">
+    <!-- Luminous Golden Compass Arc held open between outstretched hands -->
+    <path d="M -54 -8 A 58 58 0 0 1 54 -8" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="0" cy="-64" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="2"/>
+    <circle cx="-54" cy="-8" r="4.5" fill="#5EEAD4"/>
+    <circle cx="54" cy="-8" r="4.5" fill="#5EEAD4"/>
+    <!-- Legs & Grounded Stance -->
+    <path d="M -14 78 L -18 142 L -6 142 L 0 92 L 6 142 L 18 142 L 14 78 Z" fill="#0F1E36"/>
+    <!-- Warm Tailored Coat / Tunic -->
+    <path d="M -26 12 C -26 -2, 26 -2, 26 12 L 32 82 L -32 82 Z" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Inner Warm Amber Scarf / Lapel Accent (Heart of Care) -->
+    <path d="M -10 8 L 0 40 L 10 8 Z" fill="#E05A47"/>
+    <!-- Open Welcoming Arms -->
+    <path d="M -24 16 C -42 18, -50 6, -54 -6" fill="none" stroke="#FAF8F5" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 24 16 C 42 18, 50 6, 54 -6" fill="none" stroke="#FAF8F5" stroke-width="10" stroke-linecap="round"/>
+    <path d="M -24 16 C -42 18, -50 6, -54 -6" fill="none" stroke="#0F1E36" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 24 16 C 42 18, 50 6, 54 -6" fill="none" stroke="#0F1E36" stroke-width="2" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="0" cy="-18" r="17" fill="#0F1E36"/>
+    <circle cx="0" cy="-18" r="22" fill="none" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.65"/>
+  </g>
+
+  <!-- Collaborative Human Team Stations (Left & Right Semicircular Gallery) -->
+  <!-- Left Outer Duo at Drafting Table -->
+  <g transform="translate(185, 558)">
+    <!-- Table -->
+    <ellipse cx="26" cy="48" rx="76" ry="22" fill="#091324" fill-opacity="0.48"/>
+    <path d="M -46 12 L 98 12 L 88 34 L -36 34 Z" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="-26" y="34" width="8" height="28" fill="#475569"/>
+    <rect x="70" y="34" width="8" height="28" fill="#475569"/>
+    <!-- Glowing Blueprint Sheet on Table -->
+    <polygon points="-16,16 64,16 58,28 -10,28" fill="#0D9488" fill-opacity="0.32"/>
+    <!-- Person 1 (Muted Coral) -->
+    <circle cx="-18" cy="-34" r="14" fill="#FAF8F5"/>
+    <path d="M -38 14 C -38 -12, 2 -12, 2 14 Z" fill="#E05A47"/>
+    <!-- Person 2 (Ocean Teal) -->
+    <circle cx="62" cy="-38" r="14" fill="#FAF8F5"/>
+    <path d="M 42 14 C 42 -14, 82 -14, 82 14 Z" fill="#0D9488"/>
+    <!-- Small Floating Shared Spark -->
+    <circle cx="24" cy="-22" r="5" fill="#FDE68A"/>
+  </g>
+
+  <!-- Left Inner Collaborator -->
+  <g transform="translate(366, 598)">
+    <ellipse cx="0" cy="44" rx="52" ry="15" fill="#091324" fill-opacity="0.48"/>
+    <!-- Curved Studio Desk -->
+    <path d="M -44 10 Q 0 -2 44 10 L 38 28 Q 0 18 -38 28 Z" fill="#E7DED0" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="-24" y="26" width="7" height="24" fill="#475569"/>
+    <rect x="17" y="26" width="7" height="24" fill="#475569"/>
+    <!-- Person 3 (Warm Amber) -->
+    <circle cx="0" cy="-38" r="15" fill="#FAF8F5"/>
+    <path d="M -23 12 C -23 -16, 23 -16, 23 12 Z" fill="#D97706"/>
+    <!-- Glowing Teal Screen/Tablet Accent -->
+    <polygon points="-16,4 16,4 12,16 -12,16" fill="#5EEAD4" fill-opacity="0.72"/>
+  </g>
+
+  <!-- Right Inner Collaborator -->
+  <g transform="translate(914, 598)">
+    <ellipse cx="0" cy="44" rx="52" ry="15" fill="#091324" fill-opacity="0.48"/>
+    <!-- Curved Studio Desk -->
+    <path d="M -44 10 Q 0 -2 44 10 L 38 28 Q 0 18 -38 28 Z" fill="#E7DED0" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="-24" y="26" width="7" height="24" fill="#475569"/>
+    <rect x="17" y="26" width="7" height="24" fill="#475569"/>
+    <!-- Person 4 (Ocean Teal) -->
+    <circle cx="0" cy="-38" r="15" fill="#FAF8F5"/>
+    <path d="M -23 12 C -23 -16, 23 -16, 23 12 Z" fill="#0D9488"/>
+    <!-- Glowing Amber Blueprint Accent -->
+    <polygon points="-16,4 16,4 12,16 -12,16" fill="#FDE68A" fill-opacity="0.82"/>
+  </g>
+
+  <!-- Right Outer Duo at Drafting Table -->
+  <g transform="translate(1042, 558)">
+    <ellipse cx="26" cy="48" rx="76" ry="22" fill="#091324" fill-opacity="0.48"/>
+    <path d="M -46 12 L 98 12 L 88 34 L -36 34 Z" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="-26" y="34" width="8" height="28" fill="#475569"/>
+    <rect x="70" y="34" width="8" height="28" fill="#475569"/>
+    <!-- Glowing Blueprint Sheet on Table -->
+    <polygon points="-16,16 64,16 58,28 -10,28" fill="#D97706" fill-opacity="0.34"/>
+    <!-- Person 5 (Warm Amber) -->
+    <circle cx="-12" cy="-38" r="14" fill="#FAF8F5"/>
+    <path d="M -32 14 C -32 -14, 8 -14, 8 14 Z" fill="#D97706"/>
+    <!-- Person 6 (Muted Coral) -->
+    <circle cx="68" cy="-34" r="14" fill="#FAF8F5"/>
+    <path d="M 48 14 C 48 -12, 88 -12, 88 14 Z" fill="#E05A47"/>
+    <!-- Small Floating Shared Spark -->
+    <circle cx="28" cy="-22" r="5" fill="#5EEAD4"/>
+  </g>
+
+  <!-- Subtle Geometric Potted Olive / Atrium Foliage Framing Left & Right -->
+  <g transform="translate(64, 488)">
+    <polygon points="-18,32 18,32 12,62 -12,62" fill="#E05A47" fill-opacity="0.85"/>
+    <ellipse cx="0" cy="4" rx="22" ry="30" fill="#0D9488" fill-opacity="0.82"/>
+    <ellipse cx="-14" cy="14" rx="12" ry="18" fill="#115E59" fill-opacity="0.8"/>
+    <ellipse cx="14" cy="14" rx="12" ry="18" fill="#5EEAD4" fill-opacity="0.5"/>
+  </g>
+  <g transform="translate(1216, 488)">
+    <polygon points="-18,32 18,32 12,62 -12,62" fill="#E05A47" fill-opacity="0.85"/>
+    <ellipse cx="0" cy="4" rx="22" ry="30" fill="#0D9488" fill-opacity="0.82"/>
+    <ellipse cx="14" cy="14" rx="12" ry="18" fill="#115E59" fill-opacity="0.8"/>
+    <ellipse cx="-14" cy="14" rx="12" ry="18" fill="#5EEAD4" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Subtle Outer Editorial Frame Line -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#0F1E36" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>

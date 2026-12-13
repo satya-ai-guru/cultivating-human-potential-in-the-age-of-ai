@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial vector illustration of a poised human conductor on a sunlit wooden podium directing five specialized teal-and-brass architectural ensembles with glowing amber approval gates and clean feedback arcs converging into harmony">
+  <defs>
+    <!-- Sky / Hall Atmospheric Gradient -->
+    <linearGradient id="hallWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="52%" stop-color="#F3EFE6"/>
+      <stop offset="100%" stop-color="#E7DFCE"/>
+    </linearGradient>
+
+    <radialGradient id="sunVault" cx="50%" cy="16%" r="54%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FDE68A" stop-opacity="0.48"/>
+      <stop offset="72%" stop-color="#D97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="navyArch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#192F52"/>
+    </linearGradient>
+
+    <linearGradient id="stageWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="35%" stop-color="#D97706"/>
+      <stop offset="65%" stop-color="#E59A38"/>
+      <stop offset="100%" stop-color="#9A4809"/>
+    </linearGradient>
+
+    <linearGradient id="podiumTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5B963"/>
+      <stop offset="100%" stop-color="#C86D14"/>
+    </linearGradient>
+
+    <linearGradient id="tealBay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+
+    <linearGradient id="deepTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F5E5B"/>
+    </linearGradient>
+
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+
+    <linearGradient id="coralAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EE7261"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+
+    <linearGradient id="floorCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EDE6D6"/>
+      <stop offset="100%" stop-color="#DDD3BD"/>
+    </linearGradient>
+
+    <radialGradient id="amberBeacon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#F59E0B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F1E36" flood-opacity="0.16"/>
+    </filter>
+
+    <filter id="glowAmber" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.025 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#hallWall)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sunVault)"/>
+
+  <!-- Architectural Concert Hall Acoustic Ribs & Vaulted Arches -->
+  <g opacity="0.22" stroke="#475569" fill="none">
+    <path d="M 80 720 A 560 560 0 0 1 1200 720" stroke-width="1.5"/>
+    <path d="M 165 720 A 475 475 0 0 1 1115 720" stroke-width="1.5"/>
+    <path d="M 255 720 A 385 385 0 0 1 1025 720" stroke-width="1.5"/>
+    <path d="M 355 720 A 285 285 0 0 1 925 720" stroke-width="1.2" stroke-dasharray="6 8"/>
+  </g>
+
+  <!-- Vertical Modernist Acoustic Columns (Left & Right Framing) -->
+  <g fill="url(#navyArch)">
+    <rect x="0" y="0" width="58" height="720"/>
+    <rect x="1222" y="0" width="58" height="720"/>
+    <!-- Top Architectural Cornice Beam -->
+    <path d="M 0 0 L 1280 0 L 1280 44 Q 640 12 0 44 Z"/>
+  </g>
+  <!-- Brass Trim on Columns -->
+  <rect x="58" y="0" width="5" height="720" fill="url(#brassGrad)"/>
+  <rect x="1217" y="0" width="5" height="720" fill="url(#brassGrad)"/>
+
+  <!-- Upper Acoustic Louvers (Warm Cream & Slate Architectural Depth) -->
+  <g opacity="0.35">
+    <rect x="108" y="54" width="12" height="190" rx="6" fill="#CBD5E1"/>
+    <rect x="136" y="46" width="12" height="198" rx="6" fill="#CBD5E1"/>
+    <rect x="164" y="40" width="12" height="204" rx="6" fill="#CBD5E1"/>
+    <rect x="1104" y="40" width="12" height="204" rx="6" fill="#CBD5E1"/>
+    <rect x="1132" y="46" width="12" height="198" rx="6" fill="#CBD5E1"/>
+    <rect x="1160" y="54" width="12" height="190" rx="6" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Radiant Harmonic Convergence Medallion at Top Center (Outcome Harmony) -->
+  <g transform="translate(640, 128)">
+    <circle cx="0" cy="0" r="88" fill="url(#amberBeacon)" opacity="0.55"/>
+    <circle cx="0" cy="0" r="56" fill="#FAF8F5" stroke="#D97706" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="0" cy="0" r="32" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+    <!-- Geometric Harmonic Crest (Zero Text) -->
+    <polygon points="0,-20 17,0 0,20 -17,0" fill="none" stroke="#FBBF24" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="8" fill="#14B8A6"/>
+    <circle cx="0" cy="0" r="3.5" fill="#FEF3C7"/>
+    <!-- Concentric Sound/Harmony Ripples -->
+    <path d="M -78 -10 A 80 80 0 0 1 78 -10" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4 6" opacity="0.7"/>
+    <path d="M -108 14 A 110 110 0 0 1 108 14" fill="none" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="6 8" opacity="0.55"/>
+  </g>
+
+  <!-- Sweeping Amphitheater Tiered Floor -->
+  <path d="M 63 395 Q 640 280 1217 395 L 1217 720 L 63 720 Z" fill="url(#floorCream)"/>
+  <!-- Curved Terraced Seating / Acoustic Rings -->
+  <path d="M 63 425 Q 640 315 1217 425" fill="none" stroke="#C8BC9F" stroke-width="2"/>
+  <path d="M 63 488 Q 640 388 1217 488" fill="none" stroke="#C8BC9F" stroke-width="2"/>
+  <path d="M 63 565 Q 640 475 1217 565" fill="none" stroke="#B7A887" stroke-width="2.2"/>
+  <path d="M 63 645 Q 640 572 1217 645" fill="none" stroke="#B7A887" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- ================================================================== -->
+  <!-- FIVE SPECIALIZED ENSEMBLE BAYS IN SEMICIRCULAR SYMPHONY FORMATION  -->
+  <!-- Bay 1 (Research), Bay 2 (Drafting), Bay 3 (Coding),                -->
+  <!-- Bay 4 (Verification), Bay 5 (Synthesis) — ZERO TEXT ELEMENTS       -->
+  <!-- ================================================================== -->
+
+  <!-- Harmonic Convergence Arcs FROM the 5 Ensembles UP to the Top Medallion -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Bay 1 -> Top Harmony -->
+    <path d="M 192 365 C 215 215, 420 165, 584 134" stroke="#0D9488" stroke-width="3" stroke-dasharray="9 6" opacity="0.85"/>
+    <!-- Bay 2 -> Top Harmony -->
+    <path d="M 386 292 C 425 198, 510 160, 594 140" stroke="#D97706" stroke-width="3" opacity="0.85"/>
+    <!-- Bay 3 -> Top Harmony -->
+    <path d="M 640 256 L 640 184" stroke="#0D9488" stroke-width="3.2" opacity="0.9"/>
+    <!-- Bay 4 -> Top Harmony -->
+    <path d="M 894 292 C 855 198, 770 160, 686 140" stroke="#E05A47" stroke-width="3" opacity="0.85"/>
+    <!-- Bay 5 -> Top Harmony -->
+    <path d="M 1088 365 C 1065 215, 860 165, 696 134" stroke="#0D9488" stroke-width="3" stroke-dasharray="9 6" opacity="0.85"/>
+  </g>
+
+  <!-- BAY 1 (Far Left): RESEARCH ENSEMBLE (Observatory Lens & Compass Motif) -->
+  <g transform="translate(192, 412)" filter="url(#softShadow)">
+    <!-- Architectural Tiered Stand -->
+    <ellipse cx="0" cy="48" rx="84" ry="26" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="0" cy="44" rx="74" ry="20" fill="#FAF8F5"/>
+    <!-- Teal Acoustic Shell Backdrop -->
+    <path d="M -62 32 L -62 -24 Q 0 -64 62 -24 L 62 32 Z" fill="url(#tealBay)" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -48 26 L -48 -14 Q 0 -46 48 -14 L 48 26 Z" fill="#0F1E36"/>
+    <!-- Brass Compass / Research Lens Instrument -->
+    <circle cx="0" cy="-6" r="24" fill="none" stroke="#FBBF24" stroke-width="2.5"/>
+    <circle cx="0" cy="-6" r="14" fill="#0D9488" opacity="0.85"/>
+    <polygon points="0,-24 5,-6 0,12 -5,-6" fill="#FEF3C7"/>
+    <line x1="-24" y1="-6" x2="24" y2="-6" stroke="#FBBF24" stroke-width="1.5"/>
+    <!-- Two Stylized Brass Ensemble Figures -->
+    <circle cx="-32" cy="18" r="7" fill="#D97706"/>
+    <path d="M -42 38 Q -32 24 -22 38 Z" fill="#14B8A6"/>
+    <circle cx="32" cy="18" r="7" fill="#D97706"/>
+    <path d="M 22 38 Q 32 24 42 38 Z" fill="#14B8A6"/>
+  </g>
+
+  <!-- BAY 2 (Mid Left): DRAFTING ENSEMBLE (Architectural Manuscript & Fountain Nib) -->
+  <g transform="translate(386, 336)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="46" rx="82" ry="24" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="0" cy="42" rx="72" ry="18" fill="#FAF8F5"/>
+    <path d="M -58 30 L -58 -22 Q 0 -58 58 -22 L 58 30 Z" fill="url(#deepTeal)" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -44 24 L -44 -12 Q 0 -42 44 -12 L 44 24 Z" fill="#0F1E36"/>
+    <!-- Layered Manuscript Pages & Brass Nib Motif -->
+    <rect x="-24" y="-20" width="28" height="34" rx="3" fill="#FAF8F5" stroke="#D97706" stroke-width="1.8"/>
+    <line x1="-18" y1="-10" x2="-2" y2="-10" stroke="#0D9488" stroke-width="2"/>
+    <line x1="-18" y1="-3" x2="0" y2="-3" stroke="#475569" stroke-width="1.8"/>
+    <line x1="-18" y1="4" x2="-5" y2="4" stroke="#475569" stroke-width="1.8"/>
+    <!-- Geometric Brass Quill/Nib -->
+    <polygon points="18,-26 30,-2 18,12 6,-2" fill="url(#brassGrad)"/>
+    <circle cx="18" cy="-4" r="3" fill="#0F1E36"/>
+    <!-- Ensemble Musicians -->
+    <circle cx="-30" cy="18" r="6.5" fill="#FBBF24"/>
+    <path d="M -39 36 Q -30 23 -21 36 Z" fill="#0D9488"/>
+    <circle cx="30" cy="18" r="6.5" fill="#FBBF24"/>
+    <path d="M 21 36 Q 30 23 39 36 Z" fill="#0D9488"/>
+  </g>
+
+  <!-- BAY 3 (Center Rear): CODING & SYSTEMS ENSEMBLE (Modular Precision Blocks & Nodes) -->
+  <g transform="translate(640, 300)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="48" rx="90" ry="26" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="0" cy="44" rx="80" ry="20" fill="#FAF8F5"/>
+    <path d="M -66 30 L -66 -26 Q 0 -66 66 -26 L 66 30 Z" fill="url(#tealBay)" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -52 24 L -52 -16 Q 0 -48 52 -16 L 52 24 Z" fill="#0F1E36"/>
+    <!-- Precision Architectural Code-Block Lattice (Zero Text) -->
+    <path d="M -26 -14 L -38 -2 L -26 10" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 26 -14 L 38 -2 L 26 10" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-14" y="-16" width="28" height="8" rx="2" fill="#14B8A6"/>
+    <rect x="-18" y="-4" width="36" height="8" rx="2" fill="#FAF8F5"/>
+    <rect x="-10" y="8" width="20" height="8" rx="2" fill="#E05A47"/>
+    <!-- Ensemble Musicians -->
+    <circle cx="-36" cy="20" r="6.5" fill="#D97706"/>
+    <path d="M -45 38 Q -36 25 -27 38 Z" fill="#14B8A6"/>
+    <circle cx="0" cy="22" r="6.5" fill="#FBBF24"/>
+    <path d="M -9 40 Q 0 27 9 40 Z" fill="#0D9488"/>
+    <circle cx="36" cy="20" r="6.5" fill="#D97706"/>
+    <path d="M 27 38 Q 36 25 45 38 Z" fill="#14B8A6"/>
+  </g>
+
+  <!-- BAY 4 (Mid Right): ADVERSARIAL VERIFICATION ENSEMBLE (Coral-and-Brass Prism Shield) -->
+  <g transform="translate(894, 336)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="46" rx="82" ry="24" fill="#0F1E36" stroke="#E05A47" stroke-width="2.5"/>
+    <ellipse cx="0" cy="42" rx="72" ry="18" fill="#FAF8F5"/>
+    <path d="M -58 30 L -58 -22 Q 0 -58 58 -22 L 58 30 Z" fill="url(#coralAccent)" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -44 24 L -44 -12 Q 0 -42 44 -12 L 44 24 Z" fill="#0F1E36"/>
+    <!-- Geometric Verification Shield & Precision Check Prism -->
+    <path d="M 0 -26 L 22 -16 L 18 8 L 0 20 L -18 8 L -22 -16 Z" fill="none" stroke="#FBBF24" stroke-width="2.6"/>
+    <path d="M -9 -2 L -2 6 L 11 -10" fill="none" stroke="#14B8A6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ensemble Musicians -->
+    <circle cx="-30" cy="18" r="6.5" fill="#FBBF24"/>
+    <path d="M -39 36 Q -30 23 -21 36 Z" fill="#E05A47"/>
+    <circle cx="30" cy="18" r="6.5" fill="#FBBF24"/>
+    <path d="M 21 36 Q 30 23 39 36 Z" fill="#E05A47"/>
+  </g>
+
+  <!-- BAY 5 (Far Right): SYNTHESIS ENSEMBLE (Interlocking Harmonic Rings & Chords) -->
+  <g transform="translate(1088, 412)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="48" rx="84" ry="26" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="0" cy="44" rx="74" ry="20" fill="#FAF8F5"/>
+    <path d="M -62 32 L -62 -24 Q 0 -64 62 -24 L 62 32 Z" fill="url(#tealBay)" stroke="#0F1E36" stroke-width="2.5"/>
+    <path d="M -48 26 L -48 -14 Q 0 -46 48 -14 L 48 26 Z" fill="#0F1E36"/>
+    <!-- Three Interlocking Harmonic Synthesis Rings -->
+    <circle cx="-11" cy="-8" r="14" fill="none" stroke="#14B8A6" stroke-width="2.6"/>
+    <circle cx="11" cy="-8" r="14" fill="none" stroke="#FBBF24" stroke-width="2.6"/>
+    <circle cx="0" cy="6" r="14" fill="none" stroke="#E05A47" stroke-width="2.6"/>
+    <circle cx="0" cy="-3" r="4.5" fill="#FAF8F5"/>
+    <!-- Ensemble Musicians -->
+    <circle cx="-32" cy="18" r="7" fill="#D97706"/>
+    <path d="M -42 38 Q -32 24 -22 38 Z" fill="#14B8A6"/>
+    <circle cx="32" cy="18" r="7" fill="#D97706"/>
+    <path d="M 22 38 Q 32 24 42 38 Z" fill="#14B8A6"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- GLOWING AMBER APPROVAL GATES & CLEAN DIRECTING FEEDBACK ARCS       -->
+  <!-- ================================================================== -->
+
+  <!-- Luminous Directing Arcs from Conductor Baton Out to All 5 Ensembles -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Conductor -> Bay 1 -->
+    <path d="M 594 504 C 460 492, 330 470, 272 442" stroke="#D97706" stroke-width="3.2"/>
+    <path d="M 594 504 C 460 492, 330 470, 272 442" stroke="#FEF3C7" stroke-width="1.2" stroke-dasharray="10 14"/>
+    <!-- Conductor -> Bay 2 -->
+    <path d="M 608 492 C 510 456, 445 426, 412 382" stroke="#0D9488" stroke-width="3.2"/>
+    <!-- Conductor -> Bay 3 -->
+    <path d="M 640 480 L 640 352" stroke="#D97706" stroke-width="3.2"/>
+    <!-- Conductor -> Bay 4 -->
+    <path d="M 672 492 C 770 456, 835 426, 868 382" stroke="#E05A47" stroke-width="3.2"/>
+    <!-- Conductor -> Bay 5 -->
+    <path d="M 686 504 C 820 492, 950 470, 1008 442" stroke="#0D9488" stroke-width="3.2"/>
+    <path d="M 686 504 C 820 492, 950 470, 1008 442" stroke="#FEF3C7" stroke-width="1.2" stroke-dasharray="10 14"/>
+  </g>
+
+  <!-- Five Glowing Brass-and-Amber Human Approval Gates Placed Along the Arcs -->
+  <!-- Gate 1 -->
+  <g transform="translate(362, 470)" filter="url(#glowAmber)">
+    <path d="M -16 14 L -16 -10 A 16 16 0 0 1 16 -10 L 16 14" fill="none" stroke="#D97706" stroke-width="4"/>
+    <circle cx="0" cy="-22" r="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  </g>
+  <!-- Gate 2 -->
+  <g transform="translate(476, 434)" filter="url(#glowAmber)">
+    <path d="M -15 13 L -15 -9 A 15 15 0 0 1 15 -9 L 15 13" fill="none" stroke="#D97706" stroke-width="4"/>
+    <circle cx="0" cy="-20" r="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  </g>
+  <!-- Gate 3 -->
+  <g transform="translate(640, 412)" filter="url(#glowAmber)">
+    <path d="M -17 14 L -17 -10 A 17 17 0 0 1 17 -10 L 17 14" fill="none" stroke="#D97706" stroke-width="4.2"/>
+    <circle cx="0" cy="-23" r="6.5" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  </g>
+  <!-- Gate 4 -->
+  <g transform="translate(804, 434)" filter="url(#glowAmber)">
+    <path d="M -15 13 L -15 -9 A 15 15 0 0 1 15 -9 L 15 13" fill="none" stroke="#D97706" stroke-width="4"/>
+    <circle cx="0" cy="-20" r="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  </g>
+  <!-- Gate 5 -->
+  <g transform="translate(918, 470)" filter="url(#glowAmber)">
+    <path d="M -16 14 L -16 -10 A 16 16 0 0 1 16 -10 L 16 14" fill="none" stroke="#D97706" stroke-width="4"/>
+    <circle cx="0" cy="-22" r="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle Horizontal Cross-Ensemble Coordination Ring -->
+  <path d="M 272 418 Q 640 318 1008 418" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="5 7" opacity="0.65"/>
+
+  <!-- ================================================================== -->
+  <!-- FOREGROUND: SUNLIT WOODEN PODIUM & POISED HUMAN CONDUCTOR          -->
+  <!-- ================================================================== -->
+  <g transform="translate(640, 616)" filter="url(#softShadow)">
+    <!-- Soft Floor Shadow -->
+    <ellipse cx="0" cy="64" rx="158" ry="30" fill="#0F1E36" opacity="0.2"/>
+    <!-- Lower Stepped Wooden Podium Base -->
+    <path d="M -134 38 L 134 38 L 146 66 L -146 66 Z" fill="#92400E"/>
+    <ellipse cx="0" cy="38" rx="134" ry="22" fill="url(#stageWood)" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Upper Sunlit Wooden Podium Deck -->
+    <path d="M -102 8 L 102 8 L 110 34 L -110 34 Z" fill="#B45309"/>
+    <ellipse cx="0" cy="8" rx="102" ry="18" fill="url(#podiumTop)" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Brass Rail Arc Behind Conductor -->
+    <path d="M -84 12 C -94 -24, 94 -24, 84 12" fill="none" stroke="#FBBF24" stroke-width="4"/>
+    <line x1="-78" y1="8" x2="-78" y2="-10" stroke="#FBBF24" stroke-width="3.5"/>
+    <line x1="78" y1="8" x2="78" y2="-10" stroke="#FBBF24" stroke-width="3.5"/>
+  </g>
+
+  <!-- Conductor's Illuminated Architectural Score Stand (Front-Left of Podium) -->
+  <g transform="translate(640, 566)">
+    <line x1="0" y1="54" x2="0" y2="12" stroke="#0F1E36" stroke-width="5"/>
+    <polygon points="-42,-4 42,-4 34,18 -34,18" fill="#0F1E36" stroke="#D97706" stroke-width="2"/>
+    <!-- Luminous Open Score Sheet (Abstract Geometric Bars, Zero Text) -->
+    <rect x="-28" y="-1" width="24" height="14" rx="2" fill="#FAF8F5"/>
+    <rect x="4" y="-1" width="24" height="14" rx="2" fill="#FAF8F5"/>
+    <line x1="-24" y1="4" x2="-8" y2="4" stroke="#0D9488" stroke-width="1.8"/>
+    <line x1="-24" y1="9" x2="-12" y2="9" stroke="#D97706" stroke-width="1.8"/>
+    <line x1="8" y1="4" x2="24" y2="4" stroke="#0D9488" stroke-width="1.8"/>
+    <line x1="8" y1="9" x2="20" y2="9" stroke="#E05A47" stroke-width="1.8"/>
+  </g>
+
+  <!-- Poised Human Conductor Figure (Seen in Editorial 3/4 Back-Side Profile Directing the Hall) -->
+  <g transform="translate(640, 586)">
+    <!-- Tailored Midnight-Navy Conductor Coat & Slacks -->
+    <path d="M -22 36 L -16 -38 L 16 -38 L 22 36 Z" fill="#0F1E36"/>
+    <!-- Coat Tail Split Accent -->
+    <path d="M -24 -42 C -26 -58, 26 -58, 24 -42 L 28 24 L 6 18 L 0 28 L -6 18 L -28 24 Z" fill="#0F1E36" stroke="#1E3A5F" stroke-width="1.5"/>
+    <!-- Crisp Ocean-Teal & Coral Editorial Lapel/Scarf -->
+    <path d="M -14 -52 L 0 -30 L 14 -52 Z" fill="#0D9488"/>
+    <path d="M -8 -52 L 0 -38 L 8 -52 Z" fill="#E05A47"/>
+    <!-- Left Arm Raised in Calm Balancing Gesture -->
+    <path d="M -20 -46 C -48 -56, -68 -74, -84 -92" fill="none" stroke="#0F1E36" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="-86" cy="-94" r="7.5" fill="#C98A63"/>
+    <!-- Subtle Teal Cue Aura at Left Hand -->
+    <circle cx="-86" cy="-94" r="18" fill="url(#tealGlow)" opacity="0.75"/>
+    <!-- Right Arm Raised Holding Luminous Brass Baton -->
+    <path d="M 20 -46 C 48 -60, 68 -80, 82 -100" fill="none" stroke="#0F1E36" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="84" cy="-102" r="7.5" fill="#C98A63"/>
+    <!-- Luminous Golden Conductor's Baton -->
+    <line x1="84" y1="-102" x2="122" y2="-136" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" filter="url(#glowAmber)"/>
+    <line x1="84" y1="-102" x2="122" y2="-136" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="122" cy="-136" r="5" fill="#FEF3C7" filter="url(#glowAmber)"/>
+    <!-- Head & Poised Silhouette -->
+    <circle cx="0" cy="-74" r="17" fill="#C98A63"/>
+    <path d="M -17 -76 A 17 17 0 0 1 17 -76 C 17 -92, -17 -92, -17 -76 Z" fill="#0F1E36"/>
+    <!-- Subtle Architectural Rim Light -->
+    <path d="M -12 -86 A 14 14 0 0 1 12 -86" fill="none" stroke="#FBBF24" stroke-width="1.4" opacity="0.6"/>
+  </g>
+
+  <!-- Subtle Outer Editorial Frame Line -->
+  <rect x="18" y="18" width="1244" height="684" rx="8" fill="none" stroke="#0F1E36" stroke-width="1.2" opacity="0.16"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5" filter="url(#paperGrain)" opacity="0.45"/>
+</svg>

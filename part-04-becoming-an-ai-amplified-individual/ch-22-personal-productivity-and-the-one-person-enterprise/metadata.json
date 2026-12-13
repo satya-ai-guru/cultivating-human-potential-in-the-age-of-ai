@@ -1,0 +1,79 @@
+{
+  "chapterNumber": 22,
+  "partNumber": 4,
+  "partTitle": "Becoming an AI-Amplified Individual",
+  "slug": "ch-22-personal-productivity-and-the-one-person-enterprise",
+  "title": "Personal Productivity and the One-Person Enterprise",
+  "subtitle": "How to replace scattered AI tool bloat with a calm, five-module Personal AI Operating System—compounding reusable intellectual assets, human voice, and high-trust relationships into sustainable solo leverage",
+  "status": "complete",
+  "wordCount": 2794,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do you unify AI literacy, collaboration, agent orchestration, and product building into a lean Personal AI Operating System that compounds reusable intellectual assets and sustains a calm, high-autonomy one-person enterprise without burnout or automated slop?",
+  "capabilityStackLayers": [
+    "Level 2: AI Orchestration",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "3. Build",
+    "4. Demonstrate",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Designing your personal AI operating system.",
+    "Automating repetitive work.",
+    "Building personal knowledge systems.",
+    "Research and analysis agents.",
+    "Personal business development agents.",
+    "Creating content at scale without sacrificing quality.",
+    "Managing projects with AI.",
+    "Developing reusable intellectual assets.",
+    "Building an independent professional practice.",
+    "The emerging economics of the one-person enterprise."
+  ],
+  "keyTakeaways": [
+    "Architecture beats hustle and subscription hoarding: applying James Clear's systems principle around one non-delegable Human Core (values, taste, strategy) and five lean subsystems—Knowledge Vault, Research & Analysis, Creation & Quality-Gate, Project & Admin Ops, and Warm-Signal BD—prevents the tool-bloat trap exposed by McKinsey's 2026 State of AI survey (89% regular AI adoption vs. only 37% EBIT impact).",
+    "Independent work and solo building have reached structural scale: MBO Partners tracks U.S. independents rising from 72.9M (2025) to 74.9M (2026) with 5.8M six-figure earners and 22% full-time share, Carta's Solo Founders Report shows 36.3% of new U.S. startups launching solo, and HBS/P&G's Cybernetic Teammate study proves one person with AI matches a two-person non-AI team across functional silos.",
+    "Keep humane proportion around Sam Altman's widely debated 'one-person billion-dollar company' prediction: the solo unicorn is the extreme tail, while the real democratic revolution is millions of students, mid-career specialists, and independent advisors building calm, dignified, high-margin practices without 60-hour burnout.",
+    "Never trade away your voice for volume: following William Zinsser's timeless rule ('ultimately the product that any writer has to sell is... who he or she is'), run every piece through a 4-Stage Quality-Gate Pipeline (Human Seed → AI Structural Expansion → Fresh-Window Adversarial Slop Audit → Human Voice Pass) and keep every outbound client note personally written.",
+    "Break the linear time-for-money ceiling by running a weekly Friday Asset Harvest that turns finished coursework, audits, and scripts into compounding reusable intellectual assets stored in a portable plain-text Knowledge Vault—closing Part IV and preparing your leap into Part V (Reinventing Your Career in the Age of AI)."
+  ],
+  "featuredQuote": {
+    "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear",
+    "source": "Atomic Habits (2018, p. 27)"
+  },
+  "tags": [
+    "personal-ai-operating-system",
+    "one-person-enterprise",
+    "personal-knowledge-vault",
+    "reusable-intellectual-assets",
+    "research-and-analysis-agents",
+    "warm-signal-business-development",
+    "quality-gated-content",
+    "anti-tool-bloat",
+    "independent-practice-economics",
+    "capability-stack-level-2",
+    "capability-stack-level-4",
+    "capability-stack-level-5",
+    "flywheel-stages-3-4-6"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch22-hero-one-person-studio.png",
+      "images/ch22-concept-intellectual-assets.png",
+      "images/ch22-hero-one-person-studio.svg",
+      "images/ch22-concept-intellectual-assets.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch22-personal-ai-operating-system.svg",
+      "diagrams/ch22-one-person-enterprise-economics.svg"
+    ]
+  }
+}

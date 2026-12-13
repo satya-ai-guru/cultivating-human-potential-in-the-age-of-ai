@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural concept illustration of a modern shared prosperity loom weaving four bands of AI amplification, human governance, embedded reskilling, and equitable distribution through a golden human stewardship medallion into a thriving village of workshops, homes, and entrepreneurial sails">
+  <defs>
+    <linearGradient id="creamCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F1ECE2"/>
+    </linearGradient>
+    <radialGradient id="centerHalo" cx="48%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0D9488" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navyBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="tealBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="amberBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="coralBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EB6F5E"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <pattern id="loomGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0F1E36" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F1E36" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="720" fill="url(#creamCanvas)"/>
+  <rect width="1280" height="720" fill="url(#loomGrid)"/>
+  <rect width="1280" height="720" fill="url(#centerHalo)"/>
+
+  <!-- Editorial Outer Architectural Frame -->
+  <rect x="28" y="28" width="1224" height="664" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Subtle Large Circular Loom Frame Background -->
+  <circle cx="595" cy="360" r="275" fill="none" stroke="#0F1E36" stroke-opacity="0.08" stroke-width="2"/>
+  <circle cx="595" cy="360" r="245" fill="none" stroke="#D97706" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+  <!-- ================================================================ -->
+  <!-- LEFT INPUT SPOOLS: FOUR THREADS ENTERING THE LOOM                -->
+  <!-- ================================================================ -->
+  <!-- Vertical Loom Anchor Frame (Left) -->
+  <rect x="92" y="106" width="18" height="508" rx="9" fill="#0F1E36"/>
+  <circle cx="101" cy="106" r="14" fill="#D97706"/>
+  <circle cx="101" cy="614" r="14" fill="#D97706"/>
+
+  <!-- Spool 1 (Top): Ocean Teal — AI Amplification & Abundance -->
+  <g filter="url(#drop)">
+    <rect x="116" y="146" width="84" height="56" rx="10" fill="url(#tealBand)"/>
+    <circle cx="158" cy="174" r="16" fill="#FAF8F5" fill-opacity="0.25"/>
+    <polygon points="158,160 172,174 158,188 144,174" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Spool 2 (Upper Mid): Midnight Navy — Human Oversight & Governance -->
+  <g filter="url(#drop)">
+    <rect x="116" y="266" width="84" height="56" rx="10" fill="url(#navyBeam)"/>
+    <circle cx="158" cy="294" r="16" fill="none" stroke="#FAF8F5" stroke-width="3"/>
+    <circle cx="158" cy="294" r="6" fill="#D97706"/>
+  </g>
+
+  <!-- Spool 3 (Lower Mid): Warm Amber — Embedded Lifelong Reskilling -->
+  <g filter="url(#drop)">
+    <rect x="116" y="386" width="84" height="56" rx="10" fill="url(#amberBand)"/>
+    <path d="M 142 422 A 18 18 0 1 1 174 422" fill="none" stroke="#FAF8F5" stroke-width="3.5" stroke-linecap="round"/>
+    <polyline points="168,408 176,422 162,424" fill="none" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Spool 4 (Bottom): Muted Coral — Shared Prosperity & Frontline Care -->
+  <g filter="url(#drop)">
+    <rect x="116" y="506" width="84" height="56" rx="10" fill="url(#coralBand)"/>
+    <circle cx="148" cy="534" r="8" fill="#FAF8F5"/>
+    <circle cx="168" cy="534" r="8" fill="#FAF8F5" fill-opacity="0.72"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- FLOWING WOVEN RIBBONS PASSING THROUGH CENTRAL STEWARDSHIP HUB    -->
+  <!-- ================================================================ -->
+  <!-- Entering ribbons (Left Spools -> Center Medallion) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 200 174 C 330 174, 395 290, 520 336" stroke="url(#tealBand)" stroke-width="20" stroke-opacity="0.9"/>
+    <path d="M 200 294 C 335 294, 405 332, 515 352" stroke="url(#navyBeam)" stroke-width="20" stroke-opacity="0.92"/>
+    <path d="M 200 414 C 335 414, 405 384, 515 368" stroke="url(#amberBand)" stroke-width="20" stroke-opacity="0.92"/>
+    <path d="M 200 534 C 330 534, 395 426, 520 384" stroke="url(#coralBand)" stroke-width="20" stroke-opacity="0.9"/>
+  </g>
+
+  <!-- Subtle architectural shuttle rails crossing vertically before center -->
+  <g stroke="#0F1E36" stroke-opacity="0.22" stroke-width="2">
+    <line x1="348" y1="128" x2="348" y2="592"/>
+    <line x1="398" y1="146" x2="398" y2="574"/>
+  </g>
+  <!-- Small weaving nodes at intersections -->
+  <g>
+    <circle cx="348" cy="216" r="7" fill="#FAF8F5" stroke="#0D9488" stroke-width="3"/>
+    <circle cx="348" cy="306" r="7" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+    <circle cx="348" cy="404" r="7" fill="#FAF8F5" stroke="#D97706" stroke-width="3"/>
+    <circle cx="348" cy="496" r="7" fill="#FAF8F5" stroke="#E05A47" stroke-width="3"/>
+  </g>
+
+  <!-- Exiting woven tapestry bands (Center Medallion -> Right Community Ecosystem) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 672 332 C 770 300, 820 185, 938 185" stroke="url(#tealBand)" stroke-width="18" stroke-opacity="0.88"/>
+    <path d="M 678 352 C 775 344, 830 296, 938 296" stroke="url(#navyBeam)" stroke-width="18" stroke-opacity="0.88"/>
+    <path d="M 678 368 C 775 376, 830 424, 938 424" stroke="url(#amberBand)" stroke-width="18" stroke-opacity="0.88"/>
+    <path d="M 672 388 C 770 420, 820 535, 938 535" stroke="url(#coralBand)" stroke-width="18" stroke-opacity="0.88"/>
+  </g>
+
+  <!-- Interwoven cross-stitching vertical threads on right side -->
+  <g stroke="#FAF8F5" stroke-width="3.5" stroke-opacity="0.72">
+    <line x1="802" y1="180" x2="802" y2="540"/>
+    <line x1="848" y1="170" x2="848" y2="550"/>
+    <line x1="894" y1="168" x2="894" y2="552"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- CENTRAL GOLDEN HUMAN STEWARDSHIP MEDALLION                       -->
+  <!-- ================================================================ -->
+  <g filter="url(#drop)">
+    <circle cx="595" cy="360" r="106" fill="#FAF8F5" stroke="#0F1E36" stroke-width="5"/>
+    <circle cx="595" cy="360" r="88" fill="url(#navyBeam)"/>
+    <circle cx="595" cy="360" r="70" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="10 6"/>
+    <!-- Radiant Sunrise Core -->
+    <circle cx="595" cy="360" r="50" fill="url(#amberBand)"/>
+    <!-- Stylized Human Stewardship Circle (3 linked figures around compass heart) -->
+    <circle cx="595" cy="338" r="9.5" fill="#0F1E36"/>
+    <circle cx="574" cy="372" r="9.5" fill="#0F1E36"/>
+    <circle cx="616" cy="372" r="9.5" fill="#0F1E36"/>
+    <path d="M 578 356 Q 595 344 612 356" fill="none" stroke="#FAF8F5" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 578 386 Q 595 396 612 386" fill="none" stroke="#FAF8F5" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="595" cy="360" r="7" fill="#FAF8F5"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT SIDE: THRIVING SHARED PROSPERITY ARCHITECTURE              -->
+  <!-- ================================================================ -->
+  <!-- Architectural Panel Framing the Four Shared-Prosperity Outcomes -->
+  <rect x="938" y="102" width="268" height="516" rx="18" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.18" stroke-width="2" filter="url(#drop)"/>
+
+  <!-- Panel 1 (Top): Micro-Venture Sails / New Entrepreneurship -->
+  <g>
+    <rect x="960" y="126" width="224" height="106" rx="12" fill="#0D9488" fill-opacity="0.10" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Three ascending entrepreneurial sails -->
+    <polygon points="1014,212 1014,148 1054,212" fill="url(#tealBand)"/>
+    <polygon points="1068,212 1068,138 1116,212" fill="url(#navyBeam)"/>
+    <polygon points="1126,212 1126,160 1160,212" fill="url(#amberBand)"/>
+    <line x1="984" y1="212" x2="1164" y2="212" stroke="#0F1E36" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Panel 2 (Upper Mid): Balanced Governance Arch & Open Commons -->
+  <g>
+    <rect x="960" y="246" width="224" height="106" rx="12" fill="#0F1E36" fill-opacity="0.06" stroke="#0F1E36" stroke-opacity="0.25" stroke-width="1.5"/>
+    <!-- Classical civic dome + balanced scale beam -->
+    <path d="M 1022 332 A 50 50 0 0 1 1122 332 Z" fill="url(#navyBeam)"/>
+    <rect x="1008" y="332" width="128" height="8" rx="3" fill="#0F1E36"/>
+    <circle cx="1072" cy="272" r="10" fill="url(#amberBand)"/>
+    <line x1="1024" y1="272" x2="1120" y2="272" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1024" cy="272" r="6" fill="#0D9488"/>
+    <circle cx="1120" cy="272" r="6" fill="#E05A47"/>
+  </g>
+
+  <!-- Panel 3 (Lower Mid): Artisan & Lifelong Learning Workshop -->
+  <g>
+    <rect x="960" y="366" width="224" height="106" rx="12" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Interlocking learning gears / ascending steps -->
+    <rect x="990" y="426" width="38" height="28" rx="4" fill="#0F1E36" fill-opacity="0.75"/>
+    <rect x="1036" y="408" width="38" height="46" rx="4" fill="url(#tealBand)"/>
+    <rect x="1082" y="390" width="38" height="64" rx="4" fill="url(#amberBand)"/>
+    <rect x="1128" y="378" width="32" height="76" rx="4" fill="url(#coralBand)"/>
+    <circle cx="1144" cy="368" r="7" fill="#D97706"/>
+  </g>
+
+  <!-- Panel 4 (Bottom): Sunlit Community Homes / Shared Prosperity -->
+  <g>
+    <rect x="960" y="486" width="224" height="106" rx="12" fill="#E05A47" fill-opacity="0.10" stroke="#E05A47" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Three welcoming community houses under warm sunrise arc -->
+    <path d="M 992 536 A 80 42 0 0 1 1152 536" fill="none" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <!-- Left house -->
+    <polygon points="1014,528 992,548 1036,548" fill="url(#coralBand)"/>
+    <rect x="998" y="548" width="32" height="28" fill="#0F1E36"/>
+    <rect x="1009" y="558" width="10" height="18" fill="#FAF8F5"/>
+    <!-- Center house -->
+    <polygon points="1072,514 1044,540 1100,540" fill="url(#amberBand)"/>
+    <rect x="1050" y="540" width="44" height="36" fill="#0F1E36"/>
+    <rect x="1065" y="554" width="14" height="22" fill="#FAF8F5"/>
+    <!-- Right house -->
+    <polygon points="1130,528 1108,548 1152,548" fill="url(#tealBand)"/>
+    <rect x="1114" y="548" width="32" height="28" fill="#0F1E36"/>
+    <rect x="1125" y="558" width="10" height="18" fill="#FAF8F5"/>
+    <line x1="984" y1="576" x2="1160" y2="576" stroke="#0F1E36" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Clean Bottom Color Legend Dots (Purely Decorative, Zero Text) -->
+  <g>
+    <circle cx="158" cy="654" r="6" fill="#0D9488"/>
+    <rect x="174" y="651" width="90" height="6" rx="3" fill="#0D9488" fill-opacity="0.45"/>
+    <circle cx="294" cy="654" r="6" fill="#0F1E36"/>
+    <rect x="310" y="651" width="90" height="6" rx="3" fill="#0F1E36" fill-opacity="0.45"/>
+    <circle cx="430" cy="654" r="6" fill="#D97706"/>
+    <rect x="446" y="651" width="90" height="6" rx="3" fill="#D97706" fill-opacity="0.45"/>
+    <circle cx="566" cy="654" r="6" fill="#E05A47"/>
+    <rect x="582" y="651" width="90" height="6" rx="3" fill="#E05A47" fill-opacity="0.45"/>
+  </g>
+</svg>

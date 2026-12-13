@@ -1,0 +1,501 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Sky & Atmosphere Gradients -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#0B172B"/>
+      <stop offset="48%" stop-color="#0F1E36"/>
+      <stop offset="78%" stop-color="#1A3550"/>
+      <stop offset="100%" stop-color="#22455A"/>
+    </linearGradient>
+    <radialGradient id="sculptureGlow" cx="54%" cy="40%" r="32%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.52"/>
+      <stop offset="40%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="75%" stop-color="#0D9488" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioWarmGlow" cx="24%" cy="74%" r="24%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3548" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#243E4F" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#162836" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="goldThread" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="goldFacet1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="coralFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F28572"/>
+      <stop offset="100%" stop-color="#C84635"/>
+    </linearGradient>
+    <linearGradient id="tealFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="creamIsland" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="islandBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#284664"/>
+      <stop offset="100%" stop-color="#10223A"/>
+    </linearGradient>
+    <linearGradient id="studioDeck" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#EAE2D3"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#07101F" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background Sky -->
+  <rect width="1280" height="720" fill="url(#skyGrad)"/>
+
+  <!-- Subtle Geometric Constellation Grid & Orbits -->
+  <g stroke="#FAF8F5" stroke-opacity="0.06" fill="none" stroke-width="1">
+    <circle cx="690" cy="290" r="185"/>
+    <circle cx="690" cy="290" r="285" stroke-dasharray="5 9"/>
+    <circle cx="690" cy="290" r="395" stroke-dasharray="2 10"/>
+    <line x1="0" y1="530" x2="1280" y2="530"/>
+    <line x1="220" y1="170" x2="495" y2="120"/>
+    <line x1="495" y1="120" x2="915" y2="145"/>
+    <line x1="915" y1="145" x2="1125" y2="265"/>
+  </g>
+
+  <!-- Starfield Dots -->
+  <g fill="#FEF3C7">
+    <circle cx="92" cy="74" r="1.8" opacity="0.7"/>
+    <circle cx="168" cy="52" r="1.2" opacity="0.5"/>
+    <circle cx="332" cy="68" r="2.1" opacity="0.8"/>
+    <circle cx="390" cy="46" r="1.3" opacity="0.5"/>
+    <circle cx="645" cy="58" r="2.2" opacity="0.75"/>
+    <circle cx="748" cy="44" r="1.5" opacity="0.6"/>
+    <circle cx="826" cy="78" r="1.8" opacity="0.7"/>
+    <circle cx="1018" cy="64" r="2.3" opacity="0.8"/>
+    <circle cx="1162" cy="82" r="1.6" opacity="0.65"/>
+    <circle cx="1210" cy="148" r="1.4" opacity="0.5"/>
+    <circle cx="84" cy="290" r="1.5" opacity="0.45"/>
+    <circle cx="1220" cy="390" r="1.6" opacity="0.5"/>
+  </g>
+
+  <!-- Ambient Glows -->
+  <rect width="1280" height="720" fill="url(#sculptureGlow)"/>
+  <rect width="1280" height="720" fill="url(#studioWarmGlow)"/>
+
+  <!-- SEA OF UNIFORM GRAY-TEAL BOXES (Bottom Horizon Layer) -->
+  <rect x="0" y="485" width="1280" height="235" fill="url(#seaFade)"/>
+
+  <!-- Back Row of Uniform Boxes -->
+  <g opacity="0.68">
+    <!-- Repeating geometric cubes across horizon -->
+    <g transform="translate(30,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(115,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(200,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(285,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(370,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(455,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(540,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(625,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(710,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(795,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(880,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(965,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(1050,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(1135,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+    <g transform="translate(1215,520)">
+      <polygon points="0,16 32,0 64,16 32,32" fill="#466573"/>
+      <polygon points="0,16 32,32 32,68 0,52" fill="#2A4452"/>
+      <polygon points="32,32 64,16 64,52 32,68" fill="#355260"/>
+    </g>
+  </g>
+
+  <!-- Mid Row of Uniform Gray-Teal Boxes -->
+  <g opacity="0.86">
+    <g transform="translate(415,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(515,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(615,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(715,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(815,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(915,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(1015,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(1115,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+    <g transform="translate(1208,568)">
+      <polygon points="0,19 38,0 76,19 38,38" fill="#527280"/>
+      <polygon points="0,19 38,38 38,82 0,63" fill="#284251"/>
+      <polygon points="38,38 76,19 76,63 38,82" fill="#375666"/>
+    </g>
+  </g>
+
+  <!-- Front Row of Uniform Gray-Teal Boxes -->
+  <g>
+    <g transform="translate(465,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(578,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(691,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(804,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(917,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(1030,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+    <g transform="translate(1143,622)">
+      <polygon points="0,22 44,0 88,22 44,44" fill="#5F808F"/>
+      <polygon points="0,22 44,44 44,98 0,76" fill="#243C4A"/>
+      <polygon points="44,44 88,22 88,76 44,98" fill="#385869"/>
+    </g>
+  </g>
+
+  <!-- GOLDEN WEAVING THREADS (Connecting Studio + 4 Islands -> Central Sculpture) -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Subtle halo paths -->
+    <path d="M 225,205 C 330,180 460,245 630,275" stroke="#FBBF24" stroke-width="6" stroke-opacity="0.18"/>
+    <path d="M 505,155 C 555,190 605,215 660,248" stroke="#FBBF24" stroke-width="6" stroke-opacity="0.18"/>
+    <path d="M 922,175 C 860,210 795,235 735,260" stroke="#FBBF24" stroke-width="6" stroke-opacity="0.18"/>
+    <path d="M 1075,305 C 965,330 855,315 755,300" stroke="#FBBF24" stroke-width="6" stroke-opacity="0.18"/>
+    <path d="M 332,482 C 425,405 510,365 628,318" stroke="#FBBF24" stroke-width="7" stroke-opacity="0.24"/>
+    <path d="M 295,468 C 350,360 390,260 480,158" stroke="#F59E0B" stroke-width="4" stroke-opacity="0.14"/>
+
+    <!-- Crisp primary luminous golden threads -->
+    <path d="M 225,205 C 330,180 460,245 630,275" stroke="url(#goldThread)" stroke-width="2.4"/>
+    <path d="M 232,222 C 355,230 485,285 635,296" stroke="#FDE68A" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.8"/>
+
+    <path d="M 505,155 C 555,190 605,215 660,248" stroke="url(#goldThread)" stroke-width="2.4"/>
+    <path d="M 538,148 C 592,168 638,198 678,236" stroke="#FDE68A" stroke-width="1.3" opacity="0.75"/>
+
+    <path d="M 922,175 C 860,210 795,235 735,260" stroke="url(#goldThread)" stroke-width="2.4"/>
+    <path d="M 902,195 C 845,232 785,265 732,282" stroke="#FDE68A" stroke-width="1.3" stroke-dasharray="5 5" opacity="0.8"/>
+
+    <path d="M 1075,305 C 965,330 855,315 755,300" stroke="url(#goldThread)" stroke-width="2.4"/>
+    <path d="M 1068,325 C 945,372 825,355 738,326" stroke="#FDE68A" stroke-width="1.4" opacity="0.75"/>
+
+    <!-- Threads woven directly from creator's hands -->
+    <path d="M 332,482 C 425,405 510,365 628,318" stroke="#FDE68A" stroke-width="2.8"/>
+    <path d="M 318,476 C 400,375 495,310 642,272" stroke="#F59E0B" stroke-width="1.9"/>
+    <path d="M 282,462 C 250,370 232,295 215,212" stroke="#FBBF24" stroke-width="1.8" opacity="0.85"/>
+    <path d="M 340,486 C 530,455 765,425 1070,315" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.65"/>
+  </g>
+
+  <!-- ISLAND 1 (UPPER LEFT): MUSICAL INSTRUMENT (Cello / Acoustic Strings) -->
+  <g transform="translate(115, 115)" filter="url(#dropShadow)">
+    <!-- Floating island rock base -->
+    <path d="M 8,108 L 154,108 L 126,144 L 84,158 L 36,140 Z" fill="url(#islandBase)"/>
+    <ellipse cx="81" cy="108" rx="74" ry="18" fill="url(#creamIsland)"/>
+    <ellipse cx="81" cy="108" rx="58" ry="11" fill="#EAE2D3"/>
+    <!-- Subtle soundwave arcs -->
+    <path d="M 122,42 A 34,34 0 0 1 122,82" fill="none" stroke="#FBBF24" stroke-width="2" opacity="0.75"/>
+    <path d="M 134,32 A 48,48 0 0 1 134,92" fill="none" stroke="#0D9488" stroke-width="1.8" opacity="0.7"/>
+    <!-- Stylized Geometric Cello -->
+    <g transform="translate(46, 4)">
+      <!-- Endpin -->
+      <line x1="34" y1="96" x2="34" y2="108" stroke="#0F1E36" stroke-width="2.5"/>
+      <!-- Lower & upper bouts -->
+      <ellipse cx="34" cy="76" rx="22" ry="20" fill="#D97706"/>
+      <ellipse cx="34" cy="48" rx="16" ry="15" fill="#E05A47"/>
+      <rect x="22" y="54" width="24" height="16" fill="#D97706"/>
+      <!-- Warm highlight half -->
+      <path d="M 34,33 A 16,15 0 0 1 50,48 L 46,60 A 22,20 0 0 1 34,96 Z" fill="#F59E0B" opacity="0.55"/>
+      <!-- Neck & scroll -->
+      <rect x="30.5" y="4" width="7" height="58" rx="2" fill="#0F1E36"/>
+      <circle cx="34" cy="4" r="5" fill="#D97706"/>
+      <line x1="25" y1="10" x2="43" y2="10" stroke="#FAF8F5" stroke-width="1.8"/>
+      <line x1="26" y1="16" x2="42" y2="16" stroke="#FAF8F5" stroke-width="1.8"/>
+      <!-- Bridge & strings -->
+      <rect x="26" y="72" width="16" height="3.5" rx="1" fill="#FAF8F5"/>
+      <line x1="32" y1="12" x2="32" y2="88" stroke="#FEF3C7" stroke-width="0.9"/>
+      <line x1="36" y1="12" x2="36" y2="88" stroke="#FEF3C7" stroke-width="0.9"/>
+      <!-- F-holes -->
+      <path d="M 22,67 C 19,72 25,77 22,82" fill="none" stroke="#0F1E36" stroke-width="2"/>
+      <path d="M 46,67 C 49,72 43,77 46,82" fill="none" stroke="#0F1E36" stroke-width="2"/>
+    </g>
+    <!-- Glowing anchor node -->
+    <circle cx="110" cy="90" r="5" fill="#FDE68A" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- ISLAND 2 (UPPER CENTER-LEFT): ARCHITECTURAL BRIDGE TRUSS -->
+  <g transform="translate(415, 58)" filter="url(#dropShadow)">
+    <path d="M 10,96 L 178,96 L 146,128 L 94,142 L 42,126 Z" fill="url(#islandBase)"/>
+    <ellipse cx="94" cy="96" rx="84" ry="17" fill="url(#creamIsland)"/>
+    <!-- Bridge Piers -->
+    <rect x="32" y="54" width="12" height="42" rx="2" fill="#0F1E36"/>
+    <rect x="144" y="54" width="12" height="42" rx="2" fill="#0F1E36"/>
+    <!-- Truss Deck -->
+    <rect x="22" y="68" width="144" height="7" rx="2" fill="#0D9488"/>
+    <!-- Steel Arch & Geometric Truss Triangles -->
+    <path d="M 38,68 Q 94,10 150,68" fill="none" stroke="#0F1E36" stroke-width="4"/>
+    <path d="M 38,68 Q 94,22 150,68" fill="none" stroke="#D97706" stroke-width="2"/>
+    <g stroke="#0F1E36" stroke-width="2">
+      <line x1="56" y1="53" x2="56" y2="68"/>
+      <line x1="75" y1="43" x2="75" y2="68"/>
+      <line x1="94" y1="39" x2="94" y2="68"/>
+      <line x1="113" y1="43" x2="113" y2="68"/>
+      <line x1="132" y1="53" x2="132" y2="68"/>
+      <line x1="56" y1="53" x2="75" y2="68"/>
+      <line x1="75" y1="43" x2="94" y2="68"/>
+      <line x1="94" y1="39" x2="113" y2="68"/>
+      <line x1="113" y1="43" x2="132" y2="68"/>
+    </g>
+    <!-- Glowing anchor node -->
+    <circle cx="94" cy="95" r="5" fill="#FDE68A" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- ISLAND 3 (UPPER RIGHT): BOTANICAL LEAF & FLORA -->
+  <g transform="translate(845, 76)" filter="url(#dropShadow)">
+    <path d="M 10,104 L 164,104 L 136,138 L 87,152 L 38,136 Z" fill="url(#islandBase)"/>
+    <ellipse cx="87" cy="104" rx="77" ry="17" fill="url(#creamIsland)"/>
+    <!-- Secondary coral botanical leaf -->
+    <path d="M 84,100 C 52,82 36,54 44,28 C 68,36 86,62 84,100 Z" fill="#E05A47"/>
+    <path d="M 84,100 L 50,38" stroke="#FAF8F5" stroke-width="1.6" opacity="0.8"/>
+    <!-- Primary lush teal botanical leaf -->
+    <path d="M 88,100 C 78,58 96,18 128,6 C 140,38 126,80 88,100 Z" fill="url(#tealFacet)"/>
+    <path d="M 88,100 Q 108,52 126,12" fill="none" stroke="#FAF8F5" stroke-width="2"/>
+    <line x1="99" y1="74" x2="120" y2="64" stroke="#FAF8F5" stroke-width="1.4" opacity="0.75"/>
+    <line x1="106" y1="56" x2="126" y2="44" stroke="#FAF8F5" stroke-width="1.4" opacity="0.75"/>
+    <line x1="114" y1="38" x2="128" y2="28" stroke="#FAF8F5" stroke-width="1.3" opacity="0.75"/>
+    <!-- Warm amber bud/leaf accent -->
+    <path d="M 86,100 C 102,84 128,74 148,78 C 138,96 112,106 86,100 Z" fill="#F59E0B"/>
+    <!-- Glowing anchor node -->
+    <circle cx="76" cy="100" r="5" fill="#FDE68A" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- ISLAND 4 (FAR RIGHT): BRASS ASTRONOMICAL TELESCOPE -->
+  <g transform="translate(1038, 212)" filter="url(#dropShadow)">
+    <path d="M 8,106 L 166,106 L 138,140 L 87,156 L 36,138 Z" fill="url(#islandBase)"/>
+    <ellipse cx="87" cy="106" rx="79" ry="17" fill="url(#creamIsland)"/>
+    <!-- Tripod -->
+    <line x1="78" y1="70" x2="54" y2="106" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <line x1="78" y1="70" x2="104" y2="106" stroke="#0F1E36" stroke-width="4" stroke-linecap="round"/>
+    <line x1="78" y1="70" x2="78" y2="108" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+    <!-- Telescope Tube angled up-left -->
+    <g transform="translate(78, 66) rotate(-32)">
+      <rect x="-36" y="-8" width="66" height="16" rx="4" fill="#0F1E36"/>
+      <rect x="26" y="-11" width="28" height="22" rx="4" fill="url(#goldFacet1)"/>
+      <rect x="-48" y="-5" width="14" height="10" rx="2" fill="#D97706"/>
+      <ellipse cx="54" cy="0" rx="3.5" ry="10.5" fill="#2DD4BF"/>
+      <line x1="-18" y1="-8" x2="-18" y2="8" stroke="#FBBF24" stroke-width="2.5"/>
+      <line x1="10" y1="-8" x2="10" y2="8" stroke="#FBBF24" stroke-width="2.5"/>
+    </g>
+    <!-- Crescent moon & star accent above telescope -->
+    <path d="M 134,16 A 14,14 0 1 0 150,34 A 10.5,10.5 0 1 1 134,16 Z" fill="#FBBF24"/>
+    <!-- Glowing anchor node -->
+    <circle cx="38" cy="94" r="5" fill="#FDE68A" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- CENTRAL SOARING ORIGINAL LUMINOUS SCULPTURE -->
+  <g transform="translate(690, 290)" filter="url(#dropShadow)">
+    <!-- Outer architectural kinetic halo rings -->
+    <ellipse cx="0" cy="0" rx="116" ry="44" transform="rotate(-24)" fill="none" stroke="#FBBF24" stroke-width="2.5" opacity="0.85"/>
+    <ellipse cx="0" cy="0" rx="108" ry="38" transform="rotate(32)" fill="none" stroke="#2DD4BF" stroke-width="2.2" opacity="0.8"/>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#FAF8F5" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.45"/>
+
+    <!-- Sculptural geometric sails & harmonic planes -->
+    <!-- Back teal crescent wing -->
+    <path d="M -62,-48 C -10,-96 68,-64 78,-4 C 36,-22 -24,-10 -62,-48 Z" fill="url(#tealFacet)" opacity="0.92"/>
+    <!-- Coral sweeping ribbon facet -->
+    <path d="M -78,24 C -36,-18 28,-20 82,34 C 32,76 -34,68 -78,24 Z" fill="url(#coralFacet)" opacity="0.92"/>
+    <!-- Tall rising golden crystal spire -->
+    <polygon points="0,-108 38,-14 0,16 -38,-14" fill="url(#goldFacet1)"/>
+    <polygon points="0,-108 38,-14 0,16" fill="#FDE68A" opacity="0.55"/>
+    <!-- Lower counterweight navy-and-gold prism -->
+    <polygon points="-32,16 32,16 0,92" fill="#0F1E36"/>
+    <polygon points="0,16 32,16 0,92" fill="#1E3A5F"/>
+    <polygon points="-24,18 24,18 0,68" fill="none" stroke="#FBBF24" stroke-width="1.6"/>
+
+    <!-- Central radiant jewel core -->
+    <circle cx="0" cy="-6" r="22" fill="#FEF3C7" filter="url(#softGlow)"/>
+    <circle cx="0" cy="-6" r="12" fill="#FFFFFF"/>
+
+    <!-- Orbiting sparks -->
+    <circle cx="-96" cy="-40" r="5" fill="#FDE68A"/>
+    <circle cx="94" cy="-34" r="4.5" fill="#2DD4BF"/>
+    <circle cx="72" cy="58" r="5.5" fill="#F59E0B"/>
+    <circle cx="-68" cy="54" r="4" fill="#E05A47"/>
+    <circle cx="0" cy="-120" r="4.5" fill="#FEF3C7"/>
+  </g>
+
+  <!-- LUMINOUS STUDIO TERRACE & CREATOR (Left Foreground) -->
+  <g filter="url(#dropShadow)">
+    <!-- Architectural studio tower base rising cleanly above the uniform boxes -->
+    <polygon points="56,558 378,558 352,720 56,720" fill="#0F1E36"/>
+    <polygon points="352,720 378,558 418,578 394,720" fill="#18304F"/>
+
+    <!-- Warm Studio Floor Terrace -->
+    <polygon points="48,546 382,546 420,568 82,568" fill="url(#studioDeck)"/>
+    <rect x="48" y="546" width="334" height="12" fill="#D97706"/>
+
+    <!-- Illuminated Studio Window & Architectural Arch Behind Creator -->
+    <path d="M 96,546 L 96,406 A 74,74 0 0 1 244,406 L 244,546 Z" fill="#FAF8F5" opacity="0.14"/>
+    <path d="M 108,546 L 108,412 A 62,62 0 0 1 232,412 L 232,546 Z" fill="#FDE68A" opacity="0.22"/>
+    <!-- Studio Drafting Table & Warm Lamp -->
+    <rect x="108" y="500" width="94" height="8" rx="2" fill="#FAF8F5"/>
+    <line x1="120" y1="508" x2="116" y2="546" stroke="#FAF8F5" stroke-width="3.5"/>
+    <line x1="190" y1="508" x2="194" y2="546" stroke="#FAF8F5" stroke-width="3.5"/>
+    <!-- Drafting rolls & warm ceramic mug on table -->
+    <rect x="122" y="488" width="24" height="12" rx="3" fill="#0D9488"/>
+    <circle cx="176" cy="492" r="8" fill="#FBBF24" filter="url(#softGlow)"/>
+    <path d="M 164,498 L 188,498 L 184,484 L 168,484 Z" fill="#D97706"/>
+    <!-- Studio Balcony Railing -->
+    <line x1="358" y1="504" x2="412" y2="528" stroke="#FAF8F5" stroke-width="2.5" opacity="0.8"/>
+    <line x1="358" y1="504" x2="358" y2="546" stroke="#FAF8F5" stroke-width="2.5" opacity="0.8"/>
+    <line x1="385" y1="516" x2="385" y2="556" stroke="#FAF8F5" stroke-width="2.2" opacity="0.8"/>
+    <line x1="412" y1="528" x2="412" y2="564" stroke="#FAF8F5" stroke-width="2.5" opacity="0.8"/>
+  </g>
+
+  <!-- Stylized Geometric Creator Weaving the Golden Threads -->
+  <g transform="translate(268, 434)">
+    <!-- Shadow on studio terrace -->
+    <ellipse cx="26" cy="116" rx="30" ry="7" fill="#0F1E36" opacity="0.28"/>
+    <!-- Legs (Midnight Navy) -->
+    <polygon points="14,72 26,72 20,114 8,114" fill="#0F1E36"/>
+    <polygon points="28,72 40,72 48,114 36,114" fill="#162E4E"/>
+    <!-- Torso / Warm Coral-Terracotta Studio Coat -->
+    <path d="M 8,28 L 44,28 L 52,78 L 2,78 Z" fill="#E05A47"/>
+    <!-- Teal Scarf / Collar Accent -->
+    <polygon points="18,28 34,28 26,44" fill="#0D9488"/>
+    <!-- Head -->
+    <circle cx="26" cy="12" r="14" fill="#0F1E36"/>
+    <!-- Outstretched Left Arm Reaching Toward Left Island -->
+    <path d="M 10,36 L -12,24 L 8,16" fill="none" stroke="#E05A47" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Outstretched Right Arm Guiding Threads Toward Sculpture -->
+    <path d="M 42,36 L 68,46 L 64,48" fill="none" stroke="#E05A47" stroke-width="11" stroke-linecap="round"/>
+    <!-- Glowing Golden Thread Spools in Creator's Hands -->
+    <circle cx="14" cy="24" r="5.5" fill="#FEF3C7" filter="url(#softGlow)"/>
+    <circle cx="66" cy="46" r="6" fill="#FEF3C7" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Floating Luminous Sparks Along Threads -->
+  <g fill="#FEF3C7" filter="url(#softGlow)">
+    <circle cx="435" cy="232" r="3.5"/>
+    <circle cx="578" cy="198" r="3"/>
+    <circle cx="828" cy="218" r="3.5"/>
+    <circle cx="912" cy="316" r="3.2"/>
+    <circle cx="496" cy="382" r="4"/>
+  </g>
+
+  <!-- Subtle Editorial Frame -->
+  <rect x="20" y="20" width="1240" height="680" rx="14" fill="none" stroke="#FAF8F5" stroke-opacity="0.18" stroke-width="1.5"/>
+</svg>

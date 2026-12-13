@@ -1,0 +1,73 @@
+{
+  "chapterNumber": 17,
+  "partNumber": 3,
+  "partTitle": "The Human Skills That Become Your Competitive Advantage",
+  "slug": "ch-17-systems-thinking-and-connecting-the-dots",
+  "title": "Systems Thinking and Connecting the Dots",
+  "subtitle": "Why machines optimize isolated tasks while humans who see dependencies, climb Meadows' Leverage Ladder, and connect specialists across Technology, Business, Human Experience, and Operations win the AI era",
+  "status": "complete",
+  "wordCount": 2776,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When artificial intelligence makes isolated task execution cheap and abundant, how do you see hidden dependencies, feedback loops, and unintended consequences—and become the systems generalist who connects specialists around end-to-end outcomes?",
+  "capabilityStackLayers": [
+    "Level 3: Systems & Problem Thinking",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "2. Think",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "outlineTopics": [
+    "Understanding systems instead of isolated tasks.",
+    "Seeing dependencies and relationships.",
+    "Identifying root causes and feedback loops.",
+    "Recognizing unintended consequences.",
+    "Thinking in terms of processes and outcomes.",
+    "Understanding organizations as interconnected systems.",
+    "Combining technology, business, human, and operational perspectives.",
+    "Becoming a generalist who can connect specialists."
+  ],
+  "keyTakeaways": [
+    "McKinsey's State of AI 2026 survey (1,719 global leaders across 97 countries) exposes a 52-point systems gap: 89% of organizations use AI regularly, yet only 37% report positive EBIT impact—while nearly three-quarters (~75%) of the top 6% AI high performers fundamentally redesigned end-to-end workflows.",
+    "As Agrawal, Gans & Goldfarb explain in Power and Prediction, the biggest gains from AI come not from replacing isolated tasks ('point solutions') but from rebuilding the interconnected system that makes those tasks valuable.",
+    "Climbing Donella H. Meadows' Systems Intervention Ladder moves you past low-leverage parameter tweaks (Rung 1) up to high-leverage feedback loops, information flows, rules/incentives, shared goals, and mental models (Rungs 3–7).",
+    "Real-world organizational failures and enterprise SRE outages rarely stem from one bad line of code—they emerge from hidden dependencies, runaway Reinforcing Loops (+R), missing Balancing Loops (B) like circuit breakers and error budgets, and perverse incentives.",
+    "In 'wicked' real-world environments (David Epstein, Range), generalists who pair one deep craft anchor with fluency across Technology, Business Economics, Human Experience, and Operational Reliability become indispensable connectors who align specialists—and prepare readers to enter Part IV: Becoming an AI-Amplified Individual."
+  ],
+  "featuredQuote": {
+    "text": "Once we see the relationship between structure and behavior, we can begin to understand how systems work, what makes them produce poor results, and how to shift them into better behavior patterns.",
+    "author": "Donella H. Meadows",
+    "source": "Thinking in Systems: A Primer (Chelsea Green Publishing, 2008)"
+  },
+  "tags": [
+    "systems-thinking",
+    "donella-meadows",
+    "leverage-points",
+    "feedback-loops",
+    "unintended-consequences",
+    "generalist-range",
+    "site-reliability-engineering",
+    "workflow-redesign",
+    "capability-stack-level-3",
+    "flywheel-stages-2-3"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch17-hero-systems-constellation.png",
+      "images/ch17-concept-iceberg-leverage.png",
+      "images/ch17-hero-systems-constellation.svg",
+      "images/ch17-concept-iceberg-leverage.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch17-meadows-leverage-ladder.svg",
+      "diagrams/ch17-four-lens-connector-map.svg"
+    ]
+  }
+}

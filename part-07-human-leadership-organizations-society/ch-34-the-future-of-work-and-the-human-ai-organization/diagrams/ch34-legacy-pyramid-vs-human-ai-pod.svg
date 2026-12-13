@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Architectural comparison diagram showing Siloed Legacy Pyramid with bolted-on AI versus Agile Human-AI Pod Network with human oversight, embedded reskilling, and shared prosperity">
+  <defs>
+    <linearGradient id="bgDiag1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EEE4"/>
+    </linearGradient>
+    <linearGradient id="headerNavy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A3256"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="amberGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="620" fill="url(#bgDiag1)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="28" y="26" width="1064" height="68" rx="10" fill="url(#headerNavy)"/>
+  <text x="50" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FAF8F5">Organizational Redesign: Siloed Legacy Pyramid vs. Agile Human-AI Pod Network</text>
+  <text x="50" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Why buying AI licenses fails inside bureaucratic silos—and how Frontier Firms redesign around small human-led pods</text>
+  <rect x="912" y="42" width="160" height="34" rx="17" fill="#D97706"/>
+  <text x="992" y="63" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">CH. 34 ARCHITECTURE</text>
+
+  <!-- ================================================================ -->
+  <!-- LEFT PANEL: SILOED LEGACY PYRAMID ("AI BOLTED ON")               -->
+  <!-- ================================================================ -->
+  <rect x="28" y="108" width="424" height="456" rx="12" fill="#FFFFFF" stroke="#475569" stroke-opacity="0.3" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="28" y="108" width="424" height="44" rx="12" fill="#475569"/>
+  <rect x="28" y="138" width="424" height="14" fill="#475569"/>
+  <text x="48" y="135" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FAF8F5">A. Siloed Legacy Pyramid ("AI Bolted On")</text>
+
+  <!-- Pyramid Tier 1: Executive Mandate -->
+  <polygon points="240,162 126,216 354,216" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+  <text x="240" y="204" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#0F1E36">Top-Down AI Mandate</text>
+
+  <!-- Pyramid Tier 2: Middle-Manager Status Layers -->
+  <polygon points="108,224 372,224 398,278 82,278" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+  <text x="240" y="248" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F1E36">Layered Status &amp; Approval Bottlenecks</text>
+  <text x="240" y="266" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">Burned-out managers policing activity metrics</text>
+
+  <!-- Pyramid Tier 3: Disconnected Silos -->
+  <rect x="64" y="286" width="352" height="72" rx="6" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <line x1="152" y1="286" x2="152" y2="358" stroke="#94A3B8" stroke-dasharray="4 3"/>
+  <line x1="240" y1="286" x2="240" y2="358" stroke="#94A3B8" stroke-dasharray="4 3"/>
+  <line x1="328" y1="286" x2="328" y2="358" stroke="#94A3B8" stroke-dasharray="4 3"/>
+  <text x="108" y="317" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#334155">Ops Silo</text>
+  <text x="108" y="335" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" fill="#64748B">Unvetted bots</text>
+  <text x="196" y="317" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#334155">IT Silo</text>
+  <text x="196" y="335" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" fill="#64748B">Tool licenses</text>
+  <text x="284" y="317" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#334155">HR Silo</text>
+  <text x="284" y="335" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" fill="#64748B">Portal courses</text>
+  <text x="372" y="317" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#334155">Risk Silo</text>
+  <text x="372" y="335" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" fill="#64748B">Blanket bans</text>
+
+  <!-- Failure Modes List -->
+  <rect x="46" y="372" width="388" height="114" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="62" y="394" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#B91C1C">Predictable Failure Modes ("AI Theater")</text>
+  <text x="62" y="416" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• AI bolted onto broken workflows → shadow usage &amp; drift</text>
+  <text x="62" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Standalone LMS courses detached from work (&lt;30% finish)</text>
+  <text x="62" y="456" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Fear of layoffs suppresses human oversight &amp; candor</text>
+  <text x="62" y="476" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Gains captured narrowly instead of shared across teams</text>
+
+  <!-- Empirical Baseline Pill (Left) -->
+  <rect x="46" y="498" width="388" height="52" rx="8" fill="#F1F5F9" stroke="#475569" stroke-opacity="0.35"/>
+  <text x="62" y="519" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Baseline Friction (2026 Verified Data)</text>
+  <text x="62" y="538" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#475569">Gallup: 20% engaged ($10T loss)  •  Microsoft: 31% misaligned</text>
+
+  <!-- ================================================================ -->
+  <!-- CENTER TRANSFORMATION BRIDGE (4 ARCHITECTURAL SHIFTS)            -->
+  <!-- ================================================================ -->
+  <g>
+    <rect x="466" y="148" width="150" height="368" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="541" y="176" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#92400E">4 STRUCTURAL</text>
+    <text x="541" y="193" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#92400E">SHIFTS</text>
+
+    <!-- Shift 1 -->
+    <rect x="478" y="210" width="126" height="60" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+    <text x="541" y="232" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#0F1E36">1. Team Shape</text>
+    <text x="541" y="250" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#475569">Silos → 3–8 Person</text>
+    <text x="541" y="263" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#0D9488" font-weight="600">Human-Agent Pods</text>
+
+    <!-- Shift 2 -->
+    <rect x="478" y="282" width="126" height="60" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+    <text x="541" y="304" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#0F1E36">2. Governance</text>
+    <text x="541" y="322" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#475569">Bans → Named</text>
+    <text x="541" y="335" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#E05A47" font-weight="600">Human Oversight</text>
+
+    <!-- Shift 3 -->
+    <rect x="478" y="354" width="126" height="60" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+    <text x="541" y="376" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#0F1E36">3. Reskilling</text>
+    <text x="541" y="394" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#475569">Courses → Daily</text>
+    <text x="541" y="407" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#D97706" font-weight="600">Embedded Practice</text>
+
+    <!-- Shift 4 -->
+    <rect x="478" y="426" width="126" height="60" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+    <text x="541" y="448" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#0F1E36">4. Economics</text>
+    <text x="541" y="466" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#475569">Cost-Cutting →</text>
+    <text x="541" y="479" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#0F1E36" font-weight="600">Shared Abundance</text>
+
+    <!-- Left-to-Right Directional Arrows -->
+    <line x1="452" y1="332" x2="466" y2="332" stroke="#D97706" stroke-width="2.5"/>
+    <line x1="616" y1="332" x2="628" y2="332" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT PANEL: AGILE HUMAN-AI POD NETWORK (FRONTIER FIRM)          -->
+  <!-- ================================================================ -->
+  <rect x="630" y="108" width="462" height="456" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.45" stroke-width="1.8" filter="url(#cardShadow)"/>
+  <rect x="630" y="108" width="462" height="44" rx="12" fill="url(#tealCard)"/>
+  <rect x="630" y="138" width="462" height="14" fill="#0D9488"/>
+  <text x="650" y="135" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FAF8F5">B. Frontier Human-AI Pod Network (AI-Native &amp; Human-Led)</text>
+
+  <!-- Pod Connectors to Central Human Governance Hub -->
+  <line x1="752" y1="240" x2="861" y2="288" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="970" y1="240" x2="861" y2="288" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="752" y1="406" x2="861" y2="348" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="970" y1="406" x2="861" y2="348" stroke="#D97706" stroke-width="2.5"/>
+
+  <!-- Pod 1 (Top-Left) -->
+  <rect x="650" y="168" width="198" height="82" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="749" y="190" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Product &amp; Build Pod</text>
+  <text x="749" y="208" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">4 Humans + Code/Test Agents</text>
+  <rect x="676" y="218" width="146" height="22" rx="11" fill="#0D9488"/>
+  <text x="749" y="233" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#FAF8F5">HBS: 1+AI = 2-Person Team</text>
+
+  <!-- Pod 2 (Top-Right) -->
+  <rect x="874" y="168" width="198" height="82" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="973" y="190" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Customer &amp; Advisory Pod</text>
+  <text x="973" y="208" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">5 Humans + Research Agents</text>
+  <rect x="900" y="218" width="146" height="22" rx="11" fill="#0F1E36"/>
+  <text x="973" y="233" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#FAF8F5">Human-Owned Empathy</text>
+
+  <!-- Center Hub: Human Governance & Span-of-Care Core -->
+  <rect x="704" y="274" width="314" height="86" rx="12" fill="url(#headerNavy)" stroke="#D97706" stroke-width="2.5"/>
+  <text x="861" y="299" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#F59E0B">HUMAN OVERSIGHT &amp; CARE CORE</text>
+  <text x="861" y="319" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#FAF8F5">Named Accountability • Red-Line Ethics Gates</text>
+  <text x="861" y="338" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#CBD5E1">Blameless AI Post-Mortems • 8.7× Manager Support</text>
+
+  <!-- Pod 3 (Bottom-Left) -->
+  <rect x="650" y="384" width="198" height="82" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="749" y="406" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Embedded Reskilling Loop</text>
+  <text x="749" y="424" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">Micro-practice inside daily work</text>
+  <rect x="676" y="434" width="146" height="22" rx="11" fill="#D97706"/>
+  <text x="749" y="449" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#FAF8F5">50% Faster Onboarding</text>
+
+  <!-- Pod 4 (Bottom-Right) -->
+  <rect x="874" y="384" width="198" height="82" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <text x="973" y="406" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Frontline &amp; Shared Gains</text>
+  <text x="973" y="424" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">Broad access &amp; internal mobility</text>
+  <rect x="900" y="434" width="146" height="22" rx="11" fill="#E05A47"/>
+  <text x="973" y="449" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#FAF8F5">Equitable Prosperity</text>
+
+  <!-- Empirical Outcome Pill (Right) -->
+  <rect x="650" y="482" width="422" height="68" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-opacity="0.45"/>
+  <text x="668" y="504" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">Frontier Organization Advantage (2025–2026 Verified Data)</text>
+  <text x="668" y="523" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#0F1E36">• WEF 2025: 170M new roles vs. 92M displaced (+78M net jobs by 2030)</text>
+  <text x="668" y="540" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#0F1E36">• Microsoft 2026: Only 19% in Frontier sweet spot → massive design upside</text>
+
+  <!-- Footer Attribution Bar -->
+  <text x="28" y="592" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#475569">Sources: World Economic Forum Future of Jobs Report (2025); Microsoft Work Trend Index (2025 &amp; 2026); Gallup State of the Global Workplace (2026); HBS/P&amp;G Cybernetic Teammate; Disprz (2026).</text>
+</svg>

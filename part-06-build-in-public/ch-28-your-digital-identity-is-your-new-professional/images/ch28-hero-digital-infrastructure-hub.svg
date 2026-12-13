@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="60%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#EDE4D5"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173054"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="beaconHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealPulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0D9488" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="tealBridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky background -->
+    <rect x="0" y="0" width="1280" height="720" fill="url(#skyGrad)"/>
+
+    <!-- Subtle editorial architectural drafting grid -->
+    <g stroke="#CBD5E1" stroke-width="0.7" opacity="0.35">
+      <line x1="0" y1="120" x2="1280" y2="120"/>
+      <line x1="0" y1="240" x2="1280" y2="240"/>
+      <line x1="0" y1="360" x2="1280" y2="360"/>
+      <line x1="160" y1="0" x2="160" y2="480"/>
+      <line x1="320" y1="0" x2="320" y2="480"/>
+      <line x1="480" y1="0" x2="480" y2="480"/>
+      <line x1="640" y1="0" x2="640" y2="480"/>
+      <line x1="800" y1="0" x2="800" y2="480"/>
+      <line x1="960" y1="0" x2="960" y2="480"/>
+      <line x1="1120" y1="0" x2="1120" y2="480"/>
+    </g>
+
+    <!-- Soft distant sun & beacon aura behind central pavilion -->
+    <circle cx="640" cy="245" r="230" fill="url(#beaconHalo)"/>
+    <circle cx="640" cy="245" r="320" fill="none" stroke="#0D9488" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.35"/>
+    <circle cx="640" cy="245" r="415" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="4 10" opacity="0.28"/>
+
+    <!-- Minimalist editorial clouds -->
+    <g fill="#FFFFFF" opacity="0.75">
+      <rect x="95" y="92" width="145" height="22" rx="11"/>
+      <rect x="135" y="78" width="85" height="20" rx="10"/>
+      <rect x="1000" y="106" width="165" height="22" rx="11"/>
+      <rect x="1040" y="92" width="95" height="18" rx="9"/>
+      <rect x="330" y="64" width="110" height="16" rx="8" opacity="0.6"/>
+      <rect x="820" y="68" width="120" height="16" rx="8" opacity="0.6"/>
+    </g>
+
+    <!-- Distant layered hills -->
+    <path d="M0 445 Q190 385 390 428 T780 415 T1280 432 L1280 510 L0 510 Z" fill="#E2DDD3"/>
+    <path d="M0 465 Q240 422 500 452 T980 438 T1280 458 L1280 530 L0 530 Z" fill="#CBD5E1" opacity="0.55"/>
+
+    <!-- Deep water / foundation sea -->
+    <rect x="0" y="485" width="1280" height="235" fill="url(#waterGrad)"/>
+
+    <!-- Subtle water reflection lines -->
+    <g stroke="#0D9488" stroke-width="1.5" opacity="0.3">
+      <line x1="80" y1="535" x2="220" y2="535"/>
+      <line x1="290" y1="565" x2="410" y2="565"/>
+      <line x1="850" y1="555" x2="1020" y2="555"/>
+      <line x1="1060" y1="595" x2="1190" y2="595"/>
+      <line x1="130" y1="635" x2="320" y2="635"/>
+      <line x1="920" y1="648" x2="1140" y2="648"/>
+    </g>
+    <g stroke="#D97706" stroke-width="1.6" opacity="0.35">
+      <line x1="560" y1="552" x2="720" y2="552"/>
+      <line x1="585" y1="576" x2="695" y2="576"/>
+      <line x1="605" y1="600" x2="675" y2="600"/>
+      <line x1="620" y1="626" x2="660" y2="626"/>
+    </g>
+
+    <!-- Connecting orbital & viaduct fiber arcs from Center Hub to 4 Outposts -->
+    <!-- Upper-left arc (Professional Network Outpost) -->
+    <path d="M510 310 C380 240, 290 250, 210 320" fill="none" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M510 318 C385 256, 295 266, 215 332" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="5 6" opacity="0.8"/>
+
+    <!-- Lower-left viaduct (Code & Workshop Outpost) -->
+    <path d="M475 435 C370 435, 310 475, 215 515" fill="none" stroke="#0D9488" stroke-width="3.5"/>
+    <path d="M475 445 C375 448, 315 488, 220 526" fill="none" stroke="#FAF8F5" stroke-width="1.4" opacity="0.45"/>
+
+    <!-- Upper-right arc (Video & Talks Amphitheater Outpost) -->
+    <path d="M770 310 C900 240, 990 250, 1070 320" fill="none" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M770 318 C895 256, 985 266, 1065 332" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="5 6" opacity="0.8"/>
+
+    <!-- Lower-right viaduct (Search & AI Discovery Observatory Outpost) -->
+    <path d="M805 435 C910 435, 970 475, 1065 515" fill="none" stroke="#0D9488" stroke-width="3.5"/>
+    <path d="M805 445 C905 448, 965 488, 1060 526" fill="none" stroke="#FAF8F5" stroke-width="1.4" opacity="0.45"/>
+
+    <!-- Luminous data-flow nodes along arcs -->
+    <g>
+      <circle cx="350" cy="264" r="5" fill="#D97706"/>
+      <circle cx="285" cy="284" r="4" fill="#0D9488"/>
+      <circle cx="930" cy="264" r="5" fill="#D97706"/>
+      <circle cx="995" cy="284" r="4" fill="#0D9488"/>
+      <circle cx="342" cy="465" r="4.5" fill="#E05A47"/>
+      <circle cx="938" cy="465" r="4.5" fill="#E05A47"/>
+    </g>
+
+    <!-- OUTPOST 1 (Top-Left): Professional Network Gallery Pavilion -->
+    <g transform="translate(115, 295)">
+      <ellipse cx="95" cy="112" rx="88" ry="16" fill="#0F1E36" opacity="0.14"/>
+      <!-- Terraced stone plinth -->
+      <rect x="20" y="92" width="150" height="16" rx="3" fill="#475569"/>
+      <rect x="32" y="78" width="126" height="14" rx="2" fill="#0F1E36"/>
+      <!-- Glass & navy gallery body -->
+      <rect x="44" y="26" width="102" height="52" rx="3" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <!-- Three minimalist portrait/profile columns inside -->
+      <rect x="56" y="38" width="20" height="30" rx="2" fill="#0D9488" opacity="0.85"/>
+      <rect x="85" y="38" width="20" height="30" rx="2" fill="#D97706" opacity="0.85"/>
+      <rect x="114" y="38" width="20" height="30" rx="2" fill="#0F1E36" opacity="0.85"/>
+      <!-- Roof cap -->
+      <polygon points="34,26 95,6 156,26" fill="#0F1E36"/>
+      <circle cx="95" cy="6" r="4.5" fill="#0D9488"/>
+    </g>
+
+    <!-- OUTPOST 2 (Bottom-Left): Code & Blueprint Workshop Pier -->
+    <g transform="translate(88, 492)">
+      <!-- Pier pilings in water -->
+      <rect x="32" y="72" width="10" height="72" fill="#0A1526"/>
+      <rect x="86" y="72" width="10" height="72" fill="#0A1526"/>
+      <rect x="140" y="72" width="10" height="72" fill="#0A1526"/>
+      <!-- Deck -->
+      <rect x="16" y="64" width="156" height="14" rx="3" fill="#475569"/>
+      <!-- Workshop building -->
+      <rect x="34" y="14" width="120" height="50" rx="3" fill="#0F1E36"/>
+      <!-- Sawtooth studio roof -->
+      <polygon points="34,14 64,-8 64,14 94,-8 94,14 124,-8 124,14 154,-8 154,14" fill="#0D9488"/>
+      <!-- Warm glowing blueprint windows -->
+      <rect x="48" y="28" width="26" height="22" rx="2" fill="#FEF3C7"/>
+      <rect x="82" y="28" width="26" height="22" rx="2" fill="#FEF3C7"/>
+      <rect x="116" y="28" width="24" height="22" rx="2" fill="#E05A47"/>
+      <!-- Geometric node icon on facade -->
+      <line x1="54" y1="39" x2="68" y2="39" stroke="#0F1E36" stroke-width="2"/>
+      <line x1="88" y1="35" x2="102" y2="35" stroke="#0F1E36" stroke-width="2"/>
+      <line x1="88" y1="43" x2="98" y2="43" stroke="#0D9488" stroke-width="2"/>
+    </g>
+
+    <!-- OUTPOST 3 (Top-Right): Video & Talks Amphitheater Pavilion -->
+    <g transform="translate(975, 295)">
+      <ellipse cx="95" cy="112" rx="88" ry="16" fill="#0F1E36" opacity="0.14"/>
+      <rect x="20" y="92" width="150" height="16" rx="3" fill="#475569"/>
+      <rect x="32" y="78" width="126" height="14" rx="2" fill="#0F1E36"/>
+      <!-- Rounded amphitheater hall -->
+      <rect x="44" y="28" width="102" height="50" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <!-- Warm coral screen & play triangle motif -->
+      <rect x="58" y="38" width="74" height="32" rx="3" fill="#0F1E36"/>
+      <polygon points="88,46 88,62 105,54" fill="#E05A47"/>
+      <!-- Curved dome roof -->
+      <path d="M40 28 Q95 -8 150 28 Z" fill="#0D9488"/>
+      <circle cx="95" cy="10" r="4.5" fill="#FBBF24"/>
+    </g>
+
+    <!-- OUTPOST 4 (Bottom-Right): Search & AI Discovery Observatory -->
+    <g transform="translate(1004, 492)">
+      <!-- Pier pilings -->
+      <rect x="32" y="72" width="10" height="72" fill="#0A1526"/>
+      <rect x="86" y="72" width="10" height="72" fill="#0A1526"/>
+      <rect x="140" y="72" width="10" height="72" fill="#0A1526"/>
+      <!-- Deck -->
+      <rect x="16" y="64" width="156" height="14" rx="3" fill="#475569"/>
+      <!-- Observatory base -->
+      <rect x="42" y="20" width="104" height="44" rx="3" fill="#0F1E36"/>
+      <!-- Observatory dome -->
+      <path d="M46 20 A48 44 0 0 1 142 20 Z" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <!-- Golden compass lens & beacon slit -->
+      <path d="M88 -24 L100 -24 L104 20 L84 20 Z" fill="#0F1E36"/>
+      <circle cx="94" cy="42" r="12" fill="#D97706"/>
+      <circle cx="94" cy="42" r="6" fill="#FEF3C7"/>
+      <!-- Signal waves -->
+      <path d="M126 -14 Q142 -26 154 -14" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M134 -24 Q154 -40 170 -24" fill="none" stroke="#D97706" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- CENTRAL OWNED HUB PAVILION (Deep bedrock foundations + sunlit library/studio) -->
+    <g transform="translate(450, 175)">
+      <!-- Deep underwater bedrock & structural foundation piers -->
+      <polygon points="35,310 345,310 375,465 5,465" fill="#0B1629"/>
+      <!-- Structural foundation arches anchoring into bedrock -->
+      <path d="M55 310 L55 385 Q95 340 135 385 L135 310 Z" fill="#1E3A5F"/>
+      <path d="M150 310 L150 385 Q190 340 230 385 L230 310 Z" fill="#1E3A5F"/>
+      <path d="M245 310 L245 385 Q285 340 325 385 L325 310 Z" fill="#1E3A5F"/>
+
+      <!-- Stone island plaza & stepped terrace -->
+      <rect x="12" y="294" width="356" height="22" rx="4" fill="#475569"/>
+      <rect x="28" y="276" width="324" height="18" rx="3" fill="#E2DDD3"/>
+      <rect x="46" y="260" width="288" height="16" rx="2" fill="#0F1E36"/>
+
+      <!-- Main Pavilion Architectural Frame -->
+      <rect x="64" y="122" width="252" height="138" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3.5"/>
+
+      <!-- Upper glass clerestory band -->
+      <rect x="76" y="134" width="228" height="26" rx="2" fill="#0D9488" opacity="0.22"/>
+      <line x1="76" y1="164" x2="304" y2="164" stroke="#0F1E36" stroke-width="2"/>
+
+      <!-- Five Modular Studio Bays inside the Owned Hub (Bio, Portfolio, Articles, Videos, Changelog) -->
+      <!-- Bay 1 -->
+      <rect x="82" y="176" width="38" height="68" rx="3" fill="#0F1E36"/>
+      <circle cx="101" cy="196" r="8" fill="#FEF3C7"/>
+      <path d="M89 224 Q101 210 113 224 Z" fill="#0D9488"/>
+
+      <!-- Bay 2 -->
+      <rect x="128" y="176" width="38" height="68" rx="3" fill="url(#glassGrad)" stroke="#0F1E36" stroke-width="1.5"/>
+      <rect x="135" y="186" width="24" height="14" rx="2" fill="#0F1E36" opacity="0.85"/>
+      <rect x="135" y="206" width="24" height="24" rx="2" fill="#E05A47" opacity="0.88"/>
+
+      <!-- Center Grand Arched Doorway (Bay 3 - Core Identity Hearth) -->
+      <path d="M172 260 L172 192 A18 18 0 0 1 208 192 L208 260 Z" fill="url(#amberGlow)" stroke="#0F1E36" stroke-width="2.5"/>
+      <circle cx="190" cy="194" r="6" fill="#FAF8F5"/>
+
+      <!-- Bay 4 -->
+      <rect x="214" y="176" width="38" height="68" rx="3" fill="url(#glassGrad)" stroke="#0F1E36" stroke-width="1.5"/>
+      <line x1="222" y1="190" x2="244" y2="190" stroke="#0F1E36" stroke-width="2.2"/>
+      <line x1="222" y1="202" x2="244" y2="202" stroke="#0F1E36" stroke-width="2.2"/>
+      <line x1="222" y1="214" x2="238" y2="214" stroke="#0D9488" stroke-width="2.2"/>
+      <line x1="222" y1="226" x2="244" y2="226" stroke="#0F1E36" stroke-width="2.2"/>
+
+      <!-- Bay 5 -->
+      <rect x="260" y="176" width="38" height="68" rx="3" fill="#0F1E36"/>
+      <circle cx="272" cy="194" r="4" fill="#0D9488"/>
+      <circle cx="272" cy="212" r="4" fill="#D97706"/>
+      <circle cx="272" cy="230" r="4" fill="#E05A47"/>
+      <line x1="281" y1="194" x2="292" y2="194" stroke="#FAF8F5" stroke-width="2"/>
+      <line x1="281" y1="212" x2="292" y2="212" stroke="#FAF8F5" stroke-width="2"/>
+      <line x1="281" y1="230" x2="292" y2="230" stroke="#FAF8F5" stroke-width="2"/>
+
+      <!-- Classical modern cantilevered roof & lantern cupola -->
+      <rect x="48" y="110" width="284" height="14" rx="3" fill="#0F1E36"/>
+      <polygon points="74,110 190,62 306,110" fill="#0D9488"/>
+      <polygon points="104,110 190,74 276,110" fill="#0F1E36" opacity="0.25"/>
+
+      <!-- Beacon Lantern Cupola -->
+      <rect x="168" y="34" width="44" height="32" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+      <rect x="176" y="42" width="28" height="18" rx="2" fill="#FBBF24"/>
+      <polygon points="162,34 190,12 218,34" fill="#0F1E36"/>
+      <!-- Beacon spire & radiant orb -->
+      <line x1="190" y1="12" x2="190" y2="-16" stroke="#0F1E36" stroke-width="3"/>
+      <circle cx="190" cy="-20" r="9" fill="#E05A47"/>
+      <circle cx="190" cy="-20" r="18" fill="none" stroke="#D97706" stroke-width="2" opacity="0.7"/>
+      <circle cx="190" cy="-20" r="30" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.6"/>
+
+      <!-- Two purposeful human figures on the sunlit stone plaza -->
+      <!-- Figure 1 carrying glowing folio -->
+      <g transform="translate(115, 232)">
+        <circle cx="8" cy="4" r="6" fill="#0F1E36"/>
+        <path d="M2 12 L14 12 L16 32 L11 32 L10 44 L6 44 L5 32 L0 32 Z" fill="#0F1E36"/>
+        <rect x="13" y="18" width="11" height="14" rx="1.5" fill="#E05A47"/>
+      </g>
+      <!-- Figure 2 greeting at terrace -->
+      <g transform="translate(244, 234)">
+        <circle cx="8" cy="4" r="6" fill="#0F1E36"/>
+        <path d="M2 12 L14 12 L16 30 L12 30 L11 42 L6 42 L5 30 L0 30 Z" fill="#0D9488"/>
+      </g>
+    </g>
+
+    <!-- Foreground gentle framing stones & architectural horizon accent -->
+    <path d="M0 688 Q320 662 640 682 T1280 676 L1280 720 L0 720 Z" fill="#091322"/>
+    <circle cx="640" cy="656" r="4" fill="#D97706" opacity="0.7"/>
+    <circle cx="614" cy="660" r="2.5" fill="#0D9488" opacity="0.7"/>
+    <circle cx="666" cy="660" r="2.5" fill="#0D9488" opacity="0.7"/>
+  </g>
+</svg>

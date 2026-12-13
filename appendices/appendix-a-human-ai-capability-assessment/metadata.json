@@ -1,0 +1,32 @@
+{
+  "letter": "A",
+  "slug": "appendix-a-human-ai-capability-assessment",
+  "title": "Human + AI Capability Assessment",
+  "status": "complete",
+  "wordCount": 1207,
+  "estimatedMinutes": 50,
+  "linkedChapters": [1, 2, 3, 4, 18, 36],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1 AI Literacy",
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L4 Human Judgment",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "4. Demonstrate"
+  ],
+  "interactiveToolType": "diagnostic-radar-scorecard",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

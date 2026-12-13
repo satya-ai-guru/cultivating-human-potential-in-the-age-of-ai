@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="paperBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F1ECE1"/>
+    </linearGradient>
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="archFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <pattern id="dotTexture" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0F1E36" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- Archival cream background -->
+  <rect width="1280" height="720" fill="url(#paperBg)"/>
+  <rect width="1280" height="720" fill="url(#dotTexture)"/>
+  <rect x="36" y="32" width="1208" height="656" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.16" rx="6"/>
+
+  <!-- Central radial warmth -->
+  <circle cx="640" cy="360" r="340" fill="url(#centerAura)"/>
+
+  <!-- Concentric Socratic orbital rings -->
+  <circle cx="640" cy="360" r="286" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.18"/>
+  <circle cx="640" cy="360" r="244" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 8" stroke-opacity="0.65"/>
+  <circle cx="640" cy="360" r="196" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4 7" stroke-opacity="0.65"/>
+
+  <!-- Diagonal architectural sightlines connecting the four orbital pillars -->
+  <line x1="210" y1="154" x2="1070" y2="566" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.14"/>
+  <line x1="210" y1="566" x2="1070" y2="154" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.14"/>
+  <line x1="160" y1="360" x2="1120" y2="360" stroke="#0D9488" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="5 6"/>
+
+  <!-- ================= CENTER: QUIET LIBRARY COURTYARD & INTERGENERATIONAL DIALOGUE ================= -->
+  <!-- Circular stepped terrace -->
+  <circle cx="640" cy="360" r="154" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3"/>
+  <circle cx="640" cy="360" r="140" fill="#F4EFE4" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.6"/>
+
+  <!-- Classical library archway silhouette inside center medallion -->
+  <path d="M 556 444 L 556 312 A 84 84 0 0 1 724 312 L 724 444 Z" fill="url(#archFill)"/>
+  <path d="M 572 444 L 572 316 A 68 68 0 0 1 708 316 L 708 444 Z" fill="#FAF8F5"/>
+
+  <!-- Warm books lining the upper library niche -->
+  <rect x="588" y="294" width="104" height="6" fill="#0F1E36"/>
+  <rect x="594" y="270" width="10" height="24" fill="#0D9488"/>
+  <rect x="607" y="274" width="9" height="20" fill="#D97706"/>
+  <rect x="619" y="266" width="11" height="28" fill="#E05A47"/>
+  <rect x="633" y="272" width="10" height="22" fill="#0F1E36"/>
+  <rect x="646" y="268" width="11" height="26" fill="#0D9488"/>
+  <rect x="660" y="274" width="9" height="20" fill="#D97706"/>
+  <rect x="672" y="270" width="12" height="24" fill="#475569"/>
+
+  <!-- Central reading table with warm amber Socratic lamp -->
+  <rect x="588" y="394" width="104" height="10" fill="#0F1E36" rx="2"/>
+  <rect x="634" y="404" width="12" height="40" fill="#0F1E36"/>
+  <!-- Open book on table -->
+  <path d="M 612 394 Q 626 382 640 392 Q 654 382 668 394 Z" fill="#0D9488"/>
+  <!-- Glowing hanging Socratic lantern -->
+  <line x1="640" y1="248" x2="640" y2="332" stroke="#0F1E36" stroke-width="1.8"/>
+  <polygon points="628,332 652,332 646,348 634,348" fill="#D97706"/>
+  <circle cx="640" cy="352" r="24" fill="#D97706" fill-opacity="0.24"/>
+  <circle cx="640" cy="352" r="9" fill="#F59E0B"/>
+
+  <!-- Two figures across table: Young learner (left) & Seasoned Mentor (right) -->
+  <!-- Learner -->
+  <circle cx="598" cy="352" r="11" fill="#0F1E36"/>
+  <path d="M 584 394 C 584 368, 612 368, 612 394 Z" fill="#0D9488"/>
+  <!-- Mentor -->
+  <circle cx="682" cy="350" r="12" fill="#475569"/>
+  <path d="M 667 394 C 667 366, 697 366, 697 394 Z" fill="#D97706"/>
+
+  <!-- ================= FOUR ORBITAL STATIONS ================= -->
+
+  <!-- STATION 1 (TOP-LEFT): CURIOSITY & INDEPENDENT INQUIRY (Compass + Open Book) -->
+  <g transform="translate(226, 174)">
+    <rect x="-112" y="-82" width="224" height="164" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2" rx="12"/>
+    <rect x="-112" y="-82" width="224" height="12" fill="#0D9488" rx="6"/>
+    <!-- Geometric compass rose -->
+    <circle cx="0" cy="6" r="46" fill="#0D9488" fill-opacity="0.1" stroke="#0D9488" stroke-width="2"/>
+    <polygon points="0,-38 11,6 0,50 -11,6" fill="#0F1E36"/>
+    <polygon points="0,-38 11,6 0,6" fill="#D97706"/>
+    <polygon points="-38,6 0,-5 38,6 0,17" fill="#0D9488"/>
+    <circle cx="0" cy="6" r="7" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Corner accent pips -->
+    <circle cx="-84" cy="54" r="5" fill="#D97706"/>
+    <circle cx="84" cy="54" r="5" fill="#0D9488"/>
+  </g>
+  <!-- Orbital connector node 1 -->
+  <circle cx="436" cy="218" r="12" fill="#0D9488" stroke="#FAF8F5" stroke-width="3"/>
+  <path d="M 338 188 Q 388 196 424 214" fill="none" stroke="#0D9488" stroke-width="3"/>
+
+  <!-- STATION 2 (TOP-RIGHT): PRODUCTIVE STRUGGLE & SOCRATIC SCAFFOLDING (Stepped Ascent + Prism) -->
+  <g transform="translate(1054, 174)">
+    <rect x="-112" y="-82" width="224" height="164" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2" rx="12"/>
+    <rect x="-112" y="-82" width="224" height="12" fill="#D97706" rx="6"/>
+    <!-- Stepped architectural pyramid of scaffolded mastery -->
+    <rect x="-66" y="34" width="132" height="18" fill="#0F1E36" rx="2"/>
+    <rect x="-48" y="12" width="96" height="18" fill="#475569" rx="2"/>
+    <rect x="-30" y="-10" width="60" height="18" fill="#0D9488" rx="2"/>
+    <!-- Glowing amber diamond summit -->
+    <polygon points="0,-50 20,-30 0,-10 -20,-30" fill="#D97706"/>
+    <!-- Subtle upward spark arcs -->
+    <path d="M -52 -14 A 58 58 0 0 1 52 -14" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <!-- Orbital connector node 2 -->
+  <circle cx="844" cy="218" r="12" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+  <path d="M 942 188 Q 892 196 856 214" fill="none" stroke="#D97706" stroke-width="3"/>
+
+  <!-- STATION 3 (BOTTOM-LEFT): PROJECT BUILDING & ENTREPRENEURSHIP (Interlocking Studio Blocks & Rocket/Beacon) -->
+  <g transform="translate(226, 546)">
+    <rect x="-112" y="-82" width="224" height="164" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2" rx="12"/>
+    <rect x="-112" y="-82" width="224" height="12" fill="#E05A47" rx="6"/>
+    <!-- Modular geometric prototype assembly -->
+    <rect x="-64" y="-8" width="44" height="44" fill="#0F1E36" rx="4"/>
+    <rect x="-14" y="-32" width="48" height="68" fill="#0D9488" rx="4"/>
+    <polygon points="42,36 68,-26 94,36" fill="#D97706"/>
+    <circle cx="-42" cy="-30" r="14" fill="#E05A47"/>
+    <!-- Blueprint alignment lines -->
+    <line x1="-82" y1="48" x2="86" y2="48" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="-82" y1="58" x2="48" y2="58" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 5"/>
+  </g>
+  <!-- Orbital connector node 3 -->
+  <circle cx="436" cy="502" r="12" fill="#E05A47" stroke="#FAF8F5" stroke-width="3"/>
+  <path d="M 338 532 Q 388 524 424 506" fill="none" stroke="#E05A47" stroke-width="3"/>
+
+  <!-- STATION 4 (BOTTOM-RIGHT): EQUITABLE ACCESS & INTERGENERATIONAL BRIDGES (Global Constellation Arch) -->
+  <g transform="translate(1054, 546)">
+    <rect x="-112" y="-82" width="224" height="164" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2" rx="12"/>
+    <rect x="-112" y="-82" width="224" height="12" fill="#0F1E36" rx="6"/>
+    <!-- Globe horizon & equitable glowing bridge nodes -->
+    <circle cx="0" cy="14" r="46" fill="none" stroke="#0F1E36" stroke-width="2"/>
+    <ellipse cx="0" cy="14" rx="24" ry="46" fill="none" stroke="#0D9488" stroke-width="1.6"/>
+    <line x1="-46" y1="14" x2="46" y2="14" stroke="#0D9488" stroke-width="1.6"/>
+    <path d="M -38 -10 Q 0 2 38 -10" fill="none" stroke="#D97706" stroke-width="2"/>
+    <path d="M -38 38 Q 0 26 38 38" fill="none" stroke="#D97706" stroke-width="2"/>
+    <!-- Equitable connected community nodes -->
+    <circle cx="-68" cy="14" r="9" fill="#0D9488"/>
+    <circle cx="68" cy="14" r="9" fill="#D97706"/>
+    <circle cx="0" cy="-42" r="9" fill="#E05A47"/>
+    <line x1="-59" y1="14" x2="-46" y2="14" stroke="#0D9488" stroke-width="2.5"/>
+    <line x1="46" y1="14" x2="59" y2="14" stroke="#D97706" stroke-width="2.5"/>
+    <line x1="0" y1="-33" x2="0" y2="-32" stroke="#E05A47" stroke-width="2.5"/>
+  </g>
+  <!-- Orbital connector node 4 -->
+  <circle cx="844" cy="502" r="12" fill="#0F1E36" stroke="#FAF8F5" stroke-width="3"/>
+  <path d="M 942 532 Q 892 524 856 506" fill="none" stroke="#0F1E36" stroke-width="3"/>
+
+  <!-- Satellite orbital markers (top & bottom zeniths) -->
+  <g transform="translate(640, 74)">
+    <circle cx="0" cy="0" r="16" fill="#FAF8F5" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="6" fill="#D97706"/>
+  </g>
+  <g transform="translate(640, 646)">
+    <circle cx="0" cy="0" r="16" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="6" fill="#0D9488"/>
+  </g>
+</svg>

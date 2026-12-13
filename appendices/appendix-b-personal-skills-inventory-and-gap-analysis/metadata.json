@@ -1,0 +1,31 @@
+{
+  "letter": "B",
+  "slug": "appendix-b-personal-skills-inventory-and-gap-analysis",
+  "title": "Personal Skills Inventory and Gap Analysis",
+  "status": "complete",
+  "wordCount": 1324,
+  "estimatedMinutes": 50,
+  "linkedChapters": [2, 23, 24, 36],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1 AI Literacy",
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L4 Human Judgment"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build"
+  ],
+  "interactiveToolType": "skills-portfolio-and-gap-mapper",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

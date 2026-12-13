@@ -1,0 +1,68 @@
+{
+  "chapterNumber": 5,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-05-human-intelligence-is-more-than-information-processing",
+  "title": "Human Intelligence Is More Than Information Processing",
+  "subtitle": "Cultivating contextual understanding, tacit intuition, emotional awareness, ambiguity tolerance, and wisdom instead of surrendering our minds to passive cognitive offloading",
+  "centralQuestion": "If artificial intelligence makes information retrieval and explicit knowledge abundant, what makes human intelligence irreplaceable—and how do we cultivate our minds with AI rather than letting them atrophy?",
+  "status": "complete",
+  "wordCount": 2777,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 1: Learning & Execution (Learn & Deliver)",
+    "Level 3: Systems & Problem Thinking (Understand & Solve)",
+    "Level 4: Human Judgment (Evaluate & Decide)"
+  ],
+  "flywheelStages": [
+    "Stage 1: Learn",
+    "Stage 2: Think"
+  ],
+  "outlineTopics": [
+    "The difference between intelligence, knowledge, understanding, and wisdom.",
+    "Human experience and contextual understanding.",
+    "Emotional intelligence and social awareness.",
+    "Intuition developed through experience.",
+    "Understanding ambiguity and conflicting perspectives.",
+    "The ability to connect seemingly unrelated ideas.",
+    "The importance of lived experience.",
+    "Why human intelligence should be cultivated, not surrendered to AI."
+  ],
+  "keyTakeaways": [
+    "Information processing is only the basement of intelligence: AI compresses explicit Data, Information, and Knowledge below Polanyi's Boundary, while human advantage rises above it in Understanding, Tacit Intuition, and Wisdom.",
+    "Direct-answer AI offloading creates measurable cognitive debt—from 83% inability to quote one's own essay and up to 55% lower EEG neural connectivity (MIT Media Lab, 2025) to reduced persistence after AI removal (CMU/Oxford/MIT/UCLA, 2026) and lower critical thinking effort (Microsoft/CMU CHI 2025; Gerlich 2025).",
+    "Because AI is backwards-facing by design (Shannon Vallor), lived human experience, emotional and social awareness, ambiguity tolerance, and cross-domain synthesis remain irreplaceable in high-stakes rooms—and 91% of L&D professionals report human skills are increasingly important (LinkedIn, 2025).",
+    "Practicing 'Think First, Prompt Second' and using AI as a Socratic sparring partner moves students and professionals out of the Cognitive Atrophy Loop and into the Cognitive Cultivation Loop."
+  ],
+  "featuredQuote": {
+    "text": "I shall reconsider human knowledge by starting from the fact that we can know more than we can tell.",
+    "author": "Michael Polanyi",
+    "source": "The Tacit Dimension (1966, p. 4)"
+  },
+  "tags": [
+    "human-intelligence",
+    "cognitive-offloading",
+    "cognitive-debt",
+    "polanyis-paradox",
+    "tacit-knowledge",
+    "emotional-intelligence",
+    "ambiguity",
+    "cross-domain-synthesis",
+    "practical-wisdom",
+    "critical-thinking"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch05-hero-beyond-information.jpg",
+      "images/ch05-concept-cognitive-cultivation.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch05-diuw-hierarchy.svg",
+      "diagrams/ch05-cognitive-cultivation-vs-offloading.svg"
+    ]
+  }
+}

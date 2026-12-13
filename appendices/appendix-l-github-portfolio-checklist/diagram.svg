@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="GitHub High-Signal Portfolio Blueprint featuring Profile README, 6 Pinned-Repo Selection Rules, High-Signal Project README Template, and Anti-Agent-Spam OSS Checklist">
+  <defs>
+    <linearGradient id="bgCreamL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <linearGradient id="navyBarL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B3459"/>
+    </linearGradient>
+    <filter id="shadowL" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" fill="url(#bgCreamL)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="1052" height="58" rx="8" fill="url(#navyBarL)"/>
+  <text x="56" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+    HIGH-SIGNAL GITHUB PORTFOLIO &amp; ANTI-NOISE CHECKLIST
+  </text>
+  <text x="56" y="73" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="12" fill="#CBD5E1">
+    Octoverse 2026: &gt;40% of PRs start as AI agent drafts — stand out through architecture, docs &amp; verified craft (Ch. 21, 26, 28, 29, 31)
+  </text>
+  <rect x="932" y="42" width="136" height="30" rx="15" fill="#0D9488"/>
+  <text x="1000" y="61" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+    APPENDIX L
+  </text>
+
+  <!-- Left Panel: Profile README + 6 Pinned-Repo Grid -->
+  <text x="36" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.8">
+    1. PROFILE README (&lt; 200 WORDS) &amp; 2. SIX PINNED-REPO SLOTS
+  </text>
+
+  <g filter="url(#shadowL)">
+    <!-- Profile README Card -->
+    <rect x="36" y="118" width="548" height="128" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.5"/>
+    <rect x="36" y="118" width="548" height="34" rx="10" fill="#0F1E36"/>
+    <rect x="36" y="140" width="548" height="12" fill="#0F1E36"/>
+    <text x="54" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#FAF8F5">
+      PROFILE README BLUEPRINT (username/username) — 10-SECOND SCAN
+    </text>
+    <text x="54" y="173" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.4" fill="#475569"><tspan font-weight="700" fill="#0F1E36">• Identity + Hub Link: </tspan>Consistent portrait, crisp bio &amp; domain URL.</text>
+    <text x="54" y="195" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.4" fill="#475569"><tspan font-weight="700" fill="#0F1E36">• 3-Line Mission + Index: </tspan>Plain-English problems + top 3 proof links.</text>
+    <text x="54" y="217" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.4" fill="#475569"><tspan font-weight="700" fill="#0F1E36">• Active Focus, Zero Clutter: </tspan>Cut trophies &amp; 40-icon badge walls.</text>
+    <text x="54" y="236" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10" font-weight="700" fill="#0D9488">Signal Shift: Green squares are commoditized — clear documentation wins.</text>
+
+    <!-- 6 Pinned-Repo Grid Card -->
+    <rect x="36" y="260" width="548" height="326" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+    <text x="54" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">
+      THE 6 PINNED-REPO SELECTION RULES (GALLERY STANDARD)
+    </text>
+
+    <!-- Row 1 Pins -->
+    <rect x="52" y="298" width="250" height="74" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.3"/>
+    <text x="64" y="318" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0F766E">PIN 1 · FLAGSHIP END-TO-END</text>
+    <text x="64" y="336" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Real problem solved input→output</text>
+    <text x="64" y="352" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">with live URL or 15-sec demo GIF.</text>
+
+    <rect x="316" y="298" width="252" height="74" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="328" y="318" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0F1E36">PIN 2 · DOMAIN / AI WORKFLOW</text>
+    <text x="328" y="336" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Structured data or orchestration —</text>
+    <text x="328" y="352" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">never a thin single-prompt wrapper.</text>
+
+    <!-- Row 2 Pins -->
+    <rect x="52" y="384" width="250" height="74" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-width="1.3"/>
+    <text x="64" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#92400E">PIN 3 · TESTING &amp; EVAL HARNESS</text>
+    <text x="64" y="422" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Unit tests, edge-case checks, or</text>
+    <text x="64" y="438" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">reliability benchmarks you authored.</text>
+
+    <rect x="316" y="384" width="252" height="74" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="328" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0F1E36">PIN 4 · SYNTHETIC MIRROR / ADR</text>
+    <text x="328" y="422" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">NDA-safe public architecture pattern,</text>
+    <text x="328" y="438" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">decision records, or ops runbook.</text>
+
+    <!-- Row 3 Pins -->
+    <rect x="52" y="470" width="250" height="74" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="64" y="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0F1E36">PIN 5 · REUSABLE UTILITY / CLI</text>
+    <text x="64" y="508" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Focused script, library, or starter</text>
+    <text x="64" y="524" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">others can run in under 2 minutes.</text>
+
+    <rect x="316" y="470" width="252" height="74" rx="7" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.2"/>
+    <text x="328" y="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">PIN 6 · STUDY / VERIFIED OSS</text>
+    <text x="328" y="508" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Benchmark teardown or curated log</text>
+    <text x="328" y="524" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">of merged open-source PRs.</text>
+
+    <text x="54" y="570" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="9.6" font-weight="700" fill="#E05A47">
+      PRUNE: Unpin tutorial clones, untouched forks &amp; blank READMEs. Add License + Topics.
+    </text>
+  </g>
+
+  <!-- Right Panel: 5-Section Project README + Anti-Agent-PR OSS Protocol -->
+  <text x="606" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.8">
+    3. HIGH-SIGNAL README &amp; 4. ANTI-AGENT-NOISE OSS GATE
+  </text>
+
+  <g filter="url(#shadowL)">
+    <!-- 5-Section README Blueprint -->
+    <rect x="606" y="118" width="478" height="254" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="606" y="118" width="478" height="36" rx="10" fill="#0D9488"/>
+    <rect x="606" y="142" width="478" height="12" fill="#0D9488"/>
+    <text x="624" y="141" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+      5-PILLAR HIGH-SIGNAL PROJECT README TEMPLATE
+    </text>
+
+    <circle cx="628" cy="178" r="11" fill="#0F1E36"/>
+    <text x="628" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">1</text>
+    <text x="648" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Problem Statement (2–3 Sentences)</text>
+    <text x="648" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Name who hurts and why existing solutions fell short.</text>
+
+    <circle cx="628" cy="218" r="11" fill="#0D9488"/>
+    <text x="628" y="222" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">2</text>
+    <text x="648" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Live Demo GIF / Deployed Link / 3-Min Video</text>
+    <text x="648" y="231" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Prove real working inputs &amp; outputs above the fold.</text>
+
+    <circle cx="628" cy="258" r="11" fill="#1B3459"/>
+    <text x="628" y="262" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">3</text>
+    <text x="648" y="256" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Architecture Diagram &amp; Data Flow</text>
+    <text x="648" y="271" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">One clean SVG/diagram showing modules &amp; checks.</text>
+
+    <circle cx="628" cy="298" r="11" fill="#D97706"/>
+    <text x="628" y="302" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">4</text>
+    <text x="648" y="296" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Trade-Offs &amp; Human–AI Boundary Table</text>
+    <text x="648" y="311" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Rejected options + where AI assisted vs. human verified.</text>
+
+    <circle cx="628" cy="338" r="11" fill="#E05A47"/>
+    <text x="628" y="342" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#FAF8F5">5</text>
+    <text x="648" y="336" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">Reproducible Setup (&lt; 2 Min) &amp; Test Suite</text>
+    <text x="648" y="351" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Exact run command on sample data + passing tests + limits.</text>
+
+    <!-- Anti-Agent-PR-Noise OSS Card -->
+    <rect x="606" y="388" width="478" height="198" rx="10" fill="#0F1E36"/>
+    <rect x="606" y="388" width="478" height="36" rx="10" fill="#E05A47"/>
+    <rect x="606" y="412" width="478" height="12" fill="#E05A47"/>
+    <text x="624" y="411" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+      OPEN-SOURCE FIRST-PR PROTOCOL (ANTI-AGENT-SPAM)
+    </text>
+
+    <text x="624" y="446" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#99F6E4">✓ Read CONTRIBUTING.md &amp; Recent Merged PRs First</text>
+    <text x="624" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#FAF8F5">✓ Target Real Pain: Repro Bugs, Edge Tests &amp; Broken Docs</text>
+    <text x="624" y="490" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#FAF8F5">✓ Run Full Tests Locally — Defend Every Single Line</text>
+    <text x="624" y="512" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#FAF8F5">✓ Small Scope + Crisp Human PR Summary &amp; Proof Logs</text>
+
+    <rect x="624" y="532" width="442" height="38" rx="6" fill="#1B3459" stroke="#D97706" stroke-width="1.2"/>
+    <text x="845" y="549" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="10.2" font-weight="700" fill="#FDE68A">
+      NEVER BLAST DRIVE-BY AI AGENT PRs TO MAINTAINERS
+    </text>
+    <text x="845" y="563" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, DejaVu Sans, sans-serif" font-size="9.8" fill="#CBD5E1">
+      Disclose AI assistance honestly; treat review critique as free mentorship.
+    </text>
+  </g>
+</svg>

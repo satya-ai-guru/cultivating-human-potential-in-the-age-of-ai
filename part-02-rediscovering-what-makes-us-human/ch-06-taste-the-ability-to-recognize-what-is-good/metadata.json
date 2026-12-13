@@ -1,0 +1,70 @@
+{
+  "chapterNumber": 6,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-06-taste-the-ability-to-recognize-what-is-good",
+  "title": "Taste: The Ability to Recognize What Is Good",
+  "subtitle": "Developing trained discernment, internal quality benchmarks, and aesthetic judgment in an age of abundant AI mediocrity",
+  "centralQuestion": "When artificial intelligence can generate hundreds of fluent drafts, designs, and solutions in seconds, how do we cultivate the human taste required to recognize what is genuinely excellent and worth pursuing?",
+  "status": "complete",
+  "wordCount": 2746,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Level 1: Learning & Execution (Learn & Deliver)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "Stage 2: Think",
+    "Stage 4: Demonstrate",
+    "Stage 7: Improve"
+  ],
+  "outlineTopics": [
+    "What taste actually means; taste versus personal preference.",
+    "Recognizing quality in writing, design, technology, products, and decisions.",
+    "Why AI can generate alternatives but humans must recognize what is worth pursuing.",
+    "Developing an appreciation for excellence.",
+    "Studying exceptional work and understanding why it succeeds.",
+    "Developing aesthetic judgment and an internal quality benchmark.",
+    "How taste improves with exposure, experimentation, and reflection.",
+    "Exercise: Analyze ten exceptional products, websites, presentations, or pieces of writing; explain what makes each exceptional and what you would improve."
+  ],
+  "keyTakeaways": [
+    "Taste is not snobbery or passive personal preference; it is trained, evidence-backed discernment across writing, design, technology, products, and decisions—rooted in Polanyi's tacit connoisseurship.",
+    "With AI inference costs falling more than 280-fold (Stanford HAI 2025), production is abundant while curation is scarce; unfiltered AI triggers a Homogenization Trap (Doshi & Hauser, Science Advances 2024) and risks a 19-percentage-point accuracy drop outside the jagged technological frontier (HBS/BCG, Organization Science 2026).",
+    "Operating the four-lens Human Taste Filter—Clarity, Originality, Craft & Coherence, and Human Resonance—turns 100 plausible AI options into 1 unmistakable standard of excellence.",
+    "Closing Ira Glass's 'Taste Gap' requires refusing to numb early discomfort with instant AI polish and instead practicing the Exposure → Deconstruction → Experimentation → Reflection loop, anchored by analyzing ten exceptional works and publishing public teardowns."
+  ],
+  "featuredQuote": {
+    "text": "All of us who do creative work, we get into it because we have good taste. But there is this gap. For the first couple years you make stuff, it's just not that good... But your taste, the thing that got you into the game, is still killer. And your taste is why your work disappoints you... It is only by going through a volume of work that you will close that gap, and your work will be as good as your ambitions.",
+    "author": "Ira Glass",
+    "source": "This American Life storytelling talk ('The Gap')"
+  },
+  "tags": [
+    "taste",
+    "aesthetic-judgment",
+    "discernment",
+    "quality-benchmark",
+    "homogenization-trap",
+    "the-taste-gap",
+    "tacit-knowledge",
+    "curation",
+    "creative-direction",
+    "product-teardowns"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch06-hero-taste-discernment.jpg",
+      "images/ch06-concept-closing-the-gap.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch06-taste-filter-funnel.svg",
+      "diagrams/ch06-taste-gap-and-flywheel.svg"
+    ]
+  }
+}

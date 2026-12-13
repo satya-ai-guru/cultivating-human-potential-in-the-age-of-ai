@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="54" font-size="12" font-weight="700" letter-spacing="2.2" fill="#D97706">APPENDIX Q · HIGH-TRUST INTERVIEW ARCHITECTURE</text>
+  <text x="52" y="84" font-size="25" font-weight="800" fill="#0F1E36">Interview Storytelling &amp; Evidence Framework (S.T.A.R.L.)</text>
+  <text x="52" y="106" font-size="13.5" fill="#475569">Replacing synthetic polish with verifiable judgment, live walkthroughs &amp; ethical AI prep (Ch. 13, 26, 27, 29)</text>
+
+  <!-- TOP FULL-WIDTH BAND: S.T.A.R.L. 5-Stage Evidence Pipeline -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="124" width="1016" height="178" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+    <rect x="52" y="124" width="1016" height="40" rx="14" fill="url(#navyGrad)"/>
+    <rect x="52" y="148" width="1016" height="16" fill="url(#navyGrad)"/>
+    <text x="74" y="150" font-size="13.5" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">1. EVIDENCE-ANCHORED S.T.A.R.L. STORY PIPELINE (TARGET: 2–3 MIN SPOKEN)</text>
+  </g>
+
+  <!-- 5 S.T.A.R.L. Cards -->
+  <!-- S -->
+  <rect x="72" y="178" width="182" height="108" rx="10" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.3"/>
+  <rect x="84" y="188" width="30" height="26" rx="6" fill="#0F1E36"/>
+  <text x="99" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">S</text>
+  <text x="122" y="206" font-size="13" font-weight="800" fill="#0F1E36">Situation</text>
+  <text x="84" y="232" font-size="11" fill="#475569">Real context &amp; human</text>
+  <text x="84" y="248" font-size="11" fill="#475569">or business stakes.</text>
+  <text x="84" y="272" font-size="10.5" font-weight="700" fill="#D97706">~20 sec · Grounded</text>
+
+  <!-- Arrow 1 -->
+  <polygon points="258,226 268,232 258,238" fill="#0D9488"/>
+
+  <!-- T -->
+  <rect x="272" y="178" width="182" height="108" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+  <rect x="284" y="188" width="30" height="26" rx="6" fill="#D97706"/>
+  <text x="299" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">T</text>
+  <text x="322" y="206" font-size="13" font-weight="800" fill="#0F1E36">Trade-offs</text>
+  <text x="284" y="232" font-size="11" fill="#475569">Competing constraints</text>
+  <text x="284" y="248" font-size="11" fill="#475569">&amp; options rejected.</text>
+  <text x="284" y="272" font-size="10.5" font-weight="700" fill="#92400E">~30 sec · L4 Judgment</text>
+
+  <!-- Arrow 2 -->
+  <polygon points="458,226 468,232 458,238" fill="#0D9488"/>
+
+  <!-- A -->
+  <rect x="472" y="178" width="194" height="108" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.8"/>
+  <rect x="484" y="188" width="30" height="26" rx="6" fill="#0D9488"/>
+  <text x="499" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="522" y="206" font-size="12.5" font-weight="800" fill="#0F1E36">Action + AI Split</text>
+  <text x="484" y="232" font-size="11" fill="#0F1E36">What YOU led vs. where</text>
+  <text x="484" y="248" font-size="11" fill="#0F1E36">AI assisted &amp; you verified.</text>
+  <text x="484" y="272" font-size="10.5" font-weight="700" fill="#0F766E">~60 sec · Core Proof</text>
+
+  <!-- Arrow 3 -->
+  <polygon points="670,226 680,232 670,238" fill="#0D9488"/>
+
+  <!-- R -->
+  <rect x="684" y="178" width="180" height="108" rx="10" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.3"/>
+  <rect x="696" y="188" width="30" height="26" rx="6" fill="#0F1E36"/>
+  <text x="711" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">R</text>
+  <text x="734" y="206" font-size="13" font-weight="800" fill="#0F1E36">Result</text>
+  <text x="696" y="232" font-size="11" fill="#475569">Honest quantified metric</text>
+  <text x="696" y="248" font-size="11" fill="#475569">&amp; human outcome.</text>
+  <text x="696" y="272" font-size="10.5" font-weight="700" fill="#0D9488">~25 sec · Verified</text>
+
+  <!-- Arrow 4 -->
+  <polygon points="868,226 878,232 868,238" fill="#0D9488"/>
+
+  <!-- L -->
+  <rect x="882" y="178" width="166" height="108" rx="10" fill="#0F1E36"/>
+  <rect x="894" y="188" width="30" height="26" rx="6" fill="#D97706"/>
+  <text x="909" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">L</text>
+  <text x="932" y="206" font-size="13" font-weight="800" fill="#FFFFFF">Lessons</text>
+  <text x="894" y="232" font-size="11" fill="#CBD5E1">What broke first &amp;</text>
+  <text x="894" y="248" font-size="11" fill="#CBD5E1">wisdom carried forward.</text>
+  <text x="894" y="272" font-size="10.5" font-weight="700" fill="#FBBF24">~25 sec · Growth</text>
+
+  <!-- BOTTOM LEFT PANEL: 5-Min Live Walkthrough & 1-Page Problem Brief -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="320" width="516" height="252" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="52" y="320" width="516" height="40" rx="14" fill="#0D9488"/>
+    <rect x="52" y="344" width="516" height="16" fill="#0D9488"/>
+    <text x="74" y="346" font-size="13.5" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">2. LIVE WALKTHROUGH (5 MIN) &amp; 1-PAGE PROBLEM BRIEF</text>
+  </g>
+
+  <!-- 5-Minute Walkthrough Rows -->
+  <text x="74" y="382" font-size="11" font-weight="800" letter-spacing="1" fill="#475569">LIVE PORTFOLIO WALKTHROUGH TIMELINE</text>
+
+  <rect x="74" y="392" width="90" height="58" rx="7" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.16"/>
+  <text x="119" y="410" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0D9488">0:00–0:45</text>
+  <text x="119" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">Demo First</text>
+  <text x="119" y="442" text-anchor="middle" font-size="9.5" fill="#475569">Human stake</text>
+
+  <rect x="170" y="392" width="90" height="58" rx="7" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.16"/>
+  <text x="215" y="410" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0D9488">0:45–1:45</text>
+  <text x="215" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">Trade-offs</text>
+  <text x="215" y="442" text-anchor="middle" font-size="9.5" fill="#475569">Rejected path</text>
+
+  <rect x="266" y="392" width="94" height="58" rx="7" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="313" y="410" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F766E">1:45–3:00</text>
+  <text x="313" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">AI-Human</text>
+  <text x="313" y="442" text-anchor="middle" font-size="9.5" fill="#0F766E">Verification</text>
+
+  <rect x="366" y="392" width="90" height="58" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="411" y="410" text-anchor="middle" font-size="10.5" font-weight="800" fill="#92400E">3:00–4:00</text>
+  <text x="411" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">What Broke</text>
+  <text x="411" y="442" text-anchor="middle" font-size="9.5" fill="#92400E">Calm debug</text>
+
+  <rect x="462" y="392" width="86" height="58" rx="7" fill="#0F1E36"/>
+  <text x="505" y="410" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FBBF24">4:00–5:00</text>
+  <text x="505" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Invite Q&amp;A</text>
+  <text x="505" y="442" text-anchor="middle" font-size="9.5" fill="#CBD5E1">Zoom choice</text>
+
+  <!-- 1-Page Company Problem Brief Summary Box -->
+  <rect x="74" y="466" width="474" height="90" rx="10" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.16"/>
+  <text x="90" y="487" font-size="11.5" font-weight="800" fill="#0F1E36">1-PAGE COMPANY PROBLEM BRIEF (HUMBLE, PUBLIC-EVIDENCE ONLY)</text>
+  <text x="90" y="507" font-size="11" fill="#475569">1. Observed Opportunity  ·  2. Suspected Internal Constraints (Systems Empathy)</text>
+  <text x="90" y="525" font-size="11" fill="#475569">3. Two Reversible Day-30 Experiments  ·  4. Three Humble Discovery Questions</text>
+  <text x="90" y="544" font-size="10.5" font-weight="700" fill="#0D9488">Shifts interviews from anxious interrogation to peer problem-solving.</text>
+
+  <!-- BOTTOM RIGHT PANEL: Ethical AI Interview Prep Trust Gate -->
+  <g filter="url(#shadow)">
+    <rect x="590" y="320" width="478" height="252" rx="14" fill="#FFFFFF" stroke="#E05A47" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="590" y="320" width="478" height="40" rx="14" fill="#0F1E36"/>
+    <rect x="590" y="344" width="478" height="16" fill="#0F1E36"/>
+    <text x="612" y="346" font-size="13.5" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">3. ETHICAL AI INTERVIEW PREP GATE (TRUST = EDGE)</text>
+  </g>
+
+  <!-- Greenhouse Stat Callout -->
+  <rect x="612" y="374" width="434" height="44" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="626" y="392" font-size="10.5" font-weight="800" fill="#92400E">GREENHOUSE NOV 2026 TRUST REALITY:</text>
+  <text x="626" y="409" font-size="10" fill="#0F1E36">81% caught gaming (49% fake skills · 28% prompts) → 57% added rounds.</text>
+
+  <!-- Green Column -->
+  <rect x="612" y="430" width="210" height="126" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="626" y="451" font-size="11.5" font-weight="800" fill="#0F766E">DO · CO-INTELLIGENCE</text>
+  <text x="626" y="472" font-size="11" fill="#0F1E36">✓ Mock Q&amp;A stress-testing</text>
+  <text x="626" y="492" font-size="11" fill="#0F1E36">✓ Clarify real lived proof</text>
+  <text x="626" y="512" font-size="11" fill="#0F1E36">✓ Disclose take-home AI use</text>
+  <text x="626" y="532" font-size="11" fill="#0F1E36">✓ Speak in natural human voice</text>
+
+  <!-- Red Column -->
+  <rect x="836" y="430" width="210" height="126" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.4"/>
+  <text x="850" y="451" font-size="11.5" font-weight="800" fill="#B91C1C">NEVER · TRUST-DESTROYING</text>
+  <text x="850" y="472" font-size="11" fill="#0F1E36">✕ White-text prompt injection</text>
+  <text x="850" y="492" font-size="11" fill="#0F1E36">✕ Fabricated skills or metrics</text>
+  <text x="850" y="512" font-size="11" fill="#0F1E36">✕ Unexplained AI code dumps</text>
+  <text x="850" y="532" font-size="11" fill="#0F1E36">✕ Live off-screen bot reading</text>
+
+  <!-- Bottom Attribution -->
+  <text x="560" y="592" text-anchor="middle" font-size="11" fill="#64748B">Cultivating Human Potential in the Age of AI · Satya Gunampalli · Appendix Q Reference Sheet</text>
+</svg>

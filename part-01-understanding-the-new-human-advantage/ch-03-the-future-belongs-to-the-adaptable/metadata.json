@@ -1,0 +1,71 @@
+{
+  "chapterNumber": 3,
+  "partNumber": 1,
+  "partTitle": "Understanding the New Human Advantage",
+  "slug": "ch-03-the-future-belongs-to-the-adaptable",
+  "title": "The Future Belongs to the Adaptable",
+  "subtitle": "Why Learning Velocity, Intellectual Humility, and Disciplined Experimentation Outlast Every Forecast",
+  "status": "complete",
+  "wordCount": 2699,
+  "readingTimeMinutes": 11,
+  "centralQuestion": "When technical skills decay in ~2.5 years and no single career script lasts a lifetime, how do we build a personal learning and experimentation system that turns uncertainty into compounding human advantage?",
+  "outlineTopics": [
+    "Why adaptability is more important than predicting the future.",
+    "Learning how to learn.",
+    "Intellectual humility and accepting that previous expertise can become obsolete.",
+    "Developing comfort with uncertainty.",
+    "Experimentation as a professional habit.",
+    "Why curiosity compounds over time.",
+    "Building a personal learning system.",
+    "Reinventing your career multiple times."
+  ],
+  "capabilityStackLayers": [
+    "Level 1: Learning & Execution",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn",
+    "2. Think",
+    "4. Demonstrate",
+    "7. Improve"
+  ],
+  "keyTakeaways": [
+    "Adaptability beats prediction: in exponential eras, learning velocity—how fast you learn, unlearn, and relearn—is the only reliable career moat.",
+    "Technical and functional skills now carry a ~2.5-year half-life (IBM IBV) while 72% of workers face shifting AI skill expectations yet only 36% receive adequate employer training (BCG 2026), making a personal learning system non-negotiable.",
+    "Use the Roots-and-Leaves Skill Durability Model to anchor your identity in compounding human roots (10–30+ years) while shedding and regrowing perishable tool leaves without ego.",
+    "Replace Preacher, Prosecutor, and Politician ego-defense modes with Adam Grant's Scientist Mode and Satya Nadella's 'learn-it-all' ethos.",
+    "Make bounded two-week micro-experiments a calendar habit, turn AI into a Socratic tutor rather than an answer crutch, and prove learning velocity publicly through v1 -> v2 teardowns."
+  ],
+  "featuredQuote": {
+    "text": "Intelligence is traditionally viewed as the ability to think and learn. Yet in a turbulent world, there's another set of cognitive skills that might matter more: the ability to rethink and unlearn.",
+    "author": "Adam Grant",
+    "source": "Think Again: The Power of Knowing What You Don't Know (2021)"
+  },
+  "tags": [
+    "adaptability",
+    "learning-how-to-learn",
+    "intellectual-humility",
+    "scientist-mode",
+    "experimentation",
+    "curiosity",
+    "personal-learning-system",
+    "career-reinvention",
+    "skill-half-life",
+    "growth-mindset"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch03-hero-adaptable-navigator.jpg",
+      "images/ch03-concept-roots-and-leaves.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch03-roots-and-leaves-skill-model.svg",
+      "diagrams/ch03-personal-learning-system.svg"
+    ]
+  }
+}

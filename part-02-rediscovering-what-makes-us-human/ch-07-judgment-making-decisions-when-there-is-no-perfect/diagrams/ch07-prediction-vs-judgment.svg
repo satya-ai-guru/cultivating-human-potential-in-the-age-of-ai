@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="aiColBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="humanColBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="actionGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A355B"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-5%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Editorial Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#paperBg)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="54" font-size="12" font-weight="800" letter-spacing="2.2" fill="#D97706">CHAPTER 7 · ECONOMIC ARCHITECTURE</text>
+  <text x="52" y="84" font-size="25" font-weight="800" fill="#0F1E36">AI Prediction Engine vs. Human Judgment Core</text>
+  <text x="52" y="108" font-size="13.5" fill="#475569">As AI lowers the cost of statistical prediction, value rises for its complement: human judgment (Agrawal, Gans &amp; Goldfarb)</text>
+
+  <!-- COLUMN 1: AI PREDICTION ENGINE (x=52..346, w=294, y=132..486) -->
+  <g filter="url(#cardShadow)">
+    <rect x="52" y="132" width="294" height="354" rx="14" fill="url(#aiColBg)" stroke="#0D9488" stroke-width="2"/>
+    <path d="M 66 132 L 332 132 Q 346 132 346 146 L 346 190 L 52 190 L 52 146 Q 52 132 66 132 Z" fill="#0D9488"/>
+  </g>
+  <text x="199" y="158" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">AI PREDICTION ENGINE</text>
+  <text x="199" y="177" text-anchor="middle" font-size="11.5" font-weight="600" fill="#CCFBF1">Cheap · Fast · Statistically Abundant</text>
+
+  <!-- AI Sub-cards -->
+  <g>
+    <rect x="68" y="204" width="262" height="58" rx="9" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="84" y="227" font-size="13" font-weight="800" fill="#0F1E36">1. Pattern Recognition</text>
+    <text x="84" y="246" font-size="11.5" fill="#475569">Scans vast data &amp; surfaces correlations</text>
+
+    <rect x="68" y="272" width="262" height="58" rx="9" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="84" y="295" font-size="13" font-weight="800" fill="#0F1E36">2. Probability Forecasts</text>
+    <text x="84" y="314" font-size="11.5" fill="#475569">Fills missing info using historical trends</text>
+
+    <rect x="68" y="340" width="262" height="58" rx="9" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="84" y="363" font-size="13" font-weight="800" fill="#0F1E36">3. Rapid Option Drafting</text>
+    <text x="84" y="382" font-size="11.5" fill="#475569">Generates scenarios, pros/cons &amp; drafts</text>
+
+    <rect x="68" y="408" width="262" height="62" rx="9" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.4"/>
+    <text x="84" y="429" font-size="10.8" font-weight="800" fill="#B91C1C">LIMIT: NO PAYOFFS OR SKIN IN GAME</text>
+    <text x="84" y="447" font-size="11" fill="#7F1D1D">Correlation ≠ causation; cannot feel</text>
+    <text x="84" y="461" font-size="11" fill="#7F1D1D">ethical stakes or own real consequences</text>
+  </g>
+
+  <!-- Connector Arrow 1 -->
+  <line x1="346" y1="309" x2="368" y2="309" stroke="#0D9488" stroke-width="3" marker-end="url(#arrowTeal)"/>
+
+  <!-- COLUMN 2: CALIBRATED TRUST GATE (x=374..506, w=132, y=156..462) -->
+  <g filter="url(#cardShadow)">
+    <rect x="374" y="156" width="132" height="306" rx="14" fill="#0F1E36" stroke="#E05A47" stroke-width="2.2"/>
+  </g>
+  <text x="440" y="186" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.2" fill="#FDE68A">CALIBRATED</text>
+  <text x="440" y="204" text-anchor="middle" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">TRUST GATE</text>
+  <line x1="394" y1="218" x2="486" y2="218" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.2"/>
+
+  <!-- Gate Metric 1 -->
+  <rect x="386" y="232" width="108" height="70" rx="8" fill="#E05A47" fill-opacity="0.22" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="440" y="257" text-anchor="middle" font-size="17" font-weight="800" fill="#FCA5A5">-19 pts</text>
+  <text x="440" y="275" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">Outside-Frontier</text>
+  <text x="440" y="290" text-anchor="middle" font-size="10" fill="#E2E8F0">HBS / BCG (2026)</text>
+
+  <!-- Gate Metric 2 -->
+  <rect x="386" y="314" width="108" height="70" rx="8" fill="#E05A47" fill-opacity="0.22" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="440" y="339" text-anchor="middle" font-size="16" font-weight="800" fill="#FCA5A5">β = -0.69</text>
+  <text x="440" y="357" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">Blind-Trust Drop</text>
+  <text x="440" y="372" text-anchor="middle" font-size="10" fill="#E2E8F0">MSR / CMU (2025)</text>
+
+  <!-- Gate Action Prompt -->
+  <rect x="386" y="398" width="108" height="48" rx="8" fill="#D97706"/>
+  <text x="440" y="418" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">TRUST OR</text>
+  <text x="440" y="434" text-anchor="middle" font-size="11" font-weight="800" fill="#FEF3C7">CHALLENGE?</text>
+
+  <!-- Connector Arrow 2 -->
+  <line x1="506" y1="309" x2="528" y2="309" stroke="#D97706" stroke-width="3" marker-end="url(#arrowAmber)"/>
+
+  <!-- COLUMN 3: HUMAN JUDGMENT CORE (x=534..858, w=324, y=132..486) -->
+  <g filter="url(#cardShadow)">
+    <rect x="534" y="132" width="324" height="354" rx="14" fill="url(#humanColBg)" stroke="#D97706" stroke-width="2.2"/>
+    <path d="M 548 132 L 844 132 Q 858 132 858 146 L 858 190 L 534 190 L 534 146 Q 534 132 548 132 Z" fill="#D97706"/>
+  </g>
+  <text x="696" y="158" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">HUMAN JUDGMENT CORE</text>
+  <text x="696" y="177" text-anchor="middle" font-size="11.5" font-weight="600" fill="#FEF3C7">Scarce · Contextual · High-Value Complement</text>
+
+  <!-- Human Sub-cards -->
+  <g>
+    <rect x="550" y="204" width="292" height="58" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="566" y="227" font-size="13" font-weight="800" fill="#0F1E36">1. Values &amp; Payoff Definition</text>
+    <text x="566" y="246" font-size="11.5" fill="#475569">Decides what matters when priorities collide</text>
+
+    <rect x="550" y="272" width="292" height="58" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="566" y="295" font-size="13" font-weight="800" fill="#0F1E36">2. Second-Order Effects</text>
+    <text x="566" y="314" font-size="11.5" fill="#475569">Traces ripples across 10m / 10mo / 10yr</text>
+
+    <rect x="550" y="340" width="292" height="58" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="566" y="363" font-size="13" font-weight="800" fill="#0F1E36">3. Uncertainty &amp; Noise Hygiene</text>
+    <text x="566" y="382" font-size="11.5" fill="#475569">Spots missing data, bias &amp; hidden assumptions</text>
+
+    <rect x="550" y="408" width="292" height="62" rx="9" fill="#0F1E36"/>
+    <text x="566" y="431" font-size="12.5" font-weight="800" fill="#FDE68A">4. Moral &amp; Practical Accountability</text>
+    <text x="566" y="449" font-size="11.2" fill="#E2E8F0">Stands behind the call when there is</text>
+    <text x="566" y="463" font-size="11.2" fill="#E2E8F0">no perfect answer or complete dataset</text>
+  </g>
+
+  <!-- Connector Arrow 3 -->
+  <line x1="858" y1="309" x2="880" y2="309" stroke="#0F1E36" stroke-width="3" marker-end="url(#arrowNavy)"/>
+
+  <!-- COLUMN 4: ACCOUNTABLE ACTION (x=886..1068, w=182, y=132..486) -->
+  <g filter="url(#cardShadow)">
+    <rect x="886" y="132" width="182" height="354" rx="14" fill="url(#actionGrad)" stroke="#0F1E36" stroke-width="2"/>
+  </g>
+  <rect x="904" y="152" width="146" height="28" rx="14" fill="#D97706"/>
+  <text x="977" y="170" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.0" fill="#FFFFFF">OUTCOME</text>
+
+  <text x="977" y="216" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">Accountable</text>
+  <text x="977" y="238" text-anchor="middle" font-size="18" font-weight="800" fill="#FDE68A">Action</text>
+  <line x1="916" y1="256" x2="1038" y2="256" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.2"/>
+
+  <!-- Action Bullet Cards -->
+  <rect x="902" y="272" width="150" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="977" y="293" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5EEAD4">Clear Trade-Offs</text>
+  <text x="977" y="309" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Documented &amp; owned</text>
+
+  <rect x="902" y="332" width="150" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="977" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FDE68A">Long-Term Trust</text>
+  <text x="977" y="369" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Resilient under stress</text>
+
+  <rect x="902" y="392" width="150" height="74" rx="8" fill="#0D9488"/>
+  <text x="977" y="415" text-anchor="middle" font-size="11" font-weight="800" fill="#CCFBF1">CAPABILITY STACK</text>
+  <text x="977" y="434" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">Level 4 Core</text>
+  <text x="977" y="452" text-anchor="middle" font-size="10.5" fill="#CCFBF1">Flywheel Stage 2: Think</text>
+
+  <!-- BOTTOM FEEDBACK LOOP -->
+  <path d="M 977 486 L 977 548 L 199 548 L 199 494" fill="none" stroke="#0F1E36" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrowNavy)"/>
+  <line x1="696" y1="548" x2="696" y2="494" stroke="#D97706" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#arrowAmber)"/>
+
+  <!-- Feedback Loop Centered Pill -->
+  <rect x="234" y="530" width="690" height="36" rx="18" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+  <text x="579" y="553" text-anchor="middle" font-size="11.2" font-weight="700" fill="#0F1E36">FEEDBACK LOOP: Real-World Consequences &amp; Decision Logs Recalibrate Future Judgment &amp; AI Context</text>
+</svg>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="56" font-size="12" font-weight="700" letter-spacing="2.2" fill="#D97706">APPENDIX B · CAPABILITY PORTFOLIO ARCHITECTURE</text>
+  <text x="52" y="86" font-size="25" font-weight="800" fill="#0F1E36">Personal Skills Inventory &amp; Gap Analysis</text>
+  <text x="52" y="109" font-size="13.5" fill="#475569">Audit skill trajectories, architect your T-shaped or Key-shaped moat, and lock Top-2 Leverage Gaps (Ch. 2, 23, 24, 36)</text>
+
+  <!-- STEP 1 PANEL: Commoditizing vs Appreciating Audit -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="130" width="320" height="440" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+    <rect x="52" y="130" width="320" height="46" rx="14" fill="url(#navyGrad)"/>
+    <rect x="52" y="160" width="320" height="16" fill="url(#navyGrad)"/>
+    <text x="72" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">1 · SKILL TRAJECTORY AUDIT</text>
+  </g>
+
+  <!-- Appreciating Band -->
+  <rect x="70" y="192" width="284" height="110" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="82" y="204" width="132" height="22" rx="6" fill="#0D9488"/>
+  <text x="148" y="219" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">APPRECIATING (A)</text>
+  <text x="82" y="245" font-size="13" font-weight="700" fill="#0F1E36">Human Judgment &amp; Synthesis</text>
+  <text x="82" y="264" font-size="11.5" fill="#475569">Problem framing, taste, ethics, trust,</text>
+  <text x="82" y="280" font-size="11.5" fill="#475569">stakeholder alignment &amp; strategy.</text>
+  <text x="82" y="295" font-size="11" font-weight="700" fill="#0F766E">Action: Double Down</text>
+
+  <!-- Hybrid Band -->
+  <rect x="70" y="314" width="284" height="110" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="82" y="326" width="104" height="22" rx="6" fill="#D97706"/>
+  <text x="134" y="341" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">HYBRID (H)</text>
+  <text x="82" y="367" font-size="13" font-weight="700" fill="#0F1E36">AI-Amplified Execution</text>
+  <text x="82" y="386" font-size="11.5" fill="#475569">Prototyping, data exploration, eval</text>
+  <text x="82" y="402" font-size="11.5" fill="#475569">pipelines &amp; structured research.</text>
+  <text x="82" y="417" font-size="11" font-weight="700" fill="#92400E">Action: Pair With AI (L2)</text>
+
+  <!-- Commoditizing Band -->
+  <rect x="70" y="436" width="284" height="110" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <rect x="82" y="448" width="142" height="22" rx="6" fill="#E05A47"/>
+  <text x="153" y="463" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">COMMODITIZING (C)</text>
+  <text x="82" y="489" font-size="13" font-weight="700" fill="#0F1E36">Routine Production</text>
+  <text x="82" y="508" font-size="11.5" fill="#475569">Boilerplate drafting, manual lookup,</text>
+  <text x="82" y="524" font-size="11.5" fill="#475569">repetitive formatting &amp; summaries.</text>
+  <text x="82" y="539" font-size="11" font-weight="700" fill="#B91C1C">Action: Automate &amp; Verify</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="376" y1="350" x2="398" y2="350" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <!-- STEP 2 PANEL: T-Shaped & Key-Shaped Map -->
+  <g filter="url(#shadow)">
+    <rect x="404" y="130" width="336" height="440" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="404" y="130" width="336" height="46" rx="14" fill="#0D9488"/>
+    <rect x="404" y="160" width="336" height="16" fill="#0D9488"/>
+    <text x="424" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">2 · T-SHAPED / KEY-SHAPED MAP</text>
+  </g>
+
+  <!-- Horizontal Bridge Bar (Top of the Key/T) -->
+  <rect x="424" y="196" width="296" height="72" rx="10" fill="#0D9488"/>
+  <text x="572" y="219" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.4" fill="#CCFBF1">HORIZONTAL MULTIPLIER BRIDGE</text>
+  <text x="572" y="240" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">AI Orchestration · Systems Thinking</text>
+  <text x="572" y="257" text-anchor="middle" font-size="11.5" fill="#E6FFFA">Communication · Empathy · Prototyping</text>
+
+  <!-- Vertical Pillar 1 (Deep Domain) -->
+  <rect x="444" y="268" width="116" height="202" rx="8" fill="#0F1E36"/>
+  <text x="502" y="302" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FBBF24">PILLAR 1</text>
+  <text x="502" y="326" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">Primary</text>
+  <text x="502" y="344" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">Domain</text>
+  <text x="502" y="362" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">Depth</text>
+  <line x1="464" y1="382" x2="540" y2="382" stroke="#334155" stroke-width="1.5"/>
+  <text x="502" y="404" text-anchor="middle" font-size="11" fill="#CBD5E1">Hard craft</text>
+  <text x="502" y="421" text-anchor="middle" font-size="11" fill="#CBD5E1">when AI</text>
+  <text x="502" y="438" text-anchor="middle" font-size="11" fill="#CBD5E1">stumbles</text>
+
+  <!-- Vertical Pillar 2 (Key-Shaped Second Prong) -->
+  <rect x="584" y="268" width="116" height="168" rx="8" fill="#FAF8F5" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="642" y="302" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#D97706">PILLAR 2</text>
+  <text x="642" y="326" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F1E36">Adjacent</text>
+  <text x="642" y="344" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F1E36">Specialty</text>
+  <text x="642" y="366" text-anchor="middle" font-size="11" fill="#475569">(Key-Shaped</text>
+  <text x="642" y="382" text-anchor="middle" font-size="11" fill="#475569">career bridge</text>
+  <text x="642" y="398" text-anchor="middle" font-size="11" fill="#475569">or 2nd niche)</text>
+
+  <!-- Cross-Boundary Formula Box -->
+  <rect x="424" y="486" width="296" height="66" rx="10" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.14"/>
+  <text x="572" y="507" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#0D9488">CROSS-BOUNDARY EQUATION</text>
+  <text x="572" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E36">Deep Vertical × AI Bridge</text>
+  <text x="572" y="543" text-anchor="middle" font-size="11.5" fill="#475569">= Measurable Human Outcome</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="744" y1="350" x2="766" y2="350" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+
+  <!-- STEP 3 PANEL: Top-2 Leverage Gap Selector -->
+  <g filter="url(#shadow)">
+    <rect x="772" y="130" width="296" height="440" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.40" stroke-width="1.5"/>
+    <rect x="772" y="130" width="296" height="46" rx="14" fill="#D97706"/>
+    <rect x="772" y="160" width="296" height="16" fill="#D97706"/>
+    <text x="792" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">3 · TOP-2 LEVERAGE FILTER</text>
+  </g>
+
+  <!-- Funnel Top: Candidate Gaps -->
+  <rect x="792" y="194" width="256" height="52" rx="10" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.30"/>
+  <text x="920" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F1E36">All Candidate Gaps (5–8)</text>
+  <text x="920" y="234" text-anchor="middle" font-size="11" fill="#475569">From Audit + Capability Assessment</text>
+
+  <!-- Arrow down -->
+  <line x1="920" y1="248" x2="920" y2="270" stroke="#0F1E36" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <!-- Scoring Criteria Card -->
+  <rect x="792" y="274" width="256" height="114" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="920" y="296" text-anchor="middle" font-size="11.5" font-weight="800" letter-spacing="1" fill="#92400E">SCORE EACH GAP (15 PTS)</text>
+  <text x="808" y="320" font-size="12" font-weight="600" fill="#0F1E36">1. Market / Role Pull (1–5)</text>
+  <text x="808" y="343" font-size="12" font-weight="600" fill="#0F1E36">2. Multiplies Vertical Depth (1–5)</text>
+  <text x="808" y="366" font-size="12" font-weight="600" fill="#0F1E36">3. 90-Day Proof Feasibility (1–5)</text>
+
+  <!-- Arrow down -->
+  <line x1="920" y1="390" x2="920" y2="412" stroke="#0D9488" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+  <!-- Locked Top-2 Output -->
+  <rect x="792" y="416" width="256" height="62" rx="10" fill="#0F1E36"/>
+  <text x="810" y="439" font-size="11" font-weight="800" fill="#FBBF24">LOCKED GAP #1</text>
+  <text x="810" y="460" font-size="12.5" font-weight="700" fill="#FFFFFF">Core Capability + Proof Artifact</text>
+
+  <rect x="792" y="488" width="256" height="62" rx="10" fill="#0D9488"/>
+  <text x="810" y="511" font-size="11" font-weight="800" fill="#CCFBF1">LOCKED GAP #2</text>
+  <text x="810" y="532" font-size="12.5" font-weight="700" fill="#FFFFFF">Multiplier Skill + Proof Artifact</text>
+
+  <!-- Bottom Attribution -->
+  <text x="560" y="591" text-anchor="middle" font-size="11" fill="#64748B">Cultivating Human Potential in the Age of AI · Satya Gunampalli · Appendix B Reference Sheet</text>
+</svg>

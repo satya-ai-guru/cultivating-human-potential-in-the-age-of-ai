@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The 5-Step Voice-Preserving Human plus AI Writing Workflow Loop">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .cmp-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 1px; }
+      .cmp-body { font-size: 11.5px; font-weight: 500; fill: #1E293B; }
+      .step-num { font-size: 10px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; opacity: 0.92; }
+      .step-owner { font-size: 9.5px; font-weight: 800; letter-spacing: 0.8px; fill: #FFFFFF; }
+      .step-title { font-size: 14px; font-weight: 800; fill: #0F1E36; }
+      .step-bullet { font-size: 11.3px; font-weight: 500; fill: #334155; }
+      .guard-label { font-size: 10px; font-weight: 800; letter-spacing: 0.4px; fill: #0F1E36; }
+      .guard-txt { font-size: 10.5px; font-weight: 600; fill: #334155; }
+      .loop-txt { font-size: 11.5px; font-weight: 700; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; letter-spacing: 0.4px; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topAccent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <filter id="cardShadow2" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topAccent2)"/>
+
+  <!-- Header -->
+  <text x="36" y="34" class="font-sans eyebrow">CHAPTER 13  •  AUTHENTIC VOICE &amp; CO-INTELLIGENCE WORKFLOW</text>
+  <text x="36" y="61" class="font-sans title">The 5-Step Voice-Preserving Human + AI Writing Loop</text>
+  <text x="36" y="81" class="font-sans subtitle">Capture AI's editing speed without surrendering your thinking, memory, or unmistakably human point of view</text>
+
+  <!-- Top Contrast Banners -->
+  <g>
+    <!-- Left Warning Banner -->
+    <rect x="36" y="98" width="510" height="54" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+    <text x="52" y="117" class="font-sans cmp-kicker" fill="#B91C1C">TRAP: "PROMPT-FIRST" DELEGATION (COGNITIVE DEBT)</text>
+    <text x="52" y="138" class="font-sans cmp-body">AI drafts from blank page → 83% fail to quote own essay (MIT 2025) → Generic prose</text>
+
+    <!-- Right Best Practice Banner -->
+    <rect x="574" y="98" width="510" height="54" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="590" y="117" class="font-sans cmp-kicker" fill="#0F766E">STANDARD: "HUMAN-FIRST" CO-INTELLIGENCE</text>
+    <text x="590" y="138" class="font-sans cmp-body">Human owns thesis &amp; voice → AI sharpens structure → Original insight + real speed</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- FIVE WORKFLOW STEP CARDS (width=194, gap=19.5, y=170..476)             -->
+  <!-- X positions: 36, 249.5, 463, 676.5, 890                                -->
+  <!-- ====================================================================== -->
+
+  <!-- STEP 1: Think & Outline Unaided -->
+  <g filter="url(#cardShadow2)">
+    <rect x="36" y="170" width="194" height="304" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M36 180 A10 10 0 0 1 46 170 L220 170 A10 10 0 0 1 230 180 L230 214 L36 214 Z" fill="#0F1E36"/>
+    <text x="50" y="190" class="font-sans step-num">STEP 01</text>
+    <rect x="136" y="179" width="82" height="20" rx="10" fill="#D97706"/>
+    <text x="177" y="192" text-anchor="middle" class="font-sans step-owner">100% HUMAN</text>
+    <text x="50" y="206" class="font-sans step-owner" opacity="0.85">OFF-SCREEN CLARITY</text>
+
+    <text x="50" y="240" class="font-sans step-title">Think &amp; Outline</text>
+    <text x="50" y="258" class="font-sans step-title">Unaided</text>
+
+    <circle cx="54" cy="285" r="3" fill="#0F1E36"/>
+    <text x="64" y="289" class="font-sans step-bullet">Close AI tabs for 10 min</text>
+    <circle cx="54" cy="312" r="3" fill="#0F1E36"/>
+    <text x="64" y="316" class="font-sans step-bullet">Name your audience &amp;</text>
+    <text x="64" y="331" class="font-sans step-bullet">one governing answer</text>
+    <circle cx="54" cy="356" r="3" fill="#0F1E36"/>
+    <text x="64" y="360" class="font-sans step-bullet">Sketch 3 MECE pillars</text>
+    <text x="64" y="375" class="font-sans step-bullet">from your own mind</text>
+
+    <rect x="48" y="408" width="170" height="52" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="133" y="427" text-anchor="middle" class="font-sans guard-label">ZINSSER CHECK</text>
+    <text x="133" y="445" text-anchor="middle" class="font-sans guard-txt">"Writing is thinking on paper"</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <polygon points="234,314 245,322 234,330" fill="#D97706"/>
+
+  <!-- STEP 2: Write the Messy Human Core -->
+  <g filter="url(#cardShadow2)">
+    <rect x="249.5" y="170" width="194" height="304" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <path d="M249.5 180 A10 10 0 0 1 259.5 170 L433.5 170 A10 10 0 0 1 443.5 180 L443.5 214 L249.5 214 Z" fill="#D97706"/>
+    <text x="263.5" y="190" class="font-sans step-num">STEP 02</text>
+    <rect x="349.5" y="179" width="82" height="20" rx="10" fill="#0F1E36"/>
+    <text x="390.5" y="192" text-anchor="middle" class="font-sans step-owner">HUMAN CORE</text>
+    <text x="263.5" y="206" class="font-sans step-owner" opacity="0.92">ORIGINAL DRAFTING</text>
+
+    <text x="263.5" y="240" class="font-sans step-title">Write the Messy</text>
+    <text x="263.5" y="258" class="font-sans step-title">Human Core</text>
+
+    <circle cx="267.5" cy="285" r="3" fill="#D97706"/>
+    <text x="277.5" y="289" class="font-sans step-bullet">Draft rough prose fast</text>
+    <text x="277.5" y="304" class="font-sans step-bullet">in your natural cadence</text>
+    <circle cx="267.5" cy="329" r="3" fill="#D97706"/>
+    <text x="277.5" y="333" class="font-sans step-bullet">Anchor in lived stories,</text>
+    <text x="277.5" y="348" class="font-sans step-bullet">specific data &amp; stakes</text>
+    <circle cx="267.5" cy="373" r="3" fill="#D97706"/>
+    <text x="277.5" y="377" class="font-sans step-bullet">Commit to a real stance</text>
+
+    <rect x="261.5" y="408" width="170" height="52" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+    <text x="346.5" y="427" text-anchor="middle" class="font-sans guard-label">OWNERSHIP RULE</text>
+    <text x="346.5" y="445" text-anchor="middle" class="font-sans guard-txt">Never let AI write Draft 1</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <polygon points="447.5,314 458.5,322 447.5,330" fill="#0D9488"/>
+
+  <!-- STEP 3: Use AI as Structural Editor / Devil's Advocate -->
+  <g filter="url(#cardShadow2)">
+    <rect x="463" y="170" width="194" height="304" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <path d="M463 180 A10 10 0 0 1 473 170 L647 170 A10 10 0 0 1 657 180 L657 214 L463 214 Z" fill="#0D9488"/>
+    <text x="477" y="190" class="font-sans step-num">STEP 03</text>
+    <rect x="563" y="179" width="82" height="20" rx="10" fill="#0F1E36"/>
+    <text x="604" y="192" text-anchor="middle" class="font-sans step-owner">AI CRITIC</text>
+    <text x="477" y="206" class="font-sans step-owner" opacity="0.92">STRUCTURAL SPARRING</text>
+
+    <text x="477" y="240" class="font-sans step-title">AI as Editor &amp;</text>
+    <text x="477" y="258" class="font-sans step-title">Devil's Advocate</text>
+
+    <circle cx="481" cy="285" r="3" fill="#0D9488"/>
+    <text x="491" y="289" class="font-sans step-bullet">Stress-test weak logic</text>
+    <text x="491" y="304" class="font-sans step-bullet">&amp; hidden assumptions</text>
+    <circle cx="481" cy="329" r="3" fill="#0D9488"/>
+    <text x="491" y="333" class="font-sans step-bullet">Flag jargon &amp; buried</text>
+    <text x="491" y="348" class="font-sans step-bullet">conclusions</text>
+    <circle cx="481" cy="373" r="3" fill="#0D9488"/>
+    <text x="491" y="377" class="font-sans step-bullet">Role-play skeptic Q&amp;A</text>
+
+    <rect x="475" y="408" width="170" height="52" rx="7" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+    <text x="560" y="427" text-anchor="middle" class="font-sans guard-label">PROMPT GUARDRAIL</text>
+    <text x="560" y="445" text-anchor="middle" class="font-sans guard-txt">"Critique only; do not rewrite"</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <polygon points="661,314 672,322 661,330" fill="#E05A47"/>
+
+  <!-- STEP 4: Strip AI Cliché & Restore Voice -->
+  <g filter="url(#cardShadow2)">
+    <rect x="676.5" y="170" width="194" height="304" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <path d="M676.5 180 A10 10 0 0 1 686.5 170 L860.5 170 A10 10 0 0 1 870.5 180 L870.5 214 L676.5 214 Z" fill="#E05A47"/>
+    <text x="690.5" y="190" class="font-sans step-num">STEP 04</text>
+    <rect x="776.5" y="179" width="82" height="20" rx="10" fill="#0F1E36"/>
+    <text x="817.5" y="192" text-anchor="middle" class="font-sans step-owner">HUMAN EDIT</text>
+    <text x="690.5" y="206" class="font-sans step-owner" opacity="0.92">VOICE RESTORATION</text>
+
+    <text x="690.5" y="240" class="font-sans step-title">Strip AI Cliché &amp;</text>
+    <text x="690.5" y="258" class="font-sans step-title">Restore Voice</text>
+
+    <circle cx="694.5" cy="285" r="3" fill="#E05A47"/>
+    <text x="704.5" y="289" class="font-sans step-bullet">Delete hollow phrases</text>
+    <text x="704.5" y="304" class="font-sans step-bullet">("delve", "tapestry")</text>
+    <circle cx="694.5" cy="329" r="3" fill="#E05A47"/>
+    <text x="704.5" y="333" class="font-sans step-bullet">Choose short, concrete</text>
+    <text x="704.5" y="348" class="font-sans step-bullet">verbs &amp; honest warmth</text>
+    <circle cx="694.5" cy="373" r="3" fill="#E05A47"/>
+    <text x="704.5" y="377" class="font-sans step-bullet">Verify every claim &amp; stat</text>
+
+    <rect x="688.5" y="408" width="170" height="52" rx="7" fill="#FEE2E2" stroke="#E05A47" stroke-width="1"/>
+    <text x="773.5" y="427" text-anchor="middle" class="font-sans guard-label">AUTHENTICITY CHECK</text>
+    <text x="773.5" y="445" text-anchor="middle" class="font-sans guard-txt">"Could a friend spot me here?"</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <polygon points="874.5,314 885.5,322 874.5,330" fill="#0F1E36"/>
+
+  <!-- STEP 5: Test Comprehension Out Loud -->
+  <g filter="url(#cardShadow2)">
+    <rect x="890" y="170" width="194" height="304" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M890 180 A10 10 0 0 1 900 170 L1074 170 A10 10 0 0 1 1084 180 L1084 214 L890 214 Z" fill="#0F1E36"/>
+    <text x="904" y="190" class="font-sans step-num">STEP 05</text>
+    <rect x="990" y="179" width="82" height="20" rx="10" fill="#0D9488"/>
+    <text x="1031" y="192" text-anchor="middle" class="font-sans step-owner">LIVE TEST</text>
+    <text x="904" y="206" class="font-sans step-owner" opacity="0.85">COMPREHENSION PROOF</text>
+
+    <text x="904" y="240" class="font-sans step-title">Test Comprehension</text>
+    <text x="904" y="258" class="font-sans step-title">Out Loud</text>
+
+    <circle cx="908" cy="285" r="3" fill="#0F1E36"/>
+    <text x="918" y="289" class="font-sans step-bullet">Read aloud to catch</text>
+    <text x="918" y="304" class="font-sans step-bullet">clunky breath &amp; jargon</text>
+    <circle cx="908" cy="329" r="3" fill="#0F1E36"/>
+    <text x="918" y="333" class="font-sans step-bullet">Defend key points live</text>
+    <text x="918" y="348" class="font-sans step-bullet">without notes or screen</text>
+    <circle cx="908" cy="373" r="3" fill="#0F1E36"/>
+    <text x="918" y="377" class="font-sans step-bullet">Ask listener to echo back</text>
+
+    <rect x="902" y="408" width="170" height="52" rx="7" fill="#F1F5F9" stroke="#0F1E36" stroke-width="1"/>
+    <text x="987" y="427" text-anchor="middle" class="font-sans guard-label">NO-DEBT PROOF</text>
+    <text x="987" y="445" text-anchor="middle" class="font-sans guard-txt">Own &amp; quote every argument</text>
+  </g>
+
+  <!-- Compounding Return Feedback Track -->
+  <path d="M987 474 L987 526 Q987 536 977 536 L143 536 Q133 536 133 526 L133 482" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <polygon points="133,475 127,486 139,486" fill="#D97706"/>
+
+  <!-- Centered Loop Label Pill -->
+  <rect x="270" y="518" width="580" height="34" rx="17" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="560" y="539" text-anchor="middle" class="font-sans loop-txt">COMPOUNDING VOICE LOOP: Each cycle builds deeper memory, sharper judgment &amp; trusted authority</text>
+
+  <!-- Footer Strip -->
+  <rect x="36" y="572" width="1048" height="34" rx="7" fill="#0F1E36"/>
+  <text x="560" y="593" text-anchor="middle" class="font-sans footer-txt">RESEARCH ANCHOR: NOY &amp; ZHANG (SCIENCE 2023: -40% TIME, +18% QUALITY)  •  MIT MEDIA LAB EEG (2025: 83% RECALL DROP)  •  ZINSSER (1976)</text>
+</svg>

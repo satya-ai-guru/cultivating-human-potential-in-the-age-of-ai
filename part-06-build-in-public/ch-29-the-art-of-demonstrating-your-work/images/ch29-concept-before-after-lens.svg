@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial architectural concept illustration of a precision optical lens transforming tangled manual workflows on the left into crisp quantified before-and-after outcomes, video proof, and calibrated trade-offs on the right">
+  <defs>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F1EAE0"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="0.45" cy="0.42" r="0.56">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="85%" stop-color="#0D9488" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.30"/>
+    </radialGradient>
+    <linearGradient id="amberRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="focusConeLeft" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="focusConeRight" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#475569" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm paper backdrop -->
+  <rect width="1280" height="720" fill="url(#paperBg)"/>
+  <rect width="1280" height="720" fill="url(#subtleGrid)"/>
+
+  <!-- Architectural horizon base plinth -->
+  <rect x="0" y="596" width="1280" height="124" fill="#0F1E36"/>
+  <rect x="0" y="590" width="1280" height="6" fill="#D97706" fill-opacity="0.72"/>
+
+  <!-- Subtle radial measurement arcs behind central lens -->
+  <circle cx="640" cy="340" r="245" fill="none" stroke="#475569" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="5 7"/>
+  <circle cx="640" cy="340" r="305" fill="none" stroke="#D97706" stroke-width="1" stroke-opacity="0.16"/>
+
+  <!-- Optical convergence cones (Before -> Lens -> After) -->
+  <polygon points="100,150 540,260 540,420 100,530" fill="url(#focusConeLeft)"/>
+  <polygon points="740,260 1185,150 1185,530 740,420" fill="url(#focusConeRight)"/>
+
+  <!-- LEFT SIDE: "BEFORE" State — Tangled manual complexity, fragmented cards, friction knots -->
+  <g id="before-chaos">
+    <!-- Subtle framed zone -->
+    <rect x="76" y="132" width="360" height="398" rx="14" fill="#0F1E36" fill-opacity="0.04" stroke="#475569" stroke-width="1.5" stroke-dasharray="8 6" stroke-opacity="0.45"/>
+
+    <!-- Crooked overlapping spreadsheet / raw dump cards -->
+    <rect x="114" y="176" width="142" height="96" rx="6" transform="rotate(-8 185 224)" fill="#FAF8F5" stroke="#475569" stroke-width="2"/>
+    <line x1="126" y1="204" x2="232" y2="189" stroke="#475569" stroke-width="3" stroke-opacity="0.45"/>
+    <line x1="130" y1="224" x2="208" y2="213" stroke="#475569" stroke-width="2.5" stroke-opacity="0.35"/>
+    <line x1="134" y1="244" x2="222" y2="232" stroke="#E05A47" stroke-width="2.5" stroke-opacity="0.6"/>
+
+    <rect x="242" y="218" width="150" height="104" rx="6" transform="rotate(7 317 270)" fill="#1E3354" fill-opacity="0.9"/>
+    <rect x="262" y="242" width="84" height="6" rx="3" transform="rotate(7 304 245)" fill="#475569"/>
+    <rect x="258" y="262" width="110" height="6" rx="3" transform="rotate(7 313 265)" fill="#475569"/>
+    <rect x="255" y="282" width="66" height="6" rx="3" transform="rotate(7 288 285)" fill="#E05A47" fill-opacity="0.8"/>
+
+    <rect x="128" y="348" width="166" height="106" rx="6" transform="rotate(5 211 401)" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Fragmented jagged chart bars -->
+    <rect x="150" y="408" width="18" height="30" rx="2" fill="#475569" fill-opacity="0.6"/>
+    <rect x="176" y="388" width="18" height="50" rx="2" fill="#E05A47" fill-opacity="0.72"/>
+    <rect x="202" y="416" width="18" height="22" rx="2" fill="#475569" fill-opacity="0.5"/>
+    <rect x="228" y="396" width="18" height="42" rx="2" fill="#0F1E36" fill-opacity="0.75"/>
+    <rect x="254" y="410" width="18" height="28" rx="2" fill="#475569" fill-opacity="0.5"/>
+
+    <!-- Tangled Bezier paths & coral bottleneck knots -->
+    <path d="M 120 302 C 185 268 175 352 248 318 C 315 288 315 398 398 358 C 446 336 472 340 508 340" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 136 478 C 218 456 266 512 340 430 C 392 374 446 382 508 362" fill="none" stroke="#0F1E36" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="6 5"/>
+    <path d="M 156 168 C 260 158 294 246 392 256 C 444 262 478 308 508 320" fill="none" stroke="#E05A47" stroke-width="2.2" stroke-opacity="0.72"/>
+
+    <!-- Friction knot nodes -->
+    <circle cx="248" cy="318" r="10" fill="#E05A47"/>
+    <circle cx="248" cy="318" r="4" fill="#FAF8F5"/>
+    <circle cx="340" cy="430" r="8.5" fill="#E05A47" fill-opacity="0.82"/>
+    <circle cx="392" cy="256" r="7.5" fill="#475569"/>
+  </g>
+
+  <!-- CENTERPIECE: Precision Optical Lens & Calibration Fulcrum -->
+  <g id="central-lens">
+    <!-- Pedestal & architectural fulcrum stand -->
+    <rect x="614" y="486" width="52" height="104" fill="#0F1E36"/>
+    <rect x="572" y="564" width="136" height="26" rx="4" fill="#173052"/>
+    <rect x="588" y="556" width="104" height="8" rx="2" fill="#D97706"/>
+    <!-- Calibrated trade-off balance beam on pedestal -->
+    <line x1="546" y1="532" x2="734" y2="532" stroke="#D97706" stroke-width="3.5" stroke-linecap="round"/>
+    <polygon points="640,516 654,532 640,548 626,532" fill="#E05A47"/>
+    <circle cx="546" cy="532" r="8" fill="#0F1E36" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="734" cy="532" r="8" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+
+    <!-- Outer Midnight Navy bezel -->
+    <circle cx="640" cy="340" r="152" fill="#0F1E36"/>
+    <!-- Warm Amber brass precision ring -->
+    <circle cx="640" cy="340" r="136" fill="url(#amberRing)"/>
+    <!-- Inner navy trim -->
+    <circle cx="640" cy="340" r="122" fill="#0F1E36"/>
+    <!-- Translucent Ocean Teal optical lens glass -->
+    <circle cx="640" cy="340" r="112" fill="url(#lensGlass)"/>
+
+    <!-- Internal optical prism & focused light geometry -->
+    <polygon points="640,256 712,384 568,384" fill="#0D9488" fill-opacity="0.18" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="640" cy="340" r="46" fill="none" stroke="#FAF8F5" stroke-width="2" stroke-opacity="0.82"/>
+    <circle cx="640" cy="340" r="16" fill="#0D9488"/>
+    <circle cx="640" cy="340" r="6" fill="#FAF8F5"/>
+
+    <!-- Precision optical tick marks at cardinal points -->
+    <line x1="640" y1="206" x2="640" y2="226" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+    <line x1="640" y1="454" x2="640" y2="474" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+    <line x1="506" y1="340" x2="526" y2="340" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+    <line x1="754" y1="340" x2="774" y2="340" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Specular curved glass highlight -->
+    <path d="M 568 294 A 86 86 0 0 1 658 250" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.65"/>
+  </g>
+
+  <!-- RIGHT SIDE: "AFTER" State — Crisp aligned beams, quantified ascending outcomes, live video frame -->
+  <g id="after-clarity">
+    <!-- Three crisp parallel output conduits emerging from lens -->
+    <line x1="792" y1="286" x2="876" y2="222" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="792" y1="340" x2="876" y2="340" stroke="#D97706" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="792" y1="394" x2="876" y2="458" stroke="#0F1E36" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Crisp editorial frame for After Proof Suite -->
+    <rect x="866" y="132" width="338" height="398" rx="14" fill="#FAF8F5" stroke="#0D9488" stroke-width="2.2"/>
+
+    <!-- Top Module: Live 3-Minute Video Walkthrough Card (pure geometric play triangle) -->
+    <rect x="894" y="160" width="282" height="114" rx="10" fill="#0F1E36"/>
+    <circle cx="1035" cy="210" r="28" fill="#0D9488"/>
+    <polygon points="1027,196 1027,224 1051,210" fill="#FAF8F5"/>
+    <!-- Timeline scrub bar -->
+    <rect x="918" y="252" width="234" height="6" rx="3" fill="#475569"/>
+    <rect x="918" y="252" width="154" height="6" rx="3" fill="#D97706"/>
+    <circle cx="1072" cy="255" r="6" fill="#FAF8F5" stroke="#D97706" stroke-width="2"/>
+
+    <!-- Middle Module: Quantified Before-and-After Outcome Staircase -->
+    <rect x="894" y="294" width="282" height="118" rx="10" fill="#F5F1E8" stroke="#D97706" stroke-width="1.6"/>
+    <!-- Ascending clean bars & positive trajectory curve -->
+    <rect x="922" y="366" width="28" height="30" rx="4" fill="#475569" fill-opacity="0.55"/>
+    <rect x="966" y="350" width="28" height="46" rx="4" fill="#0D9488" fill-opacity="0.72"/>
+    <rect x="1010" y="330" width="28" height="66" rx="4" fill="#0D9488"/>
+    <rect x="1054" y="312" width="28" height="84" rx="4" fill="#D97706"/>
+    <!-- Highlight verification emblem -->
+    <circle cx="1130" cy="352" r="24" fill="#0D9488" fill-opacity="0.16" stroke="#0D9488" stroke-width="2.5"/>
+    <polyline points="1118,352 1127,361 1144,342" fill="none" stroke="#0D9488" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Bottom Module: Clean Architecture & Decision/Trade-Off Nodes -->
+    <rect x="894" y="430" width="282" height="74" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.6"/>
+    <circle cx="934" cy="467" r="14" fill="#0F1E36"/>
+    <circle cx="934" cy="467" r="5" fill="#FAF8F5"/>
+    <line x1="948" y1="467" x2="1008" y2="467" stroke="#0D9488" stroke-width="3"/>
+    <polygon points="1035,451 1051,467 1035,483 1019,467" fill="#D97706"/>
+    <line x1="1051" y1="467" x2="1110" y2="467" stroke="#0D9488" stroke-width="3"/>
+    <rect x="1116" y="453" width="28" height="28" rx="6" fill="#E05A47"/>
+    <circle cx="1130" cy="467" r="5" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Subtle bottom plinth reflection bars -->
+  <line x1="110" y1="646" x2="360" y2="646" stroke="#475569" stroke-width="2" stroke-opacity="0.4" stroke-linecap="round"/>
+  <line x1="520" y1="646" x2="760" y2="646" stroke="#D97706" stroke-width="2.5" stroke-opacity="0.48" stroke-linecap="round"/>
+  <line x1="890" y1="646" x2="1160" y2="646" stroke="#0D9488" stroke-width="2.5" stroke-opacity="0.48" stroke-linecap="round"/>
+</svg>

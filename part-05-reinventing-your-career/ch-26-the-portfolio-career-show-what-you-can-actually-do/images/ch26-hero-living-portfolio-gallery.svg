@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Sky and Warm Paper Background -->
+    <linearGradient id="skyCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="65%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#EBE3D5"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navyWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#142947"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7DFD1"/>
+      <stop offset="100%" stop-color="#D7CCB9"/>
+    </linearGradient>
+    <linearGradient id="glassPane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="plinthSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="tealBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amberBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1280" height="720" fill="url(#skyCream)"/>
+
+  <!-- Editorial Margin Frame -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#D5CCBD" stroke-width="1.5"/>
+
+  <!-- Distant Sunlit Horizon & Architectural Skyline Visible Through Gallery Windows -->
+  <ellipse cx="640" cy="195" rx="460" ry="220" fill="url(#sunGlow)"/>
+  <circle cx="960" cy="148" r="115" fill="url(#amberHalo)"/>
+  <circle cx="960" cy="148" r="34" fill="#F5D399" opacity="0.65"/>
+
+  <!-- Subtle Distant Hills & City Silhouettes -->
+  <path d="M 20 355 Q 240 315 480 342 T 940 326 T 1260 344 L 1260 440 L 20 440 Z" fill="#DDE3E7" opacity="0.55"/>
+  <path d="M 20 375 Q 320 340 620 364 T 1260 356 L 1260 440 L 20 440 Z" fill="#CBD5E1" opacity="0.45"/>
+  <!-- Stylized distant architectural towers -->
+  <rect x="135" y="295" width="38" height="75" fill="#94A3B8" opacity="0.28"/>
+  <rect x="180" y="318" width="26" height="52" fill="#94A3B8" opacity="0.24"/>
+  <rect x="1030" y="286" width="44" height="84" fill="#94A3B8" opacity="0.28"/>
+  <rect x="1082" y="310" width="30" height="60" fill="#94A3B8" opacity="0.24"/>
+
+  <!-- GALLERY ARCHITECTURE: Tall Glass Pavilion Backdrop -->
+  <!-- Roof Fascia & Clerestory Beam -->
+  <rect x="70" y="54" width="1140" height="24" fill="#0F1E36"/>
+  <rect x="70" y="78" width="1140" height="5" fill="#D97706"/>
+
+  <!-- Arched Clerestory Glass Windows -->
+  <g>
+    <rect x="92" y="83" width="1096" height="352" fill="url(#glassPane)"/>
+    <!-- Structural Navy Columns -->
+    <rect x="92" y="83" width="22" height="352" fill="#0F1E36"/>
+    <rect x="362" y="83" width="14" height="352" fill="#0F1E36"/>
+    <rect x="633" y="83" width="14" height="352" fill="#0F1E36"/>
+    <rect x="904" y="83" width="14" height="352" fill="#0F1E36"/>
+    <rect x="1166" y="83" width="22" height="352" fill="#0F1E36"/>
+
+    <!-- Fine Teal Window Mullions & Arches -->
+    <path d="M 114 205 A 124 124 0 0 1 362 205" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.45"/>
+    <path d="M 376 205 A 128.5 128.5 0 0 1 633 205" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.45"/>
+    <path d="M 647 205 A 128.5 128.5 0 0 1 904 205" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.45"/>
+    <path d="M 918 205 A 124 124 0 0 1 1166 205" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.45"/>
+    <line x1="114" y1="205" x2="1166" y2="205" stroke="#475569" stroke-width="1.2" opacity="0.35"/>
+    <line x1="238" y1="83" x2="238" y2="435" stroke="#475569" stroke-width="1" opacity="0.22"/>
+    <line x1="504" y1="83" x2="504" y2="435" stroke="#475569" stroke-width="1" opacity="0.22"/>
+    <line x1="775" y1="83" x2="775" y2="435" stroke="#475569" stroke-width="1" opacity="0.22"/>
+    <line x1="1042" y1="83" x2="1042" y2="435" stroke="#475569" stroke-width="1" opacity="0.22"/>
+  </g>
+
+  <!-- Overhead Architectural Pendant Track Lights & Soft Light Cones -->
+  <g>
+    <polygon points="222,126 142,435 302,435" fill="url(#tealBeam)"/>
+    <polygon points="440,126 355,435 525,435" fill="url(#amberBeam)"/>
+    <polygon points="640,126 550,435 730,435" fill="url(#tealBeam)"/>
+    <polygon points="845,126 760,435 930,435" fill="url(#amberBeam)"/>
+    <polygon points="1058,126 978,435 1138,435" fill="url(#tealBeam)"/>
+
+    <!-- Suspended Track Rods & Lamps -->
+    <g stroke="#0F1E36" stroke-width="2">
+      <line x1="222" y1="83" x2="222" y2="114"/>
+      <line x1="440" y1="83" x2="440" y2="114"/>
+      <line x1="640" y1="83" x2="640" y2="114"/>
+      <line x1="845" y1="83" x2="845" y2="114"/>
+      <line x1="1058" y1="83" x2="1058" y2="114"/>
+    </g>
+    <g fill="#0F1E36">
+      <path d="M 208 124 L 222 110 L 236 124 Z"/>
+      <path d="M 426 124 L 440 110 L 454 124 Z"/>
+      <path d="M 626 124 L 640 110 L 654 124 Z"/>
+      <path d="M 831 124 L 845 110 L 859 124 Z"/>
+      <path d="M 1044 124 L 1058 110 L 1072 124 Z"/>
+    </g>
+    <g fill="#D97706">
+      <ellipse cx="222" cy="126" rx="9" ry="3"/>
+      <ellipse cx="440" cy="126" rx="9" ry="3"/>
+      <ellipse cx="640" cy="126" rx="9" ry="3"/>
+      <ellipse cx="845" cy="126" rx="9" ry="3"/>
+      <ellipse cx="1058" cy="126" rx="9" ry="3"/>
+    </g>
+  </g>
+
+  <!-- Gallery Lower Dado Wall -->
+  <rect x="92" y="425" width="1096" height="14" fill="#0F1E36"/>
+
+  <!-- GALLERY FLOOR WITH ARCHITECTURAL PERSPECTIVE GRID -->
+  <polygon points="20,439 1260,439 1260,702 20,702" fill="url(#floorGrad)"/>
+  <g stroke="#C7BBA6" stroke-width="1.1" opacity="0.7">
+    <line x1="20" y1="478" x2="1260" y2="478"/>
+    <line x1="20" y1="530" x2="1260" y2="530"/>
+    <line x1="20" y1="596" x2="1260" y2="596"/>
+    <line x1="20" y1="672" x2="1260" y2="672"/>
+    <line x1="640" y1="439" x2="640" y2="702"/>
+    <line x1="480" y1="439" x2="360" y2="702"/>
+    <line x1="800" y1="439" x2="920" y2="702"/>
+    <line x1="300" y1="439" x2="80" y2="702"/>
+    <line x1="980" y1="439" x2="1200" y2="702"/>
+  </g>
+
+  <!-- Subtle Potted Architectural Plants Framing the Gallery -->
+  <g>
+    <rect x="108" y="438" width="34" height="32" rx="3" fill="#0F1E36"/>
+    <path d="M 125 438 C 110 412 104 388 118 370 C 122 394 125 415 125 438 Z" fill="#0D9488"/>
+    <path d="M 125 438 C 138 408 148 386 134 364 C 128 392 126 414 125 438 Z" fill="#0F766E"/>
+    <path d="M 125 438 C 118 410 124 380 125 352 C 132 384 129 412 125 438 Z" fill="#14B8A6"/>
+
+    <rect x="1138" y="438" width="34" height="32" rx="3" fill="#0F1E36"/>
+    <path d="M 1155 438 C 1140 412 1134 388 1148 370 C 1152 394 1155 415 1155 438 Z" fill="#0D9488"/>
+    <path d="M 1155 438 C 1168 408 1178 386 1164 364 C 1158 392 1156 414 1155 438 Z" fill="#0F766E"/>
+    <path d="M 1155 438 C 1148 410 1154 380 1155 352 C 1162 384 1159 412 1155 438 Z" fill="#14B8A6"/>
+  </g>
+
+  <!-- GOLDEN CONNECTING ARC LINKING ALL 5 LIVING PORTFOLIO EXHIBITS -->
+  <path d="M 222 250 C 330 190 530 185 640 218 C 750 185 950 190 1058 250" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 7" opacity="0.65"/>
+
+  <!-- ====================================================================== -->
+  <!-- EXHIBIT 1 (LEFT): ANALYTICS & FINANCE DASHBOARD PLINTH                 -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <!-- Pedestal -->
+    <rect x="164" y="388" width="116" height="126" rx="4" fill="url(#plinthSide)" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="158" y="380" width="128" height="12" rx="2" fill="#0F1E36"/>
+    <rect x="178" y="410" width="88" height="4" rx="2" fill="#0D9488"/>
+    <!-- Framed Display Monitor -->
+    <rect x="152" y="246" width="140" height="114" rx="8" fill="#0F1E36"/>
+    <rect x="160" y="254" width="124" height="94" rx="4" fill="#FAF8F5"/>
+    <rect x="210" y="360" width="24" height="20" fill="#475569"/>
+    <!-- Analytics Bars & Trend Curve (Zero Text) -->
+    <rect x="172" y="316" width="14" height="22" rx="2" fill="#CBD5E1"/>
+    <rect x="192" y="302" width="14" height="36" rx="2" fill="#0D9488"/>
+    <rect x="212" y="288" width="14" height="50" rx="2" fill="#0D9488"/>
+    <rect x="232" y="296" width="14" height="42" rx="2" fill="#D97706"/>
+    <rect x="252" y="272" width="14" height="66" rx="2" fill="#E05A47"/>
+    <polyline points="179,308 199,292 219,278 239,284 259,264" fill="none" stroke="#0F1E36" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="259" cy="264" r="4" fill="#D97706"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- EXHIBIT 2 (MID-LEFT): AI WORKFLOW & CODE REPOSITORY DISPLAY            -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <!-- Pedestal -->
+    <rect x="378" y="372" width="124" height="128" rx="4" fill="url(#plinthSide)" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="372" y="364" width="136" height="12" rx="2" fill="#0F1E36"/>
+    <rect x="394" y="392" width="92" height="4" rx="2" fill="#D97706"/>
+    <!-- Sleek Laptop / Modular AI Workbench -->
+    <rect x="366" y="232" width="148" height="114" rx="8" fill="#0F1E36"/>
+    <rect x="374" y="240" width="132" height="96" rx="4" fill="#172D4F"/>
+    <polygon points="354,352 526,352 516,364 364,364" fill="#475569"/>
+    <!-- Node Graph & Geometric Code Strips (Zero Text) -->
+    <line x1="396" y1="268" x2="440" y2="268" stroke="#0D9488" stroke-width="2.5"/>
+    <line x1="440" y1="268" x2="484" y2="256" stroke="#D97706" stroke-width="2.5"/>
+    <line x1="440" y1="268" x2="484" y2="288" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="396" cy="268" r="9" fill="#0D9488"/>
+    <rect x="430" y="258" width="20" height="20" rx="4" fill="#D97706"/>
+    <circle cx="484" cy="256" r="8" fill="#FAF8F5"/>
+    <circle cx="484" cy="288" r="8" fill="#E05A47"/>
+    <!-- Abstract Code Blocks -->
+    <rect x="386" y="308" width="44" height="5" rx="2.5" fill="#0D9488" opacity="0.85"/>
+    <rect x="436" y="308" width="32" height="5" rx="2.5" fill="#FAF8F5" opacity="0.65"/>
+    <rect x="386" y="320" width="66" height="5" rx="2.5" fill="#D97706" opacity="0.8"/>
+    <rect x="458" y="320" width="28" height="5" rx="2.5" fill="#94A3B8" opacity="0.7"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- EXHIBIT 3 (CENTER HERO): 3-MINUTE VIDEO WALKTHROUGH FRAME              -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <!-- Tall Center Architectural Pedestal -->
+    <rect x="572" y="366" width="136" height="148" rx="4" fill="#0F1E36"/>
+    <rect x="564" y="356" width="152" height="14" rx="2" fill="#D97706"/>
+    <rect x="588" y="388" width="104" height="104" rx="3" fill="#172D4F" stroke="#0D9488" stroke-width="1.5"/>
+    <!-- Abstract geometric emblem on front of center plinth -->
+    <circle cx="640" cy="440" r="24" fill="none" stroke="#D97706" stroke-width="2"/>
+    <polygon points="640,420 658,440 640,460 622,440" fill="#0D9488" opacity="0.85"/>
+    <circle cx="640" cy="440" r="5" fill="#FAF8F5"/>
+
+    <!-- Center Cinema Video Frame -->
+    <rect x="546" y="206" width="188" height="134" rx="10" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+    <rect x="556" y="216" width="168" height="96" rx="5" fill="#FAF8F5"/>
+    <!-- Abstract screen layout inside video frame -->
+    <rect x="566" y="226" width="70" height="46" rx="4" fill="#E6F4F1" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="644" y="226" width="70" height="46" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <rect x="566" y="280" width="148" height="22" rx="3" fill="#E2E8F0"/>
+    <!-- Radiant Center Play Medallion -->
+    <circle cx="640" cy="264" r="26" fill="#0F1E36" opacity="0.92"/>
+    <circle cx="640" cy="264" r="22" fill="#E05A47"/>
+    <polygon points="634,253 653,264 634,275" fill="#FAF8F5"/>
+    <!-- Video Scrubber Bar -->
+    <rect x="566" y="321" width="148" height="6" rx="3" fill="#334155"/>
+    <rect x="566" y="321" width="84" height="6" rx="3" fill="#0D9488"/>
+    <circle cx="650" cy="324" r="6" fill="#D97706"/>
+    <!-- Stand Neck -->
+    <rect x="628" y="340" width="24" height="16" fill="#475569"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- EXHIBIT 4 (MID-RIGHT): OPEN CASE STUDY & LESSONS-LEARNED FOLIO         -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <!-- Pedestal -->
+    <rect x="783" y="372" width="124" height="128" rx="4" fill="url(#plinthSide)" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="777" y="364" width="136" height="12" rx="2" fill="#0F1E36"/>
+    <rect x="799" y="392" width="92" height="4" rx="2" fill="#E05A47"/>
+    <!-- Angled Lectern & Open Architectural Case-Study Folio -->
+    <polygon points="774,364 916,364 904,344 786,344" fill="#475569"/>
+    <rect x="768" y="244" width="154" height="106" rx="6" fill="#0F1E36"/>
+    <!-- Left Page -->
+    <rect x="776" y="252" width="66" height="90" rx="2" fill="#FAF8F5"/>
+    <!-- Right Page -->
+    <rect x="848" y="252" width="66" height="90" rx="2" fill="#F8F5EE"/>
+    <!-- Spine Shadow & Coral Bookmark Ribbon -->
+    <rect x="842" y="252" width="6" height="90" fill="#CBD5E1"/>
+    <polygon points="842,342 848,342 848,366 845,358 842,366" fill="#E05A47"/>
+    <!-- Geometric Diagrams on Open Pages (Zero Text) -->
+    <rect x="786" y="264" width="46" height="26" rx="3" fill="#0D9488" opacity="0.22" stroke="#0D9488" stroke-width="1.5"/>
+    <circle cx="809" cy="277" r="7" fill="#0D9488"/>
+    <rect x="786" y="300" width="46" height="5" rx="2" fill="#475569" opacity="0.65"/>
+    <rect x="786" y="311" width="36" height="5" rx="2" fill="#94A3B8" opacity="0.65"/>
+    <rect x="786" y="322" width="42" height="5" rx="2" fill="#94A3B8" opacity="0.65"/>
+
+    <polygon points="862,288 880,264 898,288" fill="#D97706" opacity="0.85"/>
+    <circle cx="880" cy="264" r="4" fill="#0F1E36"/>
+    <rect x="858" y="300" width="46" height="5" rx="2" fill="#0F1E36" opacity="0.7"/>
+    <rect x="858" y="311" width="38" height="5" rx="2" fill="#0D9488" opacity="0.7"/>
+    <rect x="858" y="322" width="44" height="5" rx="2" fill="#94A3B8" opacity="0.7"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- EXHIBIT 5 (RIGHT): MEASURABLE IMPACT SCULPTURE / OUTCOME COMPASS       -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <!-- Pedestal -->
+    <rect x="1000" y="388" width="116" height="126" rx="4" fill="url(#plinthSide)" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="994" y="380" width="128" height="12" rx="2" fill="#0F1E36"/>
+    <rect x="1014" y="410" width="88" height="4" rx="2" fill="#0D9488"/>
+    <!-- Architectural Glass Bell / Ascending Outcome Blocks -->
+    <rect x="1006" y="246" width="104" height="134" rx="52" fill="#FAF8F5" fill-opacity="0.7" stroke="#0D9488" stroke-width="2"/>
+    <!-- Rising Geometric Outcome Steps -->
+    <rect x="1024" y="344" width="16" height="36" rx="2" fill="#475569"/>
+    <rect x="1044" y="322" width="16" height="58" rx="2" fill="#0D9488"/>
+    <rect x="1064" y="298" width="16" height="82" rx="2" fill="#D97706"/>
+    <rect x="1084" y="278" width="14" height="102" rx="2" fill="#E05A47"/>
+    <!-- Radiant Impact Star Above Steps -->
+    <polygon points="1058,256 1063,268 1075,273 1063,278 1058,290 1053,278 1041,273 1053,268" fill="#D97706"/>
+    <circle cx="1058" cy="273" r="4" fill="#FAF8F5"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- HUMAN FIGURES: BUILDER CURATING + VISITING HIRING MANAGERS/PEERS       -->
+  <!-- ====================================================================== -->
+  <!-- Ground Shadows -->
+  <ellipse cx="326" cy="622" rx="34" ry="8" fill="#0F1E36" opacity="0.16"/>
+  <ellipse cx="520" cy="608" rx="36" ry="8" fill="#0F1E36" opacity="0.16"/>
+  <ellipse cx="754" cy="616" rx="36" ry="8" fill="#0F1E36" opacity="0.16"/>
+  <ellipse cx="952" cy="624" rx="34" ry="8" fill="#0F1E36" opacity="0.16"/>
+
+  <!-- Figure 1 (Left-Foreground Visitor examining Analytics Dashboard) -->
+  <g>
+    <!-- Legs -->
+    <rect x="314" y="544" width="10" height="76" rx="4" fill="#0F1E36"/>
+    <rect x="328" y="544" width="10" height="76" rx="4" fill="#1E3A5F"/>
+    <!-- Coat / Torso -->
+    <path d="M 304 468 C 304 454 348 454 348 468 L 352 548 L 300 548 Z" fill="#475569"/>
+    <polygon points="326,462 336,496 316,496" fill="#FAF8F5"/>
+    <!-- Arm pointing gently up toward exhibit -->
+    <path d="M 306 476 L 280 448 L 288 442 L 314 470 Z" fill="#475569"/>
+    <!-- Head -->
+    <circle cx="326" cy="436" r="15" fill="#0F1E36"/>
+  </g>
+
+  <!-- Figure 2 (Center-Left Builder / Curator presenting Living Portfolio) -->
+  <g>
+    <!-- Legs -->
+    <rect x="506" y="528" width="11" height="78" rx="4" fill="#0F1E36"/>
+    <rect x="522" y="528" width="11" height="78" rx="4" fill="#0F1E36"/>
+    <!-- Blazer in Midnight Navy with Ocean Teal Lapel -->
+    <path d="M 496 446 C 496 432 544 432 544 446 L 548 534 L 492 534 Z" fill="#0F1E36"/>
+    <polygon points="520,440 532,482 508,482" fill="#0D9488"/>
+    <!-- Raised gesturing arm toward center Video Exhibit -->
+    <path d="M 540 456 L 574 430 L 580 438 L 546 468 Z" fill="#0F1E36"/>
+    <!-- Holding slim tablet -->
+    <rect x="484" y="486" width="24" height="32" rx="3" fill="#D97706" transform="rotate(-12 496 502)"/>
+    <!-- Head -->
+    <circle cx="520" cy="414" r="16" fill="#0F1E36"/>
+    <path d="M 505 410 A 15 15 0 0 1 535 410" fill="none" stroke="#D97706" stroke-width="2"/>
+  </g>
+
+  <!-- Figure 3 (Center-Right Visitor / Hiring Leader inspecting Video & Folio) -->
+  <g>
+    <!-- Legs -->
+    <rect x="742" y="536" width="11" height="78" rx="4" fill="#0F1E36"/>
+    <rect x="758" y="536" width="11" height="78" rx="4" fill="#1E3A5F"/>
+    <!-- Warm Teal Coat -->
+    <path d="M 730 456 C 730 442 780 442 780 456 L 784 542 L 726 542 Z" fill="#0D9488"/>
+    <polygon points="755,450 765,486 745,486" fill="#FAF8F5"/>
+    <!-- Holding coffee/notebook subtly -->
+    <rect x="720" y="494" width="20" height="26" rx="2" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+    <!-- Head -->
+    <circle cx="755" cy="424" r="16" fill="#0F1E36"/>
+  </g>
+
+  <!-- Figure 4 (Right Visitor studying Impact Sculpture) -->
+  <g>
+    <!-- Legs -->
+    <rect x="940" y="546" width="10" height="76" rx="4" fill="#0F1E36"/>
+    <rect x="954" y="546" width="10" height="76" rx="4" fill="#0F1E36"/>
+    <!-- Warm Amber/Coral Jacket -->
+    <path d="M 930 468 C 930 454 974 454 974 468 L 978 550 L 926 550 Z" fill="#E05A47"/>
+    <polygon points="952,462 962,494 942,494" fill="#FAF8F5"/>
+    <!-- Arm raised slightly -->
+    <path d="M 970 478 L 994 456 L 1000 464 L 976 488 Z" fill="#E05A47"/>
+    <!-- Head -->
+    <circle cx="952" cy="436" r="15" fill="#0F1E36"/>
+  </g>
+
+  <!-- Foreground Architectural Gallery Floor Accent Strip -->
+  <rect x="92" y="654" width="1096" height="8" rx="4" fill="#0F1E36" opacity="0.12"/>
+  <rect x="440" y="654" width="400" height="8" rx="4" fill="#0D9488" opacity="0.35"/>
+</svg>

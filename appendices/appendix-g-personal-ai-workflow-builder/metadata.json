@@ -1,0 +1,34 @@
+{
+  "letter": "G",
+  "slug": "appendix-g-personal-ai-workflow-builder",
+  "title": "Personal AI Workflow Builder",
+  "status": "complete",
+  "wordCount": 1519,
+  "estimatedMinutes": 30,
+  "linkedChapters": [
+    19,
+    20,
+    22
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1: AI Literacy",
+    "L2: AI Orchestration",
+    "L4: Human Judgment"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "interactiveToolType": "workflow-canvas-builder",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

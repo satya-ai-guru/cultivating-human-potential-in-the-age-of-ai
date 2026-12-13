@@ -1,0 +1,82 @@
+{
+  "chapterNumber": 24,
+  "partNumber": 5,
+  "partTitle": "Reinventing Your Career in the Age of AI",
+  "slug": "ch-24-reinventing-yourself-from-existing-expertise-to-future",
+  "title": "Reinventing Yourself: From Existing Expertise to Future Relevance",
+  "subtitle": "How to unbundle commoditizing tasks, fuse hard-won domain wisdom with AI orchestration, evolve from specialist to systems thinker, and run 90-day 'Possible Selves' loops that overcome age and transition barriers",
+  "status": "complete",
+  "wordCount": 2785,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How can experienced professionals, career switchers, and college students bridge from existing domain expertise or traditional majors into enduring AI-era relevance without erasing their past—or falling behind subtle bias and task commoditization?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Assessing your current capabilities.",
+    "Identifying skills at risk of commoditization.",
+    "Identifying skills that become more valuable with AI.",
+    "Transferring existing expertise into new domains.",
+    "Combining old knowledge with new capabilities.",
+    "Moving from specialist to systems thinker.",
+    "Transitioning into emerging roles.",
+    "Building a personal reinvention strategy.",
+    "Overcoming age, experience, and career-transition barriers."
+  ],
+  "keyTakeaways": [
+    "Reinvention in the AI era is architectural fusion, not demolition: unbundle commoditizing chores (boilerplate drafting, static recall, isolated tool operation) so your appreciating human wisdom—scar-tissue pattern recognition, problem framing, ethical verification, and stakeholder empathy—fuses with AI orchestration inside the AI Fusion Zone.",
+    "Longevity and institutional training cliffs make self-directed reinvention essential: Lynda Gratton and Andrew Scott warn that no single specialization suffices across long careers, OECD 2025 data shows fewer than 50% of workers aged 55–59 stay in the same job five years later while employer training drops to 35% (vs. 48% for ages 35–54 in the EU), and LinkedIn 2026 shows 52% actively job hunting and 81% using AI in job searches yet ~80% feeling unprepared.",
+    "Defeat the age-bias paradox with live proof and multigenerational collaboration: AARP 2026 data shows workers 50+ grew AI/tech skills on LinkedIn by 25% over five years (nearly double younger peers), yet 33% face subtle assumptions of being less tech-savvy and EEOC age-discrimination charges rose 40% to 16,223 in 2024; leading with working AI artifacts while leveraging strong multigenerational demand (87% of younger workers value older colleagues' fresh perspective) turns tenure into undeniable advantage.",
+    "Act your way into a new working identity through Herminia Ibarra's 'test-and-learn, not plan-and-implement' Possible Selves framework and Reid Hoffman & Ben Casnocha's 'permanent beta' discipline—running low-stakes 90-day sprints (Audit → Adjacent Bridge → Micro-Experiment → Public Proof → Identity Update) before certainty arrives.",
+    "Elevate from narrow specialist to cross-boundary systems thinker and bridge smoothly from Chapter 23's New Career Equation into Chapter 25's Professional Identity and Personal Brand."
+  ],
+  "featuredQuote": {
+    "text": "For life in permanent beta, the trick is to never stop starting.",
+    "author": "Reid Hoffman & Ben Casnocha",
+    "source": "The Startup of You"
+  },
+  "tags": [
+    "career-reinvention",
+    "ai-fusion-zone",
+    "skill-portfolio-audit",
+    "commoditizing-vs-appreciating-skills",
+    "possible-selves",
+    "permanent-beta",
+    "specialist-to-systems-thinker",
+    "anti-ageism-proof-strategy",
+    "multigenerational-workforce",
+    "college-major-future-proofing",
+    "capability-stack-l1-l5",
+    "opportunity-flywheel-full-loop"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch24-hero-reinvention-bridge.png",
+      "images/ch24-concept-possible-selves-lab.png",
+      "images/ch24-hero-reinvention-bridge.svg",
+      "images/ch24-concept-possible-selves-lab.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch24-skill-audit-commoditizing-vs-appreciating.svg",
+      "diagrams/ch24-test-and-learn-reinvention-roadmap.svg"
+    ]
+  }
+}

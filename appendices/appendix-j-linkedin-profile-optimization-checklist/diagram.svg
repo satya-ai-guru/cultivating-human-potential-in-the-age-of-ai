@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <linearGradient id="navyBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B3459"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="65%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" fill="url(#bgCream)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="1052" height="58" rx="8" fill="url(#navyBar)"/>
+  <text x="56" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+    7-ZONE LINKEDIN DISCOVERABILITY &amp; CREDIBILITY AUDIT
+  </text>
+  <text x="56" y="73" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400" fill="#CBD5E1">
+    Transform LinkedIn into a calm, proof-anchored public directory backed by strict Anti-AI-Slop rules (Chapters 25, 27–28, 30–31)
+  </text>
+  <rect x="932" y="42" width="136" height="30" rx="15" fill="#0D9488"/>
+  <text x="1000" y="61" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+    APPENDIX J
+  </text>
+
+  <!-- Left Panel: Stylized 7-Zone Profile Wireframe -->
+  <text x="36" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.9">
+    THE 7 HIGH-TRUST PROFILE ZONES (SCORE 0–2 PER ZONE · MAX 14)
+  </text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="36" y="118" width="600" height="468" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+
+    <!-- Zone 1: Banner -->
+    <rect x="48" y="130" width="576" height="58" rx="7" fill="url(#bannerGrad)"/>
+    <circle cx="72" cy="159" r="13" fill="#D97706" stroke="#FAF8F5" stroke-width="1.5"/>
+    <text x="72" y="164" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">1</text>
+    <text x="96" y="155" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">ZONE 1 · BANNER &amp; VISUAL FRAMING</text>
+    <text x="96" y="173" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#CCFBF1">Calm domain signal + owned hub URL + consistent warm portrait</text>
+
+    <!-- Zone 2: Outcome Headline -->
+    <rect x="48" y="196" width="576" height="52" rx="6" fill="#F8FAFC" stroke="#0D9488" stroke-width="1.2"/>
+    <circle cx="72" cy="222" r="13" fill="#0D9488"/>
+    <text x="72" y="227" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">2</text>
+    <text x="96" y="218" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 2 · OUTCOME-FIRST HEADLINE</text>
+    <text x="96" y="236" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">[Craft] · Helping [Audience] [Outcome] — first 65 chars crisp in search</text>
+
+    <!-- Zone 3: Story-Driven About -->
+    <rect x="48" y="256" width="576" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle cx="72" cy="284" r="13" fill="#1B3459"/>
+    <text x="72" y="289" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">3</text>
+    <text x="96" y="279" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 3 · STORY-DRIVEN ABOUT SECTION</text>
+    <text x="96" y="298" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">First-person prose: 60-word lead, philosophy, problems solved &amp; hub link</text>
+
+    <!-- Zone 4: Proof-Anchored Featured -->
+    <rect x="48" y="320" width="576" height="72" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <circle cx="72" cy="346" r="13" fill="#D97706"/>
+    <text x="72" y="351" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">4</text>
+    <text x="96" y="344" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 4 · PROOF-ANCHORED FEATURED (PIN 2–4 FLAGSHIPS)</text>
+    <rect x="96" y="355" width="164" height="26" rx="4" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+    <text x="178" y="372" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#92400E">1. Owned Portfolio Hub</text>
+    <rect x="270" y="355" width="166" height="26" rx="4" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+    <text x="353" y="372" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#92400E">2. Live Case Study / Repo</text>
+    <rect x="446" y="355" width="166" height="26" rx="4" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+    <text x="529" y="372" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#92400E">3. 2-Min Demo / Essay</text>
+
+    <!-- Zone 5: Outcome-Driven Experience -->
+    <rect x="48" y="400" width="576" height="54" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle cx="72" cy="427" r="13" fill="#0F1E36"/>
+    <text x="72" y="432" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">5</text>
+    <text x="96" y="423" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 5 · OUTCOME-DRIVEN EXPERIENCE</text>
+    <text x="96" y="441" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Context + Action &amp; Judgment → Observable Outcome (confidentiality-safe)</text>
+
+    <!-- Zone 6: Skills-First Tagging -->
+    <rect x="48" y="462" width="576" height="52" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle cx="72" cy="488" r="13" fill="#0D9488"/>
+    <text x="72" y="493" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">6</text>
+    <text x="96" y="484" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 6 · SKILLS-FIRST TAGGING</text>
+    <text x="96" y="502" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Top 5–10 role-aligned skills linked to real projects; prune obsolete clutter</text>
+
+    <!-- Zone 7: Weekly Contribution Cadence -->
+    <rect x="48" y="522" width="576" height="52" rx="6" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+    <circle cx="72" cy="548" r="13" fill="#E05A47"/>
+    <text x="72" y="553" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">7</text>
+    <text x="96" y="544" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">ZONE 7 · WEEKLY CONTRIBUTION CADENCE</text>
+    <text x="96" y="562" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F766E">3 generous peer comments/week + 1 real build/lesson post every 1–2 weeks</text>
+  </g>
+
+  <!-- Right Column: Anti-AI-Slop Shield + Calm Cadence & Score Legend -->
+  <text x="658" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="0.9">
+    ANTI-AI-SLOP SHIELD &amp; CALM HABITS
+  </text>
+
+  <g filter="url(#cardShadow)">
+    <!-- Anti-AI-Slop Card -->
+    <rect x="658" y="118" width="426" height="252" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="658" y="118" width="426" height="38" rx="10" fill="#E05A47"/>
+    <rect x="658" y="144" width="426" height="12" fill="#E05A47"/>
+    <text x="676" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+      5 NON-NEGOTIABLE ANTI-AI-SLOP RULES
+    </text>
+
+    <text x="676" y="180" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">1. Origin-First Rule</text>
+    <text x="676" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.4" fill="#475569">Start from a real build, bug, or observation — never "write a post."</text>
+
+    <text x="676" y="220" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">2. Delete Synthetic Hooks</text>
+    <text x="676" y="236" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.4" fill="#475569">Cut "In today's rapidly evolving landscape..." &amp; emoji broetry.</text>
+
+    <text x="676" y="260" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">3. Show Real Trade-Offs</text>
+    <text x="676" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.4" fill="#475569">Share one constraint or lesson learned; slop pretends perfection.</text>
+
+    <text x="676" y="300" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">4. Zero AI Auto-Comments</text>
+    <text x="676" y="316" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.4" fill="#475569">Write 2–4 genuine human sentences referencing a specific point.</text>
+
+    <text x="676" y="340" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">5. Coffee-Table Read-Aloud Test</text>
+    <text x="676" y="356" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.4" fill="#475569">If you wouldn't say it aloud to a respected peer, rewrite it.</text>
+
+    <!-- Bottom Right Card: Introvert-Friendly Cadence & Hub Loop -->
+    <rect x="658" y="388" width="426" height="198" rx="10" fill="#0F1E36"/>
+    <text x="678" y="416" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#99F6E4" letter-spacing="0.5">
+      THE INTROVERT-FRIENDLY WEEKLY RHYTHM (20 MIN/WK)
+    </text>
+
+    <rect x="678" y="430" width="386" height="44" rx="6" fill="#1B3459"/>
+    <text x="692" y="449" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">Tue / Thu (10 min): Leave 3 Generous Comments</text>
+    <text x="692" y="465" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" fill="#CBD5E1">Build warm peer visibility without broadcasting into an empty feed.</text>
+
+    <rect x="678" y="484" width="386" height="44" rx="6" fill="#1B3459"/>
+    <text x="692" y="503" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">Biweekly (10 min): Share 1 Grounded Artifact Lesson</text>
+    <text x="692" y="519" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" fill="#CBD5E1">Point readers cleanly back to your owned Hub, GitHub, or case study.</text>
+
+    <rect x="678" y="538" width="386" height="34" rx="6" fill="#0D9488"/>
+    <text x="871" y="559" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#FAF8F5">
+      SCORE TARGET: 12–14 / 14 = HIGH-TRUST PUBLIC DIRECTORY
+    </text>
+  </g>
+</svg>

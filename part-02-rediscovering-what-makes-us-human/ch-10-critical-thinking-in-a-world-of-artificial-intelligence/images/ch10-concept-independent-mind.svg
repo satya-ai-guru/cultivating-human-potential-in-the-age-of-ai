@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A1526"/>
+      <stop offset="55%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#172D4F"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#F59E0B" stop-opacity="0.55"/>
+      <stop offset="62%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sanctuaryAura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#FDE68A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pathGold" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#1E3A5F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="plinthTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="plinthFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#FDE68A" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mantleCoral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#B83E2E"/>
+    </linearGradient>
+    <filter id="warmBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep midnight navy backdrop -->
+  <rect width="1280" height="720" fill="url(#nightSky)"/>
+
+  <!-- Distant sunlit cream-and-gold open horizon ridge (smooth radial dawn + organic ridge) -->
+  <ellipse cx="640" cy="215" rx="340" ry="120" fill="url(#lanternGlow)" opacity="0.45"/>
+  <path d="M 380 250 Q 510 198 640 192 Q 770 198 900 250 Q 770 232 640 230 Q 510 232 380 250 Z" fill="#FDE68A" opacity="0.22"/>
+  <circle cx="640" cy="148" r="34" fill="#FAF8F5" opacity="0.94"/>
+  <circle cx="640" cy="148" r="58" fill="#FDE68A" opacity="0.24"/>
+  <circle cx="640" cy="148" r="96" fill="#D97706" opacity="0.12"/>
+
+  <!-- Concentric hypnotic algorithmic wave rings radiating across the background -->
+  <g fill="none">
+    <!-- Left wave epicenter -->
+    <g stroke="#0D9488" opacity="0.34">
+      <circle cx="110" cy="360" r="90" stroke-width="2"/>
+      <circle cx="110" cy="360" r="150" stroke-width="2"/>
+      <circle cx="110" cy="360" r="215" stroke-width="2.2"/>
+      <circle cx="110" cy="360" r="285" stroke-width="2"/>
+      <circle cx="110" cy="360" r="360" stroke-width="1.8" stroke-dasharray="14 8"/>
+      <circle cx="110" cy="360" r="440" stroke-width="1.5"/>
+    </g>
+    <!-- Right wave epicenter -->
+    <g stroke="#0D9488" opacity="0.34">
+      <circle cx="1170" cy="360" r="90" stroke-width="2"/>
+      <circle cx="1170" cy="360" r="150" stroke-width="2"/>
+      <circle cx="1170" cy="360" r="215" stroke-width="2.2"/>
+      <circle cx="1170" cy="360" r="285" stroke-width="2"/>
+      <circle cx="1170" cy="360" r="360" stroke-width="1.8" stroke-dasharray="14 8"/>
+      <circle cx="1170" cy="360" r="440" stroke-width="1.5"/>
+    </g>
+    <!-- Horizontal algorithmic sine waves undulating across middle plane -->
+    <path d="M 0 285 Q 110 240 220 285 T 440 285 T 640 285 T 840 285 T 1060 285 T 1280 285" stroke="#14B8A6" stroke-width="1.6" opacity="0.32"/>
+    <path d="M 0 330 Q 110 375 220 330 T 440 330 T 640 330 T 840 330 T 1060 330 T 1280 330" stroke="#E05A47" stroke-width="1.3" opacity="0.22"/>
+    <path d="M 0 430 Q 120 390 240 430 T 480 430 T 720 430 T 960 430 T 1280 430" stroke="#0D9488" stroke-width="1.8" opacity="0.28"/>
+  </g>
+
+  <!-- ECHOING HALL-OF-MIRRORS PANELS & CONFORMING SILHOUETTES (LEFT FLANK) -->
+  <g id="leftHallOfMirrors">
+    <!-- Mirror Arch 1 (Outer Left) -->
+    <path d="M 46 588 L 46 210 A 62 62 0 0 1 170 210 L 170 588 Z" fill="url(#mirrorGlass)" stroke="#14B8A6" stroke-width="1.8" opacity="0.88"/>
+    <!-- Echo silhouette 1 -->
+    <g fill="#475569" opacity="0.72">
+      <circle cx="110" cy="322" r="20"/>
+      <path d="M 80 356 C 84 344 136 344 140 356 L 146 518 L 74 518 Z"/>
+    </g>
+
+    <!-- Mirror Arch 2 (Mid Left) -->
+    <path d="M 192 560 L 192 238 A 54 54 0 0 1 300 238 L 300 560 Z" fill="url(#mirrorGlass)" stroke="#14B8A6" stroke-width="1.5" opacity="0.8"/>
+    <!-- Echo silhouette 2 -->
+    <g fill="#334155" opacity="0.75">
+      <circle cx="248" cy="340" r="17"/>
+      <path d="M 222 368 C 226 358 270 358 274 368 L 280 500 L 216 500 Z"/>
+    </g>
+
+    <!-- Mirror Arch 3 (Inner Left) -->
+    <path d="M 320 534 L 320 264 A 44 44 0 0 1 408 264 L 408 534 Z" fill="url(#mirrorGlass)" stroke="#2DD4BF" stroke-width="1.2" opacity="0.68"/>
+    <!-- Echo silhouette 3 -->
+    <g fill="#334155" opacity="0.65">
+      <circle cx="366" cy="356" r="14"/>
+      <path d="M 344 378 C 348 370 384 370 388 378 L 392 486 L 340 486 Z"/>
+    </g>
+  </g>
+
+  <!-- ECHOING HALL-OF-MIRRORS PANELS & CONFORMING SILHOUETTES (RIGHT FLANK) -->
+  <g id="rightHallOfMirrors">
+    <!-- Mirror Arch 1 (Outer Right) -->
+    <path d="M 1110 588 L 1110 210 A 62 62 0 0 1 1234 210 L 1234 588 Z" fill="url(#mirrorGlass)" stroke="#14B8A6" stroke-width="1.8" opacity="0.88"/>
+    <!-- Echo silhouette 1 -->
+    <g fill="#475569" opacity="0.72">
+      <circle cx="1170" cy="322" r="20"/>
+      <path d="M 1140 356 C 1144 344 1196 344 1200 356 L 1206 518 L 1134 518 Z"/>
+    </g>
+
+    <!-- Mirror Arch 2 (Mid Right) -->
+    <path d="M 980 560 L 980 238 A 54 54 0 0 1 1088 238 L 1088 560 Z" fill="url(#mirrorGlass)" stroke="#14B8A6" stroke-width="1.5" opacity="0.8"/>
+    <!-- Echo silhouette 2 -->
+    <g fill="#334155" opacity="0.75">
+      <circle cx="1032" cy="340" r="17"/>
+      <path d="M 1006 368 C 1010 358 1054 358 1058 368 L 1064 500 L 1000 500 Z"/>
+    </g>
+
+    <!-- Mirror Arch 3 (Inner Right) -->
+    <path d="M 872 534 L 872 264 A 44 44 0 0 1 960 264 L 960 534 Z" fill="url(#mirrorGlass)" stroke="#2DD4BF" stroke-width="1.2" opacity="0.68"/>
+    <!-- Echo silhouette 3 -->
+    <g fill="#334155" opacity="0.65">
+      <circle cx="914" cy="356" r="14"/>
+      <path d="M 892 378 C 896 370 932 370 936 378 L 940 486 L 888 486 Z"/>
+    </g>
+  </g>
+
+  <!-- Floor plane / dark rippling sea of algorithmic consensus -->
+  <path d="M 0 560 L 1280 560 L 1280 720 L 0 720 Z" fill="#0B172A"/>
+  <g stroke="#0D9488" stroke-width="1.4" opacity="0.34" fill="none">
+    <ellipse cx="640" cy="612" rx="540" ry="62"/>
+    <ellipse cx="640" cy="612" rx="410" ry="44"/>
+    <ellipse cx="640" cy="612" rx="280" ry="28"/>
+  </g>
+
+  <!-- INDEPENDENT PATH: Luminous golden-cream avenue cutting orthogonally from center toward the horizon -->
+  <polygon points="562,566 718,566 664,224 616,224" fill="url(#pathGold)" opacity="0.28"/>
+  <!-- Stepping stones along the independent charted course -->
+  <g fill="#FAF8F5" stroke="#D97706" stroke-width="1.5">
+    <polygon points="618,246 662,246 668,262 612,262" opacity="0.88"/>
+    <polygon points="608,280 672,280 680,300 600,300" opacity="0.72"/>
+    <polygon points="596,322 684,322 694,346 586,346" opacity="0.54"/>
+  </g>
+
+  <!-- Warm Sanctuary Aura around the central independent thinker -->
+  <circle cx="640" cy="370" r="245" fill="url(#sanctuaryAura)"/>
+  <circle cx="556" cy="326" r="170" fill="url(#lanternGlow)"/>
+
+  <!-- CHISELED BEDROCK PLINTH (solid grounded architectural stone breaking the hypnotic waves) -->
+  <g id="bedrockPlinth">
+    <!-- Outer base stone tier -->
+    <polygon points="452,658 828,658 864,720 416,720" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+    <!-- Middle stepped granite block -->
+    <polygon points="494,606 786,606 812,658 468,658" fill="url(#plinthFront)" stroke="#64748B" stroke-width="1.5"/>
+    <polygon points="494,606 786,606 766,584 514,584" fill="#CBD5E1"/>
+    <!-- Upper bedrock pedestal -->
+    <polygon points="530,554 750,554 766,586 514,586" fill="#1E3A5F" stroke="#D97706" stroke-width="1.6"/>
+    <polygon points="530,554 750,554 736,536 544,536" fill="url(#plinthTop)"/>
+    <!-- Crisp golden bedrock trim line -->
+    <line x1="530" y1="554" x2="750" y2="554" stroke="#D97706" stroke-width="3"/>
+    <!-- Geometric chiseled facet accents -->
+    <line x1="590" y1="554" x2="578" y2="586" stroke="#0F1E36" stroke-width="2" opacity="0.5"/>
+    <line x1="690" y1="554" x2="702" y2="586" stroke="#0F1E36" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <!-- LUMINOUS GROUNDED HUMAN FIGURE holding Lantern (left) and Precision Compass (right) -->
+  <g id="independentThinker">
+    <!-- Subtle warm halo ring behind head -->
+    <circle cx="640" cy="276" r="46" fill="none" stroke="#FDE68A" stroke-width="1.8" opacity="0.65"/>
+    <circle cx="640" cy="276" r="62" fill="none" stroke="#D97706" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.5"/>
+
+    <!-- Grounded stance legs -->
+    <polygon points="618,430 636,430 630,544 606,544" fill="#FAF8F5"/>
+    <polygon points="644,430 662,430 674,544 650,544" fill="#E2E8F0"/>
+    <!-- Boots firmly planted on cream plinth -->
+    <rect x="600" y="538" width="32" height="10" rx="4" fill="#0F1E36"/>
+    <rect x="648" y="538" width="32" height="10" rx="4" fill="#0F1E36"/>
+
+    <!-- Upright luminous coat / figure body -->
+    <path d="M 604 328 C 608 308, 624 302, 640 302 C 656 302, 672 308, 676 328 L 684 446 L 596 446 Z" fill="#FAF8F5"/>
+    <!-- Warm coral architectural cloak/mantle over shoulders -->
+    <path d="M 604 326 C 612 306, 668 306, 676 326 L 690 416 L 656 410 L 640 344 L 624 410 L 590 416 Z" fill="url(#mantleCoral)"/>
+    <!-- Crisp vertical golden inner placket -->
+    <rect x="636" y="314" width="8" height="132" fill="#D97706" opacity="0.85"/>
+
+    <!-- Head & serene forward-looking geometry -->
+    <rect x="632" y="286" width="16" height="20" rx="5" fill="#F3D5B5"/>
+    <circle cx="640" cy="272" r="24" fill="#FAF8F5"/>
+    <path d="M 616 266 C 618 244, 662 244, 664 266 C 656 258, 624 258, 616 266 Z" fill="#0F1E36"/>
+
+    <!-- Left Arm raised steadily holding the Warm Architectural Lantern -->
+    <path d="M 606 328 L 570 344 L 558 318 L 544 324 L 560 362 L 610 348 Z" fill="#FAF8F5"/>
+    <circle cx="552" cy="316" r="8" fill="#FDE68A"/>
+
+    <!-- STEADY WARM ARCHITECTURAL BRASS LANTERN -->
+    <g id="warmLantern" filter="url(#warmBloom)">
+      <!-- Lantern bail / handle -->
+      <path d="M 542 324 C 542 310, 562 310, 562 324" fill="none" stroke="#FDE68A" stroke-width="3"/>
+      <!-- Lantern top cap -->
+      <polygon points="532,334 572,334 562,324 542,324" fill="#D97706"/>
+      <!-- Glowing lantern chamber -->
+      <rect x="536" y="334" width="32" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+      <!-- Inner steady flame diamond -->
+      <polygon points="552,341 561,356 552,371 543,356" fill="#F59E0B"/>
+      <polygon points="552,347 557,356 552,365 547,356" fill="#FFFFFF"/>
+      <!-- Lantern base -->
+      <rect x="532" y="378" width="40" height="8" rx="3" fill="#B45309"/>
+    </g>
+
+    <!-- Right Arm extended holding the Precision Brass-and-Teal Compass -->
+    <path d="M 674 328 L 716 356 L 732 350 L 738 364 L 714 374 L 668 348 Z" fill="#FAF8F5"/>
+    <circle cx="734" cy="356" r="8" fill="#FDE68A"/>
+
+    <!-- PRECISION COMPASS INSTRUMENT -->
+    <g id="precisionCompass" transform="translate(756, 356)">
+      <!-- Glowing compass halo -->
+      <circle cx="0" cy="0" r="38" fill="#0D9488" opacity="0.22"/>
+      <!-- Outer brass bezel -->
+      <circle cx="0" cy="0" r="28" fill="#0F1E36" stroke="#F59E0B" stroke-width="4"/>
+      <circle cx="0" cy="0" r="21" fill="none" stroke="#FEF3C7" stroke-width="1.2" opacity="0.8"/>
+      <!-- Cardinal ticks -->
+      <line x1="0" y1="-21" x2="0" y2="-15" stroke="#FAF8F5" stroke-width="2"/>
+      <line x1="0" y1="15" x2="0" y2="21" stroke="#FAF8F5" stroke-width="2"/>
+      <line x1="-21" y1="0" x2="-15" y2="0" stroke="#FAF8F5" stroke-width="2"/>
+      <line x1="15" y1="0" x2="21" y2="0" stroke="#FAF8F5" stroke-width="2"/>
+      <!-- Sharp compass needle pointing upward-forward toward the horizon -->
+      <polygon points="0,-18 5,0 0,3 -5,0" fill="#E05A47"/>
+      <polygon points="0,18 5,0 0,-3 -5,0" fill="#14B8A6"/>
+      <circle cx="0" cy="0" r="3.5" fill="#FEF3C7"/>
+    </g>
+  </g>
+
+  <!-- Subtle golden compass-bearing sighting lines extending from the compass & lantern toward the open horizon -->
+  <g stroke="#FDE68A" stroke-width="1.3" stroke-dasharray="6 7" opacity="0.58" fill="none">
+    <line x1="756" y1="328" x2="640" y2="148"/>
+    <line x1="552" y1="324" x2="640" y2="148"/>
+  </g>
+
+  <!-- Crisp starlight / independent clarity points in upper sky -->
+  <g fill="#FEF3C7" opacity="0.8">
+    <circle cx="520" cy="96" r="2.5"/>
+    <circle cx="764" cy="90" r="2.5"/>
+    <circle cx="640" cy="64" r="3.5"/>
+    <circle cx="438" cy="148" r="2"/>
+    <circle cx="842" cy="146" r="2"/>
+  </g>
+
+  <!-- Editorial clean frame border -->
+  <rect x="18" y="18" width="1244" height="684" rx="4" fill="none" stroke="#D97706" stroke-width="1" opacity="0.35"/>
+</svg>

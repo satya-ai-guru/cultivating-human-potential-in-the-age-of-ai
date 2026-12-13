@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1120" height="620" fill="#FAF8F5"/>
+  <!-- Outer subtle frame -->
+  <rect x="16" y="16" width="1088" height="588" rx="14" fill="none" stroke="#E2DDD3" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <text x="560" y="54" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#0F1E36" letter-spacing="-0.3">
+    Hub-and-Spoke Digital Identity Architecture
+  </text>
+  <text x="560" y="78" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#475569">
+    Own the canonical hub at the center; connect rented platforms as bidirectional discovery spokes
+  </text>
+
+  <!-- Subtle radial guide ring -->
+  <ellipse cx="560" cy="316" rx="340" ry="185" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.65"/>
+
+  <!-- BIDIRECTIONAL CONNECTORS (Hub <-> Spokes) -->
+  <!-- Top-Left: LinkedIn <-> Hub -->
+  <path d="M312 186 C355 186, 370 232, 405 246" fill="none" stroke="#0D9488" stroke-width="2.5" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+  <rect x="312" y="218" width="88" height="20" rx="10" fill="#FAF8F5" stroke="#0D9488" stroke-width="1"/>
+  <text x="356" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">Signal &amp; Links</text>
+
+  <!-- Top-Right: GitHub <-> Hub -->
+  <path d="M808 186 C765 186, 750 232, 715 246" fill="none" stroke="#0D9488" stroke-width="2.5" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+  <rect x="720" y="218" width="88" height="20" rx="10" fill="#FAF8F5" stroke="#0D9488" stroke-width="1"/>
+  <text x="764" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">Live Proof</text>
+
+  <!-- Bottom-Left: YouTube <-> Hub -->
+  <path d="M312 444 C355 444, 370 398, 405 384" fill="none" stroke="#D97706" stroke-width="2.5" marker-start="url(#arrowAmber)" marker-end="url(#arrowAmber)"/>
+  <rect x="312" y="388" width="88" height="20" rx="10" fill="#FAF8F5" stroke="#D97706" stroke-width="1"/>
+  <text x="356" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Talks &amp; Voice</text>
+
+  <!-- Bottom-Right: Search & AI Discovery <-> Hub -->
+  <path d="M808 444 C765 444, 750 398, 715 384" fill="none" stroke="#D97706" stroke-width="2.5" marker-start="url(#arrowAmber)" marker-end="url(#arrowAmber)"/>
+  <rect x="716" y="388" width="96" height="20" rx="10" fill="#FAF8F5" stroke="#D97706" stroke-width="1"/>
+  <text x="764" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">89% Dark Social</text>
+
+  <!-- SPOKE 1: TOP-LEFT (LinkedIn) -->
+  <g filter="url(#cardShadow)">
+    <rect x="44" y="118" width="262" height="164" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="44" y="118" width="262" height="36" rx="12" fill="#0F1E36"/>
+    <rect x="44" y="142" width="262" height="12" fill="#0F1E36"/>
+    <circle cx="66" cy="136" r="7" fill="#0D9488"/>
+    <text x="82" y="141" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">SPOKE 1 · LinkedIn</text>
+    <text x="60" y="176" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Discovery &amp; Network Distribution</text>
+    <text x="60" y="198" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Headline mirrors hub positioning</text>
+    <text x="60" y="218" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Featured links point to owned essays</text>
+    <text x="60" y="238" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Authentic notes beat 40.5% AI slop</text>
+    <text x="60" y="264" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">RENTED FEED → ROUTES TO HUB</text>
+  </g>
+
+  <!-- SPOKE 2: TOP-RIGHT (GitHub) -->
+  <g filter="url(#cardShadow)">
+    <rect x="814" y="118" width="262" height="164" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="814" y="118" width="262" height="36" rx="12" fill="#0F1E36"/>
+    <rect x="814" y="142" width="262" height="12" fill="#0F1E36"/>
+    <circle cx="836" cy="136" r="7" fill="#0D9488"/>
+    <text x="852" y="141" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">SPOKE 2 · GitHub</text>
+    <text x="830" y="176" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Verifiable Code &amp; Documentation</text>
+    <text x="830" y="198" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• 225M+ builders, global proof directory</text>
+    <text x="830" y="218" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Pinned repos with clear READMEs</text>
+    <text x="830" y="238" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Free static hosting via GitHub Pages</text>
+    <text x="830" y="264" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">OPEN ARTIFACTS → EMBEDDED IN HUB</text>
+  </g>
+
+  <!-- SPOKE 3: BOTTOM-LEFT (YouTube & Talks) -->
+  <g filter="url(#cardShadow)">
+    <rect x="44" y="348" width="262" height="164" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="44" y="348" width="262" height="36" rx="12" fill="#0F1E36"/>
+    <rect x="44" y="372" width="262" height="12" fill="#0F1E36"/>
+    <circle cx="66" cy="366" r="7" fill="#E05A47"/>
+    <text x="82" y="371" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">SPOKE 3 · YouTube &amp; Talks</text>
+    <text x="60" y="406" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Human Voice &amp; Live Demonstrations</text>
+    <text x="60" y="428" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• 3-minute project walkthrough videos</text>
+    <text x="60" y="448" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Slide decks, meetups &amp; workshops</text>
+    <text x="60" y="468" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Proves real communication clarity</text>
+    <text x="60" y="494" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">HUMAN SIGNAL → ARCHIVED ON HUB</text>
+  </g>
+
+  <!-- SPOKE 4: BOTTOM-RIGHT (Search & AI Discovery) -->
+  <g filter="url(#cardShadow)">
+    <rect x="814" y="348" width="262" height="164" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="814" y="348" width="262" height="36" rx="12" fill="#0F1E36"/>
+    <rect x="814" y="372" width="262" height="12" fill="#0F1E36"/>
+    <circle cx="836" cy="366" r="7" fill="#D97706"/>
+    <text x="852" y="371" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">SPOKE 4 · Search &amp; AI</text>
+    <text x="830" y="406" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Human + AI Answer Engine Indexing</text>
+    <text x="830" y="428" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• 84% summarize work via AI (Edelman)</text>
+    <text x="830" y="448" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• 59% of recruiters use AI skill search</text>
+    <text x="830" y="468" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">• Clean URLs travel in Slack/DMs/email</text>
+    <text x="830" y="494" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">PERMANENT URLS → INBOUND TRUST</text>
+  </g>
+
+  <!-- CENTER HUB: OWNED PERSONAL WEBSITE -->
+  <g filter="url(#cardShadow)">
+    <rect x="412" y="138" width="296" height="362" rx="16" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+    <!-- Top Accent Badge -->
+    <rect x="454" y="124" width="212" height="26" rx="13" fill="#D97706"/>
+    <text x="560" y="141" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">OWNED CORE INFRASTRUCTURE</text>
+
+    <text x="560" y="178" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#FAF8F5">Personal Website Hub</text>
+    <text x="560" y="198" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#94A3B8">yourname.com · Canonical Source of Truth</text>
+
+    <!-- 5 Interior Architectural Modules -->
+    <!-- Module 1 -->
+    <rect x="434" y="216" width="252" height="44" rx="8" fill="#182D4D" stroke="#0D9488" stroke-width="1.2"/>
+    <circle cx="454" cy="238" r="10" fill="#0D9488"/>
+    <text x="454" y="242" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="474" y="234" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">Bio &amp; Clear Positioning</text>
+    <text x="474" y="250" font-family="Inter, sans-serif" font-size="10.5" fill="#CBD5E1">Who you help, problems solved, values</text>
+
+    <!-- Module 2 -->
+    <rect x="434" y="268" width="252" height="44" rx="8" fill="#182D4D" stroke="#0D9488" stroke-width="1.2"/>
+    <circle cx="454" cy="290" r="10" fill="#0D9488"/>
+    <text x="454" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="474" y="286" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">Portfolio Architecture</text>
+    <text x="474" y="302" font-family="Inter, sans-serif" font-size="10.5" fill="#CBD5E1">3–5 flagship proof case studies &amp; trade-offs</text>
+
+    <!-- Module 3 -->
+    <rect x="434" y="320" width="252" height="44" rx="8" fill="#182D4D" stroke="#D97706" stroke-width="1.2"/>
+    <circle cx="454" cy="342" r="10" fill="#D97706"/>
+    <text x="454" y="346" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="474" y="338" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">Articles &amp; Deep Essays</text>
+    <text x="474" y="354" font-family="Inter, sans-serif" font-size="10.5" fill="#CBD5E1">Original thinking indexed by humans &amp; AI</text>
+
+    <!-- Module 4 -->
+    <rect x="434" y="372" width="252" height="44" rx="8" fill="#182D4D" stroke="#E05A47" stroke-width="1.2"/>
+    <circle cx="454" cy="394" r="10" fill="#E05A47"/>
+    <text x="454" y="398" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">4</text>
+    <text x="474" y="390" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">Videos, Talks &amp; Demos</text>
+    <text x="474" y="406" font-family="Inter, sans-serif" font-size="10.5" fill="#CBD5E1">Walkthroughs, decks, live explanations</text>
+
+    <!-- Module 5 -->
+    <rect x="434" y="424" width="252" height="44" rx="8" fill="#182D4D" stroke="#0D9488" stroke-width="1.2"/>
+    <circle cx="454" cy="446" r="10" fill="#0D9488"/>
+    <text x="454" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">5</text>
+    <text x="474" y="442" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#FAF8F5">Evolution Log (/now)</text>
+    <text x="474" y="458" font-family="Inter, sans-serif" font-size="10.5" fill="#CBD5E1">Dated record of growth &amp; milestones</text>
+
+    <!-- Footer status inside hub -->
+    <text x="560" y="489" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#FBBF24">PORTABLE · SEARCHABLE · 100% YOURS</text>
+  </g>
+
+  <!-- Bottom SRE Resilience Foundation Bar -->
+  <rect x="44" y="538" width="1032" height="48" rx="10" fill="#0F1E36"/>
+  <rect x="44" y="538" width="8" height="48" rx="4" fill="#0D9488"/>
+  <text x="72" y="558" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#FAF8F5">
+    <tspan font-weight="800" fill="#0D9488">SRE CAREER RESILIENCE PRINCIPLE: </tspan>Eliminate single points of failure. No platform outage, algorithm shift, or corporate email cutoff
+  </text>
+  <text x="72" y="576" font-family="Inter, sans-serif" font-size="11.5" fill="#CBD5E1">can erase your body of evidence when your personal hub is canonical and every external platform reinforces one coherent identity.</text>
+</svg>

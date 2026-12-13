@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="wisdomGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="tacitGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A3256"/>
+    </linearGradient>
+    <linearGradient id="underGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#284C7A"/>
+    </linearGradient>
+    <linearGradient id="knowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-8%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="1072" height="572" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="58" font-size="12" font-weight="700" letter-spacing="2.3" fill="#D97706">CHAPTER 5 · COGNITIVE ARCHITECTURE</text>
+  <text x="52" y="88" font-size="25" font-weight="800" fill="#0F1E36">Beyond Information Processing: From Raw Data to Human Wisdom</text>
+  <text x="52" y="110" font-size="13.5" fill="#475569">Machines make explicit data, information, and knowledge abundant; lived experience cultivates understanding, intuition, and wisdom</text>
+
+  <!-- LEFT ZONE BRACKETS -->
+  <!-- Human-Cultivated Zone Card -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="138" width="172" height="186" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="44" y="138" width="8" height="186" rx="4" fill="#D97706"/>
+    <text x="64" y="162" font-size="10" font-weight="800" letter-spacing="1.1" fill="#B45309">HUMAN-CULTIVATED</text>
+    <text x="64" y="176" font-size="10" font-weight="800" letter-spacing="1.1" fill="#B45309">ZONE</text>
+    <line x1="64" y1="186" x2="202" y2="186" stroke="#FDE68A" stroke-width="1.5"/>
+    <text x="64" y="206" font-size="12" font-weight="700" fill="#0F1E36">Embodied &amp; Lived</text>
+    <text x="64" y="229" font-size="11" fill="#475569">• Real human stakes</text>
+    <text x="64" y="250" font-size="11" fill="#475569">• Social &amp; emotional cues</text>
+    <text x="64" y="271" font-size="11" fill="#475569">• Ambiguity &amp; ethics</text>
+    <rect x="64" y="286" width="138" height="24" rx="6" fill="#FEF3C7"/>
+    <text x="133" y="302" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">SCARCE &amp; DURABLE</text>
+  </g>
+
+  <!-- AI-Abundant Zone Card -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="362" width="172" height="186" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="44" y="362" width="8" height="186" rx="4" fill="#0D9488"/>
+    <text x="64" y="386" font-size="10" font-weight="800" letter-spacing="1.1" fill="#0F766E">AI-ABUNDANT</text>
+    <text x="64" y="400" font-size="10" font-weight="800" letter-spacing="1.1" fill="#0F766E">ZONE</text>
+    <line x1="64" y1="410" x2="202" y2="410" stroke="#99F6E4" stroke-width="1.5"/>
+    <text x="64" y="430" font-size="12" font-weight="700" fill="#0F1E36">Explicit &amp; Coded</text>
+    <text x="64" y="453" font-size="11" fill="#475569">• Instant fact retrieval</text>
+    <text x="64" y="474" font-size="11" fill="#475569">• Massive pattern scale</text>
+    <text x="64" y="495" font-size="11" fill="#475569">• Backwards-facing data</text>
+    <rect x="64" y="510" width="138" height="24" rx="6" fill="#CCFBF1"/>
+    <text x="133" y="526" text-anchor="middle" font-size="10" font-weight="700" fill="#115E59">FAST &amp; COMMODITIZED</text>
+  </g>
+
+  <!-- Connector lines from pyramid tiers to right cards -->
+  <line x1="598" y1="165" x2="730" y2="165" stroke="#D97706" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <line x1="624" y1="231" x2="730" y2="231" stroke="#0F1E36" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="650" y1="297" x2="730" y2="297" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="672" y1="389" x2="730" y2="389" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <line x1="692" y1="455" x2="730" y2="455" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="712" y1="521" x2="730" y2="521" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- CENTER STEPPED PYRAMID (centered at x=472) -->
+  <!-- Tier 6: Wisdom -->
+  <g filter="url(#shadow)">
+    <rect x="344" y="138" width="256" height="54" rx="10" fill="url(#wisdomGrad)" stroke="#92400E" stroke-width="1.5"/>
+    <text x="472" y="161" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">6. WISDOM</text>
+    <text x="472" y="180" text-anchor="middle" font-size="11.5" fill="#FEF3C7">Ethical judgment &amp; right action</text>
+  </g>
+
+  <!-- Tier 5: Tacit Intuition -->
+  <g filter="url(#shadow)">
+    <rect x="318" y="204" width="308" height="54" rx="10" fill="url(#tacitGrad)" stroke="#D97706" stroke-width="1.8"/>
+    <text x="472" y="227" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">5. TACIT INTUITION</text>
+    <text x="472" y="246" text-anchor="middle" font-size="11.5" fill="#FDE68A">Embodied pattern-sensing from craft</text>
+  </g>
+
+  <!-- Tier 4: Understanding -->
+  <g filter="url(#shadow)">
+    <rect x="292" y="270" width="360" height="54" rx="10" fill="url(#underGrad)" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="472" y="293" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">4. UNDERSTANDING</text>
+    <text x="472" y="312" text-anchor="middle" font-size="11.5" fill="#CBD5E1">Why systems work, fail &amp; connect</text>
+  </g>
+
+  <!-- POLANYI'S BOUNDARY DIVIDER -->
+  <line x1="44" y1="343" x2="1076" y2="343" stroke="#E05A47" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="228" y="330" width="488" height="26" rx="13" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.6"/>
+  <text x="472" y="347" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.4" fill="#B91C1C">POLANYI'S BOUNDARY · "WE CAN KNOW MORE THAN WE CAN TELL"</text>
+
+  <!-- Tier 3: Knowledge -->
+  <g filter="url(#shadow)">
+    <rect x="270" y="362" width="404" height="54" rx="10" fill="url(#knowGrad)" stroke="#0F1E36" stroke-width="1.2"/>
+    <text x="472" y="385" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">3. KNOWLEDGE</text>
+    <text x="472" y="404" text-anchor="middle" font-size="11.5" fill="#CCFBF1">Codified facts, playbooks &amp; models</text>
+  </g>
+
+  <!-- Tier 2: Information -->
+  <g filter="url(#shadow)">
+    <rect x="250" y="428" width="444" height="54" rx="10" fill="#334155" stroke="#0F1E36" stroke-width="1.2"/>
+    <text x="472" y="451" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">2. INFORMATION</text>
+    <text x="472" y="470" text-anchor="middle" font-size="11.5" fill="#E2E8F0">Organized, searchable &amp; structured facts</text>
+  </g>
+
+  <!-- Tier 1: Data -->
+  <g filter="url(#shadow)">
+    <rect x="232" y="494" width="480" height="54" rx="10" fill="#475569" stroke="#0F1E36" stroke-width="1.2"/>
+    <text x="472" y="517" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">1. DATA</text>
+    <text x="472" y="536" text-anchor="middle" font-size="11.5" fill="#E2E8F0">Raw symbols, logs, metrics &amp; historical tokens</text>
+  </g>
+
+  <!-- RIGHT DESCRIPTOR CARDS (x=732, width=344) -->
+  <!-- Card 6 -->
+  <rect x="732" y="138" width="344" height="54" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="748" y="159" font-size="12" font-weight="800" fill="#92400E">Moral &amp; Strategic Discernment</text>
+  <text x="748" y="178" font-size="11" fill="#475569">Choosing right action when human values conflict</text>
+
+  <!-- Card 5 -->
+  <rect x="732" y="204" width="344" height="54" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.3"/>
+  <text x="748" y="225" font-size="12" font-weight="800" fill="#0F1E36">Social, Emotional &amp; Field Acuity</text>
+  <text x="748" y="244" font-size="11" fill="#475569">Reading rooms; sensing signals no dashboard logs</text>
+
+  <!-- Card 4 -->
+  <rect x="732" y="270" width="344" height="54" rx="10" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.3"/>
+  <text x="748" y="291" font-size="12" font-weight="800" fill="#1E3A5F">Causal Depth &amp; Cross-Domain Synthesis</text>
+  <text x="748" y="310" font-size="11" fill="#475569">Linking unrelated fields; holding ambiguity well</text>
+
+  <!-- Card 3 -->
+  <rect x="732" y="362" width="344" height="54" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="748" y="383" font-size="12" font-weight="800" fill="#0F766E">AI Lever: Instant Explicit Synthesis</text>
+  <text x="748" y="402" font-size="11" fill="#475569">Drafts, code &amp; textbook answers in seconds</text>
+
+  <!-- Card 2 -->
+  <rect x="732" y="428" width="344" height="54" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="748" y="449" font-size="12" font-weight="800" fill="#334155">AI Lever: High-Speed Organization</text>
+  <text x="748" y="468" font-size="11" fill="#475569">Summarizing, classifying &amp; searching corpora</text>
+
+  <!-- Card 1 -->
+  <rect x="732" y="494" width="344" height="54" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="748" y="515" font-size="12" font-weight="800" fill="#334155">AI Lever: Machine-Scale Ingestion</text>
+  <text x="748" y="534" font-size="11" fill="#475569">Processing billions of tokens of past human data</text>
+
+  <!-- Footer -->
+  <text x="560" y="578" text-anchor="middle" font-size="12.5" font-style="italic" fill="#475569">Information processing is only the basement of intelligence. True human advantage lives above Polanyi's Boundary—built through reflection, emotion, and lived craft.</text>
+</svg>

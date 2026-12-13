@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="headerNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1D3557"/>
+    </linearGradient>
+    <linearGradient id="coralTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#C24130"/>
+    </linearGradient>
+    <linearGradient id="tealTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="softDrop" x="-3%" y="-3%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="downCoral" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 0 L 10 0 L 5 10 Z" fill="#E05A47"/>
+    </marker>
+    <marker id="downTeal" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 0 L 10 0 L 5 10 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="upAmber" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 10 L 5 0 L 10 10 Z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="url(#bgPaper)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Top Banner -->
+  <rect x="32" y="26" width="1056" height="58" rx="8" fill="url(#headerNavy)"/>
+  <text x="54" y="52" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.3">
+    STATIC PDF RESUME VS. LIVING REPUTATION ENGINE (2026 REALITY)
+  </text>
+  <text x="54" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.2" fill="#CBD5E1">
+    Why plain resumes drown in AI-flooded queues—and how consistent, human-voiced contribution compounds into inbound trust
+  </text>
+
+  <!-- LEFT PANEL: STATIC PDF RESUME TRAP -->
+  <g filter="url(#softDrop)">
+    <rect x="32" y="100" width="496" height="430" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="32" y="100" width="496" height="44" rx="9" fill="url(#coralTop)"/>
+    <rect x="32" y="134" width="496" height="10" fill="#C24130"/>
+    <text x="52" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#FAF8F5">
+      OLD GAME: THE STATIC PDF RESUME TRAP
+    </text>
+    <text x="508" y="128" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#FEE2E2">
+      Zero-Sum Queue
+    </text>
+
+    <!-- Step 1 -->
+    <rect x="52" y="160" width="456" height="58" rx="7" fill="#FFF7F5" stroke="#FECACA" stroke-width="1.2"/>
+    <circle cx="78" cy="189" r="14" fill="#E05A47"/>
+    <text x="78" y="194" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">1</text>
+    <text x="104" y="182" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Mass-Submit Static Claims Into ATS Portals
+    </text>
+    <text x="104" y="201" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      ~8,200 LinkedIn applications/min; 291 applications per hire in 2026.
+    </text>
+
+    <line x1="280" y1="218" x2="280" y2="234" stroke="#E05A47" stroke-width="2" marker-end="url(#downCoral)"/>
+
+    <!-- Step 2 -->
+    <rect x="52" y="238" width="456" height="62" rx="7" fill="#FFF7F5" stroke="#FECACA" stroke-width="1.2"/>
+    <circle cx="78" cy="269" r="14" fill="#E05A47"/>
+    <text x="78" y="274" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">2</text>
+    <text x="104" y="261" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Blends Into a "Sea of Applicants" &amp; AI Skepticism
+    </text>
+    <text x="104" y="279" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      80% of hiring managers spot AI resumes; AI-heavy resumes are 3x more likely
+    </text>
+    <text x="104" y="294" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      to fabricate claims (74.8% vs. 24.6%), eroding baseline trust.
+    </text>
+
+    <line x1="280" y1="300" x2="280" y2="316" stroke="#E05A47" stroke-width="2" marker-end="url(#downCoral)"/>
+
+    <!-- Step 3 -->
+    <rect x="52" y="320" width="456" height="62" rx="7" fill="#FFF7F5" stroke="#FECACA" stroke-width="1.2"/>
+    <circle cx="78" cy="351" r="14" fill="#E05A47"/>
+    <text x="78" y="356" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">3</text>
+    <text x="104" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      False-Negative Filtering &amp; Defensive Hurdles
+    </text>
+    <text x="104" y="361" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      90% of U.S. employers fear turning away real talent; 86% overhauled hiring;
+    </text>
+    <text x="104" y="376" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      57% added an extra human interview; 18%-22% of postings are ghost jobs.
+    </text>
+
+    <line x1="280" y1="382" x2="280" y2="398" stroke="#E05A47" stroke-width="2" marker-end="url(#downCoral)"/>
+
+    <!-- Outcome Box Left -->
+    <rect x="52" y="402" width="456" height="110" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+    <text x="70" y="424" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C" letter-spacing="0.6">
+      TYPICAL OUTCOME: EXHAUSTION &amp; INVISIBILITY
+    </text>
+    <!-- 3 Mini Stat Chips -->
+    <rect x="70" y="436" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+    <text x="136" y="462" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#C24130">3.6-4.7%</text>
+    <text x="136" y="482" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Interview rate</text>
+
+    <rect x="214" y="436" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+    <text x="280" y="462" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#C24130">19 Days</text>
+    <text x="280" y="482" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Avg. first-interview wait</text>
+
+    <rect x="358" y="436" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+    <text x="424" y="462" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#C24130">61%</text>
+    <text x="424" y="482" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#475569">Ghosted post-interview</text>
+  </g>
+
+  <!-- CENTER VS BADGE -->
+  <circle cx="560" cy="312" r="24" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+  <text x="560" y="317" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" fill="#FAF8F5">
+    VS
+  </text>
+
+  <!-- RIGHT PANEL: LIVING REPUTATION ENGINE -->
+  <g filter="url(#softDrop)">
+    <rect x="592" y="100" width="496" height="430" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="592" y="100" width="496" height="44" rx="9" fill="url(#tealTop)"/>
+    <rect x="592" y="134" width="496" height="10" fill="#0F766E"/>
+    <text x="612" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">
+      NEW GAME: LIVING REPUTATION ENGINE
+    </text>
+    <text x="1072" y="128" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#CCFBF1">
+      Compounding Flywheel
+    </text>
+
+    <!-- Loop Step 1 -->
+    <rect x="612" y="160" width="422" height="58" rx="7" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+    <circle cx="638" cy="189" r="14" fill="#0D9488"/>
+    <text x="638" y="194" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">1</text>
+    <text x="664" y="182" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Clarify Positioning &amp; Authentic Human Voice
+    </text>
+    <text x="664" y="201" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      Define philosophy, strengths, and who you help (Stack L4 &amp; L5).
+    </text>
+
+    <line x1="823" y1="218" x2="823" y2="234" stroke="#0D9488" stroke-width="2" marker-end="url(#downTeal)"/>
+
+    <!-- Loop Step 2 -->
+    <rect x="612" y="238" width="422" height="62" rx="7" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+    <circle cx="638" cy="269" r="14" fill="#0D9488"/>
+    <text x="638" y="274" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">2</text>
+    <text x="664" y="261" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Publish Consistent, Generous Thinking in Public
+    </text>
+    <text x="664" y="279" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      Share process notes, teardowns, and essays ("Teach what you know").
+    </text>
+    <text x="664" y="294" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      Verifiable human thinking beats AI-polished bullet points.
+    </text>
+
+    <line x1="823" y1="300" x2="823" y2="316" stroke="#0D9488" stroke-width="2" marker-end="url(#downTeal)"/>
+
+    <!-- Loop Step 3 -->
+    <rect x="612" y="320" width="422" height="62" rx="7" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+    <circle cx="638" cy="351" r="14" fill="#0D9488"/>
+    <text x="638" y="356" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">3</text>
+    <text x="664" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Anchor Everything on LinkedIn + Owned Personal Hub
+    </text>
+    <text x="664" y="361" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      Answers what 85% of employers crave: seeing who you really are
+    </text>
+    <text x="664" y="376" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">
+      before the first call—and lets AI discovery tools surface real skills.
+    </text>
+
+    <line x1="823" y1="382" x2="823" y2="398" stroke="#0D9488" stroke-width="2" marker-end="url(#downTeal)"/>
+
+    <!-- Outcome Box Right -->
+    <rect x="612" y="402" width="422" height="110" rx="8" fill="#0F1E36" stroke="#D97706" stroke-width="1.6"/>
+    <text x="628" y="424" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" letter-spacing="0.5">
+      OUTCOME: INBOUND TRUST &amp; PRE-BUILT CREDIBILITY
+    </text>
+    <text x="628" y="446" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#FAF8F5">
+      • Warm referrals &amp; discovery bypass the 291-applicant queue.
+    </text>
+    <text x="628" y="466" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#FAF8F5">
+      • Hiring teams arrive already trusting your clarity and judgment.
+    </text>
+    <text x="628" y="486" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#99F6E4">
+      • Published notes compound—feeding directly into Ch. 26 Portfolio.
+    </text>
+
+    <!-- Compounding Return Feedback Arrow Along Right Edge -->
+    <path d="M 1038 456 L 1064 456 L 1064 189 L 1044 189" fill="none" stroke="#D97706" stroke-width="2.6" stroke-dasharray="5 4"/>
+    <polygon points="1035,189 1047,183 1047,195" fill="#D97706"/>
+    <text x="1055" y="325" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#B45309" letter-spacing="0.8" transform="rotate(-90 1055 325)">
+      TRUST COMPOUNDS
+    </text>
+  </g>
+
+  <!-- Bottom Synthesis Ribbon -->
+  <rect x="32" y="544" width="1056" height="48" rx="8" fill="#EFEAE0" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="44" y="555" width="142" height="26" rx="13" fill="#D97706"/>
+  <text x="115" y="572" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">
+    KEY SHIFT
+  </text>
+  <text x="200" y="572" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#0F1E36">
+    A resume asks for permission once. A living reputation proves your judgment every week—before an opening is even posted.
+  </text>
+  <text x="1074" y="605" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748B">
+    Sources: Greenhouse (Nov 2026), Ashby (2026), LinkedIn Economic Graph (Jul-Sep 2026), Resume Genius / Novoresume (2026).
+  </text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 720" width="1120" height="720" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="720" rx="18" fill="url(#bg2)"/>
+  <rect x="24" y="24" width="1072" height="672" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="64" y="70" font-size="13" font-weight="700" letter-spacing="2.4" fill="#0D9488">SIGNATURE FRAMEWORK 2</text>
+  <text x="64" y="104" font-size="28" font-weight="800" fill="#0F1E36">The Capability-to-Opportunity Flywheel</text>
+  <text x="64" y="130" font-size="14.5" fill="#475569">Opportunity is no longer merely applied for—it is generated through compounding capability, public proof, and trust</text>
+
+  <!-- Central Orbit Ring -->
+  <circle cx="560" cy="410" r="215" fill="none" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="26"/>
+  <circle cx="560" cy="410" r="215" fill="none" stroke="#D97706" stroke-width="2.5" stroke-dasharray="10 8"/>
+
+  <!-- Center Hub -->
+  <g filter="url(#cardShadow)">
+    <circle cx="560" cy="410" r="92" fill="#0F1E36"/>
+    <circle cx="560" cy="410" r="82" fill="none" stroke="#D97706" stroke-width="2"/>
+    <text x="560" y="392" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.6" fill="#FBBF24">COMPOUNDING</text>
+    <text x="560" y="416" text-anchor="middle" font-size="19" font-weight="800" fill="#FFFFFF">HUMAN + AI</text>
+    <text x="560" y="438" text-anchor="middle" font-size="13" font-weight="600" fill="#5EEAD4">CAREER ENGINE</text>
+  </g>
+
+  <!-- 7 Nodes placed around circle (cx=560, cy=410, rx=310, ry=210) -->
+  <!-- 1. LEARN (Top: 560, 190) -->
+  <g filter="url(#cardShadow)">
+    <rect x="450" y="156" width="220" height="72" rx="12" fill="#0F1E36"/>
+    <text x="560" y="183" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FBBF24">1. LEARN</text>
+    <text x="560" y="203" text-anchor="middle" font-size="12" fill="#E2E8F0">Curiosity, foundational craft,</text>
+    <text x="560" y="218" text-anchor="middle" font-size="12" fill="#E2E8F0">deep mental models</text>
+  </g>
+
+  <!-- 2. THINK (Top-Right: 845, 250) -->
+  <g filter="url(#cardShadow)">
+    <rect x="748" y="220" width="226" height="74" rx="12" fill="#1E3A5F"/>
+    <text x="861" y="247" text-anchor="middle" font-size="14.5" font-weight="800" fill="#5EEAD4">2. THINK</text>
+    <text x="861" y="267" text-anchor="middle" font-size="12" fill="#E2E8F0">Taste, judgment, critical</text>
+    <text x="861" y="282" text-anchor="middle" font-size="12" fill="#E2E8F0">thinking &amp; original framing</text>
+  </g>
+
+  <!-- 3. BUILD (Mid-Right: 880, 405) -->
+  <g filter="url(#cardShadow)">
+    <rect x="814" y="366" width="226" height="74" rx="12" fill="#0D9488"/>
+    <text x="927" y="393" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FFFFFF">3. BUILD</text>
+    <text x="927" y="413" text-anchor="middle" font-size="12" fill="#ECFDF5">Combine human insight + AI</text>
+    <text x="927" y="428" text-anchor="middle" font-size="12" fill="#ECFDF5">to ship real solutions</text>
+  </g>
+
+  <!-- 4. DEMONSTRATE (Bottom-Right: 780, 560) -->
+  <g filter="url(#cardShadow)">
+    <rect x="698" y="534" width="234" height="74" rx="12" fill="#D97706"/>
+    <text x="815" y="561" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FFFFFF">4. DEMONSTRATE</text>
+    <text x="815" y="581" text-anchor="middle" font-size="12" fill="#FEF3C7">Publish projects, GitHub,</text>
+    <text x="815" y="596" text-anchor="middle" font-size="12" fill="#FEF3C7">videos &amp; case studies</text>
+  </g>
+
+  <!-- 5. CONNECT (Bottom-Left: 340, 560) -->
+  <g filter="url(#cardShadow)">
+    <rect x="188" y="534" width="234" height="74" rx="12" fill="#E05A47"/>
+    <text x="305" y="561" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FFFFFF">5. CONNECT</text>
+    <text x="305" y="581" text-anchor="middle" font-size="12" fill="#FFF1F2">Share openly, mentor, earn</text>
+    <text x="305" y="596" text-anchor="middle" font-size="12" fill="#FFF1F2">trust in communities</text>
+  </g>
+
+  <!-- 6. CREATE OPPORTUNITIES (Mid-Left: 240, 405) -->
+  <g filter="url(#cardShadow)">
+    <rect x="80" y="366" width="234" height="74" rx="12" fill="#0F1E36" stroke="#0D9488" stroke-width="2"/>
+    <text x="197" y="393" text-anchor="middle" font-size="14" font-weight="800" fill="#5EEAD4">6. CREATE OPPORTUNITIES</text>
+    <text x="197" y="413" text-anchor="middle" font-size="12" fill="#E2E8F0">Roles, clients, ventures,</text>
+    <text x="197" y="428" text-anchor="middle" font-size="12" fill="#E2E8F0">partnerships &amp; impact</text>
+  </g>
+
+  <!-- 7. IMPROVE (Top-Left: 275, 250) -->
+  <g filter="url(#cardShadow)">
+    <rect x="146" y="220" width="226" height="74" rx="12" fill="#334155"/>
+    <text x="259" y="247" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FBBF24">7. IMPROVE</text>
+    <text x="259" y="267" text-anchor="middle" font-size="12" fill="#E2E8F0">Harvest feedback &amp; level up</text>
+    <text x="259" y="282" text-anchor="middle" font-size="12" fill="#E2E8F0">for the next rotation</text>
+  </g>
+
+  <!-- Clockwise flow arrows -->
+  <path d="M 676 196 Q 724 204 742 224" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 920 298 Q 942 328 936 360" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 918 444 Q 906 496 870 528" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 692 574 L 428 574" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 244 528 Q 204 494 196 446" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 184 360 Q 178 326 202 298" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 378 224 Q 404 202 444 196" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="560" y="666" text-anchor="middle" font-size="12.5" font-style="italic" fill="#475569">Every rotation strengthens your portfolio, reputation, and independence—turning invisible potential into career magnetism.</text>
+</svg>

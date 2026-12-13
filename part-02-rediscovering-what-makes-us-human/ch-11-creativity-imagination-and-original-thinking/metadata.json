@@ -1,0 +1,77 @@
+{
+  "chapterNumber": 11,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-11-creativity-imagination-and-original-thinking",
+  "title": "Creativity, Imagination, and Original Thinking",
+  "subtitle": "Escaping the AI homogenization trap by connecting unusual lived dots, expanding the divergent search space, and shipping unmistakable human creations",
+  "centralQuestion": "When generative AI makes fluent content abundant and nearly free, how do we resist algorithmic homogenization and cultivate the imagination, creative confidence, and cross-domain synthesis required to turn original ideas into tangible creations?",
+  "status": "complete",
+  "wordCount": 2751,
+  "readingTimeMinutes": 12,
+  "capabilityStackLayers": [
+    "Level 5: Vision & Purpose (Imagine & Direct)",
+    "Level 4: Human Judgment (Evaluate & Decide)",
+    "Level 3: Systems & Problem Thinking (Understand & Solve)",
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "Stage 2: Think",
+    "Stage 3: Build",
+    "Stage 4: Demonstrate",
+    "Stage 6: Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Creativity when content generation is abundant.",
+    "Creativity as connecting existing ideas in new ways.",
+    "Divergent and convergent thinking.",
+    "Imagination and envisioning possibilities.",
+    "Developing creative confidence and experimenting without fear of failure.",
+    "Using AI to expand the creative search space.",
+    "Moving beyond generic AI-generated content.",
+    "Turning original ideas into tangible creations."
+  ],
+  "keyTakeaways": [
+    "Content generation is not creativity: when AI makes surface polish abundant, Doshi & Hauser (Science Advances, 2024) show default AI assistance raises individual fluency while increasing similarity across peers by 10.7%—creating a homogenization dilemma where generic 'AI slop' loses.",
+    "True originality emerges from connecting diverse lived dots across far-flung domains (Steve Jobs, 1996; David Epstein, Range, 2019) and writing or building from real human stakes rather than statistical recombination (Shannon Vallor, The AI Mirror, 2024).",
+    "Creative thinking ranks fourth among core employer skills (57%) and among the top rising capabilities through 2030 (World Economic Forum, Future of Jobs Report 2025), rewarding creators who alternate J.P. Guilford's divergent exploration and convergent taste inside the Human + AI Creative Double Diamond.",
+    "Creativity is a natural human capability unblocked through low-stakes prototyping without fear of judgment (Tom & David Kelley, Creative Confidence, 2013): ban the first ten clichés, use AI to collide distant domains, and ship tangible creations nobody else could have prompted."
+  ],
+  "featuredQuote": {
+    "text": "Today we can read poems, songs and novels written by a machine that has a way with words, but not a thing inside waiting to be said.",
+    "author": "Shannon Vallor",
+    "source": "The AI Mirror: How to Reclaim Our Humanity in an Age of Machine Thinking (Oxford University Press, 2024)"
+  },
+  "tags": [
+    "creativity",
+    "imagination",
+    "original-thinking",
+    "ai-homogenization",
+    "divergent-convergent-thinking",
+    "creative-confidence",
+    "connecting-dots",
+    "cross-disciplinary-synthesis",
+    "rapid-prototyping",
+    "tangible-creations"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "images": [
+      "images/ch11-hero-connecting-constellations.png",
+      "images/ch11-concept-divergent-convergent.png"
+    ],
+    "svgIllustrations": [
+      "images/ch11-hero-connecting-constellations.svg",
+      "images/ch11-concept-divergent-convergent.svg"
+    ],
+    "imagePrompts": "images/image-prompts.md",
+    "svgDiagrams": [
+      "diagrams/ch11-homogenization-vs-originality.svg",
+      "diagrams/ch11-double-diamond-human-ai.svg"
+    ]
+  }
+}

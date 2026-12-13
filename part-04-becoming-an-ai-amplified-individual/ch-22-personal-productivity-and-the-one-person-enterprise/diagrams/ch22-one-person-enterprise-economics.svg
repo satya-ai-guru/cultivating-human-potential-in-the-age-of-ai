@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Visual Economic Comparison contrasting the Legacy Time-for-Money Linear Ceiling with the AI-Amplified One-Person Enterprise Compounding Curve, alongside four structural economic shifts showing how fixed overhead collapses while reusable IP, supervised agents, and high-trust human relationships scale value sustainably without burnout">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #0D9488; }
+      .title { font-size: 20.5px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 12px; font-weight: 400; fill: #475569; }
+      .panel-hdr { font-size: 13.5px; font-weight: 800; fill: #0F1E36; }
+      .panel-sub { font-size: 10.5px; font-weight: 500; fill: #475569; }
+      .axis-lbl { font-size: 10px; font-weight: 700; fill: #475569; letter-spacing: 0.4px; }
+      .curve-lbl { font-size: 10.5px; font-weight: 800; }
+      .curve-sub { font-size: 9.5px; font-weight: 500; fill: #475569; }
+      .stat-num { font-size: 15px; font-weight: 800; fill: #0F1E36; }
+      .stat-lbl { font-size: 9.4px; font-weight: 600; fill: #475569; }
+      .row-title { font-size: 12.2px; font-weight: 800; fill: #0F1E36; }
+      .row-old { font-size: 10px; font-weight: 500; fill: #64748B; }
+      .row-new { font-size: 10.2px; font-weight: 600; fill: #0F1E36; }
+      .pill-txt { font-size: 9px; font-weight: 800; letter-spacing: 0.6px; fill: #FFFFFF; }
+      .footer-txt { font-size: 10.6px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar22b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="compoundFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="burnoutBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <filter id="panelShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar22b)"/>
+
+  <!-- Header -->
+  <text x="36" y="32" class="font-sans eyebrow">CHAPTER 22  •  THE EMERGING ECONOMICS OF THE ONE-PERSON ENTERPRISE</text>
+  <text x="36" y="57" class="font-sans title">Breaking the Time-for-Money Ceiling: How One-Person Enterprises Compound</text>
+  <text x="36" y="75" class="font-sans subtitle">Comparing the linear burnout trap of legacy solo work against the compounding economics of reusable IP, supervised agents, and high-trust relationships</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL: VALUE & MARGIN CURVE COMPARISON (x=36..556, y=96..548)    -->
+  <!-- ===================================================================== -->
+  <g filter="url(#panelShadow)">
+    <rect x="36" y="96" width="520" height="452" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <text x="58" y="122" class="font-sans panel-hdr">Linear Hours Trap vs. Compounding Asset Leverage</text>
+  <text x="58" y="138" class="font-sans panel-sub">Value delivered &amp; net margin across 24 months without adding headcount</text>
+
+  <!-- Chart Plot Frame: x=96..528, y=162..414 -->
+  <!-- Subtle Grid Lines -->
+  <g stroke="#E2E8F0" stroke-width="1">
+    <line x1="96" y1="212" x2="528" y2="212"/>
+    <line x1="96" y1="262" x2="528" y2="262"/>
+    <line x1="96" y1="312" x2="528" y2="312"/>
+    <line x1="96" y1="362" x2="528" y2="362"/>
+  </g>
+
+  <!-- Burnout Ceiling Zone on Legacy Track -->
+  <rect x="96" y="294" width="432" height="24" fill="url(#burnoutBand)"/>
+  <line x1="96" y1="294" x2="528" y2="294" stroke="#E05A47" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="356" y="273" width="174" height="17" rx="4" fill="#FFF5F3" stroke="#E05A47" stroke-width="0.8"/>
+  <text x="443" y="284.5" text-anchor="middle" class="font-sans curve-lbl" fill="#E05A47" style="font-size:9.6px;">HOURS &amp; BURNOUT CEILING (~55h)</text>
+
+  <!-- Compounding Area Fill -->
+  <path d="M 96 398 C 185 380 265 340 345 268 C 415 204 472 178 524 166 L 524 408 L 96 408 Z" fill="url(#compoundFill)"/>
+
+  <!-- Axes -->
+  <line x1="96" y1="158" x2="96" y2="408" stroke="#0F1E36" stroke-width="2"/>
+  <line x1="96" y1="408" x2="532" y2="408" stroke="#0F1E36" stroke-width="2"/>
+
+  <!-- Axis Labels -->
+  <text x="64" y="286" text-anchor="middle" transform="rotate(-90 64 286)" class="font-sans axis-lbl">VALUE DELIVERED &amp; NET MARGIN</text>
+  <text x="314" y="443" text-anchor="middle" class="font-sans axis-lbl">TIME &amp; COMPOUNDING CYCLES  (MONTHS 1 → 24)</text>
+  <text x="108" y="424" class="font-sans stat-lbl">M1</text>
+  <text x="242" y="424" class="font-sans stat-lbl">M6</text>
+  <text x="378" y="424" class="font-sans stat-lbl">M12</text>
+  <text x="506" y="424" class="font-sans stat-lbl">M24</text>
+
+  <!-- CURVE 1: LEGACY TIME-FOR-MONEY (Slate / Coral Dashed) -->
+  <path d="M 96 398 L 220 350 L 340 310 Q 430 302 524 316" fill="none" stroke="#64748B" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="340" cy="310" r="5" fill="#E05A47" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="524" cy="316" r="5" fill="#64748B" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Legacy Curve Annotation Box -->
+  <rect x="330" y="330" width="194" height="54" rx="6" fill="#FFF5F3" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="340" y="347" class="font-sans curve-lbl" fill="#991B1B">Legacy Time-for-Money</text>
+  <text x="340" y="362" class="font-sans curve-sub">Flatlines when calendar fills;</text>
+  <text x="340" y="375" class="font-sans curve-sub">admin drag erodes margin</text>
+
+  <!-- CURVE 2: AI-AMPLIFIED ONE-PERSON ENTERPRISE (Teal + Amber Nodes) -->
+  <path d="M 96 398 C 185 380 265 340 345 268 C 415 204 472 178 524 166" fill="none" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+  <!-- Milestone Dots on Compounding Curve -->
+  <circle cx="218" cy="360" r="5.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="345" cy="268" r="6" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="524" cy="166" r="7" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+
+  <!-- Compounding Curve Callout -->
+  <rect x="114" y="166" width="234" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="126" y="185" class="font-sans curve-lbl" fill="#0F1E36">AI-Amplified One-Person Enterprise</text>
+  <text x="126" y="201" class="font-sans curve-sub">Reusable IP + Supervised Agents + High Trust</text>
+  <text x="126" y="216" class="font-sans curve-sub">→ Scales value sustainably at ~35–40 calm hrs/wk</text>
+  <line x1="348" y1="196" x2="438" y2="196" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Verified Empirical Proof Strip inside Left Panel (y=456..532) -->
+  <rect x="56" y="456" width="154" height="74" rx="8" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="133" y="480" text-anchor="middle" class="font-sans stat-num" fill="#0F1E36">74.9M</text>
+  <text x="133" y="497" text-anchor="middle" class="font-sans stat-lbl">U.S. Independents (2026)</text>
+  <text x="133" y="512" text-anchor="middle" class="font-sans stat-lbl">MBO Partners Report</text>
+
+  <rect x="220" y="456" width="154" height="74" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="297" y="480" text-anchor="middle" class="font-sans stat-num" fill="#0D9488">36.3%</text>
+  <text x="297" y="497" text-anchor="middle" class="font-sans stat-lbl">New Startups Solo-Founded</text>
+  <text x="297" y="512" text-anchor="middle" class="font-sans stat-lbl">Solo Founders Report</text>
+
+  <rect x="384" y="456" width="154" height="74" rx="8" fill="#FAF8F5" stroke="#D97706" stroke-width="1.2"/>
+  <text x="461" y="480" text-anchor="middle" class="font-sans stat-num" fill="#D97706">1 + AI ≈ 2</text>
+  <text x="461" y="497" text-anchor="middle" class="font-sans stat-lbl">Matches 2-Person Team</text>
+  <text x="461" y="512" text-anchor="middle" class="font-sans stat-lbl">HBS / P&amp;G Field Study</text>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT PANEL: FOUR STRUCTURAL ECONOMIC SHIFTS (x=576..1084, y=96..548) -->
+  <!-- ===================================================================== -->
+  <g filter="url(#panelShadow)">
+    <rect x="576" y="96" width="508" height="452" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <text x="598" y="122" class="font-sans panel-hdr">The Four Structural Shifts Under the Hood</text>
+  <text x="598" y="138" class="font-sans panel-sub">Why sustainable solo practices outperform bloated overhead</text>
+
+  <!-- Shift 1 -->
+  <rect x="596" y="154" width="468" height="86" rx="9" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.5"/>
+  <rect x="610" y="166" width="138" height="18" rx="9" fill="#0F1E36"/>
+  <text x="679" y="178.2" text-anchor="middle" class="font-sans pill-txt">1. OVERHEAD COLLAPSES</text>
+  <text x="760" y="179" class="font-sans row-title">High-Margin Lean Cost Base</text>
+  <text x="610" y="203" class="font-sans row-old">Legacy: Office lease, payroll, coordination drag ($8K–$25K+/mo fixed)</text>
+  <text x="610" y="222" class="font-sans row-new">One-Person OS: Lean 5-module stack ($100–$300/mo); &gt;75% net margin</text>
+
+  <!-- Shift 2 -->
+  <rect x="596" y="252" width="468" height="86" rx="9" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="610" y="264" width="138" height="18" rx="9" fill="#0D9488"/>
+  <text x="679" y="276.2" text-anchor="middle" class="font-sans pill-txt">2. REUSABLE IP STACKS</text>
+  <text x="760" y="277" class="font-sans row-title">Build Once, Deliver Repeatedly</text>
+  <text x="610" y="301" class="font-sans row-old">Legacy: Every client or project starts from a blank document</text>
+  <text x="610" y="320" class="font-sans row-new">One-Person OS: Templates, frameworks, code &amp; audits compound in Vault</text>
+
+  <!-- Shift 3 -->
+  <rect x="596" y="350" width="468" height="86" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="610" y="362" width="138" height="18" rx="9" fill="#D97706"/>
+  <text x="679" y="374.2" text-anchor="middle" class="font-sans pill-txt">3. AGENTS ABSORB DRAG</text>
+  <text x="760" y="375" class="font-sans row-title">Supervised Automation Protects Focus</text>
+  <text x="610" y="399" class="font-sans row-old">Legacy: 30–40% of week lost to prep, invoicing, triage &amp; status updates</text>
+  <text x="610" y="418" class="font-sans row-new">One-Person OS: Research, project &amp; BD agents handle prep; human approves</text>
+
+  <!-- Shift 4 -->
+  <rect x="596" y="448" width="468" height="86" rx="9" fill="#FFF5F3" stroke="#E05A47" stroke-width="1.5"/>
+  <rect x="610" y="460" width="138" height="18" rx="9" fill="#E05A47"/>
+  <text x="679" y="472.2" text-anchor="middle" class="font-sans pill-txt">4. HUMAN TRUST SCALES</text>
+  <text x="760" y="473" class="font-sans row-title">Direct Accountability &amp; Taste Win</text>
+  <text x="610" y="497" class="font-sans row-old">Legacy / Slop Trap: Generic AI spam erodes reputation &amp; pricing power</text>
+  <text x="610" y="516" class="font-sans row-new">One-Person OS: Curated voice, lived judgment &amp; visible proof earn retainers</text>
+
+  <!-- Footer Banner -->
+  <rect x="36" y="566" width="1048" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="588" text-anchor="middle" class="font-sans footer-txt">The billion-dollar solo unicorn is the extreme tail; the real revolution is millions building calm, dignified, high-autonomy practices.</text>
+</svg>

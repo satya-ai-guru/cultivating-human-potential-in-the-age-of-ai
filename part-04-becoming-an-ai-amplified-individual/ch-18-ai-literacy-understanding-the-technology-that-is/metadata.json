@@ -1,0 +1,75 @@
+{
+  "chapterNumber": 18,
+  "partNumber": 4,
+  "partTitle": "Becoming an AI-Amplified Individual",
+  "slug": "ch-18-ai-literacy-understanding-the-technology-that-is",
+  "title": "AI Literacy: Understanding the Technology That Is Changing Everything",
+  "subtitle": "Turning the AI black box into a transparent glass workshop—mastering how LLMs, RAG, workflows, agents, model trade-offs, and data privacy red lines actually work without needing a computer-science degree",
+  "status": "complete",
+  "wordCount": 2713,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do you look past buzzwords and black-box hype to understand how modern AI systems actually work, choose the right architecture and model tier for each task, enforce strict data-privacy boundaries, and pair machine capability with irreplaceable human judgment?",
+  "capabilityStackLayers": [
+    "Level 2: AI Orchestration (Amplify & Create)",
+    "Level 1: Learning & Execution (Learn & Deliver)",
+    "Level 4: Human Judgment (Evaluate & Decide)"
+  ],
+  "flywheelStages": [
+    "1. Learn",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "outlineTopics": [
+    "How large language models work conceptually.",
+    "Generative AI versus traditional automation.",
+    "Multimodal AI, AI agents, and agentic workflows.",
+    "Retrieval-augmented generation (RAG).",
+    "AI reasoning and limitations.",
+    "Model selection and trade-offs.",
+    "Data privacy, security, and responsible use.",
+    "Understanding the rapidly evolving AI ecosystem."
+  ],
+  "keyTakeaways": [
+    "Andrej Karpathy's LLM-as-OS metaphor demystifies generative AI without advanced math: model weights act as a probabilistic statistical CPU, the context window acts as finite working memory (RAM), and external databases or APIs act as disk storage and peripherals.",
+    "Stanford HAI's AI Index (2025–2026) shows GPT-3.5-level inference costs fell over 280-fold (Nov 2022–Oct 2024), open-weight models narrowed the gap with closed models from 8% to 1.7%, and documented AI incidents rose 55% (233 to 362)—while McKinsey's State of AI 2026 shows 89% adoption yet only 37% positive EBIT impact.",
+    "Retrieval-Augmented Generation (RAG) grounds models in current external documents, but Stanford RegLab & HAI (Journal of Empirical Legal Studies, 2025) proved specialized legal RAG tools still hallucinated on 17%–34% of benchmark queries (vs. 69%–88% ungrounded)—confirming RAG reduces but never eliminates the need for human verification.",
+    "Anthropic's Building Effective Agents (Dec 2024) separates predictable predefined Workflows from dynamic autonomous Agents, advising builders to choose the simplest viable tier—often deterministic code, a fast compact model, or precision RAG—before adding agentic complexity.",
+    "Durable AI literacy pairs tiered model routing across the Model Selection Trade-Off Triangle (Speed/Cost vs. Reasoning Depth vs. Context/Privacy) with strict 4-Tier Data Privacy Red-Line governance (Public -> Internal -> Confidential -> Restricted/PII) and Ethan Mollick's Principle 4: 'Assume this is the worst AI you will ever use.'"
+  ],
+  "featuredQuote": {
+    "text": "Principle 4: Assume this is the worst AI you will ever use.",
+    "author": "Ethan Mollick",
+    "source": "Co-Intelligence: Living and Working with AI (Portfolio / Penguin Random House, 2024)"
+  },
+  "tags": [
+    "ai-literacy",
+    "large-language-models",
+    "llm-as-os",
+    "retrieval-augmented-generation",
+    "context-engineering",
+    "workflows-vs-agents",
+    "model-selection",
+    "data-privacy",
+    "responsible-ai",
+    "capability-stack-level-2",
+    "flywheel-stages-1-3"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch18-hero-ai-literacy-lens.png",
+      "images/ch18-concept-model-ecosystem.png",
+      "images/ch18-hero-ai-literacy-lens.svg",
+      "images/ch18-concept-model-ecosystem.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch18-traditional-vs-genai-rag-agents.svg",
+      "diagrams/ch18-model-selection-and-privacy-matrix.svg"
+    ]
+  }
+}

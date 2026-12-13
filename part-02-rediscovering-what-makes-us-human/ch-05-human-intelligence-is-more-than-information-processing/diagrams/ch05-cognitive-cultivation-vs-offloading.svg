@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="coralHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#C84634"/>
+    </linearGradient>
+    <linearGradient id="navyTealHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Outer Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="1072" height="572" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="58" font-size="12" font-weight="700" letter-spacing="2.3" fill="#D97706">CHAPTER 5 · COGNITIVE DYNAMICS</text>
+  <text x="52" y="88" font-size="25" font-weight="800" fill="#0F1E36">The Cognitive Atrophy Loop vs. The Cognitive Cultivation Loop</text>
+  <text x="52" y="110" font-size="13.5" fill="#475569">The exact same AI assistant either drains independent judgment or strengthens human intelligence—depending on who thinks first</text>
+
+  <!-- ==================== LEFT PANEL: COGNITIVE ATROPHY LOOP ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="46" y="128" width="496" height="408" rx="14" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <rect x="46" y="128" width="496" height="54" rx="14" fill="url(#coralHeader)"/>
+    <rect x="46" y="166" width="496" height="16" fill="url(#coralHeader)"/>
+    <text x="294" y="149" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FEE2E2">PASSIVE SURRENDER · DIRECT OFFLOADING</text>
+    <text x="294" y="172" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">The Cognitive Atrophy Loop</text>
+  </g>
+
+  <!-- Left Panel 4 Nodes -->
+  <!-- L1: Direct Offloading -->
+  <rect x="66" y="200" width="204" height="84" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <text x="168" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#991B1B">1. Direct Offloading</text>
+  <text x="168" y="242" text-anchor="middle" font-size="11.5" fill="#475569">Prompt for finished answer</text>
+  <text x="168" y="259" text-anchor="middle" font-size="11.5" fill="#475569">before forming own thought</text>
+
+  <!-- L2: Fluency Illusion -->
+  <rect x="318" y="200" width="204" height="84" rx="10" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="420" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#0F1E36">2. Fluency Illusion</text>
+  <text x="420" y="242" text-anchor="middle" font-size="11.5" fill="#475569">Polished prose mimics mastery</text>
+  <text x="420" y="259" text-anchor="middle" font-size="11.5" fill="#475569">with zero cognitive friction</text>
+
+  <!-- L3: Neural & Effort Drop -->
+  <rect x="318" y="352" width="204" height="84" rx="10" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="420" y="374" text-anchor="middle" font-size="13" font-weight="800" fill="#0F1E36">3. Neural &amp; Effort Drop</text>
+  <text x="420" y="394" text-anchor="middle" font-size="11" fill="#475569">Up to 55% lower EEG coupling;</text>
+  <text x="420" y="411" text-anchor="middle" font-size="11" fill="#475569">critical effort falls (β = −0.69)</text>
+
+  <!-- L4: Skill Decay & Dependency -->
+  <rect x="66" y="352" width="204" height="84" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <text x="168" y="374" text-anchor="middle" font-size="13" font-weight="800" fill="#991B1B">4. Skill Decay</text>
+  <text x="168" y="394" text-anchor="middle" font-size="11" fill="#475569">83% can't quote own essay;</text>
+  <text x="168" y="411" text-anchor="middle" font-size="11" fill="#475569">gives up faster without AI</text>
+
+  <!-- Left Panel Cycle Arrows -->
+  <line x1="272" y1="242" x2="310" y2="242" stroke="#E05A47" stroke-width="2.4" marker-end="url(#arrowCoral)"/>
+  <line x1="420" y1="286" x2="420" y2="344" stroke="#E05A47" stroke-width="2.4" marker-end="url(#arrowCoral)"/>
+  <line x1="316" y1="394" x2="278" y2="394" stroke="#E05A47" stroke-width="2.4" marker-end="url(#arrowCoral)"/>
+  <line x1="168" y1="350" x2="168" y2="292" stroke="#E05A47" stroke-width="2.4" marker-end="url(#arrowCoral)"/>
+
+  <!-- Left Center Pill -->
+  <rect x="210" y="300" width="168" height="36" rx="18" fill="#FEE2E2" stroke="#E05A47" stroke-width="1.4"/>
+  <text x="294" y="316" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#991B1B">COGNITIVE DEBT</text>
+  <text x="294" y="330" text-anchor="middle" font-size="10" fill="#B91C1C">Silent erosion of self-trust</text>
+
+  <!-- Left Outcome Footer Banner -->
+  <rect x="66" y="454" width="456" height="64" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <text x="294" y="476" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="0.6" fill="#991B1B">OUTCOME: BORROWED FLUENCY, FRAGILE MIND</text>
+  <text x="294" y="495" text-anchor="middle" font-size="11.5" fill="#475569">Breaks down in live interviews, novel crises &amp; ambiguous human rooms</text>
+  <text x="294" y="510" text-anchor="middle" font-size="10.5" font-weight="600" fill="#B91C1C">Gerlich (2025): r = −0.75 AI reliance vs. critical thinking</text>
+
+  <!-- ==================== CENTER DIVIDER ==================== -->
+  <line x1="560" y1="152" x2="560" y2="514" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <circle cx="560" cy="318" r="20" fill="#0F1E36" stroke="#D97706" stroke-width="2.2"/>
+  <text x="560" y="323" text-anchor="middle" font-size="13" font-weight="800" fill="#FBBF24">VS</text>
+
+  <!-- ==================== RIGHT PANEL: COGNITIVE CULTIVATION LOOP ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="578" y="128" width="496" height="408" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="578" y="128" width="496" height="54" rx="14" fill="url(#navyTealHeader)"/>
+    <rect x="578" y="166" width="496" height="16" fill="url(#navyTealHeader)"/>
+    <text x="826" y="149" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#CCFBF1">ACTIVE DISCIPLINE · THINK FIRST, PROMPT SECOND</text>
+    <text x="826" y="172" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">The Cognitive Cultivation Loop</text>
+  </g>
+
+  <!-- Right Panel 4 Nodes -->
+  <!-- R1: Think First -->
+  <rect x="598" y="200" width="204" height="84" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="700" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#92400E">1. Think First</text>
+  <text x="700" y="242" text-anchor="middle" font-size="11" fill="#475569">Form your own hypothesis,</text>
+  <text x="700" y="259" text-anchor="middle" font-size="11" fill="#475569">sketch &amp; questions before AI</text>
+
+  <!-- R2: AI Sparring -->
+  <rect x="850" y="200" width="204" height="84" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="952" y="222" text-anchor="middle" font-size="13" font-weight="800" fill="#0F766E">2. AI Sparring</text>
+  <text x="952" y="242" text-anchor="middle" font-size="11" fill="#475569">Use AI to stress-test logic,</text>
+  <text x="952" y="259" text-anchor="middle" font-size="11" fill="#475569">blind spots &amp; counterviews</text>
+
+  <!-- R3: Embodied Synthesis -->
+  <rect x="850" y="352" width="204" height="84" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="952" y="374" text-anchor="middle" font-size="13" font-weight="800" fill="#0F766E">3. Lived Synthesis</text>
+  <text x="952" y="394" text-anchor="middle" font-size="11" fill="#475569">Weigh human emotion, context</text>
+  <text x="952" y="411" text-anchor="middle" font-size="11" fill="#475569">&amp; real-world trade-offs</text>
+
+  <!-- R4: Compounding Wisdom -->
+  <rect x="598" y="352" width="204" height="84" rx="10" fill="#0F1E36" stroke="#D97706" stroke-width="1.8"/>
+  <text x="700" y="374" text-anchor="middle" font-size="13" font-weight="800" fill="#FBBF24">4. Compounding Wisdom</text>
+  <text x="700" y="394" text-anchor="middle" font-size="11" fill="#E2E8F0">Stronger tacit intuition, taste</text>
+  <text x="700" y="411" text-anchor="middle" font-size="11" fill="#E2E8F0">&amp; self-trust in judgment</text>
+
+  <!-- Right Panel Cycle Arrows -->
+  <line x1="804" y1="242" x2="842" y2="242" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arrowTeal)"/>
+  <line x1="952" y1="286" x2="952" y2="344" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arrowTeal)"/>
+  <line x1="848" y1="394" x2="810" y2="394" stroke="#D97706" stroke-width="2.4" marker-end="url(#arrowAmber)"/>
+  <line x1="700" y1="350" x2="700" y2="292" stroke="#D97706" stroke-width="2.4" marker-end="url(#arrowAmber)"/>
+
+  <!-- Right Center Pill -->
+  <rect x="742" y="300" width="168" height="36" rx="18" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="826" y="316" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#115E59">COGNITIVE EQUITY</text>
+  <text x="826" y="330" text-anchor="middle" font-size="10" fill="#0F766E">Compounds across a career</text>
+
+  <!-- Right Outcome Footer Banner -->
+  <rect x="598" y="454" width="456" height="64" rx="10" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.3"/>
+  <text x="826" y="476" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="0.6" fill="#0F766E">OUTCOME: OWNED UNDERSTANDING &amp; HUMAN ADVANTAGE</text>
+  <text x="826" y="495" text-anchor="middle" font-size="11.5" fill="#475569">Anchors Stack Levels 1, 3 &amp; 4 and Flywheel Stages 1–2 (Learn &amp; Think)</text>
+  <text x="826" y="510" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F1E36">Lee et al. (CHI 2025): Self-confidence in own judgment drives critical rigor</text>
+
+  <!-- Footer -->
+  <text x="560" y="572" text-anchor="middle" font-size="12.5" font-style="italic" fill="#475569">Empirical basis: MIT Media Lab (2025), CMU/Oxford/MIT/UCLA (COLM 2026), Microsoft Research &amp; CMU (CHI 2025), and Gerlich (2025).</text>
+</svg>

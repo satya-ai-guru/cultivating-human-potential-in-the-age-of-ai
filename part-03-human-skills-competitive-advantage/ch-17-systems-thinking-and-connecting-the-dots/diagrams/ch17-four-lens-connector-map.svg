@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Systems Generalist's 4-Lens Integration Map connecting Technology, Business Economics, Human Experience, and Operational Reliability around a central Systems Generalist Connector hub via Reinforcing and Balancing Feedback Loops">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .lens-badge { font-size: 10px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .lens-title { font-size: 15px; font-weight: 800; fill: #0F1E36; }
+      .lens-item { font-size: 11px; font-weight: 500; fill: #334155; }
+      .lens-q { font-size: 10.6px; font-weight: 700; font-style: italic; }
+      .hub-eyebrow { font-size: 9.5px; font-weight: 800; letter-spacing: 1.3px; fill: #FDE68A; }
+      .hub-title { font-size: 15.5px; font-weight: 800; fill: #FFFFFF; }
+      .hub-sub { font-size: 10.5px; font-weight: 500; fill: #CBD5E1; }
+      .loop-pill { font-size: 10px; font-weight: 800; }
+      .legend-head { font-size: 11.2px; font-weight: 800; fill: #0F1E36; }
+      .legend-body { font-size: 10.4px; font-weight: 500; fill: #475569; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar17b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <radialGradient id="hubHalo17" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0D9488" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="cardShadow17b" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0D9488"/>
+    </marker>
+
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#D97706"/>
+    </marker>
+
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#E05A47"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar17b)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 17  •  CROSS-DOMAIN SYNTHESIS &amp; CAPABILITY STACK LEVEL 3</text>
+  <text x="40" y="61" class="font-sans title">The Systems Generalist's 4-Lens Integration Map</text>
+  <text x="40" y="81" class="font-sans subtitle">Connecting specialists across Technology, Business, Human Experience, and Operations via Reinforcing (+R) &amp; Balancing (B) Loops</text>
+
+  <!-- Main Workspace Frame -->
+  <rect x="40" y="96" width="1040" height="456" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow17b)"/>
+
+  <!-- Subtle Orbital Halo Behind Center Hub -->
+  <circle cx="560" cy="306" r="144" fill="url(#hubHalo17)"/>
+  <circle cx="560" cy="306" r="126" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5 6"/>
+
+  <!-- ================================================================ -->
+  <!-- FEEDBACK LOOP ARROWS CONNECTING ALL FOUR LENSES                  -->
+  <!-- ================================================================ -->
+  <!-- Top Horizontal Arrow: Technology -> Business (+R Value Loop) -->
+  <path d="M 386 154 Q 560 124 726 154" fill="none" stroke="#0D9488" stroke-width="2.6" marker-end="url(#arrowTeal)"/>
+  <rect x="466" y="121" width="188" height="22" rx="11" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="560" y="135.5" text-anchor="middle" class="font-sans loop-pill" style="fill:#0F766E;">+R  Capability → Value Capture</text>
+
+  <!-- Right Vertical Arrow: Business -> Operations (B Incentive/Cost Guardrail) -->
+  <path d="M 964 268 Q 992 306 964 342" fill="none" stroke="#E05A47" stroke-width="2.6" marker-end="url(#arrowCoral)"/>
+  <rect x="920" y="294" width="144" height="22" rx="11" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="992" y="308.5" text-anchor="middle" class="font-sans loop-pill" style="fill:#B91C1C;">B  Margin vs. SLA Limit</text>
+
+  <!-- Bottom Horizontal Arrow: Operations -> Human (+R Trust & Reliability Loop) -->
+  <path d="M 734 456 Q 560 486 394 456" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#arrowAmber)"/>
+  <rect x="454" y="466" width="212" height="22" rx="11" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="560" y="480.5" text-anchor="middle" class="font-sans loop-pill" style="fill:#92400E;">+R  Reliability → Customer Trust</text>
+
+  <!-- Left Vertical Arrow: Human -> Technology (B Reality/Adoption Check) -->
+  <path d="M 156 346 Q 128 306 156 272" fill="none" stroke="#E05A47" stroke-width="2.6" marker-end="url(#arrowCoral)"/>
+  <rect x="56" y="294" width="146" height="22" rx="11" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="129" y="308.5" text-anchor="middle" class="font-sans loop-pill" style="fill:#B91C1C;">B  Usability Reality Check</text>
+
+  <!-- Four Diagonal Spokes Connecting Hub to Each Lens -->
+  <g stroke="#0F1E36" stroke-width="2" stroke-dasharray="4 4" opacity="0.45">
+    <line x1="466" y1="262" x2="386" y2="226"/>
+    <line x1="654" y1="262" x2="734" y2="226"/>
+    <line x1="466" y1="350" x2="386" y2="386"/>
+    <line x1="654" y1="350" x2="734" y2="386"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- LENS 1 (TOP-LEFT): TECHNOLOGY LENS                               -->
+  <!-- ================================================================ -->
+  <g transform="translate(64, 114)" filter="url(#cardShadow17b)">
+    <rect x="0" y="0" width="322" height="150" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <path d="M 0 10 A 10 10 0 0 1 10 0 L 312 0 A 10 10 0 0 1 322 10 L 322 30 L 0 30 Z" fill="#0F1E36"/>
+    <text x="16" y="19" class="font-sans lens-badge">LENS 1  •  TECHNOLOGY &amp; ARCHITECTURE</text>
+    <text x="16" y="53" class="font-sans lens-title">Models, Data &amp; Dependencies</text>
+    <text x="16" y="74" class="font-sans lens-item">• AI capabilities, context pipelines &amp; API contracts</text>
+    <text x="16" y="92" class="font-sans lens-item">• Upstream data drift &amp; hidden coupling risks</text>
+    <text x="16" y="110" class="font-sans lens-item">• Technical debt vs. modular adaptability</text>
+    <text x="16" y="135" class="font-sans lens-q" style="fill:#0F1E36;">Asks: "What breaks upstream if we change this?"</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- LENS 2 (TOP-RIGHT): BUSINESS ECONOMICS LENS                      -->
+  <!-- ================================================================ -->
+  <g transform="translate(734, 114)" filter="url(#cardShadow17b)">
+    <rect x="0" y="0" width="322" height="150" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <path d="M 0 10 A 10 10 0 0 1 10 0 L 312 0 A 10 10 0 0 1 322 10 L 322 30 L 0 30 Z" fill="#D97706"/>
+    <text x="16" y="19" class="font-sans lens-badge">LENS 2  •  BUSINESS ECONOMICS</text>
+    <text x="16" y="53" class="font-sans lens-title">Incentives, Value &amp; Outcomes</text>
+    <text x="16" y="74" class="font-sans lens-item">• Unit economics, token costs &amp; real EBIT lift</text>
+    <text x="16" y="92" class="font-sans lens-item">• Perverse KPIs &amp; cross-team reward conflicts</text>
+    <text x="16" y="110" class="font-sans lens-item">• End-to-end outcome vs. local task vanity</text>
+    <text x="16" y="135" class="font-sans lens-q" style="fill:#92400E;">Asks: "Does this actually move real value?"</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- LENS 3 (BOTTOM-LEFT): HUMAN EXPERIENCE LENS                      -->
+  <!-- ================================================================ -->
+  <g transform="translate(64, 348)" filter="url(#cardShadow17b)">
+    <rect x="0" y="0" width="322" height="150" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <path d="M 0 10 A 10 10 0 0 1 10 0 L 312 0 A 10 10 0 0 1 322 10 L 322 30 L 0 30 Z" fill="#E05A47"/>
+    <text x="16" y="19" class="font-sans lens-badge">LENS 3  •  HUMAN EXPERIENCE</text>
+    <text x="16" y="53" class="font-sans lens-title">Trust, Adoption &amp; Cognitive Load</text>
+    <text x="16" y="74" class="font-sans lens-item">• User friction, psychological safety &amp; dignity</text>
+    <text x="16" y="92" class="font-sans lens-item">• Unintended behavioral workarounds &amp; fatigue</text>
+    <text x="16" y="110" class="font-sans lens-item">• Fairness, transparency &amp; ethical boundaries</text>
+    <text x="16" y="135" class="font-sans lens-q" style="fill:#B91C1C;">Asks: "How will real people adapt or resist?"</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- LENS 4 (BOTTOM-RIGHT): OPERATIONAL RELIABILITY LENS              -->
+  <!-- ================================================================ -->
+  <g transform="translate(734, 348)" filter="url(#cardShadow17b)">
+    <rect x="0" y="0" width="322" height="150" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M 0 10 A 10 10 0 0 1 10 0 L 312 0 A 10 10 0 0 1 322 10 L 322 30 L 0 30 Z" fill="#0D9488"/>
+    <text x="16" y="19" class="font-sans lens-badge">LENS 4  •  OPERATIONAL RELIABILITY</text>
+    <text x="16" y="53" class="font-sans lens-title">Processes, Handoffs &amp; Resilience</text>
+    <text x="16" y="74" class="font-sans lens-item">• End-to-end workflows, queues &amp; escalation paths</text>
+    <text x="16" y="92" class="font-sans lens-item">• SRE guardrails: error budgets &amp; circuit breakers</text>
+    <text x="16" y="110" class="font-sans lens-item">• Incident telemetry, recovery &amp; blameless reviews</text>
+    <text x="16" y="135" class="font-sans lens-q" style="fill:#0F766E;">Asks: "What fails at 2 a.m. under 10x load?"</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- CENTRAL HUB: THE SYSTEMS GENERALIST / CONNECTOR                  -->
+  <!-- ================================================================ -->
+  <g transform="translate(560, 306)" filter="url(#cardShadow17b)">
+    <circle cx="0" cy="0" r="102" fill="#0F1E36" stroke="#D97706" stroke-width="4"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <text x="0" y="-42" text-anchor="middle" class="font-sans hub-eyebrow">THE CONNECTOR</text>
+    <text x="0" y="-17" text-anchor="middle" class="font-sans hub-title">THE SYSTEMS</text>
+    <text x="0" y="4" text-anchor="middle" class="font-sans hub-title">GENERALIST</text>
+    <line x1="-54" y1="16" x2="54" y2="16" stroke="#D97706" stroke-width="1.5"/>
+    <text x="0" y="34" text-anchor="middle" class="font-sans hub-sub">Connects specialists</text>
+    <text x="0" y="50" text-anchor="middle" class="font-sans hub-sub">Spots hidden trade-offs</text>
+    <text x="0" y="66" text-anchor="middle" class="font-sans hub-sub">Aligns shared outcomes</text>
+  </g>
+
+  <!-- Bottom Inside Legend Strip (y=508..542) -->
+  <rect x="64" y="508" width="992" height="32" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="84" cy="524" r="6" fill="#0D9488"/>
+  <text x="98" y="528" class="font-sans legend-head">Reinforcing Loop (+R):</text>
+  <text x="228" y="528" class="font-sans legend-body">Amplifies growth or failure exponentially</text>
+
+  <circle cx="484" cy="524" r="6" fill="#E05A47"/>
+  <text x="498" y="528" class="font-sans legend-head">Balancing Loop (B):</text>
+  <text x="612" y="528" class="font-sans legend-body">Stabilizes system via limits &amp; guardrails</text>
+
+  <circle cx="848" cy="524" r="6" fill="#D97706"/>
+  <text x="862" y="528" class="font-sans legend-head">Range Edge:</text>
+  <text x="938" y="528" class="font-sans legend-body">Integrates silos</text>
+
+  <!-- Footer Banner -->
+  <rect x="40" y="566" width="1040" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="588" text-anchor="middle" class="font-sans footer-txt">DAVID EPSTEIN (RANGE) + ENTERPRISE SRE LENS:  Specialists optimize parts; systems generalists connect the whole.</text>
+</svg>

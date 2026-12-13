@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <linearGradient id="sparkCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B365A"/>
+    </linearGradient>
+    <linearGradient id="shipCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 Z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0,1 L 10,5 L 0,9 Z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Editorial Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgCream)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="48" y="52" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#D97706">CHAPTER 11 · HUMAN + AI CREATIVE ARCHITECTURE</text>
+  <text x="48" y="82" font-size="25" font-weight="800" fill="#0F1E36">The Human + AI Creative Double Diamond</text>
+  <text x="48" y="104" font-size="13" fill="#475569">Alternating divergent exploration and convergent judgment (Guilford) with low-stakes prototyping (Kelley)</text>
+
+  <!-- Phase Top Banner Pills -->
+  <rect x="218" y="122" width="320" height="28" rx="14" fill="#0D9488" fill-opacity="0.13" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="378" y="140" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.1" fill="#0F766E">DIAMOND 1 · EXPLORE &amp; FRAME</text>
+
+  <rect x="582" y="122" width="320" height="28" rx="14" fill="#D97706" fill-opacity="0.14" stroke="#D97706" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="742" y="140" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.1" fill="#B45309">DIAMOND 2 · PROTOTYPE &amp; SHIP</text>
+
+  <!-- ================= VISUAL DOUBLE DIAMOND BAND (y=164..346, center y=255) ================= -->
+
+  <!-- Center Horizontal Reference Axis -->
+  <line x1="184" y1="255" x2="936" y2="255" stroke="#0F1E36" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="4 5"/>
+
+  <!-- STAGE 1: HUMAN PROBLEM SPARK (Left Anchor) -->
+  <g filter="url(#cardShadow)">
+    <rect x="46" y="201" width="140" height="108" rx="12" fill="url(#sparkCard)" stroke="#D97706" stroke-width="2"/>
+    <circle cx="116" cy="227" r="13" fill="#D97706"/>
+    <polygon points="116,217 119,224 126,227 119,230 116,237 113,230 106,227 113,224" fill="#FEF3C7"/>
+    <text x="116" y="261" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#FBBF24">STAGE 1</text>
+    <text x="116" y="279" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">Human Spark</text>
+    <text x="116" y="296" text-anchor="middle" font-size="10.5" fill="#CBD5E1">Level 5 Vision</text>
+  </g>
+  <line x1="186" y1="255" x2="208" y2="255" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- DIAMOND 1: DIVERGE (AI) & CONVERGE (HUMAN) -->
+  <g>
+    <!-- Left Divergent Half (Teal) -->
+    <polygon points="214,255 378,166 378,344" fill="#0D9488" fill-opacity="0.16" stroke="#0D9488" stroke-width="2"/>
+    <!-- Right Convergent Half (Navy) -->
+    <polygon points="378,166 542,255 378,344" fill="#0F1E36" fill-opacity="0.09" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Internal Divergent Rays -->
+    <g stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.55">
+      <line x1="226" y1="255" x2="368" y2="188"/>
+      <line x1="226" y1="255" x2="368" y2="222"/>
+      <line x1="226" y1="255" x2="368" y2="288"/>
+      <line x1="226" y1="255" x2="368" y2="322"/>
+    </g>
+    <!-- Internal Convergent Rays -->
+    <g stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.45">
+      <line x1="388" y1="196" x2="530" y2="255"/>
+      <line x1="388" y1="230" x2="530" y2="255"/>
+      <line x1="388" y1="280" x2="530" y2="255"/>
+      <line x1="388" y1="314" x2="530" y2="255"/>
+    </g>
+    <!-- Clean Pill Labels Inside Diamond 1 -->
+    <rect x="256" y="236" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="311" y="252" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F766E">DIVERGE</text>
+    <text x="311" y="266" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">AI Search Space</text>
+
+    <rect x="390" y="236" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.5"/>
+    <text x="445" y="252" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F1E36">CONVERGE</text>
+    <text x="445" y="266" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">Human Taste</text>
+  </g>
+
+  <!-- DIAMOND 2: DIVERGE (PROTOTYPES) & CONVERGE (SHIP) -->
+  <g>
+    <!-- Left Divergent Half (Coral) -->
+    <polygon points="560,255 742,166 742,344" fill="#E05A47" fill-opacity="0.14" stroke="#E05A47" stroke-width="2"/>
+    <!-- Right Convergent Half (Amber) -->
+    <polygon points="742,166 906,255 742,344" fill="#D97706" fill-opacity="0.16" stroke="#D97706" stroke-width="2"/>
+    <!-- Internal Prototype Branches -->
+    <g stroke="#E05A47" stroke-width="1.5" stroke-opacity="0.55">
+      <line x1="590" y1="255" x2="732" y2="188"/>
+      <line x1="590" y1="255" x2="732" y2="222"/>
+      <line x1="590" y1="255" x2="732" y2="288"/>
+      <line x1="590" y1="255" x2="732" y2="322"/>
+    </g>
+    <!-- Internal Sculpting Rays -->
+    <g stroke="#D97706" stroke-width="1.6" stroke-opacity="0.6">
+      <line x1="752" y1="196" x2="894" y2="255"/>
+      <line x1="752" y1="230" x2="894" y2="255"/>
+      <line x1="752" y1="280" x2="894" y2="255"/>
+      <line x1="752" y1="314" x2="894" y2="255"/>
+    </g>
+    <!-- Clean Pill Labels Inside Diamond 2 -->
+    <rect x="620" y="236" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.5"/>
+    <text x="675" y="252" text-anchor="middle" font-size="10.5" font-weight="800" fill="#C84635">DIVERGE</text>
+    <text x="675" y="266" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">Rapid Tests</text>
+
+    <rect x="754" y="236" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <text x="809" y="252" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B45309">CONVERGE</text>
+    <text x="809" y="266" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">Craft &amp; Sculpt</text>
+  </g>
+
+  <!-- CENTER PINCH NODE: STAGE 3 HUMAN FRAMING (Painted Cleanly Above Both Diamonds) -->
+  <g filter="url(#cardShadow)">
+    <circle cx="560" cy="255" r="34" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+    <text x="560" y="251" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="1" fill="#FBBF24">STAGE 3</text>
+    <text x="560" y="267" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">FRAME</text>
+  </g>
+
+  <line x1="908" y1="255" x2="928" y2="255" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- STAGE 5: TANGIBLE SHIPPED CREATION (Right Apex) -->
+  <g filter="url(#cardShadow)">
+    <rect x="934" y="201" width="140" height="108" rx="12" fill="url(#shipCard)" stroke="#0F1E36" stroke-width="2"/>
+    <circle cx="1004" cy="227" r="13" fill="#0F1E36"/>
+    <polygon points="1004,218 1012,227 1004,236 996,227" fill="#FBBF24"/>
+    <text x="1004" y="261" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#FEF3C7">STAGE 5</text>
+    <text x="1004" y="279" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">Shipped Artifact</text>
+    <text x="1004" y="296" text-anchor="middle" font-size="10.5" fill="#FEF3C7">Visible Proof</text>
+  </g>
+
+  <!-- Vertical Dotted Connector Lines from Stages to Detail Cards -->
+  <g stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 4">
+    <line x1="116" y1="309" x2="116" y2="374"/>
+    <line x1="348" y1="330" x2="348" y2="374"/>
+    <line x1="560" y1="289" x2="560" y2="374"/>
+    <line x1="772" y1="330" x2="772" y2="374"/>
+    <line x1="1004" y1="309" x2="1004" y2="374"/>
+  </g>
+
+  <!-- ================= FIVE DETAILED STAGE CARDS ROW (y=376..518) ================= -->
+  <!-- Card 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="46" y="376" width="194" height="142" rx="11" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.5"/>
+    <rect x="46" y="376" width="194" height="6" rx="3" fill="#0F1E36"/>
+    <text x="60" y="402" font-size="10" font-weight="800" letter-spacing="1" fill="#D97706">01 · HUMAN LED</text>
+    <text x="60" y="422" font-size="13" font-weight="800" fill="#0F1E36">Problem Spark</text>
+    <text x="60" y="444" font-size="11" fill="#475569">Start from lived stakes,</text>
+    <text x="60" y="460" font-size="11" fill="#475569">curiosity, and a real tension</text>
+    <text x="60" y="476" font-size="11" fill="#475569">only you care to solve.</text>
+    <text x="60" y="502" font-size="10" font-weight="700" fill="#0F1E36">Stack: Level 5 Imagination</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="254" y="376" width="194" height="142" rx="11" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="254" y="376" width="194" height="6" rx="3" fill="#0D9488"/>
+    <text x="268" y="402" font-size="10" font-weight="800" letter-spacing="1" fill="#0D9488">02 · DIVERGENT AI</text>
+    <text x="268" y="422" font-size="13" font-weight="800" fill="#0F1E36">Search Expansion</text>
+    <text x="268" y="444" font-size="11" fill="#475569">Push past the first draft:</text>
+    <text x="268" y="460" font-size="11" fill="#475569">collide 25+ unusual fields,</text>
+    <text x="268" y="476" font-size="11" fill="#475569">analogies, and wild angles.</text>
+    <text x="268" y="502" font-size="10" font-weight="700" fill="#0F766E">Stack: Level 2 AI Leverage</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="462" y="376" width="196" height="142" rx="11" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+    <rect x="462" y="376" width="196" height="6" rx="3" fill="#D97706"/>
+    <text x="476" y="402" font-size="10" font-weight="800" letter-spacing="1" fill="#B45309">03 · CONVERGENT HUMAN</text>
+    <text x="476" y="422" font-size="13" font-weight="800" fill="#0F1E36">Taste &amp; Framing</text>
+    <text x="476" y="444" font-size="11" fill="#475569">Cut the 24 generic clichés.</text>
+    <text x="476" y="460" font-size="11" fill="#475569">Commit to 1 distinctive</text>
+    <text x="476" y="476" font-size="11" fill="#475569">angle with sharp constraints.</text>
+    <text x="476" y="502" font-size="10" font-weight="700" fill="#0F1E36">Stack: Levels 3 &amp; 4 Taste</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g filter="url(#cardShadow)">
+    <rect x="672" y="376" width="194" height="142" rx="11" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.5"/>
+    <rect x="672" y="376" width="194" height="6" rx="3" fill="#E05A47"/>
+    <text x="686" y="402" font-size="10" font-weight="800" letter-spacing="1" fill="#C84635">04 · DIVERGENT BUILD</text>
+    <text x="686" y="422" font-size="13" font-weight="800" fill="#0F1E36">Rapid Prototyping</text>
+    <text x="686" y="444" font-size="11" fill="#475569">Build rough v0.1 sketches</text>
+    <text x="686" y="460" font-size="11" fill="#475569">without fear of judgment;</text>
+    <text x="686" y="476" font-size="11" fill="#475569">test early with real humans.</text>
+    <text x="686" y="502" font-size="10" font-weight="700" fill="#C84635">Kelley: Creative Confidence</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g filter="url(#cardShadow)">
+    <rect x="880" y="376" width="194" height="142" rx="11" fill="#0F1E36" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="880" y="376" width="194" height="6" rx="3" fill="#F59E0B"/>
+    <text x="894" y="402" font-size="10" font-weight="800" letter-spacing="1" fill="#FBBF24">05 · CONVERGENT SHIP</text>
+    <text x="894" y="422" font-size="13" font-weight="800" fill="#FFFFFF">Tangible Creation</text>
+    <text x="894" y="444" font-size="11" fill="#E2E8F0">Polish, cut excess, and ship</text>
+    <text x="894" y="460" font-size="11" fill="#E2E8F0">one unmistakable creation</text>
+    <text x="894" y="476" font-size="11" fill="#E2E8F0">that bears your fingerprint.</text>
+    <text x="894" y="502" font-size="10" font-weight="700" fill="#5EEAD4">Flywheel: Build → Demonstrate</text>
+  </g>
+
+  <!-- Bottom Legend & Attribution Strip -->
+  <rect x="46" y="538" width="1028" height="42" rx="10" fill="#0F1E36" fill-opacity="0.05" stroke="#0F1E36" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="70" cy="559" r="5" fill="#0F1E36"/>
+  <text x="82" y="563" font-size="11" font-weight="600" fill="#0F1E36">Human Led (Spark, Taste, Craft)</text>
+
+  <circle cx="310" cy="559" r="5" fill="#0D9488"/>
+  <text x="322" y="563" font-size="11" font-weight="600" fill="#0F766E">AI-Amplified Search</text>
+
+  <circle cx="484" cy="559" r="5" fill="#E05A47"/>
+  <text x="496" y="563" font-size="11" font-weight="600" fill="#C84635">Low-Stakes Prototyping</text>
+
+  <text x="1056" y="563" text-anchor="end" font-size="10.8" font-weight="600" fill="#475569">Grounded in J.P. Guilford (1950/1967) &amp; Kelley (2013)</text>
+</svg>

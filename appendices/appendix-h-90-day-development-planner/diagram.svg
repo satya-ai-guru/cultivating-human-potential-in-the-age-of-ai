@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <linearGradient id="navyBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B3459"/>
+    </linearGradient>
+    <linearGradient id="timelineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#E05A47"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" fill="url(#bgCream)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="1052" height="58" rx="8" fill="url(#navyBar)"/>
+  <text x="56" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.4">
+    THE 90-DAY HUMAN + AI DEVELOPMENT SPRINT PLANNER
+  </text>
+  <text x="56" y="73" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400" fill="#CBD5E1">
+    Three 30-day phases choreographing the Opportunity Flywheel — backed by behavioral science &amp; zero-guilt recovery (Chapters 36–38)
+  </text>
+  <rect x="932" y="42" width="136" height="30" rx="15" fill="#D97706"/>
+  <text x="1000" y="61" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+    APPENDIX H
+  </text>
+
+  <!-- Timeline Track with Day 66 Automaticity Marker -->
+  <rect x="36" y="104" width="1048" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <!-- Progress Bar -->
+  <rect x="64" y="144" width="992" height="10" rx="5" fill="url(#timelineGrad)"/>
+  <!-- Milestone Dots -->
+  <!-- Day 1 -->
+  <circle cx="64" cy="149" r="7" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="64" y="131" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#0F1E36">DAY 1</text>
+  <text x="64" y="169" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#475569">Charter</text>
+
+  <!-- Day 30 -->
+  <circle cx="395" cy="149" r="7" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="395" y="131" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">DAY 30</text>
+  <text x="395" y="169" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#475569">Problem Spec</text>
+
+  <!-- Day 60 -->
+  <circle cx="725" cy="149" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="725" y="131" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">DAY 60</text>
+  <text x="725" y="169" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#475569">Verified Build</text>
+
+  <!-- Day 66 Automaticity Marker (x = 64 + 992*(66/90) = 791) -->
+  <line x1="791" y1="132" x2="791" y2="140" stroke="#0F1E36" stroke-width="2"/>
+  <circle cx="791" cy="149" r="9" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="768" y="110" width="214" height="22" rx="11" fill="#0F1E36"/>
+  <text x="875" y="125" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#FDE68A">★ DAY 66 AUTOMATICITY (LALLY)</text>
+
+  <!-- Day 90 -->
+  <circle cx="1056" cy="149" r="7" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="1044" y="131" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#E05A47">DAY 90</text>
+  <text x="1056" y="169" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#475569">Lifelong OS</text>
+
+  <!-- 3 Phase Cards -->
+  <g filter="url(#cardShadow)">
+    <!-- Phase 1 -->
+    <rect x="36" y="194" width="336" height="232" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="36" y="194" width="336" height="44" rx="8" fill="#0D9488"/>
+    <rect x="36" y="226" width="336" height="12" fill="#0D9488"/>
+    <text x="52" y="215" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FAF8F5">PHASE 1 · DAYS 1–30</text>
+    <text x="356" y="215" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#CCFBF1">WEEKS 1–4</text>
+    <text x="52" y="232" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#E6FFFA">Learn &amp; Develop · Flywheel Stages 1–2</text>
+
+    <text x="52" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W1:</text>
+    <text x="80" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Baseline audit, privacy setup &amp; Charter</text>
+    <text x="52" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W2:</text>
+    <text x="80" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Core mental models + plain-English note</text>
+    <text x="52" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W3:</text>
+    <text x="80" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Compare 2 approaches + 3 edge cases</text>
+    <text x="52" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W4:</text>
+    <text x="80" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Phase Gate: 1-page Problem Brief</text>
+
+    <rect x="50" y="354" width="308" height="56" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="62" y="373" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#0F766E">PHASE 1 EXIT PROOF:</text>
+    <text x="62" y="390" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">Clear user problem, evaluation criteria &amp;</text>
+    <text x="62" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">honest scope ready for Week 5 build.</text>
+
+    <!-- Phase 2 -->
+    <rect x="392" y="194" width="336" height="232" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+    <rect x="392" y="194" width="336" height="44" rx="8" fill="#D97706"/>
+    <rect x="392" y="226" width="336" height="12" fill="#D97706"/>
+    <text x="408" y="215" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FAF8F5">PHASE 2 · DAYS 31–60</text>
+    <text x="712" y="215" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#FEF3C7">WEEKS 5–8</text>
+    <text x="408" y="232" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#FFFBEB">Build &amp; Experiment · Flywheel Stage 3</text>
+
+    <text x="408" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W5:</text>
+    <text x="436" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Thin-slice v0.1 prototype running locally</text>
+    <text x="408" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W6:</text>
+    <text x="436" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Core logic on realistic public/clean data</text>
+    <text x="408" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W7:</text>
+    <text x="436" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Testing, edge-case hardening &amp; bug log</text>
+    <text x="408" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W8:</text>
+    <text x="436" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Phase Gate: 2-peer review + clean README</text>
+
+    <rect x="406" y="354" width="308" height="56" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="418" y="373" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">PHASE 2 EXIT PROOF:</text>
+    <text x="418" y="390" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">Verified working artifact with documented</text>
+    <text x="418" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">trade-offs and real human feedback.</text>
+
+    <!-- Phase 3 -->
+    <rect x="748" y="194" width="336" height="232" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.6"/>
+    <rect x="748" y="194" width="336" height="44" rx="8" fill="#E05A47"/>
+    <rect x="748" y="226" width="336" height="12" fill="#E05A47"/>
+    <text x="764" y="215" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FAF8F5">PHASE 3 · DAYS 61–90</text>
+    <text x="1068" y="215" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#FEE2E2">WEEKS 9–12</text>
+    <text x="764" y="232" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#FFF5F5">Publish &amp; Demonstrate · Stages 4–6</text>
+
+    <text x="764" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W9:</text>
+    <text x="794" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Write case study + 2-min demo video</text>
+    <text x="764" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#E05A47">W10:</text>
+    <text x="798" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F1E36">★ Day 66: Publish on Hub &amp; LinkedIn</text>
+    <text x="764" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W11:</text>
+    <text x="798" y="310" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">5 peer comments + 3 warm shares</text>
+    <text x="764" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#0F1E36">W12:</text>
+    <text x="798" y="334" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">Day 90 Retro + Lifelong OS handoff</text>
+
+    <rect x="762" y="354" width="308" height="56" rx="6" fill="#FFF7F5" stroke="#FECACA" stroke-width="1"/>
+    <text x="774" y="373" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#C2410C">DAY 90 GRADUATION:</text>
+    <text x="774" y="390" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">Public verifiable portfolio proof + calm</text>
+    <text x="774" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#0F1E36">daily builder identity that compounds.</text>
+  </g>
+
+  <!-- Bottom Behavioral Science & Resilience Split -->
+  <g filter="url(#cardShadow)">
+    <!-- Left: Gollwitzer If-Then Trigger Engine -->
+    <rect x="36" y="446" width="512" height="140" rx="8" fill="#0F1E36"/>
+    <rect x="36" y="446" width="8" height="140" rx="4" fill="#0D9488"/>
+    <text x="60" y="472" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#99F6E4" letter-spacing="0.6">
+      GOLLWITZER IF–THEN TRIGGER ENGINE (30–45 MIN/DAY)
+    </text>
+    <rect x="60" y="484" width="468" height="42" rx="6" fill="#1B3459"/>
+    <text x="74" y="502" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">
+      Anchor Cue: "IF [exact daily cue], THEN I will work [30–45 min] at [location]."
+    </text>
+    <text x="74" y="518" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" fill="#CBD5E1">
+      Eliminates daily willpower friction by pre-deciding when and where you start.
+    </text>
+    <text x="60" y="547" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#E2E8F0">
+      • Sunday 15-Min Reset: Log 1 win, fix 1 cue breakdown, lock next week's #1 output.
+    </text>
+    <text x="60" y="568" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#E2E8F0">
+      • Scope Guardrail: Focus on maximum 2 capability gaps from Ch. 36 assessment.
+    </text>
+
+    <!-- Right: Minimum Viable Day Recovery -->
+    <rect x="572" y="446" width="512" height="140" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.6"/>
+    <rect x="572" y="446" width="512" height="32" rx="8" fill="#E05A47"/>
+    <rect x="572" y="466" width="512" height="12" fill="#E05A47"/>
+    <text x="588" y="467" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+      10-MINUTE MINIMUM VIABLE DAY (MVD) RECOVERY RULES
+    </text>
+    <text x="588" y="499" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#0F1E36">
+      • Life happens (exams, shift changes, illness, family care). Never quit on a bad week.
+    </text>
+    <text x="588" y="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#0F1E36">
+      • Drop to 10 minutes: 3 summary bullets, 1 small test, or 1 generous peer comment.
+    </text>
+    <text x="588" y="541" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#0D9488">
+      • "Never Miss Twice": Missing one day does not break automaticity (Lally et al.).
+    </text>
+    <rect x="588" y="553" width="480" height="23" rx="5" fill="#FFF7F5"/>
+    <text x="828" y="568" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#C2410C">
+      CONSISTENCY WITHOUT BURNOUT BEATS HEROIC WEEKENDS EVERY TIME
+    </text>
+  </g>
+</svg>

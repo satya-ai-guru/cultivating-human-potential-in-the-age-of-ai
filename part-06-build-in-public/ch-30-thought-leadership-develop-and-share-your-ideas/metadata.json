@@ -1,0 +1,85 @@
+{
+  "chapterNumber": 30,
+  "partNumber": 6,
+  "partTitle": "Build in Public: Making Your Capabilities Visible",
+  "slug": "ch-30-thought-leadership-develop-and-share-your-ideas",
+  "title": "Thought Leadership: Develop and Share Your Ideas",
+  "subtitle": "How to transcend 2026's AI-slop feed noise with original 2x2 frameworks, primary data analyses, candid public experiments, and a weekly human-led publishing habit that survives AI summarization and compounds trust in dark social",
+  "status": "complete",
+  "wordCount": 2736,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do you move beyond generic AI-generated commentary to develop original frameworks, publish verifiable analyses and experiment logs, and build a compounding body of intellectual work that survives AI compression and earns lasting human trust?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "What genuine thought leadership means.",
+    "Developing original frameworks.",
+    "Writing about problems you understand deeply.",
+    "Sharing lessons from experiments.",
+    "Publishing research and analysis.",
+    "Building a body of intellectual work.",
+    "Using AI to accelerate research and publishing.",
+    "Avoiding generic AI-generated thought leadership.",
+    "Creating a consistent publishing habit.",
+    "Building credibility through original thinking."
+  ],
+  "keyTakeaways": [
+    "Genuine thought leadership is intellectual generosity, not performative self-promotion: distilling lived friction into original frameworks, reproducible analyses, and honest lessons from experiments turns private mastery into reusable clarity.",
+    "The 2026 'AI slop' backlash raised the premium on original human minds: while 40.5% of long-form LinkedIn posts (Apr–Jun 2026, Pangram) were fully AI-generated and AI slop drew 40% fewer views with 1M+ user flags in two weeks (LinkedIn, Aug 2026), 82% of B2B decision-makers say thought leadership is MORE valuable now (Edelman–LinkedIn, Nov 2026).",
+    "Every piece must pass the AI-Summary Survival Test: 84% of B2B decision-makers use AI to summarize thought leadership during evaluation—causing generic platitudes to evaporate while named 2x2 frameworks, primary datasets, and candid trade-offs survive compression intact.",
+    "Empathy and dark-social sharing beat public vanity metrics: 56% of decision-makers cite grasping real challenges as the #1 trust builder (vs. 14% product strength), 89% share standout pieces privately via email, DMs, and work chats, and only 15% of current content is rated very good or excellent—leaving a wide-open quality gap.",
+    "Use AI to accelerate research and adversarial critique—never outsource your thesis or voice: pairing the 5-Stage Idea-to-Intellectual-Body Pipeline with a calm weekly habit builds a compounding body of work discovered by GenAI (32%) and validated by human experts (94%), bridging directly into Chapter 31 (Build Your Opportunity Network)."
+  ],
+  "featuredQuote": {
+    "text": "Writing doesn't just communicate ideas; it generates them. If you're bad at writing and don't like to do it, you'll miss out on most of the ideas writing would have generated.",
+    "author": "Paul Graham",
+    "source": "Writing, Briefly (2005)"
+  },
+  "tags": [
+    "thought-leadership",
+    "original-frameworks",
+    "anti-ai-slop",
+    "ai-summary-survival-test",
+    "dark-social",
+    "writing-as-thinking",
+    "public-experiments",
+    "primary-research",
+    "body-of-intellectual-work",
+    "consistent-publishing-habit",
+    "intellectual-generosity",
+    "part-6-build-in-public",
+    "capability-stack-all-layers",
+    "opportunity-flywheel-demonstrate-to-connect"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch30-hero-original-signal-library.png",
+      "images/ch30-concept-ai-compression-filter.png",
+      "images/ch30-hero-original-signal-library.svg",
+      "images/ch30-concept-ai-compression-filter.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch30-generic-ai-slop-vs-original-thought.svg",
+      "diagrams/ch30-idea-to-intellectual-body-pipeline.svg"
+    ]
+  }
+}

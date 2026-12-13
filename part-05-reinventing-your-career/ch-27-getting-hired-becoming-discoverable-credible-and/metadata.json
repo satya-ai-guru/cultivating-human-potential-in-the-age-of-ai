@@ -1,0 +1,85 @@
+{
+  "chapterNumber": 27,
+  "partNumber": 5,
+  "partTitle": "Reinventing Your Career in the Age of AI",
+  "slug": "ch-27-getting-hired-becoming-discoverable-credible-and",
+  "title": "Getting Hired: Becoming Discoverable, Credible, and Memorable",
+  "subtitle": "How to escape the 291-applicant cold-portal trap with ethical AI company research, a 1-Page Problem Brief, warm decision-maker relationships, and live portfolio thinking—turning job searching into opportunity creation",
+  "status": "complete",
+  "wordCount": 2761,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How do you move past automated application noise and ghosting to become discoverable to decision-makers, credible through verifiable evidence, and memorable in live interviews—even creating roles before they are advertised?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "How hiring decisions are evolving and what hiring managers look for.",
+    "Understanding the difference between qualifications and evidence.",
+    "Identifying the right opportunities.",
+    "Researching organizations and their problems.",
+    "Positioning yourself for a particular role.",
+    "Building relationships with decision-makers.",
+    "Using AI for opportunity research and application preparation.",
+    "Communicating your unique value.",
+    "Demonstrating your thinking during interviews and presenting your portfolio.",
+    "Turning professional visibility into career opportunities.",
+    "Creating opportunities instead of waiting for job advertisements."
+  ],
+  "keyTakeaways": [
+    "Silence in a broken portal is not a verdict on your worth: Ashby's 2026 report (109M applications) shows applications per hire tripled to 291 with only 3.6%–4.7% cold interview rates, yet candidates who reach interviews convert to offers at rates surpassing 2021 levels.",
+    "Evidence beats credentials every time: as 90% of U.S. employers fear they accidentally turned away real candidates amid synthetic AI noise (Greenhouse, Nov 2026) and 70% use skills-based entry-level hiring (NACE 2026), a humble 1-Page Company Problem Brief paired with a live proof artifact separates real capability from resume claims.",
+    "Warm relationships change the math from 291:1 to 10:1: SHRM/ERIN enterprise referral data (2025) proves 1 in 10 warm referrals leads to a hire (10 referred → 8 respond → 6 apply → 4 interview → 1 hired)—making targeted organizational research and human outreach your highest-leverage weekly habit.",
+    "Use AI ethically for preparation, never deception: 81% of employers have caught candidates gaming AI screeners (49% fake skills, 28% hidden prompt injections), prompting 57% to add an extra human interview—while only 7% let AI make the final advance decision.",
+    "Live thinking creates opportunities that were never advertised: narrating real trade-offs, Version 1 failures, and Day-1 verification plans in both Voice AI screens and human panels turns interviews into collaborative problem-solving—closing Part V and bridging directly into Part VI (Build in Public)."
+  ],
+  "featuredQuote": {
+    "text": "The real choice is a resume lost in a pile, or 15 minutes to tell their story. Every candidate should get the second.",
+    "author": "Ophir Samson",
+    "source": "Head of Voice AI, Greenhouse (November 2026)"
+  },
+  "tags": [
+    "getting-hired",
+    "discoverable-credible-memorable",
+    "evidence-over-credentials",
+    "one-page-problem-brief",
+    "warm-referrals",
+    "ethical-ai-job-search",
+    "anti-prompt-injection",
+    "live-portfolio-interview",
+    "voice-ai-interviews",
+    "opportunity-creation",
+    "part-5-capstone",
+    "capability-stack-all-layers",
+    "opportunity-flywheel-full-loop"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch27-hero-beyond-the-application-pile.png",
+      "images/ch27-concept-warm-bridge-opportunity.png",
+      "images/ch27-hero-beyond-the-application-pile.svg",
+      "images/ch27-concept-warm-bridge-opportunity.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch27-cold-funnel-vs-discoverable-flywheel.svg",
+      "diagrams/ch27-ethical-ai-job-search-workflow.svg"
+    ]
+  }
+}

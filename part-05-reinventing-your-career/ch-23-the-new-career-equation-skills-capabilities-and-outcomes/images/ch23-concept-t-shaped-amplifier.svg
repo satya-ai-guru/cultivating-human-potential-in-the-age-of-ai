@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of the AI-amplified T-shaped and key-shaped professional: deep vertical mastery rooted into layered bedrock supporting an expansive horizontal bridge linking diverse disciplines">
+  <defs>
+    <linearGradient id="skyCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="62%" stop-color="#F2ECE1"/>
+      <stop offset="100%" stop-color="#E7DFD0"/>
+    </linearGradient>
+    <linearGradient id="earthNavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3557"/>
+      <stop offset="52%" stop-color="#132642"/>
+      <stop offset="100%" stop-color="#0B172A"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A3358"/>
+      <stop offset="50%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <linearGradient id="barTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="goldVein" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="beaconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F1E36" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Upper Atmospheric Background -->
+  <rect x="0" y="0" width="1280" height="404" fill="url(#skyCream)"/>
+
+  <!-- Subtle Sun Halo Behind Central Intersection -->
+  <circle cx="640" cy="245" r="240" fill="url(#beaconGlow)"/>
+  <circle cx="640" cy="245" r="158" fill="none" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="640" cy="245" r="218" fill="none" stroke="#0D9488" stroke-width="1.2" stroke-opacity="0.18" stroke-dasharray="7 7"/>
+
+  <!-- Lower Layered Geological Bedrock Cross-Section (Vertical Depth Strata) -->
+  <rect x="0" y="404" width="1280" height="316" fill="url(#earthNavy)"/>
+  <!-- Geological Stratum Bands -->
+  <path d="M 0 448 Q 320 434 640 448 Q 960 462 1280 444 L 1280 510 Q 960 526 640 510 Q 320 494 0 512 Z" fill="#475569" fill-opacity="0.24"/>
+  <path d="M 0 562 Q 320 578 640 560 Q 960 544 1280 564 L 1280 628 Q 960 612 640 626 Q 320 640 0 624 Z" fill="#0D9488" fill-opacity="0.11"/>
+  <!-- Horizon Cut Line -->
+  <line x1="0" y1="404" x2="1280" y2="404" stroke="#D97706" stroke-width="3"/>
+
+  <!-- Subtle Drafting Lines in Upper Canvas -->
+  <g stroke="#0F1E36" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="115" x2="1280" y2="115"/>
+    <line x1="0" y1="245" x2="1280" y2="245"/>
+    <line x1="215" y1="0" x2="215" y2="404"/>
+    <line x1="425" y1="0" x2="425" y2="404"/>
+    <line x1="855" y1="0" x2="855" y2="404"/>
+    <line x1="1065" y1="0" x2="1065" y2="404"/>
+  </g>
+
+  <!-- AI AMPLIFICATION ORBITAL ARCS EXPANDING THE HORIZONTAL CROSSBAR -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 150 245 Q 395 62 640 165 Q 885 62 1130 245" stroke="#0D9488" stroke-width="3" stroke-opacity="0.62" stroke-dasharray="10 7"/>
+    <path d="M 215 245 Q 427 110 640 185 Q 853 110 1065 245" stroke="#D97706" stroke-width="2.2" stroke-opacity="0.58"/>
+    <path d="M 355 245 Q 497 156 640 202 Q 783 156 925 245" stroke="#E05A47" stroke-width="1.8" stroke-opacity="0.50" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- FOUR NEIGHBORING DISCIPLINE PAVILIONS ALONG THE HORIZONTAL CROSSBAR -->
+  <!-- Pavilion 1 (Far Left: Systems / Engineering Dome) -->
+  <g transform="translate(150, 245)" filter="url(#drop)">
+    <path d="M -52 0 L -52 -52 A 52 52 0 0 1 52 -52 L 52 0 Z" fill="#0F1E36"/>
+    <path d="M -36 0 L -36 -46 A 36 36 0 0 1 36 -46 L 36 0 Z" fill="#FAF8F5"/>
+    <!-- Abstract gear / precision ring inside -->
+    <circle cx="0" cy="-42" r="18" fill="none" stroke="#0D9488" stroke-width="5" stroke-dasharray="7 5"/>
+    <circle cx="0" cy="-42" r="7" fill="#D97706"/>
+  </g>
+
+  <!-- Pavilion 2 (Inner Left: Human Empathy / Organic Conservatory) -->
+  <g transform="translate(362, 245)" filter="url(#drop)">
+    <path d="M -52 0 L -52 -66 A 52 52 0 0 1 52 -66 L 52 0 Z" fill="#0D9488"/>
+    <path d="M -36 0 L -36 -58 A 36 36 0 0 1 36 -58 L 36 0 Z" fill="#FAF8F5"/>
+    <!-- Interlocking empathy circles -->
+    <circle cx="-10" cy="-54" r="15" fill="#E05A47" fill-opacity="0.78"/>
+    <circle cx="10" cy="-54" r="15" fill="#D97706" fill-opacity="0.78"/>
+    <path d="M 0 -66 A 15 15 0 0 1 0 -42 A 15 15 0 0 1 0 -66 Z" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Pavilion 3 (Inner Right: Strategy / Analytical Spire) -->
+  <g transform="translate(918, 245)" filter="url(#drop)">
+    <path d="M -52 0 L -52 -66 A 52 52 0 0 1 52 -66 L 52 0 Z" fill="#0D9488"/>
+    <path d="M -36 0 L -36 -58 A 36 36 0 0 1 36 -58 L 36 0 Z" fill="#FAF8F5"/>
+    <!-- Ascending analytics bars -->
+    <rect x="-22" y="-34" width="11" height="34" fill="#475569"/>
+    <rect x="-5" y="-52" width="11" height="52" fill="#0D9488"/>
+    <rect x="12" y="-72" width="11" height="72" fill="#D97706"/>
+  </g>
+
+  <!-- Pavilion 4 (Far Right: Creative Synthesis / Prism Studio) -->
+  <g transform="translate(1130, 245)" filter="url(#drop)">
+    <path d="M -52 0 L -52 -52 A 52 52 0 0 1 52 -52 L 52 0 Z" fill="#0F1E36"/>
+    <path d="M -36 0 L -36 -46 A 36 36 0 0 1 36 -46 L 36 0 Z" fill="#FAF8F5"/>
+    <!-- Faceted creative diamond -->
+    <polygon points="0,-68 20,-42 0,-16 -20,-42" fill="#E05A47"/>
+    <polygon points="0,-68 20,-42 0,-42" fill="#F59E0B"/>
+  </g>
+
+  <!-- MONUMENTAL ARCHITECTURAL T / KEY-SHAPED STRUCTURE -->
+  <!-- Horizontal Bridge Crossbar (Empathy + Multidisciplinary AI Breadth) -->
+  <g filter="url(#drop)">
+    <rect x="82" y="242" width="1116" height="44" rx="22" fill="url(#barTeal)"/>
+    <rect x="96" y="250" width="1088" height="10" rx="5" fill="#FAF8F5" fill-opacity="0.28"/>
+    <!-- End Caps of Horizontal Bar -->
+    <circle cx="104" cy="264" r="14" fill="#0F1E36" stroke="#FAF8F5" stroke-width="3"/>
+    <circle cx="1176" cy="264" r="14" fill="#0F1E36" stroke="#FAF8F5" stroke-width="3"/>
+    <!-- Suspension Struts Connecting Crossbar to Ground -->
+    <path d="M 248 286 Q 360 358 552 382" fill="none" stroke="#0F1E36" stroke-width="3" stroke-opacity="0.34"/>
+    <path d="M 1032 286 Q 920 358 728 382" fill="none" stroke="#0F1E36" stroke-width="3" stroke-opacity="0.34"/>
+  </g>
+
+  <!-- Deep Vertical Stem (Protected Domain Craft, Judgment & Key-Teeth Notches) -->
+  <g id="vertical-stem" filter="url(#drop)">
+    <!-- Main Column extending deep into geological bedrock -->
+    <path d="M 564 264 L 716 264 L 700 666 L 640 700 L 580 666 Z" fill="url(#stemGrad)" stroke="#D97706" stroke-width="3"/>
+    <!-- Key-Shaped Architectural Teeth (Bridgstock Multidisciplinary Anchor Profile) -->
+    <path d="M 706 492 L 764 492 L 764 522 L 704 522 Z" fill="#D97706"/>
+    <path d="M 702 552 L 788 552 L 788 584 L 700 584 Z" fill="#0D9488"/>
+    <path d="M 698 612 L 754 612 L 754 640 L 696 640 Z" fill="#E05A47"/>
+
+    <!-- Matching Subtle Left Root Buttresses -->
+    <path d="M 574 510 L 520 510 L 520 534 L 576 534 Z" fill="#475569" fill-opacity="0.7"/>
+    <path d="M 578 580 L 504 580 L 504 606 L 580 606 Z" fill="#0D9488" fill-opacity="0.65"/>
+
+    <!-- Glowing Golden Core Vein Running Full Depth of Vertical Stem -->
+    <rect x="633" y="308" width="14" height="352" rx="7" fill="url(#goldVein)"/>
+
+    <!-- Internal Depth Chambers / Concentric Rings of Lived Experience -->
+    <circle cx="640" cy="444" r="34" fill="#0F1E36" stroke="#14B8A6" stroke-width="3"/>
+    <circle cx="640" cy="444" r="14" fill="#F59E0B"/>
+
+    <circle cx="640" cy="538" r="28" fill="#0F1E36" stroke="#F59E0B" stroke-width="3"/>
+    <polygon points="640,520 656,538 640,556 624,538" fill="#14B8A6"/>
+
+    <circle cx="640" cy="626" r="22" fill="#0F1E36" stroke="#E05A47" stroke-width="3"/>
+    <circle cx="640" cy="626" r="8" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Deep Luminous Root Filaments Spreading Across Bedrock -->
+  <g fill="none" stroke-linecap="round" opacity="0.58">
+    <path d="M 580 656 Q 480 662 396 692" stroke="#D97706" stroke-width="2.6"/>
+    <path d="M 576 624 Q 445 612 340 648" stroke="#14B8A6" stroke-width="2"/>
+    <path d="M 700 656 Q 800 662 884 692" stroke="#D97706" stroke-width="2.6"/>
+    <path d="M 704 624 Q 835 612 940 648" stroke="#14B8A6" stroke-width="2"/>
+  </g>
+
+  <!-- CENTRAL INTERSECTION MEDALLION: HUMAN JUDGMENT ANCHOR -->
+  <g id="center-human-anchor" filter="url(#drop)">
+    <circle cx="640" cy="264" r="76" fill="#0F1E36" stroke="#D97706" stroke-width="5"/>
+    <circle cx="640" cy="264" r="60" fill="#FAF8F5"/>
+    <circle cx="640" cy="264" r="48" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 4"/>
+
+    <!-- Calm Stylized Human Figure Centered Inside Medallion -->
+    <circle cx="640" cy="236" r="12" fill="#0F1E36"/>
+    <path d="M 622 288 C 622 260, 658 260, 658 288 Z" fill="#0F1E36"/>
+    <!-- Warm Golden Compass Star Held Over Heart -->
+    <polygon points="640,256 645,268 657,273 645,278 640,290 635,278 623,273 635,268" fill="#D97706"/>
+    <circle cx="640" cy="273" r="4" fill="#FAF8F5"/>
+  </g>
+
+  <!-- Orbital Constellation Dots Along Upper Arcs -->
+  <g>
+    <circle cx="290" cy="144" r="7" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="480" cy="110" r="8" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="800" cy="110" r="8" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="990" cy="144" r="7" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="640" cy="165" r="9" fill="#E05A47" stroke="#FAF8F5" stroke-width="2.5"/>
+  </g>
+
+  <!-- Crisp Editorial Frame -->
+  <rect x="20" y="20" width="1240" height="680" rx="6" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.18"/>
+</svg>

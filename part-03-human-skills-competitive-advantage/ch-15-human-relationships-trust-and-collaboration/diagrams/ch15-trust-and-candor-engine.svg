@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Dual-panel diagram showing the 4 Pillars of High-Trust Collaboration (Reliability, Competence, Honesty, Generosity) on the left and Kim Scott's Radical Candor 2x2 Matrix (Care Personally versus Challenge Directly) on the right">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .pillar-num { font-size: 13px; font-weight: 800; fill: #FFFFFF; }
+      .pillar-title { font-size: 14.5px; font-weight: 800; fill: #0F1E36; }
+      .pillar-q { font-size: 11.2px; font-weight: 700; fill: #0D9488; }
+      .pillar-desc { font-size: 11px; font-weight: 500; fill: #475569; }
+      .axis-label { font-size: 11px; font-weight: 800; letter-spacing: 1px; fill: #0F1E36; }
+      .axis-sub { font-size: 10px; font-weight: 600; fill: #475569; }
+      .quad-badge { font-size: 9.5px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .quad-title { font-size: 13.5px; font-weight: 800; fill: #0F1E36; }
+      .quad-body { font-size: 10.8px; font-weight: 500; fill: #334155; }
+      .quad-quote { font-size: 10.5px; font-weight: 700; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="headerBar15b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <filter id="cardShadow15b" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#headerBar15b)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 15  •  TRUST ARCHITECTURE &amp; FEEDBACK DYNAMICS</text>
+  <text x="40" y="61" class="font-sans title">The High-Trust Collaboration &amp; Radical Candor Engine</text>
+  <text x="40" y="81" class="font-sans subtitle">Durable trust earns the right to challenge directly—turning cross-disciplinary friction into collective breakthroughs</text>
+
+  <!-- ================================================================ -->
+  <!-- LEFT PANEL: 4 PILLARS OF HIGH-TRUST COLLABORATION (x=40..516)    -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow15b)">
+    <rect x="40" y="98" width="476" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 108 A 10 10 0 0 1 50 98 L 506 98 A 10 10 0 0 1 516 108 L 516 130 L 40 130 Z" fill="#0F1E36"/>
+    <text x="56" y="119" class="font-sans panel-badge">A. FOUR PILLARS OF HIGH-TRUST COLLABORATION</text>
+
+    <!-- Pillar 1: Reliability -->
+    <rect x="58" y="146" width="440" height="86" rx="8" fill="#F8FAFC" stroke="#0F1E36" stroke-width="1.6"/>
+    <rect x="58" y="146" width="8" height="86" rx="3" fill="#0F1E36"/>
+    <circle cx="92" cy="189" r="18" fill="#0F1E36"/>
+    <text x="92" y="194" text-anchor="middle" class="font-sans pillar-num">01</text>
+    <text x="124" y="169" class="font-sans pillar-title">Reliability</text>
+    <text x="124" y="187" class="font-sans pillar-q" style="fill:#0F1E36;">"Can people count on my word under pressure?"</text>
+    <text x="124" y="205" class="font-sans pillar-desc">Keep commitments cleanly, surface blockers early, and never</text>
+    <text x="124" y="220" class="font-sans pillar-desc">leave teammates guessing before a shared deadline.</text>
+
+    <!-- Pillar 2: Competence -->
+    <rect x="58" y="246" width="440" height="86" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="58" y="246" width="8" height="86" rx="3" fill="#0D9488"/>
+    <circle cx="92" cy="289" r="18" fill="#0D9488"/>
+    <text x="92" y="294" text-anchor="middle" class="font-sans pillar-num">02</text>
+    <text x="124" y="269" class="font-sans pillar-title">Competence</text>
+    <text x="124" y="287" class="font-sans pillar-q" style="fill:#0F766E;">"Do I bring verified craft, rigor, and preparation?"</text>
+    <text x="124" y="305" class="font-sans pillar-desc">Verify every AI output against reality; arrive prepared so</text>
+    <text x="124" y="320" class="font-sans pillar-desc">collaborators trust both your standards and your judgment.</text>
+
+    <!-- Pillar 3: Honesty -->
+    <rect x="58" y="346" width="440" height="86" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+    <rect x="58" y="346" width="8" height="86" rx="3" fill="#D97706"/>
+    <circle cx="92" cy="389" r="18" fill="#D97706"/>
+    <text x="92" y="394" text-anchor="middle" class="font-sans pillar-num">03</text>
+    <text x="124" y="369" class="font-sans pillar-title">Honesty</text>
+    <text x="124" y="387" class="font-sans pillar-q" style="fill:#B45309;">"Do I speak the truth cleanly without spin?"</text>
+    <text x="124" y="405" class="font-sans pillar-desc">Admit mistakes fast, say "I don't know" openly, and give</text>
+    <text x="124" y="420" class="font-sans pillar-desc">clear feedback directly rather than venting behind backs.</text>
+
+    <!-- Pillar 4: Generosity -->
+    <rect x="58" y="446" width="440" height="86" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.6"/>
+    <rect x="58" y="446" width="8" height="86" rx="3" fill="#E05A47"/>
+    <circle cx="92" cy="489" r="18" fill="#E05A47"/>
+    <text x="92" y="494" text-anchor="middle" class="font-sans pillar-num">04</text>
+    <text x="124" y="469" class="font-sans pillar-title">Generosity</text>
+    <text x="124" y="487" class="font-sans pillar-q" style="fill:#B91C1C;">"Do I share credit, context, and help others win?"</text>
+    <text x="124" y="505" class="font-sans pillar-desc">Spotlight teammates' breakthroughs, pass along helpful</text>
+    <text x="124" y="520" class="font-sans pillar-desc">introductions, and optimize for team success over ego.</text>
+  </g>
+
+  <!-- Central Connecting Arrow from Pillars to Candor -->
+  <g>
+    <line x1="518" y1="325" x2="540" y2="325" stroke="#D97706" stroke-width="3"/>
+    <polygon points="546,325 535,318 535,332" fill="#D97706"/>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT PANEL: KIM SCOTT'S RADICAL CANDOR 2x2 (x=548..1080)        -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow15b)">
+    <rect x="548" y="98" width="532" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 548 108 A 10 10 0 0 1 558 98 L 1070 98 A 10 10 0 0 1 1080 108 L 1080 130 L 548 130 Z" fill="#0D9488"/>
+    <text x="564" y="119" class="font-sans panel-badge">B. KIM SCOTT'S RADICAL CANDOR 2×2  •  FEEDBACK &amp; CONFLICT</text>
+
+    <!-- Vertical Axis (Care Personally) -->
+    <line x1="600" y1="504" x2="600" y2="154" stroke="#0F1E36" stroke-width="2.2"/>
+    <polygon points="600,145 594,158 606,158" fill="#0F1E36"/>
+    <text x="572" y="330" transform="rotate(-90 572 330)" text-anchor="middle" class="font-sans axis-label">CARE PERSONALLY</text>
+    <text x="593" y="176" text-anchor="end" class="font-sans axis-sub">High</text>
+    <text x="593" y="492" text-anchor="end" class="font-sans axis-sub">Low</text>
+
+    <!-- Horizontal Axis (Challenge Directly) -->
+    <line x1="600" y1="504" x2="1056" y2="504" stroke="#0F1E36" stroke-width="2.2"/>
+    <polygon points="1066,504 1053,498 1053,510" fill="#0F1E36"/>
+    <text x="614" y="523" class="font-sans axis-sub">Silent / Indirect</text>
+    <text x="832" y="538" text-anchor="middle" class="font-sans axis-label">CHALLENGE DIRECTLY</text>
+    <text x="1054" y="523" text-anchor="end" class="font-sans axis-sub">Clear &amp; Direct</text>
+
+    <!-- Subtle Crosshair Dividers -->
+    <line x1="836" y1="154" x2="836" y2="496" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="608" y1="326" x2="1058" y2="326" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- TOP-LEFT QUADRANT: RUINOUS EMPATHY -->
+    <rect x="612" y="156" width="214" height="160" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+    <path d="M 612 164 A 8 8 0 0 1 620 156 L 818 156 A 8 8 0 0 1 826 164 L 826 182 L 612 182 Z" fill="#D97706"/>
+    <text x="624" y="173" class="font-sans quad-badge">HIGH CARE  •  LOW CHALLENGE</text>
+    <text x="624" y="205" class="font-sans quad-title">Ruinous Empathy</text>
+    <text x="624" y="226" class="font-sans quad-body">Feels kind in the moment, but</text>
+    <text x="624" y="242" class="font-sans quad-body">withholds vital truth to avoid</text>
+    <text x="624" y="258" class="font-sans quad-body">awkwardness—letting flaws grow.</text>
+    <rect x="622" y="274" width="194" height="30" rx="5" fill="#FEF3C7"/>
+    <text x="719" y="293" text-anchor="middle" class="font-sans quad-quote" style="fill:#92400E;">"Nice" now → painful later</text>
+
+    <!-- TOP-RIGHT QUADRANT: RADICAL CANDOR (TARGET ZONE) -->
+    <rect x="846" y="156" width="214" height="160" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.6"/>
+    <rect x="851" y="161" width="204" height="150" rx="5" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+    <path d="M 846 164 A 8 8 0 0 1 854 156 L 1052 156 A 8 8 0 0 1 1060 164 L 1060 182 L 846 182 Z" fill="#0D9488"/>
+    <text x="858" y="173" class="font-sans quad-badge">HIGH CARE  •  HIGH CHALLENGE</text>
+    <text x="858" y="205" class="font-sans quad-title" style="fill:#0F1E36;">Radical Candor ★</text>
+    <text x="858" y="226" class="font-sans quad-body">Cares deeply about the person</text>
+    <text x="858" y="242" class="font-sans quad-body">while challenging work directly,</text>
+    <text x="858" y="258" class="font-sans quad-body">specifically, and with humility.</text>
+    <rect x="856" y="274" width="194" height="30" rx="5" fill="#CCFBF1"/>
+    <text x="953" y="293" text-anchor="middle" class="font-sans quad-quote" style="fill:#0F766E; font-size:9.8px;">"Care personally, challenge directly."</text>
+
+    <!-- BOTTOM-LEFT QUADRANT: MANIPULATIVE INSINCERITY -->
+    <rect x="612" y="336" width="214" height="156" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+    <path d="M 612 344 A 8 8 0 0 1 620 336 L 818 336 A 8 8 0 0 1 826 344 L 826 362 L 612 362 Z" fill="#475569"/>
+    <text x="624" y="353" class="font-sans quad-badge">LOW CARE  •  LOW CHALLENGE</text>
+    <text x="624" y="385" class="font-sans quad-title">Manipulative Insincerity</text>
+    <text x="624" y="406" class="font-sans quad-body">Fake praise to your face and</text>
+    <text x="624" y="422" class="font-sans quad-body">political venting behind your</text>
+    <text x="624" y="438" class="font-sans quad-body">back—destroying team trust.</text>
+    <rect x="622" y="452" width="194" height="28" rx="5" fill="#E2E8F0"/>
+    <text x="719" y="470" text-anchor="middle" class="font-sans quad-quote" style="fill:#334155;">Silence + back-channeling</text>
+
+    <!-- BOTTOM-RIGHT QUADRANT: OBNOXIOUS AGGRESSION -->
+    <rect x="846" y="336" width="214" height="156" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.6"/>
+    <path d="M 846 344 A 8 8 0 0 1 854 336 L 1052 336 A 8 8 0 0 1 1060 344 L 1060 362 L 846 362 Z" fill="#E05A47"/>
+    <text x="858" y="353" class="font-sans quad-badge">LOW CARE  •  HIGH CHALLENGE</text>
+    <text x="858" y="385" class="font-sans quad-title">Obnoxious Aggression</text>
+    <text x="858" y="406" class="font-sans quad-body">Brutal honesty without empathy;</text>
+    <text x="858" y="422" class="font-sans quad-body">attacks people rather than ideas,</text>
+    <text x="858" y="438" class="font-sans quad-body">shutting down candor and safety.</text>
+    <rect x="856" y="452" width="194" height="28" rx="5" fill="#FEE2E2"/>
+    <text x="953" y="470" text-anchor="middle" class="font-sans quad-quote" style="fill:#991B1B;">Ego-driven friction → fear</text>
+  </g>
+
+  <!-- Footer Evidence Bar -->
+  <rect x="40" y="568" width="1040" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="590" text-anchor="middle" class="font-sans footer-txt">Kim Scott (Radical Candor, 2017)  •  Ed Catmull (Pixar Braintrust)  •  Deloitte 2026: Trusted work ties lift 5+ yr retention 64% vs. 27%</text>
+</svg>

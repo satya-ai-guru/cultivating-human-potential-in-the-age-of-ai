@@ -1,0 +1,84 @@
+{
+  "chapterNumber": 36,
+  "partNumber": 8,
+  "partTitle": "Your Personal Human + AI Development Roadmap",
+  "slug": "ch-36-conduct-your-personal-capability-assessment",
+  "title": "Conduct Your Personal Capability Assessment",
+  "subtitle": "Replacing gut impressions with an ego-free SRE baseline telemetry audit across six capability domains—anchored in artifact evidence, peer calibration, SWOT synthesis, and a dated Personal Capability Map",
+  "status": "complete",
+  "wordCount": 2756,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "Before launching a 90-day Human + AI transformation, how do you accurately measure your true strengths, hidden blind spots, and highest-leverage capability gaps without falling into either AI-borrowed overconfidence or imposter-syndrome self-doubt?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Evaluate your current knowledge and skills.",
+    "Assess your critical thinking, judgment, and decision-making.",
+    "Evaluate your creativity and curiosity.",
+    "Measure your AI proficiency.",
+    "Evaluate your communication and relationships.",
+    "Assess your professional visibility.",
+    "Identify strengths, weaknesses, and opportunities.",
+    "Create your personal capability map."
+  ],
+  "keyTakeaways": [
+    "Treat personal self-assessment like an SRE baseline telemetry audit: you never shame a system for its baseline metrics—you instrument honestly without ego so you can see exactly which two bottlenecks hold back the entire architecture.",
+    "Gut impressions miscalibrate in both directions (borrowed-fluency overconfidence and high-skill imposter doubt), yet Kruger & Dunning's (1999) Study 4 proves calibration is trainable through structured rubrics, artifact evidence, and external peer feedback.",
+    "Empirical 2025–2026 benchmarks make recurring Personal Capability Maps indispensable: WEF Future of Jobs 2025 projects 39%–40% of core skills shifting and 59% of workers needing upskilling by 2030; LinkedIn 2026 finds 81% of job seekers use or plan to use AI yet ~80% feel unprepared while verified-skills filtering expands eligible pools 15.9×; Microsoft's 2026 Work Trend Index shows only 19% of AI users sit in the Frontier sweet spot.",
+    "Score all six domains—Knowledge & Skills, Critical Thinking & Judgment, Creativity & Curiosity, AI Proficiency, Communication & Relationships, and Professional Visibility—using the iron evidence rule: any domain lacking a tangible 90-day work artifact is capped at 2.",
+    "Synthesize your peer-calibrated radar into a Personal SWOT and enforce the Max-2 Rule—selecting at most two priority leverage gaps (one core engine gap plus one visibility/communication multiplier) to feed directly into Chapter 37's 90-Day Human + AI Transformation Challenge."
+  ],
+  "featuredQuote": {
+    "text": "Success in the knowledge economy comes to those who know themselves—their strengths, their values, and how they best perform.",
+    "author": "Peter F. Drucker",
+    "source": "Managing Oneself, Harvard Business Review (1999)"
+  },
+  "tags": [
+    "personal-capability-assessment",
+    "personal-capability-map",
+    "sre-baseline-telemetry",
+    "evidence-anchored-scoring",
+    "dunning-kruger-calibration",
+    "peer-calibration",
+    "imposter-syndrome",
+    "six-domain-radar",
+    "swot-synthesis",
+    "top-2-leverage-gaps",
+    "verified-skills",
+    "ai-readiness",
+    "growth-mindset",
+    "part-8-opener",
+    "90-day-challenge-bridge"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch36-hero-capability-cartography.png",
+      "images/ch36-concept-calibration-compass.png",
+      "images/ch36-hero-capability-cartography.svg",
+      "images/ch36-concept-calibration-compass.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch36-six-dimension-capability-radar.svg",
+      "diagrams/ch36-evidence-calibrated-assessment-workflow.svg"
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Five-Pillar Responsible AI and Personal Wisdom Compass: Dignity, Fairness, Privacy, Transparency, and Human Accountability anchored around Aristotle's Phronesis and UNESCO Human Oversight">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #D97706; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .hub-kicker { font-size: 10px; font-weight: 800; letter-spacing: 1.5px; fill: #FDE68A; }
+      .hub-main { font-size: 20px; font-weight: 800; fill: #FFFFFF; }
+      .hub-sub { font-size: 11.5px; font-weight: 600; fill: #5EEAD4; }
+      .hub-foot { font-size: 10.5px; font-weight: 500; fill: #E2E8F0; }
+      .pillar-num { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .pillar-title { font-size: 14.5px; font-weight: 800; fill: #0F1E36; }
+      .pillar-body { font-size: 11.8px; font-weight: 500; fill: #334155; }
+      .pillar-cite { font-size: 10.5px; font-weight: 700; fill: #475569; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+
+    <radialGradient id="hubBg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1D3A63"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </radialGradient>
+
+    <filter id="softDrop" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar)"/>
+
+  <!-- Header -->
+  <text x="44" y="34" class="font-sans eyebrow">CHAPTER 12  •  CAPABILITY STACK LEVELS 4–5 (JUDGMENT &amp; PURPOSE)</text>
+  <text x="44" y="61" class="font-sans title">The Five-Pillar Responsible AI &amp; Personal Wisdom Compass</text>
+  <text x="44" y="81" class="font-sans subtitle">Five daily commitments anchored around Aristotle's Phronesis (Practical Wisdom) and UNESCO Human Oversight</text>
+
+  <!-- Background Compass Ring & Directional Spokes -->
+  <g fill="none">
+    <circle cx="560" cy="336" r="188" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 6"/>
+    <circle cx="560" cy="336" r="126" stroke="#D97706" stroke-width="1.5" opacity="0.45"/>
+
+    <!-- Radial Spokes connecting Hub (560, 336) to the 5 Pillars -->
+    <!-- To Pillar 1 (Top Center) -->
+    <line x1="560" y1="226" x2="560" y2="184" stroke="#D97706" stroke-width="2.5"/>
+    <circle cx="560" cy="184" r="4.5" fill="#D97706"/>
+    <!-- To Pillar 2 (Mid-Left) -->
+    <line x1="454" y1="308" x2="342" y2="284" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="342" cy="284" r="4.5" fill="#0D9488"/>
+    <!-- To Pillar 3 (Mid-Right) -->
+    <line x1="666" y1="308" x2="778" y2="284" stroke="#0F1E36" stroke-width="2.5"/>
+    <circle cx="778" cy="284" r="4.5" fill="#0F1E36"/>
+    <!-- To Pillar 4 (Bottom-Left) -->
+    <line x1="484" y1="412" x2="388" y2="452" stroke="#475569" stroke-width="2.5"/>
+    <circle cx="388" cy="452" r="4.5" fill="#475569"/>
+    <!-- To Pillar 5 (Bottom-Right) -->
+    <line x1="636" y1="412" x2="732" y2="452" stroke="#E05A47" stroke-width="2.5"/>
+    <circle cx="732" cy="452" r="4.5" fill="#E05A47"/>
+  </g>
+
+  <!-- Compass Cardinal Star Accents behind Central Hub -->
+  <g transform="translate(560, 336)" opacity="0.22">
+    <path d="M0 -132 L14 -14 L132 0 L14 14 L0 132 L-14 14 L-132 0 L-14 -14 Z" fill="#D97706"/>
+  </g>
+
+  <!-- CENTRAL HUB: ARISTOTLE'S PHRONESIS & UNESCO HUMAN OVERSIGHT -->
+  <g filter="url(#softDrop)">
+    <circle cx="560" cy="336" r="112" fill="#FAF8F5" stroke="#D97706" stroke-width="3.5"/>
+    <circle cx="560" cy="336" r="102" fill="url(#hubBg)"/>
+    <circle cx="560" cy="336" r="94" fill="none" stroke="#FDE68A" stroke-width="1" stroke-dasharray="3 4" opacity="0.55"/>
+
+    <!-- Minimal golden mirror/star icon inside hub top -->
+    <path d="M560 254 L563 262 L571 265 L563 268 L560 276 L557 268 L549 265 L557 262 Z" fill="#FDE68A"/>
+
+    <text x="560" y="295" text-anchor="middle" class="font-sans hub-kicker">ARISTOTLE'S VIRTUE</text>
+    <text x="560" y="322" text-anchor="middle" class="font-sans hub-main">PHRONESIS</text>
+    <text x="560" y="343" text-anchor="middle" class="font-sans hub-sub">Practical Moral Wisdom</text>
+    <line x1="504" y1="357" x2="616" y2="357" stroke="#5EEAD4" stroke-width="1" opacity="0.45"/>
+    <text x="560" y="376" text-anchor="middle" class="font-sans hub-foot">UNESCO Human Oversight</text>
+    <text x="560" y="393" text-anchor="middle" class="font-sans hub-foot">What Is Good &amp; Right</text>
+  </g>
+
+  <!-- PILLAR 1 (TOP CENTER): HUMAN DIGNITY -->
+  <g filter="url(#softDrop)">
+    <rect x="380" y="96" width="360" height="88" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="380" y="96" width="128" height="24" rx="6" fill="#D97706"/>
+    <text x="444" y="112" text-anchor="middle" class="font-sans pillar-num">PILLAR 01</text>
+    <text x="520" y="113" class="font-sans pillar-title">Human Dignity First</text>
+    <text x="396" y="139" class="font-sans pillar-body">Balance efficiency with care; never reduce people to</text>
+    <text x="396" y="156" class="font-sans pillar-body">scores, metrics, or disposable functions.</text>
+    <text x="396" y="174" class="font-sans pillar-cite">Anchor: Bob Chapman (Everybody Matters) • UNESCO</text>
+  </g>
+
+  <!-- PILLAR 2 (MID-LEFT): FAIRNESS & NON-BIAS -->
+  <g filter="url(#softDrop)">
+    <rect x="34" y="230" width="308" height="108" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="34" y="230" width="104" height="24" rx="6" fill="#0D9488"/>
+    <text x="86" y="246" text-anchor="middle" class="font-sans pillar-num">PILLAR 02</text>
+    <text x="150" y="247" class="font-sans pillar-title">Fairness &amp; Non-Bias</text>
+    <text x="50" y="274" class="font-sans pillar-body">Interrogate historical training data and</text>
+    <text x="50" y="291" class="font-sans pillar-body">proxies so algorithms never silently exclude</text>
+    <text x="50" y="308" class="font-sans pillar-body">qualified, non-traditional people.</text>
+    <text x="50" y="327" class="font-sans pillar-cite">Anchor: Shannon Vallor ("AI carries our blind spots")</text>
+  </g>
+
+  <!-- PILLAR 3 (MID-RIGHT): PRIVACY & CONSENT -->
+  <g filter="url(#softDrop)">
+    <rect x="778" y="230" width="308" height="108" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <rect x="778" y="230" width="104" height="24" rx="6" fill="#0F1E36"/>
+    <text x="830" y="246" text-anchor="middle" class="font-sans pillar-num">PILLAR 03</text>
+    <text x="894" y="247" class="font-sans pillar-title">Privacy &amp; Consent</text>
+    <text x="794" y="274" class="font-sans pillar-body">Collect only data that earns lasting trust;</text>
+    <text x="794" y="291" class="font-sans pillar-body">protect confidentiality, opt-in consent, and</text>
+    <text x="794" y="308" class="font-sans pillar-body">human agency against quiet surveillance.</text>
+    <text x="794" y="327" class="font-sans pillar-cite">Anchor: OECD AI Principles (2024) • NIST AI RMF</text>
+  </g>
+
+  <!-- PILLAR 4 (BOTTOM-LEFT): TRANSPARENCY & TRUST -->
+  <g filter="url(#softDrop)">
+    <rect x="64" y="446" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+    <rect x="64" y="446" width="104" height="24" rx="6" fill="#475569"/>
+    <text x="116" y="462" text-anchor="middle" class="font-sans pillar-num">PILLAR 04</text>
+    <text x="180" y="463" class="font-sans pillar-title">Transparency &amp; Trust</text>
+    <text x="80" y="489" class="font-sans pillar-body">Refuse opaque black-box verdicts; disclose when</text>
+    <text x="80" y="506" class="font-sans pillar-body">AI shaped work and explain decisions plainly to</text>
+    <text x="80" y="523" class="font-sans pillar-body">every affected person.</text>
+    <text x="80" y="541" class="font-sans pillar-cite">Anchor: UNESCO Transparency • Academic &amp; Civic Trust</text>
+  </g>
+
+  <!-- PILLAR 5 (BOTTOM-RIGHT): HUMAN ACCOUNTABILITY -->
+  <g filter="url(#softDrop)">
+    <rect x="732" y="446" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <rect x="732" y="446" width="104" height="24" rx="6" fill="#E05A47"/>
+    <text x="784" y="462" text-anchor="middle" class="font-sans pillar-num">PILLAR 05</text>
+    <text x="848" y="463" class="font-sans pillar-title">Human Accountability</text>
+    <text x="748" y="489" class="font-sans pillar-body">Machines cannot bear moral blame; a named</text>
+    <text x="748" y="506" class="font-sans pillar-body">human must own every consequential decision</text>
+    <text x="748" y="523" class="font-sans pillar-body">and provide a real path to redress.</text>
+    <text x="748" y="541" class="font-sans pillar-cite">Anchor: IBM (1979) • UNESCO Accountability Principle</text>
+  </g>
+
+  <!-- Footer Evidence Strip -->
+  <rect x="44" y="568" width="1032" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="590" text-anchor="middle" class="font-sans footer-txt">
+    Global Governance Convergence:  UNESCO (194 Nations)  •  OECD AI Principles (2024)  •  NIST AI RMF  •  Stanford HAI 2026: 362 AI Incidents (+55% YoY)
+  </text>
+</svg>

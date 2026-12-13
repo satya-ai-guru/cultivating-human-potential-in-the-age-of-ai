@@ -1,0 +1,793 @@
+{
+  "bookTitle": "Cultivating Human Potential in the Age of AI",
+  "subtitle": "The Human Skills, Judgment, Agency, and Creativity That Will Define Our Future",
+  "tagline": "A practical guide to becoming more capable, creative, valuable, and human in an AI-powered world",
+  "author": "Satya Gunampalli",
+  "visualSystem": {
+    "style": "Warm Editorial Illustration & Architectural Diagrams",
+    "palette": {
+      "navy": "#0F1E36",
+      "teal": "#0D9488",
+      "amber": "#D97706",
+      "slate": "#475569",
+      "cream": "#FAF8F5",
+      "coral": "#E05A47"
+    }
+  },
+  "frontMatter": {
+    "path": "00-front-matter",
+    "files": [
+      "author-note.md",
+      "central-thesis.md",
+      "framework-1-capability-stack.md",
+      "framework-2-opportunity-flywheel.md"
+    ]
+  },
+  "parts": [
+    {
+      "partNumber": 1,
+      "roman": "I",
+      "slug": "part-01-understanding-the-new-human-advantage",
+      "title": "Understanding the New Human Advantage",
+      "tagline": "Why the age of AI requires a fundamentally different approach to learning, working, and living.",
+      "chapters": [
+        {
+          "chapterNumber": 1,
+          "slug": "ch-01-the-world-is-changing-faster-than-our-mental-models",
+          "path": "part-01-understanding-the-new-human-advantage/ch-01-the-world-is-changing-faster-than-our-mental-models",
+          "title": "The World Is Changing Faster Than Our Mental Models",
+          "status": "complete",
+          "wordCount": 2682,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8866
+        },
+        {
+          "chapterNumber": 2,
+          "slug": "ch-02-the-great-shift-from-knowledge-worker-to-capability",
+          "path": "part-01-understanding-the-new-human-advantage/ch-02-the-great-shift-from-knowledge-worker-to-capability",
+          "title": "The Great Shift: From Knowledge Worker to Capability Creator",
+          "status": "complete",
+          "wordCount": 2757,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8304
+        },
+        {
+          "chapterNumber": 3,
+          "slug": "ch-03-the-future-belongs-to-the-adaptable",
+          "path": "part-01-understanding-the-new-human-advantage/ch-03-the-future-belongs-to-the-adaptable",
+          "title": "The Future Belongs to the Adaptable",
+          "status": "complete",
+          "wordCount": 2699,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 7760
+        },
+        {
+          "chapterNumber": 4,
+          "slug": "ch-04-redefining-success-and-human-potential",
+          "path": "part-01-understanding-the-new-human-advantage/ch-04-redefining-success-and-human-potential",
+          "title": "Redefining Success and Human Potential",
+          "status": "complete",
+          "wordCount": 2757,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8470
+        }
+      ]
+    },
+    {
+      "partNumber": 2,
+      "roman": "II",
+      "slug": "part-02-rediscovering-what-makes-us-human",
+      "title": "Rediscovering What Makes Us Human",
+      "tagline": "The capabilities that become increasingly important when machines can perform more intellectual tasks.",
+      "chapters": [
+        {
+          "chapterNumber": 5,
+          "slug": "ch-05-human-intelligence-is-more-than-information-processing",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-05-human-intelligence-is-more-than-information-processing",
+          "title": "Human Intelligence Is More Than Information Processing",
+          "status": "complete",
+          "wordCount": 2777,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9136
+        },
+        {
+          "chapterNumber": 6,
+          "slug": "ch-06-taste-the-ability-to-recognize-what-is-good",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-06-taste-the-ability-to-recognize-what-is-good",
+          "title": "Taste: The Ability to Recognize What Is Good",
+          "status": "complete",
+          "wordCount": 2746,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8820
+        },
+        {
+          "chapterNumber": 7,
+          "slug": "ch-07-judgment-making-decisions-when-there-is-no-perfect",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-07-judgment-making-decisions-when-there-is-no-perfect",
+          "title": "Judgment: Making Decisions When There Is No Perfect Answer",
+          "status": "complete",
+          "wordCount": 2741,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8327
+        },
+        {
+          "chapterNumber": 8,
+          "slug": "ch-08-agency-becoming-the-person-who-makes-things-happen",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-08-agency-becoming-the-person-who-makes-things-happen",
+          "title": "Agency: Becoming the Person Who Makes Things Happen",
+          "status": "complete",
+          "wordCount": 2763,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7766
+        },
+        {
+          "chapterNumber": 9,
+          "slug": "ch-09-curiosity-and-the-art-of-asking-better-questions",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-09-curiosity-and-the-art-of-asking-better-questions",
+          "title": "Curiosity and the Art of Asking Better Questions",
+          "status": "complete",
+          "wordCount": 2772,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8230
+        },
+        {
+          "chapterNumber": 10,
+          "slug": "ch-10-critical-thinking-in-a-world-of-artificial-intelligence",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-10-critical-thinking-in-a-world-of-artificial-intelligence",
+          "title": "Critical Thinking in a World of Artificial Intelligence",
+          "status": "complete",
+          "wordCount": 2589,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 7272
+        },
+        {
+          "chapterNumber": 11,
+          "slug": "ch-11-creativity-imagination-and-original-thinking",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-11-creativity-imagination-and-original-thinking",
+          "title": "Creativity, Imagination, and Original Thinking",
+          "status": "complete",
+          "wordCount": 2751,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9003
+        },
+        {
+          "chapterNumber": 12,
+          "slug": "ch-12-wisdom-ethics-and-responsibility",
+          "path": "part-02-rediscovering-what-makes-us-human/ch-12-wisdom-ethics-and-responsibility",
+          "title": "Wisdom, Ethics, and Responsibility",
+          "status": "complete",
+          "wordCount": 2774,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7591
+        }
+      ]
+    },
+    {
+      "partNumber": 3,
+      "roman": "III",
+      "slug": "part-03-human-skills-competitive-advantage",
+      "title": "The Human Skills That Become Your Competitive Advantage",
+      "tagline": "How to deliberately develop the capabilities that machines cannot simply replace.",
+      "chapters": [
+        {
+          "chapterNumber": 13,
+          "slug": "ch-13-communication-the-ability-to-make-ideas-understandable",
+          "path": "part-03-human-skills-competitive-advantage/ch-13-communication-the-ability-to-make-ideas-understandable",
+          "title": "Communication: The Ability to Make Ideas Understandable",
+          "status": "complete",
+          "wordCount": 2787,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7623
+        },
+        {
+          "chapterNumber": 14,
+          "slug": "ch-14-empathy-and-understanding-people",
+          "path": "part-03-human-skills-competitive-advantage/ch-14-empathy-and-understanding-people",
+          "title": "Empathy and Understanding People",
+          "status": "complete",
+          "wordCount": 2784,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8054
+        },
+        {
+          "chapterNumber": 15,
+          "slug": "ch-15-human-relationships-trust-and-collaboration",
+          "path": "part-03-human-skills-competitive-advantage/ch-15-human-relationships-trust-and-collaboration",
+          "title": "Human Relationships, Trust, and Collaboration",
+          "status": "complete",
+          "wordCount": 2534,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 7822
+        },
+        {
+          "chapterNumber": 16,
+          "slug": "ch-16-resilience-discipline-and-emotional-maturity",
+          "path": "part-03-human-skills-competitive-advantage/ch-16-resilience-discipline-and-emotional-maturity",
+          "title": "Resilience, Discipline, and Emotional Maturity",
+          "status": "complete",
+          "wordCount": 2645,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 7942
+        },
+        {
+          "chapterNumber": 17,
+          "slug": "ch-17-systems-thinking-and-connecting-the-dots",
+          "path": "part-03-human-skills-competitive-advantage/ch-17-systems-thinking-and-connecting-the-dots",
+          "title": "Systems Thinking and Connecting the Dots",
+          "status": "complete",
+          "wordCount": 2776,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8457
+        }
+      ]
+    },
+    {
+      "partNumber": 4,
+      "roman": "IV",
+      "slug": "part-04-becoming-an-ai-amplified-individual",
+      "title": "Becoming an AI-Amplified Individual",
+      "tagline": "How to combine human capabilities with AI to achieve extraordinary levels of creation and productivity.",
+      "chapters": [
+        {
+          "chapterNumber": 18,
+          "slug": "ch-18-ai-literacy-understanding-the-technology-that-is",
+          "path": "part-04-becoming-an-ai-amplified-individual/ch-18-ai-literacy-understanding-the-technology-that-is",
+          "title": "AI Literacy: Understanding the Technology That Is Changing Everything",
+          "status": "complete",
+          "wordCount": 2713,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8630
+        },
+        {
+          "chapterNumber": 19,
+          "slug": "ch-19-the-art-of-working-with-ai",
+          "path": "part-04-becoming-an-ai-amplified-individual/ch-19-the-art-of-working-with-ai",
+          "title": "The Art of Working With AI",
+          "status": "complete",
+          "wordCount": 2690,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 8341
+        },
+        {
+          "chapterNumber": 20,
+          "slug": "ch-20-from-ai-user-to-ai-orchestrator",
+          "path": "part-04-becoming-an-ai-amplified-individual/ch-20-from-ai-user-to-ai-orchestrator",
+          "title": "From AI User to AI Orchestrator",
+          "status": "complete",
+          "wordCount": 2747,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9306
+        },
+        {
+          "chapterNumber": 21,
+          "slug": "ch-21-become-a-builder-turn-ideas-into-working-products",
+          "path": "part-04-becoming-an-ai-amplified-individual/ch-21-become-a-builder-turn-ideas-into-working-products",
+          "title": "Become a Builder: Turn Ideas Into Working Products",
+          "status": "complete",
+          "wordCount": 2729,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9041
+        },
+        {
+          "chapterNumber": 22,
+          "slug": "ch-22-personal-productivity-and-the-one-person-enterprise",
+          "path": "part-04-becoming-an-ai-amplified-individual/ch-22-personal-productivity-and-the-one-person-enterprise",
+          "title": "Personal Productivity and the One-Person Enterprise",
+          "status": "complete",
+          "wordCount": 2794,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9716
+        }
+      ]
+    },
+    {
+      "partNumber": 5,
+      "roman": "V",
+      "slug": "part-05-reinventing-your-career",
+      "title": "Reinventing Your Career in the Age of AI",
+      "tagline": "How to position yourself for opportunity when traditional career paths are changing.",
+      "chapters": [
+        {
+          "chapterNumber": 23,
+          "slug": "ch-23-the-new-career-equation-skills-capabilities-and-outcomes",
+          "path": "part-05-reinventing-your-career/ch-23-the-new-career-equation-skills-capabilities-and-outcomes",
+          "title": "The New Career Equation: Skills, Capabilities, and Outcomes",
+          "status": "complete",
+          "wordCount": 2607,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 7952
+        },
+        {
+          "chapterNumber": 24,
+          "slug": "ch-24-reinventing-yourself-from-existing-expertise-to-future",
+          "path": "part-05-reinventing-your-career/ch-24-reinventing-yourself-from-existing-expertise-to-future",
+          "title": "Reinventing Yourself: From Existing Expertise to Future Relevance",
+          "status": "complete",
+          "wordCount": 2785,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7431
+        },
+        {
+          "chapterNumber": 25,
+          "slug": "ch-25-building-your-professional-identity-and-personal-brand",
+          "path": "part-05-reinventing-your-career/ch-25-building-your-professional-identity-and-personal-brand",
+          "title": "Building Your Professional Identity and Personal Brand",
+          "status": "complete",
+          "wordCount": 2674,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8483
+        },
+        {
+          "chapterNumber": 26,
+          "slug": "ch-26-the-portfolio-career-show-what-you-can-actually-do",
+          "path": "part-05-reinventing-your-career/ch-26-the-portfolio-career-show-what-you-can-actually-do",
+          "title": "The Portfolio Career: Show What You Can Actually Do",
+          "status": "complete",
+          "wordCount": 2753,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8691
+        },
+        {
+          "chapterNumber": 27,
+          "slug": "ch-27-getting-hired-becoming-discoverable-credible-and",
+          "path": "part-05-reinventing-your-career/ch-27-getting-hired-becoming-discoverable-credible-and",
+          "title": "Getting Hired: Becoming Discoverable, Credible, and Memorable",
+          "status": "complete",
+          "wordCount": 2761,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8013
+        }
+      ]
+    },
+    {
+      "partNumber": 6,
+      "roman": "VI",
+      "slug": "part-06-build-in-public",
+      "title": "Build in Public: Making Your Capabilities Visible",
+      "tagline": "How to turn your knowledge, ideas, and creations into a public body of evidence.",
+      "chapters": [
+        {
+          "chapterNumber": 28,
+          "slug": "ch-28-your-digital-identity-is-your-new-professional",
+          "path": "part-06-build-in-public/ch-28-your-digital-identity-is-your-new-professional",
+          "title": "Your Digital Identity Is Your New Professional Infrastructure",
+          "status": "complete",
+          "wordCount": 2763,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8319
+        },
+        {
+          "chapterNumber": 29,
+          "slug": "ch-29-the-art-of-demonstrating-your-work",
+          "path": "part-06-build-in-public/ch-29-the-art-of-demonstrating-your-work",
+          "title": "The Art of Demonstrating Your Work",
+          "status": "complete",
+          "wordCount": 2715,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7972
+        },
+        {
+          "chapterNumber": 30,
+          "slug": "ch-30-thought-leadership-develop-and-share-your-ideas",
+          "path": "part-06-build-in-public/ch-30-thought-leadership-develop-and-share-your-ideas",
+          "title": "Thought Leadership: Develop and Share Your Ideas",
+          "status": "complete",
+          "wordCount": 2736,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8583
+        },
+        {
+          "chapterNumber": 31,
+          "slug": "ch-31-build-your-opportunity-network",
+          "path": "part-06-build-in-public/ch-31-build-your-opportunity-network",
+          "title": "Build Your Opportunity Network",
+          "status": "complete",
+          "wordCount": 2777,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8596
+        }
+      ]
+    },
+    {
+      "partNumber": 7,
+      "roman": "VII",
+      "slug": "part-07-human-leadership-organizations-society",
+      "title": "Human Leadership, Organizations, and Society",
+      "tagline": "How human capabilities shape the future of work, education, leadership, and communities.",
+      "chapters": [
+        {
+          "chapterNumber": 32,
+          "slug": "ch-32-leadership-when-ai-becomes-part-of-every-team",
+          "path": "part-07-human-leadership-organizations-society/ch-32-leadership-when-ai-becomes-part-of-every-team",
+          "title": "Leadership When AI Becomes Part of Every Team",
+          "status": "complete",
+          "wordCount": 2783,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8430
+        },
+        {
+          "chapterNumber": 33,
+          "slug": "ch-33-rethinking-education-preparing-people-to-create-not",
+          "path": "part-07-human-leadership-organizations-society/ch-33-rethinking-education-preparing-people-to-create-not",
+          "title": "Rethinking Education: Preparing People to Create, Not Just Consume",
+          "status": "complete",
+          "wordCount": 2686,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7624
+        },
+        {
+          "chapterNumber": 34,
+          "slug": "ch-34-the-future-of-work-and-the-human-ai-organization",
+          "path": "part-07-human-leadership-organizations-society/ch-34-the-future-of-work-and-the-human-ai-organization",
+          "title": "The Future of Work and the Human-AI Organization",
+          "status": "complete",
+          "wordCount": 2753,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 7804
+        },
+        {
+          "chapterNumber": 35,
+          "slug": "ch-35-purpose-what-do-we-want-to-do-with-our-capabilities",
+          "path": "part-07-human-leadership-organizations-society/ch-35-purpose-what-do-we-want-to-do-with-our-capabilities",
+          "title": "Purpose: What Do We Want to Do With Our Capabilities?",
+          "status": "complete",
+          "wordCount": 2778,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8237
+        }
+      ]
+    },
+    {
+      "partNumber": 8,
+      "roman": "VIII",
+      "slug": "part-08-personal-human-ai-development-roadmap",
+      "title": "Your Personal Human + AI Development Roadmap",
+      "tagline": "Moving from understanding the future to deliberately preparing yourself for it.",
+      "chapters": [
+        {
+          "chapterNumber": 36,
+          "slug": "ch-36-conduct-your-personal-capability-assessment",
+          "path": "part-08-personal-human-ai-development-roadmap/ch-36-conduct-your-personal-capability-assessment",
+          "title": "Conduct Your Personal Capability Assessment",
+          "status": "complete",
+          "wordCount": 2756,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8646
+        },
+        {
+          "chapterNumber": 37,
+          "slug": "ch-37-the-90-day-human-ai-transformation-challenge",
+          "path": "part-08-personal-human-ai-development-roadmap/ch-37-the-90-day-human-ai-transformation-challenge",
+          "title": "The 90-Day Human + AI Transformation Challenge",
+          "status": "complete",
+          "wordCount": 2748,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 9075
+        },
+        {
+          "chapterNumber": 38,
+          "slug": "ch-38-build-your-personal-operating-system-for-lifelong-growth",
+          "path": "part-08-personal-human-ai-development-roadmap/ch-38-build-your-personal-operating-system-for-lifelong-growth",
+          "title": "Build Your Personal Operating System for Lifelong Growth",
+          "status": "complete",
+          "wordCount": 2760,
+          "readingTimeMinutes": 12,
+          "totalPackageWords": 8218
+        },
+        {
+          "chapterNumber": 39,
+          "slug": "ch-39-the-next-version-of-you",
+          "path": "part-08-personal-human-ai-development-roadmap/ch-39-the-next-version-of-you",
+          "title": "The Next Version of You",
+          "status": "complete",
+          "wordCount": 2631,
+          "readingTimeMinutes": 11,
+          "totalPackageWords": 8257
+        }
+      ]
+    }
+  ],
+  "appendices": [
+    {
+      "letter": "A",
+      "slug": "appendix-a-human-ai-capability-assessment",
+      "path": "appendices/appendix-a-human-ai-capability-assessment",
+      "title": "Human + AI Capability Assessment",
+      "status": "complete",
+      "wordCount": 1207,
+      "linkedChapters": [
+        1,
+        2,
+        3,
+        4,
+        18,
+        36
+      ],
+      "interactiveToolType": "diagnostic-radar-scorecard"
+    },
+    {
+      "letter": "B",
+      "slug": "appendix-b-personal-skills-inventory-and-gap-analysis",
+      "path": "appendices/appendix-b-personal-skills-inventory-and-gap-analysis",
+      "title": "Personal Skills Inventory and Gap Analysis",
+      "status": "complete",
+      "wordCount": 1324,
+      "linkedChapters": [
+        2,
+        23,
+        24,
+        36
+      ],
+      "interactiveToolType": "skills-portfolio-and-gap-mapper"
+    },
+    {
+      "letter": "C",
+      "slug": "appendix-c-taste-and-judgment-development-exercises",
+      "path": "appendices/appendix-c-taste-and-judgment-development-exercises",
+      "title": "Taste and Judgment Development Exercises",
+      "status": "complete",
+      "wordCount": 1319,
+      "linkedChapters": [
+        6,
+        7,
+        12,
+        19
+      ],
+      "interactiveToolType": "taste-critique-and-decision-journal"
+    },
+    {
+      "letter": "D",
+      "slug": "appendix-d-critical-thinking-and-decision-making-framework",
+      "path": "appendices/appendix-d-critical-thinking-and-decision-making-framework",
+      "title": "Critical Thinking and Decision-Making Framework",
+      "status": "complete",
+      "wordCount": 1379,
+      "linkedChapters": [
+        7,
+        10,
+        17,
+        19
+      ],
+      "interactiveToolType": "verification-gates-and-systems-workbench"
+    },
+    {
+      "letter": "E",
+      "slug": "appendix-e-personal-learning-system-template",
+      "path": "appendices/appendix-e-personal-learning-system-template",
+      "title": "Personal Learning System Template",
+      "status": "complete",
+      "wordCount": 1375,
+      "linkedChapters": [
+        3,
+        5,
+        9,
+        33,
+        38
+      ],
+      "interactiveToolType": "learning-os-and-vault-generator"
+    },
+    {
+      "letter": "F",
+      "slug": "appendix-f-ai-literacy-and-ai-tools-learning-roadmap",
+      "path": "appendices/appendix-f-ai-literacy-and-ai-tools-learning-roadmap",
+      "title": "AI Literacy and AI Tools Learning Roadmap",
+      "status": "complete",
+      "wordCount": 1596,
+      "linkedChapters": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "interactiveToolType": "interactive-roadmap-tracker"
+    },
+    {
+      "letter": "G",
+      "slug": "appendix-g-personal-ai-workflow-builder",
+      "path": "appendices/appendix-g-personal-ai-workflow-builder",
+      "title": "Personal AI Workflow Builder",
+      "status": "complete",
+      "wordCount": 1519,
+      "linkedChapters": [
+        19,
+        20,
+        22
+      ],
+      "interactiveToolType": "workflow-canvas-builder"
+    },
+    {
+      "letter": "H",
+      "slug": "appendix-h-90-day-development-planner",
+      "path": "appendices/appendix-h-90-day-development-planner",
+      "title": "90-Day Development Planner",
+      "status": "complete",
+      "wordCount": 1653,
+      "linkedChapters": [
+        36,
+        37,
+        38
+      ],
+      "interactiveToolType": "90-day-sprint-planner"
+    },
+    {
+      "letter": "I",
+      "slug": "appendix-i-professional-positioning-statement-template",
+      "path": "appendices/appendix-i-professional-positioning-statement-template",
+      "title": "Professional Positioning Statement Template",
+      "status": "complete",
+      "wordCount": 1482,
+      "linkedChapters": [
+        23,
+        24,
+        25,
+        28
+      ],
+      "interactiveToolType": "positioning-bio-generator"
+    },
+    {
+      "letter": "J",
+      "slug": "appendix-j-linkedin-profile-optimization-checklist",
+      "path": "appendices/appendix-j-linkedin-profile-optimization-checklist",
+      "title": "LinkedIn Profile Optimization Checklist",
+      "status": "complete",
+      "wordCount": 1540,
+      "linkedChapters": [
+        25,
+        27,
+        28,
+        30,
+        31
+      ],
+      "interactiveToolType": "linkedin-profile-auditor"
+    },
+    {
+      "letter": "K",
+      "slug": "appendix-k-personal-website-and-portfolio-template",
+      "path": "appendices/appendix-k-personal-website-and-portfolio-template",
+      "title": "Personal Website and Portfolio Template",
+      "status": "complete",
+      "wordCount": 1430,
+      "linkedChapters": [
+        25,
+        26,
+        28
+      ],
+      "interactiveToolType": "personal-hub-blueprint-builder"
+    },
+    {
+      "letter": "L",
+      "slug": "appendix-l-github-portfolio-checklist",
+      "path": "appendices/appendix-l-github-portfolio-checklist",
+      "title": "GitHub Portfolio Checklist",
+      "status": "complete",
+      "wordCount": 1479,
+      "linkedChapters": [
+        21,
+        26,
+        28,
+        29,
+        31
+      ],
+      "interactiveToolType": "github-portfolio-auditor"
+    },
+    {
+      "letter": "M",
+      "slug": "appendix-m-project-case-study-template",
+      "path": "appendices/appendix-m-project-case-study-template",
+      "title": "Project Case Study Template",
+      "status": "complete",
+      "wordCount": 1309,
+      "linkedChapters": [
+        26,
+        27,
+        29
+      ],
+      "interactiveToolType": "project-case-study-builder"
+    },
+    {
+      "letter": "N",
+      "slug": "appendix-n-video-demonstration-framework",
+      "path": "appendices/appendix-n-video-demonstration-framework",
+      "title": "Video Demonstration Framework",
+      "status": "complete",
+      "wordCount": 1409,
+      "linkedChapters": [
+        26,
+        29
+      ],
+      "interactiveToolType": "demo-storyboard-planner"
+    },
+    {
+      "letter": "O",
+      "slug": "appendix-o-thought-leadership-content-planner",
+      "path": "appendices/appendix-o-thought-leadership-content-planner",
+      "title": "Thought Leadership Content Planner",
+      "status": "complete",
+      "wordCount": 1495,
+      "linkedChapters": [
+        25,
+        28,
+        30
+      ],
+      "interactiveToolType": "thought-leadership-planner"
+    },
+    {
+      "letter": "P",
+      "slug": "appendix-p-professional-networking-strategy",
+      "path": "appendices/appendix-p-professional-networking-strategy",
+      "title": "Professional Networking Strategy",
+      "status": "complete",
+      "wordCount": 1328,
+      "linkedChapters": [
+        15,
+        27,
+        31,
+        38
+      ],
+      "interactiveToolType": "relationship-map-and-cadence-planner"
+    },
+    {
+      "letter": "Q",
+      "slug": "appendix-q-interview-storytelling-and-evidence-framework",
+      "path": "appendices/appendix-q-interview-storytelling-and-evidence-framework",
+      "title": "Interview Storytelling and Evidence Framework",
+      "status": "complete",
+      "wordCount": 1265,
+      "linkedChapters": [
+        13,
+        26,
+        27,
+        29
+      ],
+      "interactiveToolType": "starl-story-bank-and-interview-studio"
+    },
+    {
+      "letter": "R",
+      "slug": "appendix-r-personal-brand-and-discoverability-checklist",
+      "path": "appendices/appendix-r-personal-brand-and-discoverability-checklist",
+      "title": "Personal Brand and Discoverability Checklist",
+      "status": "complete",
+      "wordCount": 1369,
+      "linkedChapters": [
+        25,
+        27,
+        28,
+        30,
+        31
+      ],
+      "interactiveToolType": "cross-platform-discoverability-auditor"
+    },
+    {
+      "letter": "S",
+      "slug": "appendix-s-monthly-human-capability-review",
+      "path": "appendices/appendix-s-monthly-human-capability-review",
+      "title": "Monthly Human Capability Review",
+      "status": "complete",
+      "wordCount": 1186,
+      "linkedChapters": [
+        12,
+        35,
+        36,
+        38
+      ],
+      "interactiveToolType": "monthly-capability-review-calibrator"
+    },
+    {
+      "letter": "T",
+      "slug": "appendix-t-personal-development-scorecard",
+      "path": "appendices/appendix-t-personal-development-scorecard",
+      "title": "Personal Development Scorecard",
+      "status": "complete",
+      "wordCount": 1161,
+      "linkedChapters": [
+        4,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "interactiveToolType": "master-100-point-scorecard-1000-day-tracker"
+    }
+  ]
+}

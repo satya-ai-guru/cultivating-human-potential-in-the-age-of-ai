@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd website && npm ci",
+  "buildCommand": "cd website && npm run build",
+  "outputDirectory": "website/dist",
+  "rewrites": [
+    {
+      "source": "/((?!book-content/|data/|assets/|favicon\\.svg).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

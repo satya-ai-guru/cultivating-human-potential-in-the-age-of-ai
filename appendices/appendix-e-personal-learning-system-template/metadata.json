@@ -1,0 +1,32 @@
+{
+  "letter": "E",
+  "slug": "appendix-e-personal-learning-system-template",
+  "title": "Personal Learning System Template",
+  "status": "complete",
+  "wordCount": 1375,
+  "estimatedMinutes": 30,
+  "linkedChapters": [3, 5, 9, 33, 38],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1 AI Literacy",
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "interactiveToolType": "learning-os-and-vault-generator",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

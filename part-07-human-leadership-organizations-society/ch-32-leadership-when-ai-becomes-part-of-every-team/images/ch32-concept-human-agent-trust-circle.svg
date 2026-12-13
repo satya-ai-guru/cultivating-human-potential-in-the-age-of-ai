@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="creamCanvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EAE0"/>
+    </linearGradient>
+    <radialGradient id="hearthGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="navyCourtyard" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E365C"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </radialGradient>
+    <radialGradient id="agentNodeGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="60%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </radialGradient>
+    <linearGradient id="warmRingGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Paper -->
+  <rect width="1280" height="720" fill="url(#creamCanvas)"/>
+
+  <!-- Architectural Courtyard Radial Geometry Lines -->
+  <g stroke="#475569" stroke-opacity="0.10" stroke-width="1.2">
+    <line x1="640" y1="20" x2="640" y2="700"/>
+    <line x1="80" y1="360" x2="1200" y2="360"/>
+    <line x1="250" y1="60" x2="1030" y2="660"/>
+    <line x1="1030" y1="60" x2="250" y2="660"/>
+    <circle cx="640" cy="360" r="325" fill="none"/>
+    <circle cx="640" cy="360" r="286" fill="none" stroke-dasharray="6 8"/>
+  </g>
+
+  <!-- Corner Architectural Colonnade Motifs (Echoing Campus/Organization Context) -->
+  <g fill="#0F1E36" fill-opacity="0.06">
+    <rect x="44" y="44" width="140" height="22" rx="4"/>
+    <rect x="44" y="76" width="90" height="12" rx="3"/>
+    <rect x="1096" y="44" width="140" height="22" rx="4"/>
+    <rect x="1146" y="76" width="90" height="12" rx="3"/>
+    <rect x="44" y="654" width="140" height="22" rx="4"/>
+    <rect x="44" y="632" width="90" height="12" rx="3"/>
+    <rect x="1096" y="654" width="140" height="22" rx="4"/>
+    <rect x="1146" y="632" width="90" height="12" rx="3"/>
+  </g>
+
+  <!-- Decorative Side Architectural Pavilion Arches -->
+  <g stroke="#0F1E36" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <path d="M 78 520 L 78 240 A 56 56 0 0 1 190 240 L 190 520"/>
+    <path d="M 1090 520 L 1090 240 A 56 56 0 0 1 1202 240 L 1202 520"/>
+    <!-- Subtle inner rhythm circles -->
+    <circle cx="134" cy="240" r="22" stroke="#0D9488" stroke-opacity="0.35"/>
+    <circle cx="1146" cy="240" r="22" stroke="#0D9488" stroke-opacity="0.35"/>
+    <line x1="78" y1="360" x2="190" y2="360"/>
+    <line x1="1090" y1="360" x2="1202" y2="360"/>
+  </g>
+
+  <!-- Outer Precision Ring (Midnight Navy Courtyard Foundation) -->
+  <circle cx="640" cy="360" r="296" fill="url(#navyCourtyard)" stroke="#0D9488" stroke-width="3" stroke-opacity="0.55"/>
+
+  <!-- Outer AI Agent Orbital Track -->
+  <circle cx="640" cy="360" r="254" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.42" stroke-dasharray="10 8"/>
+
+  <!-- Six Calibrated Signal Gates connecting Outer AI Agent Ring to Inner Human Circle -->
+  <g stroke="#5EEAD4" stroke-width="2.5" stroke-opacity="0.68" stroke-linecap="round">
+    <!-- Top (0 deg) -->
+    <line x1="640" y1="128" x2="640" y2="188"/>
+    <!-- Top-Right (60 deg) -->
+    <line x1="840" y1="244" x2="788" y2="274"/>
+    <!-- Bottom-Right (120 deg) -->
+    <line x1="840" y1="476" x2="788" y2="446"/>
+    <!-- Bottom (180 deg) -->
+    <line x1="640" y1="592" x2="640" y2="532"/>
+    <!-- Bottom-Left (240 deg) -->
+    <line x1="440" y1="476" x2="492" y2="446"/>
+    <!-- Top-Left (300 deg) -->
+    <line x1="440" y1="244" x2="492" y2="274"/>
+  </g>
+
+  <!-- Six Outer AI Agent Stations (Hexagonal / Prism Geometric Nodes) -->
+  <!-- Station 1: Top -->
+  <g transform="translate(640, 106)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <polygon points="0,-11 10,0 0,11 -10,0" fill="#FAF8F5"/>
+    <circle r="3.5" fill="#0F1E36"/>
+  </g>
+  <!-- Station 2: Top-Right -->
+  <g transform="translate(860, 233)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <rect x="-8" y="-8" width="16" height="16" rx="2" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle r="4" fill="#FDE68A"/>
+  </g>
+  <!-- Station 3: Bottom-Right -->
+  <g transform="translate(860, 487)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <polygon points="0,-11 11,8 -11,8" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle cy="2" r="3.5" fill="#FDE68A"/>
+  </g>
+  <!-- Station 4: Bottom -->
+  <g transform="translate(640, 614)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <circle r="10" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle r="4" fill="#FDE68A"/>
+  </g>
+  <!-- Station 5: Bottom-Left -->
+  <g transform="translate(420, 487)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <polygon points="-9,-6 9,-6 0,10" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle cy="-2" r="3.5" fill="#FDE68A"/>
+  </g>
+  <!-- Station 6: Top-Left -->
+  <g transform="translate(420, 233)">
+    <circle r="30" fill="#0F1E36" stroke="#5EEAD4" stroke-width="2"/>
+    <circle r="21" fill="url(#agentNodeGrad)"/>
+    <rect x="-8" y="-8" width="16" height="16" transform="rotate(45)" fill="none" stroke="#FAF8F5" stroke-width="2.2"/>
+    <circle r="4" fill="#FDE68A"/>
+  </g>
+
+  <!-- Translucent Calibration Gate Rings (Human Judgment Checkpoints) -->
+  <g fill="#FAF8F5" stroke="#D97706" stroke-width="2.5">
+    <circle cx="640" cy="184" r="9"/>
+    <circle cx="792" cy="272" r="9"/>
+    <circle cx="792" cy="448" r="9"/>
+    <circle cx="640" cy="536" r="9"/>
+    <circle cx="488" cy="448" r="9"/>
+    <circle cx="488" cy="272" r="9"/>
+  </g>
+
+  <!-- Inner Circle of Psychological Safety & Human Sanctuary (Warm Cream & Amber/Coral Border) -->
+  <circle cx="640" cy="360" r="176" fill="#FAF8F5" stroke="url(#warmRingGrad)" stroke-width="7"/>
+  <circle cx="640" cy="360" r="160" fill="none" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+
+  <!-- Warm Hearth Glow at the Very Center -->
+  <circle cx="640" cy="360" r="126" fill="url(#hearthGlow)"/>
+
+  <!-- Warm Golden Human Connection Web Across the Core (Empathy, Care, Accountability) -->
+  <g stroke="#D97706" stroke-width="2.4" stroke-opacity="0.65" fill="none">
+    <line x1="640" y1="242" x2="758" y2="360"/>
+    <line x1="758" y1="360" x2="640" y2="478"/>
+    <line x1="640" y1="478" x2="522" y2="360"/>
+    <line x1="522" y1="360" x2="640" y2="242"/>
+    <line x1="640" y1="242" x2="640" y2="478" stroke-dasharray="4 4"/>
+    <line x1="522" y1="360" x2="758" y2="360" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Central Shared Round Table & Compass Heart -->
+  <circle cx="640" cy="360" r="54" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+  <circle cx="640" cy="360" r="36" fill="#182C4C" stroke="#5EEAD4" stroke-width="1.5" stroke-opacity="0.65"/>
+  <!-- Glowing Shared Purpose Star / Sun at Center of Table -->
+  <polygon points="640,334 647,353 666,360 647,367 640,386 633,367 614,360 633,353" fill="#F59E0B"/>
+  <circle cx="640" cy="360" r="8" fill="#FAF8F5"/>
+
+  <!-- Four Stylized Human Collaborators Seated Around the Inner Hearth -->
+  <!-- Human North (Warm Amber) -->
+  <g transform="translate(640, 244)">
+    <path d="M -30 22 C -30 -4, 30 -4, 30 22 Z" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+    <circle cx="0" cy="-12" r="16" fill="#0F1E36"/>
+    <circle cx="0" cy="-12" r="20" fill="none" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.5"/>
+  </g>
+  <!-- Human South (Ocean Teal) -->
+  <g transform="translate(640, 476)">
+    <path d="M -30 -22 C -30 4, 30 4, 30 -22 Z" fill="#0D9488" stroke="#0F1E36" stroke-width="2"/>
+    <circle cx="0" cy="12" r="16" fill="#0F1E36"/>
+    <circle cx="0" cy="12" r="20" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.5"/>
+  </g>
+  <!-- Human West (Muted Coral) -->
+  <g transform="translate(524, 360)">
+    <path d="M 22 -30 C -4 -30, -4 30, 22 30 Z" fill="#E05A47" stroke="#0F1E36" stroke-width="2"/>
+    <circle cx="-12" cy="0" r="16" fill="#0F1E36"/>
+    <circle cx="-12" cy="0" r="20" fill="none" stroke="#E05A47" stroke-width="1.5" stroke-opacity="0.5"/>
+  </g>
+  <!-- Human East (Midnight Navy / Warm Cream Accent) -->
+  <g transform="translate(756, 360)">
+    <path d="M -22 -30 C 4 -30, 4 30, -22 30 Z" fill="#475569" stroke="#0F1E36" stroke-width="2"/>
+    <circle cx="12" cy="0" r="16" fill="#0F1E36"/>
+    <circle cx="12" cy="0" r="20" fill="none" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Subtle Floating Ambient Particles (Editorial Polish) -->
+  <g fill="#D97706" fill-opacity="0.6">
+    <circle cx="290" cy="160" r="4"/>
+    <circle cx="990" cy="160" r="4"/>
+    <circle cx="290" cy="560" r="4"/>
+    <circle cx="990" cy="560" r="4"/>
+  </g>
+  <g fill="#0D9488" fill-opacity="0.55">
+    <circle cx="245" cy="360" r="5"/>
+    <circle cx="1035" cy="360" r="5"/>
+  </g>
+
+  <!-- Subtle Archival Border -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#0F1E36" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>

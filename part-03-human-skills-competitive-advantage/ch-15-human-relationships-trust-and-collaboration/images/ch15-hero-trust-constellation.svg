@@ -1,0 +1,546 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Overhead sunlit architectural editorial illustration of four distinct neighborhood islands representing engineering, art, science, and community connected by warm golden footbridges across midnight-navy waterways as people carry and exchange glowing amber lanterns">
+  <defs>
+    <!-- Water & Atmospheric Gradients -->
+    <linearGradient id="canalWater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="45%" stop-color="#0F1E36"/>
+      <stop offset="85%" stop-color="#14324A"/>
+      <stop offset="100%" stop-color="#0F2C3F"/>
+    </linearGradient>
+
+    <radialGradient id="plazaSunGlow" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#0D9488" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#FDE68A" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#D97706" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="centerHearthGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#FDE68A" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Island Stone Gradients -->
+    <linearGradient id="stoneCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="60%" stop-color="#F2E9DB"/>
+      <stop offset="100%" stop-color="#E4D5BF"/>
+    </linearGradient>
+
+    <linearGradient id="stoneWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF7EC"/>
+      <stop offset="55%" stop-color="#F5E4CA"/>
+      <stop offset="100%" stop-color="#E5CAA4"/>
+    </linearGradient>
+
+    <linearGradient id="stoneTealTint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FBF9"/>
+      <stop offset="55%" stop-color="#E4F1EE"/>
+      <stop offset="100%" stop-color="#CFE3DF"/>
+    </linearGradient>
+
+    <linearGradient id="bridgeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <linearGradient id="bridgeDeck" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+
+    <linearGradient id="roofCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA7766"/>
+      <stop offset="100%" stop-color="#C84735"/>
+    </linearGradient>
+
+    <linearGradient id="roofTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+
+    <linearGradient id="roofNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274066"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="roofAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <filter id="islandShadow" x="-8%" y="-8%" width="118%" height="118%">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#060D1A" flood-opacity="0.45"/>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="20" y="20" width="1240" height="680" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Editorial Paper Mat -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5"/>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Deep Midnight-Navy Architectural Canal Backdrop -->
+    <rect x="20" y="20" width="1240" height="680" fill="url(#canalWater)"/>
+
+    <!-- Subtle Architectural Water Ripples & Blueprint Grid Lines -->
+    <g opacity="0.14" stroke="#0D9488" stroke-width="1" fill="none">
+      <line x1="20" y1="120" x2="1260" y2="120"/>
+      <line x1="20" y1="240" x2="1260" y2="240"/>
+      <line x1="20" y1="360" x2="1260" y2="360"/>
+      <line x1="20" y1="480" x2="1260" y2="480"/>
+      <line x1="20" y1="600" x2="1260" y2="600"/>
+      <line x1="220" y1="20" x2="220" y2="700"/>
+      <line x1="430" y1="20" x2="430" y2="700"/>
+      <line x1="640" y1="20" x2="640" y2="700"/>
+      <line x1="850" y1="20" x2="850" y2="700"/>
+      <line x1="1060" y1="20" x2="1060" y2="700"/>
+    </g>
+
+    <!-- Water Current Arcs & Concentric Ripple Rings -->
+    <g fill="none" stroke="#1E4B63" stroke-width="1.5" opacity="0.45">
+      <circle cx="640" cy="360" r="145" stroke-dasharray="12 10"/>
+      <circle cx="640" cy="360" r="240" stroke-dasharray="6 14"/>
+      <circle cx="640" cy="360" r="345" stroke-dasharray="16 12"/>
+      <path d="M 60 360 Q 320 345 640 360 T 1220 360" opacity="0.35"/>
+      <path d="M 640 40 Q 655 200 640 360 T 640 680" opacity="0.35"/>
+    </g>
+
+    <!-- Warm Central Sunlit Atmosphere Wash -->
+    <rect x="20" y="20" width="1240" height="680" fill="url(#plazaSunGlow)"/>
+
+    <!-- Subtle Golden Constellation Arcs Connecting All Four Districts -->
+    <g fill="none" stroke="#FDE68A" stroke-width="1.6" stroke-dasharray="4 7" opacity="0.52">
+      <path d="M 310 190 Q 640 120 970 190"/>
+      <path d="M 310 535 Q 640 605 970 535"/>
+      <path d="M 270 220 Q 170 360 270 500"/>
+      <path d="M 1010 220 Q 1110 360 1010 500"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- DISTRICT 1 (TOP-LEFT): ENGINEERING & SYSTEMS COURTYARD           -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <!-- Island Sandstone Plinth -->
+      <path d="M 76 92 C 76 64 102 52 142 52 L 456 52 C 492 52 518 76 518 112 L 518 242 C 518 282 484 304 434 304 L 128 304 C 92 304 76 280 76 248 Z" fill="#CBB69A"/>
+      <path d="M 72 86 C 72 58 98 46 138 46 L 452 46 C 488 46 514 70 514 106 L 514 236 C 514 276 480 298 430 298 L 124 298 C 88 298 72 274 72 242 Z" fill="url(#stoneCream)" stroke="#D8C7AE" stroke-width="2"/>
+
+      <!-- Precision Tile Grid & Blueprint Patio -->
+      <rect x="96" y="70" width="394" height="204" rx="18" fill="#F6EFE5" stroke="#DECBB0" stroke-width="1.2"/>
+      <g stroke="#CBD5E1" stroke-width="0.9" opacity="0.65">
+        <line x1="160" y1="70" x2="160" y2="274"/>
+        <line x1="224" y1="70" x2="224" y2="274"/>
+        <line x1="288" y1="70" x2="288" y2="274"/>
+        <line x1="352" y1="70" x2="352" y2="274"/>
+        <line x1="416" y1="70" x2="416" y2="274"/>
+        <line x1="96" y1="138" x2="490" y2="138"/>
+        <line x1="96" y1="206" x2="490" y2="206"/>
+      </g>
+
+      <!-- Architectural Engineering Pavilions (Top-down roofs + cast shadows) -->
+      <rect x="116" y="92" width="128" height="72" rx="6" fill="#0F1E36" opacity="0.16"/>
+      <rect x="110" y="86" width="128" height="72" rx="6" fill="url(#roofNavy)"/>
+      <rect x="122" y="98" width="104" height="48" rx="3" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.85"/>
+      <line x1="174" y1="98" x2="174" y2="146" stroke="#0D9488" stroke-width="1.5" opacity="0.7"/>
+      <line x1="122" y1="122" x2="226" y2="122" stroke="#0D9488" stroke-width="1.5" opacity="0.7"/>
+
+      <!-- Precision Drafting Hall (Teal Glass Skylight Roof) -->
+      <rect x="116" y="182" width="96" height="74" rx="6" fill="#0F1E36" opacity="0.15"/>
+      <rect x="110" y="176" width="96" height="74" rx="6" fill="url(#roofTeal)"/>
+      <rect x="122" y="188" width="72" height="50" rx="3" fill="#CCFBF1" opacity="0.45"/>
+      <line x1="146" y1="188" x2="146" y2="238" stroke="#0F1E36" stroke-width="1.4" opacity="0.5"/>
+      <line x1="170" y1="188" x2="170" y2="238" stroke="#0F1E36" stroke-width="1.4" opacity="0.5"/>
+
+      <!-- Engineering Courtyard Rotunda / Precision Compass Plaza -->
+      <circle cx="332" cy="176" r="56" fill="#E9DEC9" stroke="#0F1E36" stroke-width="1.5" opacity="0.9"/>
+      <circle cx="332" cy="176" r="40" fill="#FAF8F5" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 4"/>
+      <circle cx="332" cy="176" r="18" fill="#0F1E36"/>
+      <circle cx="332" cy="176" r="8" fill="#F59E0B"/>
+      <!-- Precision Gear Spokes -->
+      <g stroke="#0D9488" stroke-width="2">
+        <line x1="332" y1="136" x2="332" y2="154"/>
+        <line x1="332" y1="198" x2="332" y2="216"/>
+        <line x1="292" y1="176" x2="310" y2="176"/>
+        <line x1="354" y1="176" x2="372" y2="176"/>
+      </g>
+
+      <!-- Structural Arcade Roof along Top-Right of District 1 -->
+      <rect x="394" y="88" width="80" height="54" rx="6" fill="#0F1E36" opacity="0.14"/>
+      <rect x="388" y="82" width="80" height="54" rx="6" fill="#334155"/>
+      <rect x="398" y="92" width="60" height="34" rx="3" fill="#475569"/>
+      <circle cx="428" cy="109" r="9" fill="#D97706" opacity="0.85"/>
+
+      <!-- Stylized Cypress / Courtyard Trees (Overhead) -->
+      <circle cx="268" cy="106" r="14" fill="#0F766E" opacity="0.88"/>
+      <circle cx="266" cy="104" r="9" fill="#14B8A6" opacity="0.7"/>
+      <circle cx="454" cy="236" r="16" fill="#0F766E" opacity="0.88"/>
+      <circle cx="451" cy="233" r="10" fill="#14B8A6" opacity="0.7"/>
+      <circle cx="250" cy="244" r="12" fill="#0F766E" opacity="0.85"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- DISTRICT 2 (TOP-RIGHT): ART, DESIGN & CREATIVE AMPHITHEATER      -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <path d="M 766 112 C 766 76 792 52 828 52 L 1142 52 C 1182 52 1208 64 1208 92 L 1208 248 C 1208 280 1192 304 1156 304 L 850 304 C 800 304 766 282 766 242 Z" fill="#C9B093"/>
+      <path d="M 762 106 C 762 70 788 46 824 46 L 1138 46 C 1178 46 1204 58 1204 86 L 1204 242 C 1204 274 1188 298 1152 298 L 846 298 C 796 298 762 276 762 236 Z" fill="url(#stoneWarm)" stroke="#E0C39B" stroke-width="2"/>
+
+      <!-- Curved Sunlit Amphitheater Steps -->
+      <path d="M 870 250 A 118 118 0 0 1 1076 250" fill="none" stroke="#E05A47" stroke-width="14" opacity="0.22"/>
+      <path d="M 890 250 A 98 98 0 0 1 1056 250" fill="none" stroke="#D97706" stroke-width="12" opacity="0.28"/>
+      <path d="M 910 250 A 78 78 0 0 1 1036 250" fill="none" stroke="#FAF8F5" stroke-width="10" opacity="0.95"/>
+      <circle cx="973" cy="242" r="28" fill="#E05A47" opacity="0.9"/>
+      <circle cx="973" cy="242" r="17" fill="#FDE68A"/>
+      <circle cx="973" cy="242" r="7" fill="#0F1E36"/>
+
+      <!-- Coral Studio Pavilion Roofs -->
+      <rect x="1058" y="84" width="112" height="66" rx="14" fill="#0F1E36" opacity="0.16"/>
+      <rect x="1052" y="78" width="112" height="66" rx="14" fill="url(#roofCoral)"/>
+      <circle cx="1084" cy="111" r="14" fill="#FAF8F5" opacity="0.82"/>
+      <circle cx="1132" cy="111" r="14" fill="#FDE68A" opacity="0.82"/>
+
+      <!-- Warm Amber Sculptural Gallery -->
+      <rect x="810" y="84" width="102" height="58" rx="10" fill="#0F1E36" opacity="0.14"/>
+      <rect x="804" y="78" width="102" height="58" rx="10" fill="url(#roofAmber)"/>
+      <rect x="818" y="90" width="74" height="34" rx="5" fill="#FEF3C7" opacity="0.5"/>
+      <path d="M 830 107 Q 855 92 880 107 Q 855 122 830 107 Z" fill="#0F1E36" opacity="0.72"/>
+
+      <!-- Sculptural Mosaic Courtyard Pillars -->
+      <circle cx="1128" cy="218" r="30" fill="#FAF8F5" stroke="#E05A47" stroke-width="2.5"/>
+      <polygon points="1128,196 1146,218 1128,240 1110,218" fill="#D97706" opacity="0.85"/>
+      <circle cx="1128" cy="218" r="7" fill="#0F1E36"/>
+
+      <!-- Trees -->
+      <circle cx="956" cy="96" r="15" fill="#0D9488" opacity="0.88"/>
+      <circle cx="953" cy="93" r="9" fill="#5EEAD4" opacity="0.6"/>
+      <circle cx="1012" cy="108" r="12" fill="#0F766E" opacity="0.88"/>
+      <circle cx="826" cy="212" r="15" fill="#0D9488" opacity="0.85"/>
+      <circle cx="823" cy="209" r="9" fill="#5EEAD4" opacity="0.55"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- DISTRICT 3 (BOTTOM-LEFT): SCIENCE, RESEARCH & OBSERVATORY GARDEN -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <path d="M 76 474 C 76 440 96 418 134 418 L 434 418 C 484 418 518 442 518 482 L 518 614 C 518 650 492 674 456 674 L 142 674 C 102 674 76 660 76 632 Z" fill="#B6C6C1"/>
+      <path d="M 72 468 C 72 434 92 412 130 412 L 430 412 C 480 412 514 436 514 476 L 514 608 C 514 644 488 668 452 668 L 138 668 C 98 668 72 654 72 626 Z" fill="url(#stoneTealTint)" stroke="#B8D5CF" stroke-width="2"/>
+
+      <!-- Botanical Research Concentric Rings -->
+      <circle cx="312" cy="542" r="88" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.8"/>
+      <circle cx="312" cy="542" r="64" fill="#E6F4F1" stroke="#0D9488" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <circle cx="312" cy="542" r="38" fill="#0F1E36" opacity="0.12"/>
+      <!-- Observatory Dome (Overhead) -->
+      <circle cx="308" cy="538" r="38" fill="url(#roofNavy)"/>
+      <path d="M 308 500 L 308 576" stroke="#FDE68A" stroke-width="2.5" opacity="0.9"/>
+      <circle cx="308" cy="538" r="14" fill="#0D9488"/>
+      <circle cx="308" cy="538" r="6" fill="#FFFBEB"/>
+
+      <!-- Left Science Glass Atrium Wings -->
+      <rect x="114" y="462" width="84" height="154" rx="14" fill="#0F1E36" opacity="0.15"/>
+      <rect x="108" y="456" width="84" height="154" rx="14" fill="url(#roofTeal)"/>
+      <g stroke="#FAF8F5" stroke-width="1.6" opacity="0.65">
+        <line x1="108" y1="494" x2="192" y2="494"/>
+        <line x1="108" y1="533" x2="192" y2="533"/>
+        <line x1="108" y1="572" x2="192" y2="572"/>
+        <line x1="150" y1="456" x2="150" y2="610"/>
+      </g>
+
+      <!-- Small Research Pavilion (Bottom-Right of District 3) -->
+      <circle cx="446" cy="588" r="34" fill="#0F1E36" opacity="0.14"/>
+      <circle cx="442" cy="584" r="34" fill="url(#roofAmber)"/>
+      <circle cx="442" cy="584" r="18" fill="#FAF8F5" opacity="0.88"/>
+      <circle cx="442" cy="584" r="7" fill="#0D9488"/>
+
+      <!-- Trees -->
+      <circle cx="222" cy="462" r="14" fill="#0F766E" opacity="0.9"/>
+      <circle cx="432" cy="482" r="15" fill="#0D9488" opacity="0.85"/>
+      <circle cx="228" cy="618" r="14" fill="#0F766E" opacity="0.85"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- DISTRICT 4 (BOTTOM-RIGHT): COMMUNITY & COMMONS PIAZZA            -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <path d="M 766 482 C 766 442 800 418 850 418 L 1156 418 C 1192 418 1208 440 1208 474 L 1208 632 C 1208 660 1182 674 1142 674 L 828 674 C 792 674 766 650 766 614 Z" fill="#CBB499"/>
+      <path d="M 762 476 C 762 436 796 412 846 412 L 1152 412 C 1188 412 1204 434 1204 468 L 1204 626 C 1204 654 1178 668 1138 668 L 824 668 C 788 668 762 644 762 608 Z" fill="url(#stoneCream)" stroke="#DCC7AC" stroke-width="2"/>
+
+      <!-- Warm Circular Community Piazza & Fountain Hearth -->
+      <circle cx="964" cy="542" r="84" fill="#F4E7D4" stroke="#D97706" stroke-width="1.8" opacity="0.95"/>
+      <circle cx="964" cy="542" r="56" fill="#FAF8F5" stroke="#E05A47" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <circle cx="964" cy="542" r="28" fill="#0D9488" opacity="0.85"/>
+      <circle cx="964" cy="542" r="14" fill="#FAF8F5" opacity="0.92"/>
+      <circle cx="964" cy="542" r="6" fill="#D97706"/>
+
+      <!-- Market & Commons Terraced Canopies -->
+      <rect x="1072" y="458" width="96" height="62" rx="10" fill="#0F1E36" opacity="0.14"/>
+      <rect x="1066" y="452" width="96" height="62" rx="10" fill="url(#roofCoral)"/>
+      <line x1="1090" y1="452" x2="1090" y2="514" stroke="#FAF8F5" stroke-width="2" opacity="0.5"/>
+      <line x1="1114" y1="452" x2="1114" y2="514" stroke="#FAF8F5" stroke-width="2" opacity="0.5"/>
+      <line x1="1138" y1="452" x2="1138" y2="514" stroke="#FAF8F5" stroke-width="2" opacity="0.5"/>
+
+      <rect x="1072" y="548" width="96" height="76" rx="10" fill="#0F1E36" opacity="0.14"/>
+      <rect x="1066" y="542" width="96" height="76" rx="10" fill="url(#roofNavy)"/>
+      <rect x="1080" y="556" width="68" height="48" rx="4" fill="#D97706" opacity="0.82"/>
+      <rect x="1092" y="566" width="44" height="28" rx="3" fill="#FAF8F5" opacity="0.85"/>
+
+      <!-- Gathering Bench Arcs around Piazza -->
+      <path d="M 870 500 A 96 96 0 0 0 870 584" fill="none" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 920 634 A 96 96 0 0 0 1008 634" fill="none" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
+
+      <!-- Trees -->
+      <circle cx="836" cy="468" r="16" fill="#0F766E" opacity="0.88"/>
+      <circle cx="833" cy="465" r="10" fill="#14B8A6" opacity="0.65"/>
+      <circle cx="834" cy="614" r="15" fill="#0F766E" opacity="0.88"/>
+      <circle cx="1032" cy="452" r="12" fill="#0D9488" opacity="0.85"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- GOLDEN FOOTBRIDGES CONNECTING ALL FOUR QUARTERS (WEAK-TIE LINKS) -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <!-- Horizontal Top Bridge (Engineering <-> Art) -->
+      <rect x="498" y="156" width="284" height="32" rx="10" fill="url(#bridgeGold)"/>
+      <rect x="504" y="162" width="272" height="20" rx="6" fill="url(#bridgeDeck)"/>
+      <g stroke="#D97706" stroke-width="1.6" opacity="0.65">
+        <line x1="540" y1="162" x2="540" y2="182"/>
+        <line x1="580" y1="162" x2="580" y2="182"/>
+        <line x1="620" y1="162" x2="620" y2="182"/>
+        <line x1="660" y1="162" x2="660" y2="182"/>
+        <line x1="700" y1="162" x2="700" y2="182"/>
+        <line x1="740" y1="162" x2="740" y2="182"/>
+      </g>
+
+      <!-- Horizontal Bottom Bridge (Science <-> Community) -->
+      <rect x="498" y="532" width="284" height="32" rx="10" fill="url(#bridgeGold)"/>
+      <rect x="504" y="538" width="272" height="20" rx="6" fill="url(#bridgeDeck)"/>
+      <g stroke="#D97706" stroke-width="1.6" opacity="0.65">
+        <line x1="540" y1="538" x2="540" y2="558"/>
+        <line x1="580" y1="538" x2="580" y2="558"/>
+        <line x1="620" y1="538" x2="620" y2="558"/>
+        <line x1="660" y1="538" x2="660" y2="558"/>
+        <line x1="700" y1="538" x2="700" y2="558"/>
+        <line x1="740" y1="538" x2="740" y2="558"/>
+      </g>
+
+      <!-- Vertical Left Bridge (Engineering <-> Science) -->
+      <rect x="296" y="284" width="32" height="144" rx="10" fill="url(#bridgeGold)"/>
+      <rect x="302" y="290" width="20" height="132" rx="6" fill="#FAF8F5"/>
+      <g stroke="#D97706" stroke-width="1.6" opacity="0.65">
+        <line x1="302" y1="322" x2="322" y2="322"/>
+        <line x1="302" y1="356" x2="322" y2="356"/>
+        <line x1="302" y1="390" x2="322" y2="390"/>
+      </g>
+
+      <!-- Vertical Right Bridge (Art <-> Community) -->
+      <rect x="952" y="284" width="32" height="144" rx="10" fill="url(#bridgeGold)"/>
+      <rect x="958" y="290" width="20" height="132" rx="6" fill="#FAF8F5"/>
+      <g stroke="#D97706" stroke-width="1.6" opacity="0.65">
+        <line x1="958" y1="322" x2="978" y2="322"/>
+        <line x1="958" y1="356" x2="978" y2="356"/>
+        <line x1="958" y1="390" x2="978" y2="390"/>
+      </g>
+
+      <!-- Four Diagonal Golden Bridges Converging on Central Sunlit Rotary Plaza -->
+      <!-- NW Diagonal -->
+      <path d="M 462 260 L 584 328 L 570 352 L 448 284 Z" fill="url(#bridgeGold)"/>
+      <path d="M 462 267 L 578 332 L 570 346 L 454 281 Z" fill="#FAF8F5"/>
+      <!-- NE Diagonal -->
+      <path d="M 818 260 L 832 284 L 710 352 L 696 328 Z" fill="url(#bridgeGold)"/>
+      <path d="M 818 267 L 826 281 L 710 346 L 702 332 Z" fill="#FAF8F5"/>
+      <!-- SW Diagonal -->
+      <path d="M 448 436 L 570 368 L 584 392 L 462 460 Z" fill="url(#bridgeGold)"/>
+      <path d="M 454 439 L 570 374 L 578 388 L 462 453 Z" fill="#FAF8F5"/>
+      <!-- SE Diagonal -->
+      <path d="M 696 392 L 710 368 L 832 436 L 818 460 Z" fill="url(#bridgeGold)"/>
+      <path d="M 702 388 L 710 374 L 826 439 L 818 453 Z" fill="#FAF8F5"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- CENTRAL SUNLIT ROTARY COMMONS (THE TRUST NEXUS)                  -->
+    <!-- ================================================================ -->
+    <g filter="url(#islandShadow)">
+      <circle cx="640" cy="364" r="88" fill="#C4A882"/>
+      <circle cx="640" cy="360" r="86" fill="url(#stoneWarm)" stroke="#D97706" stroke-width="3"/>
+      <circle cx="640" cy="360" r="68" fill="#FAF8F5" stroke="#E2C799" stroke-width="1.5"/>
+      <!-- Sunlit Concentric Stone Mosaic -->
+      <circle cx="640" cy="360" r="46" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <circle cx="640" cy="360" r="98" fill="url(#centerHearthGlow)"/>
+      <!-- Eight-Point Brass Compass Medallion in Center -->
+      <polygon points="640,324 648,352 676,360 648,368 640,396 632,368 604,360 632,352" fill="#D97706" opacity="0.88"/>
+      <circle cx="640" cy="360" r="14" fill="#0F1E36"/>
+      <circle cx="640" cy="360" r="7" fill="#FFFBEB"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- STYLIZED HUMAN FIGURES EXCHANGING GLOWING LANTERNS ON BRIDGES    -->
+    <!-- ================================================================ -->
+    <!-- Golden Light Trails Linking Lantern Exchanges Across Bridges -->
+    <g fill="none" stroke="#FDE68A" stroke-width="2.2" opacity="0.72" filter="url(#softGlow)">
+      <path d="M 616 172 Q 640 162 664 172"/>
+      <path d="M 614 548 Q 640 538 666 548"/>
+      <path d="M 312 342 Q 320 358 312 374"/>
+      <path d="M 968 340 Q 960 358 968 376"/>
+      <path d="M 526 306 L 640 360 L 754 306"/>
+      <path d="M 526 414 L 640 360 L 754 414"/>
+    </g>
+
+    <!-- Top Bridge Pair Exchanging Lantern -->
+    <g>
+      <circle cx="640" cy="172" r="24" fill="url(#lanternGlow)"/>
+      <circle cx="640" cy="172" r="5.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+      <!-- Person Left (Navy Coat) -->
+      <ellipse cx="622" cy="172" rx="11" ry="7.5" fill="#0F1E36"/>
+      <circle cx="624" cy="172" r="5" fill="#E5B78A"/>
+      <!-- Person Right (Coral Coat) -->
+      <ellipse cx="658" cy="172" rx="11" ry="7.5" fill="#E05A47"/>
+      <circle cx="656" cy="172" r="5" fill="#8C5A3C"/>
+    </g>
+
+    <!-- Bottom Bridge Pair Exchanging Lantern -->
+    <g>
+      <circle cx="640" cy="548" r="24" fill="url(#lanternGlow)"/>
+      <circle cx="640" cy="548" r="5.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+      <!-- Person Left (Teal Coat) -->
+      <ellipse cx="622" cy="548" rx="11" ry="7.5" fill="#0D9488"/>
+      <circle cx="624" cy="548" r="5" fill="#C98F63"/>
+      <!-- Person Right (Amber Coat) -->
+      <ellipse cx="658" cy="548" rx="11" ry="7.5" fill="#D97706"/>
+      <circle cx="656" cy="548" r="5" fill="#F0C8A0"/>
+    </g>
+
+    <!-- Left Vertical Bridge Pair Exchanging Lantern -->
+    <g>
+      <circle cx="312" cy="358" r="24" fill="url(#lanternGlow)"/>
+      <circle cx="312" cy="358" r="5.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+      <!-- Person Top (Navy) -->
+      <ellipse cx="312" cy="340" rx="8" ry="11" fill="#0F1E36"/>
+      <circle cx="312" cy="342" r="5" fill="#D9A173"/>
+      <!-- Person Bottom (Teal) -->
+      <ellipse cx="312" cy="376" rx="8" ry="11" fill="#0D9488"/>
+      <circle cx="312" cy="374" r="5" fill="#7D4E32"/>
+    </g>
+
+    <!-- Right Vertical Bridge Pair Exchanging Lantern -->
+    <g>
+      <circle cx="968" cy="358" r="24" fill="url(#lanternGlow)"/>
+      <circle cx="968" cy="358" r="5.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+      <!-- Person Top (Coral) -->
+      <ellipse cx="968" cy="340" rx="8" ry="11" fill="#E05A47"/>
+      <circle cx="968" cy="342" r="5" fill="#F0C8A0"/>
+      <!-- Person Bottom (Navy) -->
+      <ellipse cx="968" cy="376" rx="8" ry="11" fill="#1E3A5F"/>
+      <circle cx="968" cy="374" r="5" fill="#B87D52"/>
+    </g>
+
+    <!-- Four Diagonal Bridge Travelers Carrying Lanterns Toward Center -->
+    <!-- NW Traveler -->
+    <g>
+      <circle cx="524" cy="304" r="18" fill="url(#lanternGlow)"/>
+      <circle cx="524" cy="304" r="4.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+      <ellipse cx="512" cy="297" rx="10" ry="7" transform="rotate(30 512 297)" fill="#0F1E36"/>
+      <circle cx="513" cy="298" r="4.5" fill="#F0C8A0"/>
+    </g>
+    <!-- NE Traveler -->
+    <g>
+      <circle cx="756" cy="304" r="18" fill="url(#lanternGlow)"/>
+      <circle cx="756" cy="304" r="4.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+      <ellipse cx="768" cy="297" rx="10" ry="7" transform="rotate(-30 768 297)" fill="#E05A47"/>
+      <circle cx="767" cy="298" r="4.5" fill="#8C5A3C"/>
+    </g>
+    <!-- SW Traveler -->
+    <g>
+      <circle cx="524" cy="416" r="18" fill="url(#lanternGlow)"/>
+      <circle cx="524" cy="416" r="4.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+      <ellipse cx="512" cy="423" rx="10" ry="7" transform="rotate(-30 512 423)" fill="#0D9488"/>
+      <circle cx="513" cy="422" r="4.5" fill="#C98F63"/>
+    </g>
+    <!-- SE Traveler -->
+    <g>
+      <circle cx="756" cy="416" r="18" fill="url(#lanternGlow)"/>
+      <circle cx="756" cy="416" r="4.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+      <ellipse cx="768" cy="423" rx="10" ry="7" transform="rotate(30 768 423)" fill="#D97706"/>
+      <circle cx="767" cy="422" r="4.5" fill="#E5B78A"/>
+    </g>
+
+    <!-- Central Crossroads Gathering Circle (4 Diverse People Meeting Around Golden Medallion) -->
+    <g>
+      <ellipse cx="640" cy="316" rx="11" ry="7.5" fill="#0F1E36"/>
+      <circle cx="640" cy="318" r="4.8" fill="#E5B78A"/>
+
+      <ellipse cx="684" cy="360" rx="7.5" ry="11" fill="#E05A47"/>
+      <circle cx="682" cy="360" r="4.8" fill="#7D4E32"/>
+
+      <ellipse cx="640" cy="404" rx="11" ry="7.5" fill="#0D9488"/>
+      <circle cx="640" cy="402" r="4.8" fill="#F0C8A0"/>
+
+      <ellipse cx="596" cy="360" rx="7.5" ry="11" fill="#D97706"/>
+      <circle cx="598" cy="360" r="4.8" fill="#B87D52"/>
+    </g>
+
+    <!-- Small Courtyard Clusters Inside Each District (Strong-Tie Local Groups) -->
+    <!-- District 1 Group -->
+    <g>
+      <circle cx="332" cy="144" r="14" fill="url(#lanternGlow)" opacity="0.65"/>
+      <ellipse cx="318" cy="145" rx="8" ry="6" fill="#0F1E36"/>
+      <circle cx="319" cy="145" r="3.8" fill="#F0C8A0"/>
+      <ellipse cx="346" cy="145" rx="8" ry="6" fill="#0D9488"/>
+      <circle cx="345" cy="145" r="3.8" fill="#8C5A3C"/>
+    </g>
+    <!-- District 2 Group -->
+    <g>
+      <circle cx="973" cy="196" r="14" fill="url(#lanternGlow)" opacity="0.65"/>
+      <ellipse cx="959" cy="196" rx="8" ry="6" fill="#E05A47"/>
+      <circle cx="960" cy="196" r="3.8" fill="#D9A173"/>
+      <ellipse cx="987" cy="196" rx="8" ry="6" fill="#0F1E36"/>
+      <circle cx="986" cy="196" r="3.8" fill="#F0C8A0"/>
+    </g>
+    <!-- District 3 Group -->
+    <g>
+      <circle cx="378" cy="540" r="14" fill="url(#lanternGlow)" opacity="0.65"/>
+      <ellipse cx="366" cy="532" rx="8" ry="6" fill="#0D9488"/>
+      <circle cx="367" cy="533" r="3.8" fill="#E5B78A"/>
+      <ellipse cx="388" cy="548" rx="8" ry="6" fill="#D97706"/>
+      <circle cx="387" cy="547" r="3.8" fill="#7D4E32"/>
+    </g>
+    <!-- District 4 Group -->
+    <g>
+      <circle cx="964" cy="494" r="14" fill="url(#lanternGlow)" opacity="0.65"/>
+      <ellipse cx="950" cy="494" rx="8" ry="6" fill="#D97706"/>
+      <circle cx="951" cy="494" r="3.8" fill="#8C5A3C"/>
+      <ellipse cx="978" cy="494" rx="8" ry="6" fill="#E05A47"/>
+      <circle cx="977" cy="494" r="3.8" fill="#F0C8A0"/>
+    </g>
+
+    <!-- Subtle Corner Architectural Compass & Framing Accents -->
+    <g stroke="#FDE68A" stroke-width="1.5" fill="none" opacity="0.45">
+      <path d="M 38 62 L 38 38 L 62 38"/>
+      <path d="M 1242 62 L 1242 38 L 1218 38"/>
+      <path d="M 38 658 L 38 682 L 62 682"/>
+      <path d="M 1242 658 L 1242 682 L 1218 682"/>
+    </g>
+  </g>
+
+  <!-- Crisp Editorial Frame Border -->
+  <rect x="20" y="20" width="1240" height="680" rx="16" fill="none" stroke="#0F1E36" stroke-width="1.5" opacity="0.18"/>
+</svg>

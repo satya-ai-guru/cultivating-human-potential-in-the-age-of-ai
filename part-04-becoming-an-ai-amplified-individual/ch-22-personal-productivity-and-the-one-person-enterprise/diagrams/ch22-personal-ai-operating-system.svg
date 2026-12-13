@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Complete Personal AI Operating System Architecture showing a Human Core of Values, Taste, and Strategy surrounded by five modular subsystems — Knowledge Vault, Research and Analysis Agents, Creation and Quality-Gate Pipeline, Project and Admin Automation, and Opportunity and BD Outreach — feeding Reusable Intellectual Assets">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #0D9488; }
+      .title { font-size: 21px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 12.2px; font-weight: 400; fill: #475569; }
+      .badge-txt { font-size: 9.2px; font-weight: 800; letter-spacing: 0.8px; fill: #FFFFFF; }
+      .card-title { font-size: 13px; font-weight: 800; fill: #0F1E36; }
+      .card-title-light { font-size: 14px; font-weight: 800; fill: #FFFFFF; }
+      .card-sub { font-size: 10.4px; font-weight: 600; fill: #0D9488; }
+      .card-sub-amber { font-size: 10.4px; font-weight: 700; fill: #FDE68A; }
+      .bullet { font-size: 10.3px; font-weight: 500; fill: #334155; }
+      .bullet-light { font-size: 10.4px; font-weight: 500; fill: #E2E8F0; }
+      .pill-dark { font-size: 9.5px; font-weight: 700; fill: #0F1E36; }
+      .footer-txt { font-size: 10.8px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar22a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="navyCore" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19335A"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <linearGradient id="goldAssetBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+
+    <filter id="cardDrop" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar22a)"/>
+
+  <!-- Header -->
+  <text x="36" y="32" class="font-sans eyebrow">CHAPTER 22  •  PERSONAL AI OPERATING SYSTEM ARCHITECTURE</text>
+  <text x="36" y="57" class="font-sans title">The Personal AI Operating System: One Human Core, Five Modular Subsystems</text>
+  <text x="36" y="75" class="font-sans subtitle">How Capability Stack Levels 2, 4 &amp; 5 unify knowledge, research, quality-gated creation, project ops, and outreach into compounding intellectual assets</text>
+
+  <!-- Subtle Concentric Orbital Architecture Guide behind Cards -->
+  <ellipse cx="560" cy="285" rx="368" ry="156" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- ===================================================================== -->
+  <!-- CONNECTORS: HUMAN CORE <-> 5 SUBSYSTEMS                               -->
+  <!-- ===================================================================== -->
+  <!-- Core (428..692, 198..366) center=(560,282) -->
+  <!-- To Module 1 (Top-Left: x=36..336, y=102..234) -->
+  <path d="M 428 242 C 390 242 380 184 342 184" fill="none" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arrTeal)" marker-start="url(#arrTeal)"/>
+  <!-- To Module 2 (Bottom-Left: x=36..336, y=262..394) -->
+  <path d="M 428 318 C 390 318 380 330 342 330" fill="none" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arrTeal)" marker-start="url(#arrTeal)"/>
+  <!-- To Module 3 (Top-Center: x=392..728, y=90..170) -->
+  <line x1="560" y1="201" x2="560" y2="174" stroke="#D97706" stroke-width="2.4" marker-end="url(#arrAmber)" marker-start="url(#arrAmber)"/>
+  <!-- To Module 4 (Top-Right: x=784..1084, y=102..234) -->
+  <path d="M 692 246 C 730 246 740 184 778 184" fill="none" stroke="#E05A47" stroke-width="2.4" marker-end="url(#arrCoral)" marker-start="url(#arrCoral)"/>
+  <!-- To Module 5 (Bottom-Right: x=784..1084, y=262..394) -->
+  <path d="M 692 322 C 730 322 740 330 778 330" fill="none" stroke="#D97706" stroke-width="2.4" marker-end="url(#arrAmber)" marker-start="url(#arrAmber)"/>
+
+  <!-- Downward Compounding Flow Arrows into Reusable Intellectual Assets Band (y=432) -->
+  <line x1="186" y1="394" x2="186" y2="426" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+  <line x1="560" y1="372" x2="560" y2="426" stroke="#D97706" stroke-width="2.6" marker-end="url(#arrAmber)"/>
+  <line x1="934" y1="394" x2="934" y2="426" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+  <!-- Left & Right Top Modules Feeding Down Along Margin Rails -->
+  <path d="M 336 168 L 364 168 L 364 426" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrTeal)"/>
+  <path d="M 784 168 L 756 168 L 756 426" fill="none" stroke="#E05A47" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrCoral)"/>
+
+  <!-- ===================================================================== -->
+  <!-- MODULE 3 (TOP CENTER): CREATION & QUALITY-GATE PIPELINE               -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="392" y="90" width="336" height="80" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="404" y="100" width="182" height="18" rx="9" fill="#D97706"/>
+    <text x="495" y="112.2" text-anchor="middle" class="font-sans badge-txt">3. CREATION &amp; QUALITY-GATE</text>
+    <text x="596" y="112.5" class="font-sans card-sub">Zinsser Voice Bar</text>
+    <text x="404" y="135" class="font-sans bullet">• Human thesis &amp; lived stories first; AI structures &amp; drafts</text>
+    <text x="404" y="152" class="font-sans bullet">• Independent critique + voice audit block generic AI slop</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTRAL HUMAN CORE (x=428..692, y=204..372)                           -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="428" y="204" width="264" height="168" rx="14" fill="url(#navyCore)" stroke="#D97706" stroke-width="2.6"/>
+    <rect x="480" y="216" width="160" height="20" rx="10" fill="#D97706"/>
+    <text x="560" y="229.5" text-anchor="middle" class="font-sans badge-txt">HUMAN CORE  (L4 &amp; L5)</text>
+
+    <text x="560" y="258" text-anchor="middle" class="font-sans card-title-light">Values · Taste · Strategy</text>
+    <text x="560" y="276" text-anchor="middle" class="font-sans card-sub-amber">The Non-Delegable Operating Center</text>
+
+    <line x1="448" y1="288" x2="672" y2="288" stroke="#334155" stroke-width="1.2"/>
+    <text x="448" y="307" class="font-sans bullet-light">• Chooses meaningful problems &amp; clients</text>
+    <text x="448" y="325" class="font-sans bullet-light">• Sets quality standards &amp; ethical bounds</text>
+    <text x="448" y="343" class="font-sans bullet-light">• Owns final approval gates &amp; human trust</text>
+    <text x="448" y="361" class="font-sans bullet-light">• Refuses tool bloat; keeps stack lean</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MODULE 1 (TOP LEFT): KNOWLEDGE VAULT                                  -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="102" width="300" height="132" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="48" y="114" width="146" height="18" rx="9" fill="#0D9488"/>
+    <text x="121" y="126.2" text-anchor="middle" class="font-sans badge-txt">1. KNOWLEDGE VAULT</text>
+    <text x="48" y="150" class="font-sans card-title">Personal Second Brain</text>
+    <text x="48" y="168" class="font-sans bullet">• Plain-text Markdown notes, briefs &amp; specs</text>
+    <text x="48" y="185" class="font-sans bullet">• Cited reading archive &amp; decision logs</text>
+    <text x="48" y="202" class="font-sans bullet">• Personal voice guide &amp; style examples</text>
+    <text x="48" y="219" class="font-sans bullet">• Portable across any AI model or IDE</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MODULE 2 (BOTTOM LEFT): RESEARCH & ANALYSIS AGENTS                    -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="262" width="300" height="132" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="48" y="274" width="188" height="18" rx="9" fill="#0F1E36"/>
+    <text x="142" y="286.2" text-anchor="middle" class="font-sans badge-txt">2. RESEARCH &amp; ANALYSIS AGENTS</text>
+    <text x="48" y="310" class="font-sans card-title">Deep Evidence &amp; Pattern Radar</text>
+    <text x="48" y="328" class="font-sans bullet">• Source-verified literature &amp; market scans</text>
+    <text x="48" y="345" class="font-sans bullet">• Financial, CSV &amp; policy teardown scripts</text>
+    <text x="48" y="362" class="font-sans bullet">• Contrarian red-team assumption checks</text>
+    <text x="48" y="379" class="font-sans bullet">• Saves structured JSON/MD briefs to Vault</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MODULE 4 (TOP RIGHT): PROJECT & ADMIN AUTOMATION                      -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="784" y="102" width="300" height="132" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <rect x="796" y="114" width="194" height="18" rx="9" fill="#E05A47"/>
+    <text x="893" y="126.2" text-anchor="middle" class="font-sans badge-txt">4. PROJECT &amp; ADMIN AUTOMATION</text>
+    <text x="796" y="150" class="font-sans card-title">Calm Execution &amp; Zero-Drag Ops</text>
+    <text x="796" y="168" class="font-sans bullet">• Meeting-to-action &amp; weekly sprint plans</text>
+    <text x="796" y="185" class="font-sans bullet">• Automated scope, invoice &amp; status drafts</text>
+    <text x="796" y="202" class="font-sans bullet">• Risk radar &amp; deadline dependency alerts</text>
+    <text x="796" y="219" class="font-sans bullet">• Reclaims 6–10 hrs/wk from rote admin</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MODULE 5 (BOTTOM RIGHT): OPPORTUNITY & BD OUTREACH                    -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="784" y="262" width="300" height="132" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="796" y="274" width="190" height="18" rx="9" fill="#D97706"/>
+    <text x="891" y="286.2" text-anchor="middle" class="font-sans badge-txt">5. OPPORTUNITY &amp; BD OUTREACH</text>
+    <text x="796" y="310" class="font-sans card-title">High-Trust Pipeline &amp; Discovery</text>
+    <text x="796" y="328" class="font-sans bullet">• Monitors target clients &amp; industry signals</text>
+    <text x="796" y="345" class="font-sans bullet">• Preps concise pre-call dossiers &amp; ideas</text>
+    <text x="796" y="362" class="font-sans bullet">• Tracks follow-ups &amp; relationship memory</text>
+    <text x="796" y="379" class="font-sans bullet">• Mandatory human rewrite before any send</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- OUTPUT ENGINE: REUSABLE INTELLECTUAL ASSETS (y=432..546)              -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardDrop)">
+    <rect x="36" y="432" width="1048" height="114" rx="12" fill="url(#goldAssetBand)" stroke="#D97706" stroke-width="2.2"/>
+    <rect x="52" y="444" width="234" height="20" rx="10" fill="#0F1E36"/>
+    <text x="169" y="457.5" text-anchor="middle" class="font-sans badge-txt">COMPOUNDING OUTPUT ENGINE</text>
+    <text x="302" y="458.5" class="font-sans card-title">Reusable Intellectual Assets  (Flywheel Stages 3 Build · 4 Demonstrate · 6 Create Opportunities)</text>
+
+    <!-- Five Clean Asset Pills inside Band -->
+    <rect x="52" y="476" width="192" height="54" rx="8" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.4"/>
+    <text x="148" y="497" text-anchor="middle" class="font-sans card-title">Playbooks &amp; SOPs</text>
+    <text x="148" y="514" text-anchor="middle" class="font-sans bullet">Repeatable delivery kits</text>
+
+    <rect x="258" y="476" width="192" height="54" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="354" y="497" text-anchor="middle" class="font-sans card-title">Code &amp; Agent Kits</text>
+    <text x="354" y="514" text-anchor="middle" class="font-sans bullet">Micro-tools &amp; eval harnesses</text>
+
+    <rect x="464" y="476" width="192" height="54" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+    <text x="560" y="497" text-anchor="middle" class="font-sans card-title">Diagnostic Frameworks</text>
+    <text x="560" y="514" text-anchor="middle" class="font-sans bullet">Audits, rubrics &amp; calculators</text>
+
+    <rect x="670" y="476" width="192" height="54" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.4"/>
+    <text x="766" y="497" text-anchor="middle" class="font-sans card-title">Signature Writing</text>
+    <text x="766" y="514" text-anchor="middle" class="font-sans bullet">Essays, teardowns &amp; guides</text>
+
+    <rect x="876" y="476" width="192" height="54" rx="8" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.4"/>
+    <text x="972" y="497" text-anchor="middle" class="font-sans card-title">Proof Portfolio</text>
+    <text x="972" y="514" text-anchor="middle" class="font-sans bullet">Case studies &amp; live demos</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="36" y="566" width="1048" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="588" text-anchor="middle" class="font-sans footer-txt">"You do not rise to the level of your goals. You fall to the level of your systems." — James Clear  |  Lean Architecture Beats Tool Bloat (McKinsey 2026: 89% adoption, 37% EBIT)</text>
+</svg>

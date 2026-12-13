@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="ch06Bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="gapShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="panelShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="axisHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="loopArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Outer Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#ch06Bg2)"/>
+  <rect x="22" y="22" width="1076" height="576" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Top Header -->
+  <text x="52" y="58" font-size="12" font-weight="700" letter-spacing="2.4" fill="#0D9488">CHAPTER 6 · HOW TASTE DEVELOPS</text>
+  <text x="52" y="90" font-size="25.5" font-weight="800" fill="#0F1E36">Closing Ira Glass's "Taste Gap" &amp; The Taste-Building Flywheel</text>
+  <text x="52" y="113" font-size="13.5" fill="#475569">Why early frustration is proof of good taste—and the 4-stage deliberate loop that turns exposure into mastery</text>
+
+  <!-- ==================== LEFT PANEL: IRA GLASS'S TASTE GAP ==================== -->
+  <g filter="url(#panelShadow)">
+    <rect x="46" y="134" width="504" height="444" rx="16" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+  </g>
+  <rect x="66" y="152" width="186" height="24" rx="12" fill="#FEF3C7"/>
+  <text x="159" y="168" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.9" fill="#92400E">PANEL A · THE TASTE GAP</text>
+  <text x="66" y="200" font-size="18.5" font-weight="800" fill="#0F1E36">Why Your Early Work Disappoints You</text>
+  <text x="66" y="219" font-size="12" fill="#475569">Taste runs ahead of skill—until volume + critique close the distance</text>
+
+  <!-- Chart Axes (Origin: x=104, y=476 | Top: y=248 | Right: x=514) -->
+  <!-- Subtle Horizontal Gridlines -->
+  <line x1="104" y1="420" x2="508" y2="420" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="104" y1="364" x2="508" y2="364" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="104" y1="308" x2="508" y2="308" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Y Axis & X Axis -->
+  <line x1="104" y1="476" x2="104" y2="246" stroke="#0F1E36" stroke-width="2" marker-end="url(#axisHead)"/>
+  <line x1="104" y1="476" x2="516" y2="476" stroke="#0F1E36" stroke-width="2" marker-end="url(#axisHead)"/>
+
+  <!-- Axis Labels -->
+  <text x="72" y="366" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#475569" transform="rotate(-90 72 366)">QUALITY / STANDARD</text>
+  <text x="310" y="502" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.1" fill="#475569">TIME, VOLUME OF WORK &amp; DELIBERATE CRITIQUE →</text>
+
+  <!-- Shaded Gap Area Between Taste Curve and Skill Curve -->
+  <!-- Taste curve: M 112,326 C 210,308 330,290 492,272 -->
+  <!-- Skill curve: M 112,456 C 215,446 340,382 492,278 -->
+  <path d="M 112,326 C 210,308 330,290 492,272 L 492,278 C 340,382 215,446 112,456 Z" fill="url(#gapShade)"/>
+
+  <!-- Taste Curve (Amber Gold) -->
+  <path d="M 112,326 C 210,308 330,290 492,272" fill="none" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="112" cy="326" r="5" fill="#D97706"/>
+
+  <!-- Execution Skill Curve (Ocean Teal) -->
+  <path d="M 112,456 C 215,446 340,382 492,278" fill="none" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="112" cy="456" r="5" fill="#0D9488"/>
+
+  <!-- Curve Labels (cleanly placed, zero collision) -->
+  <rect x="118" y="266" width="178" height="24" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="207" y="282" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">YOUR TASTE (Benchmark)</text>
+
+  <rect x="278" y="424" width="194" height="24" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="375" y="440" text-anchor="middle" font-size="11" font-weight="800" fill="#0F766E">YOUR SKILL (Output Quality)</text>
+
+  <!-- Vertical Double-Arrow Showing The Gap -->
+  <line x1="214" y1="309" x2="214" y2="431" stroke="#E05A47" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="214" cy="309" r="3.5" fill="#E05A47"/>
+  <circle cx="214" cy="431" r="3.5" fill="#E05A47"/>
+
+  <!-- Gap Callout Pill -->
+  <rect x="144" y="344" width="154" height="54" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+  <text x="221" y="364" text-anchor="middle" font-size="12" font-weight="800" fill="#E05A47">THE TASTE GAP</text>
+  <text x="221" y="380" text-anchor="middle" font-size="10.2" fill="#475569">Where most people quit.</text>
+  <text x="221" y="392" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F1E36">Keep shipping through it!</text>
+
+  <!-- Convergence Star / Mastery Point -->
+  <circle cx="492" cy="275" r="11" fill="#D97706" fill-opacity="0.22" stroke="#D97706" stroke-width="2"/>
+  <circle cx="492" cy="275" r="5" fill="#0F1E36"/>
+  <line x1="476" y1="252" x2="486" y2="266" stroke="#0F1E36" stroke-width="1.5"/>
+  <rect x="320" y="232" width="158" height="30" rx="8" fill="#0F1E36"/>
+  <text x="399" y="251" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FEF3C7">Work Matches Ambition</text>
+
+  <!-- Left Panel Bottom Insight Box -->
+  <rect x="66" y="518" width="464" height="44" rx="9" fill="#FAF8F5" stroke="#E2E8F0"/>
+  <text x="298" y="537" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">"It is only by going through a volume of work that you will close that gap."</text>
+  <text x="298" y="553" text-anchor="middle" font-size="10.5" fill="#475569">— Ira Glass, This American Life</text>
+
+
+  <!-- ==================== RIGHT PANEL: 4-STAGE TASTE-BUILDING LOOP ==================== -->
+  <g filter="url(#panelShadow)">
+    <rect x="570" y="134" width="504" height="444" rx="16" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+  </g>
+  <rect x="590" y="152" width="222" height="24" rx="12" fill="#CCFBF1"/>
+  <text x="701" y="168" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.9" fill="#0F766E">PANEL B · THE TASTE-BUILDING LOOP</text>
+  <text x="590" y="200" font-size="18.5" font-weight="800" fill="#0F1E36">How Aesthetic Judgment Compounds</text>
+  <text x="590" y="219" font-size="12" fill="#475569">A repeatable cycle that turns tacit connoisseurship into skill</text>
+
+  <!-- Subtle Inner Guide Ring -->
+  <circle cx="822" cy="370" r="88" fill="none" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="5,5"/>
+
+  <!-- Four Symmetrical Quadratic Curved Arrows Between Nodes -->
+  <!-- 1. Exposure -> 2. Deconstruction -->
+  <path d="M 918,266 Q 977,266 977,328" fill="none" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#loopArrow)"/>
+  <!-- 2. Deconstruction -> 3. Experimentation -->
+  <path d="M 977,406 Q 977,474 924,474" fill="none" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#loopArrow)"/>
+  <!-- 3. Experimentation -> 4. Reflection -->
+  <path d="M 726,474 Q 667,474 667,412" fill="none" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#loopArrow)"/>
+  <!-- 4. Reflection -> 1. Exposure -->
+  <path d="M 667,334 Q 667,266 720,266" fill="none" stroke="#0F1E36" stroke-width="2.4" marker-end="url(#loopArrow)"/>
+
+  <!-- Center Hub Badge -->
+  <circle cx="822" cy="370" r="56" fill="#0F1E36" stroke="#D97706" stroke-width="2.5"/>
+  <text x="822" y="357" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#5EEAD4">INTERNAL</text>
+  <text x="822" y="375" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">QUALITY</text>
+  <text x="822" y="392" text-anchor="middle" font-size="12" font-weight="700" fill="#FEF3C7">BENCHMARK</text>
+
+  <!-- NODE 1: TOP — EXPOSURE (x=730..914, y=236..296) -->
+  <g filter="url(#panelShadow)">
+    <rect x="730" y="236" width="184" height="60" rx="11" fill="#0F1E36"/>
+    <text x="822" y="257" text-anchor="middle" font-size="12.5" font-weight="800" fill="#FEF3C7">1. EXPOSURE</text>
+    <text x="822" y="274" text-anchor="middle" font-size="10.8" fill="#E2E8F0">Study exceptional writing,</text>
+    <text x="822" y="288" text-anchor="middle" font-size="10.8" fill="#E2E8F0">products, design &amp; code</text>
+  </g>
+
+  <!-- NODE 2: RIGHT — DECONSTRUCTION (x=896..1058, y=338..402) -->
+  <g filter="url(#panelShadow)">
+    <rect x="896" y="338" width="162" height="64" rx="11" fill="#0D9488"/>
+    <text x="977" y="359" text-anchor="middle" font-size="11.8" font-weight="800" fill="#FFFFFF">2. DECONSTRUCTION</text>
+    <text x="977" y="376" text-anchor="middle" font-size="10.5" fill="#F0FDFA">Ask why it succeeds</text>
+    <text x="977" y="391" text-anchor="middle" font-size="10.5" fill="#F0FDFA">&amp; what you'd improve</text>
+  </g>
+
+  <!-- NODE 3: BOTTOM — EXPERIMENTATION (x=730..914, y=444..504) -->
+  <g filter="url(#panelShadow)">
+    <rect x="730" y="444" width="184" height="60" rx="11" fill="#D97706"/>
+    <text x="822" y="465" text-anchor="middle" font-size="12.2" font-weight="800" fill="#FFFFFF">3. EXPERIMENTATION</text>
+    <text x="822" y="482" text-anchor="middle" font-size="10.8" fill="#FEF3C7">Ship real volume, iterate,</text>
+    <text x="822" y="496" text-anchor="middle" font-size="10.8" fill="#FEF3C7">compare options &amp; test</text>
+  </g>
+
+  <!-- NODE 4: LEFT — REFLECTION (x=586..748, y=338..402) -->
+  <g filter="url(#panelShadow)">
+    <rect x="586" y="338" width="162" height="64" rx="11" fill="#E05A47"/>
+    <text x="667" y="359" text-anchor="middle" font-size="12.2" font-weight="800" fill="#FFFFFF">4. REFLECTION</text>
+    <text x="667" y="376" text-anchor="middle" font-size="10.5" fill="#FFF1F2">Harvest feedback, spot</text>
+    <text x="667" y="391" text-anchor="middle" font-size="10.5" fill="#FFF1F2">flaws &amp; raise the bar</text>
+  </g>
+
+  <!-- Right Panel Bottom Insight Box -->
+  <rect x="590" y="518" width="464" height="44" rx="9" fill="#FAF8F5" stroke="#E2E8F0"/>
+  <text x="822" y="537" text-anchor="middle" font-size="11" font-weight="700" fill="#0F1E36">Polanyi's Tacit Connoisseurship: "We can know more than we can tell."</text>
+  <text x="822" y="553" text-anchor="middle" font-size="10.5" fill="#475569">Repeated cycles train intuition until excellence becomes unmistakable.</text>
+</svg>

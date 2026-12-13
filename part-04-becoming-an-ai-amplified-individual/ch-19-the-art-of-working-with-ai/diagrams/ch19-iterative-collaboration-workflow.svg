@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="6-Stage Reusable Human plus AI Co-Intelligence Loop showing Decompose Complex Problem, Load Clean Context, Generate and Explore, Human Taste and Fact Validation, Refine and Tighten, and Save as Reusable Workflow Template alongside Centaur versus Cyborg operating modes">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .stage-num { font-size: 11px; font-weight: 800; fill: #FFFFFF; }
+      .stage-title { font-size: 12.2px; font-weight: 800; fill: #0F1E36; }
+      .stage-title-light { font-size: 12.2px; font-weight: 800; fill: #FFFFFF; }
+      .stage-body { font-size: 10.2px; font-weight: 500; fill: #475569; }
+      .stage-body-light { font-size: 10.2px; font-weight: 500; fill: #E2E8F0; }
+      .owner-pill { font-size: 8.8px; font-weight: 800; letter-spacing: 0.6px; }
+      .mode-head { font-size: 13px; font-weight: 800; fill: #0F1E36; }
+      .mode-body { font-size: 10.5px; font-weight: 500; fill: #334155; }
+      .stat-pill { font-size: 10.5px; font-weight: 800; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar19b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="navyBox19b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+
+    <linearGradient id="tealBox19b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+
+    <filter id="shadow19b" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar19b)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 19  •  ITERATIVE CO-INTELLIGENCE &amp; WORKFLOW ARCHITECTURE</text>
+  <text x="40" y="61" class="font-sans title">The 6-Stage Reusable Human + AI Co-Intelligence Loop</text>
+  <text x="40" y="81" class="font-sans subtitle">Turning complex work into structured subtasks, deliberate validation gates, and repeatable Centaur &amp; Cyborg workflows</text>
+
+  <!-- ====================================================================== -->
+  <!-- TOP PANEL: 6-STAGE CO-INTELLIGENCE LOOP (x=40..1080, y=98..384)        -->
+  <!-- ====================================================================== -->
+  <g filter="url(#shadow19b)">
+    <rect x="40" y="98" width="1040" height="286" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 108 A 10 10 0 0 1 50 98 L 1070 98 A 10 10 0 0 1 1080 108 L 1080 130 L 40 130 Z" fill="#0F1E36"/>
+    <text x="56" y="119" class="font-sans panel-badge">1. SIX-STAGE ITERATIVE COLLABORATION LOOP  •  NEVER ONE-SHOT CRITICAL WORK</text>
+
+    <!-- ROW 1: STAGES 1, 2, 3 (Left -> Right, y=146, h=92) -->
+    <!-- Stage 1: Decompose Complex Problem -->
+    <g transform="translate(60, 146)">
+      <rect x="0" y="0" width="298" height="92" rx="8" fill="url(#navyBox19b)" stroke="#D97706" stroke-width="1.8"/>
+      <circle cx="22" cy="22" r="12" fill="#D97706"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">1</text>
+      <text x="42" y="26" class="font-sans stage-title-light">Decompose Complex Problem</text>
+      <text x="16" y="48" class="font-sans stage-body-light">Split messy goals into clean, verifiable subtasks.</text>
+      <text x="16" y="63" class="font-sans stage-body-light">Identify which subtasks lie inside vs. outside AI's frontier.</text>
+      <rect x="16" y="71" width="96" height="15" rx="7" fill="#D97706"/>
+      <text x="64" y="81.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#FFFFFF;">HUMAN LEADS</text>
+    </g>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="358" y1="192" x2="398" y2="192" stroke="#D97706" stroke-width="2.8"/>
+    <polygon points="394,186 406,192 394,198" fill="#D97706"/>
+
+    <!-- Stage 2: Load Clean Context -->
+    <g transform="translate(411, 146)">
+      <rect x="0" y="0" width="298" height="92" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+      <circle cx="22" cy="22" r="12" fill="#0F1E36"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">2</text>
+      <text x="42" y="26" class="font-sans stage-title">Load Clean Context</text>
+      <text x="16" y="48" class="font-sans stage-body">Supply the 5-Element Context Brief: objective, rules,</text>
+      <text x="16" y="63" class="font-sans stage-body">grounded sources, quality bar, and output format.</text>
+      <rect x="16" y="71" width="114" height="15" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+      <text x="73" y="81.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#92400E;">HUMAN CURATES</text>
+    </g>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="709" y1="192" x2="749" y2="192" stroke="#0D9488" stroke-width="2.8"/>
+    <polygon points="745,186 757,192 745,198" fill="#0D9488"/>
+
+    <!-- Stage 3: Generate / Explore -->
+    <g transform="translate(762, 146)">
+      <rect x="0" y="0" width="298" height="92" rx="8" fill="url(#tealBox19b)" stroke="#0F1E36" stroke-width="1.6"/>
+      <circle cx="22" cy="22" r="12" fill="#0F1E36"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">3</text>
+      <text x="42" y="26" class="font-sans stage-title-light">Generate &amp; Explore</text>
+      <text x="16" y="48" class="font-sans stage-body-light">Produce rapid drafts, code modules, research tables,</text>
+      <text x="16" y="63" class="font-sans stage-body-light">or contrasting angles—always asking for 2–3 options.</text>
+      <rect x="16" y="71" width="116" height="15" rx="7" fill="#0F1E36"/>
+      <text x="74" y="81.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#5EEAD4;">AI COLLABORATOR</text>
+    </g>
+
+    <!-- Vertical Connector 3 -> 4 (Right Side Down) -->
+    <line x1="911" y1="238" x2="911" y2="264" stroke="#E05A47" stroke-width="2.8"/>
+    <polygon points="905,260 917,260 911,271" fill="#E05A47"/>
+
+    <!-- ROW 2: STAGES 6, 5, 4 (Right -> Left Flow, y=274, h=94) -->
+    <!-- Stage 4 (Bottom Right): Human Taste & Fact Validation -->
+    <g transform="translate(762, 274)">
+      <rect x="0" y="0" width="298" height="94" rx="8" fill="#FFF5F3" stroke="#E05A47" stroke-width="1.8"/>
+      <circle cx="22" cy="22" r="12" fill="#E05A47"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">4</text>
+      <text x="42" y="26" class="font-sans stage-title">Human Taste &amp; Fact Validation</text>
+      <text x="16" y="48" class="font-sans stage-body">Verify facts, citations, math, and edge-case logic.</text>
+      <text x="16" y="63" class="font-sans stage-body">Counter complacency (Microsoft/CMU β = −0.69).</text>
+      <rect x="16" y="72" width="136" height="15" rx="7" fill="#FEE2E2" stroke="#E05A47" stroke-width="1"/>
+      <text x="84" y="82.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#991B1B;">LEVEL 4 HUMAN GATE</text>
+    </g>
+
+    <!-- Arrow 4 -> 5 (Right to Left) -->
+    <line x1="762" y1="321" x2="722" y2="321" stroke="#0D9488" stroke-width="2.8"/>
+    <polygon points="726,315 714,321 726,327" fill="#0D9488"/>
+
+    <!-- Stage 5 (Bottom Center): Refine & Tighten -->
+    <g transform="translate(411, 274)">
+      <rect x="0" y="0" width="298" height="94" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+      <circle cx="22" cy="22" r="12" fill="#0D9488"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">5</text>
+      <text x="42" y="26" class="font-sans stage-title">Refine &amp; Tighten (2–4 Rounds)</text>
+      <text x="16" y="48" class="font-sans stage-body">Give concrete critique—cut fluff, stress-test logic,</text>
+      <text x="16" y="63" class="font-sans stage-body">compact thread, and iterate toward studio-grade polish.</text>
+      <rect x="16" y="72" width="128" height="15" rx="7" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+      <text x="80" y="82.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#0F766E;">CO-INTELLIGENCE</text>
+    </g>
+
+    <!-- Mini Iteration Loop Indicator between Stage 5 and Stage 3/4 -->
+    <path d="M 560 274 L 560 256 L 835 256 L 835 245" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <polygon points="830,247 840,247 835,239" fill="#0D9488"/>
+    <rect x="612" y="247" width="160" height="17" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1"/>
+    <text x="692" y="258.5" text-anchor="middle" class="font-sans" style="font-size:9px;font-weight:800;fill:#0F766E;">ITERATE UNTIL BAR IS MET</text>
+
+    <!-- Arrow 5 -> 6 (Right to Left) -->
+    <line x1="411" y1="321" x2="371" y2="321" stroke="#D97706" stroke-width="2.8"/>
+    <polygon points="375,315 363,321 375,327" fill="#D97706"/>
+
+    <!-- Stage 6 (Bottom Left): Save as Reusable Workflow Template -->
+    <g transform="translate(60, 274)">
+      <rect x="0" y="0" width="298" height="94" rx="8" fill="#F8FAFC" stroke="#0F1E36" stroke-width="1.8"/>
+      <circle cx="22" cy="22" r="12" fill="#0F1E36"/>
+      <text x="22" y="26" text-anchor="middle" class="font-sans stage-num">6</text>
+      <text x="42" y="26" class="font-sans stage-title">Save Reusable Workflow</text>
+      <text x="16" y="48" class="font-sans stage-body">Codify the winning Context Brief, prompt sequence,</text>
+      <text x="16" y="63" class="font-sans stage-body">and QA checklist into a reusable personal playbook.</text>
+      <rect x="16" y="72" width="138" height="15" rx="7" fill="#0F1E36"/>
+      <text x="85" y="82.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#FDE68A;">FLYWHEEL STAGE 7</text>
+    </g>
+
+    <!-- Return Compounding Loop 6 -> 1 (Left Side Up) -->
+    <line x1="209" y1="274" x2="209" y2="248" stroke="#0F1E36" stroke-width="2.4" stroke-dasharray="5 3"/>
+    <polygon points="203,250 215,250 209,240" fill="#0F1E36"/>
+    <rect x="128" y="248" width="162" height="16" rx="8" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1"/>
+    <text x="209" y="259" text-anchor="middle" class="font-sans" style="font-size:8.8px;font-weight:800;fill:#0F1E36;">COMPOUNDS NEXT PROJECT</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM PANEL: CENTAUR VS CYBORG MODES & FRONTIER EVIDENCE (y=398..554) -->
+  <!-- ====================================================================== -->
+  <g filter="url(#shadow19b)">
+    <rect x="40" y="398" width="1040" height="156" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 408 A 10 10 0 0 1 50 398 L 1070 398 A 10 10 0 0 1 1080 408 L 1080 428 L 40 428 Z" fill="#0D9488"/>
+    <text x="56" y="417" class="font-sans panel-badge">2. TWO EMPIRICAL CO-INTELLIGENCE MODES  •  HBS / BCG JAGGED FRONTIER (ORGANIZATION SCIENCE, MARCH 2026)</text>
+
+    <!-- Left Mode: CENTAUR MODE -->
+    <g transform="translate(56, 438)">
+      <rect x="0" y="0" width="332" height="104" rx="8" fill="#FAF8F5" stroke="#0F1E36" stroke-width="1.6"/>
+      <rect x="12" y="10" width="98" height="20" rx="10" fill="#0F1E36"/>
+      <text x="61" y="23.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#FDE68A;">CENTAUR MODE</text>
+      <text x="118" y="24" class="font-sans mode-head">Strategic Delegation</text>
+      <text x="12" y="46" class="font-sans mode-body">• Clear division of labor across the Jagged Frontier.</text>
+      <text x="12" y="62" class="font-sans mode-body">• Human owns problem framing, data ethics &amp; final call;</text>
+      <text x="20" y="76" class="font-sans mode-body">AI executes well-scoped inside-frontier subtasks.</text>
+      <text x="12" y="94" class="font-sans" style="font-size:10px;font-weight:700;fill:#0F766E;">Best for: Structured analysis, research briefs, test suites.</text>
+    </g>
+
+    <!-- Middle Mode: CYBORG MODE -->
+    <g transform="translate(402, 438)">
+      <rect x="0" y="0" width="332" height="104" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+      <rect x="12" y="10" width="98" height="20" rx="10" fill="#0D9488"/>
+      <text x="61" y="23.5" text-anchor="middle" class="font-sans owner-pill" style="fill:#FFFFFF;">CYBORG MODE</text>
+      <text x="118" y="24" class="font-sans mode-head">Continuous Integration</text>
+      <text x="12" y="46" class="font-sans mode-body">• Tight, live back-and-forth weaving on the same artifact.</text>
+      <text x="12" y="62" class="font-sans mode-body">• Start a paragraph, code block, or wireframe—alternate</text>
+      <text x="20" y="76" class="font-sans mode-body">rapidly between AI drafts and human taste redirection.</text>
+      <text x="12" y="94" class="font-sans" style="font-size:10px;font-weight:700;fill:#0F1E36;">Best for: Writing, design critique, live debugging, ideation.</text>
+    </g>
+
+    <!-- Right Box: Verified Field-Experiment Benchmarks -->
+    <g transform="translate(748, 438)">
+      <rect x="0" y="0" width="316" height="104" rx="8" fill="#FFF5F3" stroke="#E05A47" stroke-width="1.6"/>
+      <text x="14" y="19" class="font-sans mode-head" style="fill:#0F1E36;font-size:12.2px;">Field Evidence (758 BCG Consultants)</text>
+      <!-- Inside Frontier Gains -->
+      <rect x="12" y="26" width="292" height="33" rx="6" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+      <text x="22" y="39" class="font-sans" style="font-size:9px;font-weight:800;letter-spacing:0.6px;fill:#0F766E;">INSIDE FRONTIER</text>
+      <text x="22" y="53" class="font-sans" style="font-size:10.3px;font-weight:700;fill:#0F1E36;">+12.2% tasks  •  25.1% faster  •  +40% quality</text>
+      <!-- Outside Frontier Risk -->
+      <rect x="12" y="64" width="292" height="33" rx="6" fill="#FEE2E2" stroke="#E05A47" stroke-width="1"/>
+      <text x="22" y="77" class="font-sans" style="font-size:9px;font-weight:800;letter-spacing:0.6px;fill:#991B1B;">OUTSIDE FRONTIER (BLIND ADOPTION)</text>
+      <text x="22" y="91" class="font-sans" style="font-size:10.3px;font-weight:700;fill:#7F1D1D;">−19 percentage points lower accuracy</text>
+    </g>
+  </g>
+
+  <!-- Bottom Anchor Bar -->
+  <rect x="40" y="568" width="1040" height="36" rx="8" fill="#0F1E36"/>
+  <circle cx="62" cy="586" r="5" fill="#0D9488"/>
+  <text x="76" y="590" class="font-sans footer-txt">HBS / P&amp;G Cybernetic Teammate (2025/2026): 1 human + AI matches 2-person non-AI teams &amp; bridges R&amp;D–Commercial silos — when humans stay in the loop.</text>
+</svg>

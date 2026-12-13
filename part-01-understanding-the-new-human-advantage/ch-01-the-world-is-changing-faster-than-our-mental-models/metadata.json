@@ -1,0 +1,79 @@
+{
+  "chapterNumber": 1,
+  "partNumber": 1,
+  "partTitle": "Understanding the New Human Advantage",
+  "slug": "ch-01-the-world-is-changing-faster-than-our-mental-models",
+  "title": "The World Is Changing Faster Than Our Mental Models",
+  "subtitle": "Why abundant intelligence and execution are rewriting the economics of expertise—and what becomes scarce and valuable next",
+  "status": "complete",
+  "wordCount": 2682,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "If knowledge and execution become abundant, what becomes scarce and valuable?",
+  "capabilityStackLayers": [
+    "Level 1: Learning & Execution",
+    "Level 2: AI Orchestration",
+    "Level 3: Systems & Problem Thinking",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "1. Learn",
+    "2. Think",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities",
+    "7. Improve"
+  ],
+  "outlineTopics": [
+    "The evolution from agricultural to industrial to information economies.",
+    "The knowledge economy and the rise of professional specialization.",
+    "The emergence of generative AI and autonomous agents.",
+    "Why intelligence and execution are becoming increasingly accessible.",
+    "The declining value of simply possessing information.",
+    "How AI changes the economics of expertise.",
+    "Why traditional career assumptions are becoming outdated.",
+    "The difference between adapting to technology and fundamentally reinventing yourself.",
+    "Central question: If knowledge and execution become abundant, what becomes scarce and valuable?"
+  ],
+  "keyTakeaways": [
+    "Most career anxiety today stems from navigating the Human + AI Capability Era with mental models inherited from the Knowledge Economy.",
+    "Collapsing AI inference costs (>280x drop) and rapid adoption across non-tech roles are commoditizing information recall, first drafts, and routine execution.",
+    "As machine prediction gets cheap, economic value migrates upward to its human complements: problem framing, taste, independent judgment, agency, trust, and AI orchestration.",
+    "Adapting to AI means doing old tasks faster on a crowded treadmill; reinventing yourself means redesigning your workflow, identity, and public proof.",
+    "In a world of skills-based hiring (70% of entry-level employers) and AI-polished resumes, visible public artifacts outperform static credentials."
+  ],
+  "featuredQuote": {
+    "text": "Tomorrow's illiterate will not be the man who can't read; he will be the man who has not learned how to learn.",
+    "author": "Herbert Gerjuoy (quoted by Alvin Toffler)",
+    "source": "Future Shock (1970)"
+  },
+  "tags": [
+    "mental-models",
+    "economics-of-ai",
+    "human-judgment",
+    "skills-based-hiring",
+    "career-reinvention",
+    "autonomous-agents",
+    "capability-stack",
+    "opportunity-flywheel",
+    "college-students",
+    "job-seekers"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch01-hero-mental-models-shift.jpg",
+      "images/ch01-concept-abundance-vs-scarcity.jpg"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch01-four-economic-eras.svg",
+      "diagrams/ch01-abundance-scarcity-matrix.svg"
+    ]
+  }
+}

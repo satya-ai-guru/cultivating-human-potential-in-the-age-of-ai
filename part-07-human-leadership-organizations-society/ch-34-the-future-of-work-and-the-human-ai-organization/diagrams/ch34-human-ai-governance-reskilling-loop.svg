@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Four-pillar blueprint for an equitable Human-AI organization combining small empowered teams, human-in-the-loop governance, workflow-embedded reskilling, and shared prosperity">
+  <defs>
+    <linearGradient id="bgDiag2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE3"/>
+    </linearGradient>
+    <linearGradient id="navyTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1B3459"/>
+    </linearGradient>
+    <filter id="shadow2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.1"/>
+    </filter>
+    <marker id="arrTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrNavy2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrAmber2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrCoral2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Border -->
+  <rect width="1120" height="620" fill="url(#bgDiag2)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="28" y="26" width="1064" height="68" rx="10" fill="url(#navyTop)"/>
+  <text x="50" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FAF8F5">The Four-Pillar Equitable Human-AI Organization Blueprint</text>
+  <text x="50" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Integrating Small Empowered Teams, Human Oversight, Embedded Reskilling &amp; Shared Prosperity into a Continuous Loop</text>
+  <rect x="900" y="42" width="172" height="34" rx="17" fill="#0D9488"/>
+  <text x="986" y="63" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FAF8F5">SYSTEMS BLUEPRINT</text>
+
+  <!-- Connecting Continuous Loop Arrows Between the 4 Quadrants -->
+  <!-- Pillar 1 (TL) -> Pillar 2 (TR) -->
+  <path d="M 434 198 L 678 198" fill="none" stroke="#0D9488" stroke-width="3" marker-end="url(#arrTeal2)"/>
+  <rect x="498" y="182" width="124" height="24" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="560" y="198" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#0F766E">Guardrails &amp; Trust</text>
+
+  <!-- Pillar 2 (TR) -> Pillar 3 (BR) -->
+  <path d="M 885 316 L 885 352" fill="none" stroke="#0F1E36" stroke-width="3" marker-end="url(#arrNavy2)"/>
+
+  <!-- Pillar 3 (BR) -> Pillar 4 (BL) -->
+  <path d="M 686 472 L 442 472" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#arrAmber2)"/>
+  <rect x="494" y="456" width="132" height="24" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+  <text x="560" y="472" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#92400E">Mobility &amp; Equity</text>
+
+  <!-- Pillar 4 (BL) -> Pillar 1 (TL) -->
+  <path d="M 235 356 L 235 320" fill="none" stroke="#E05A47" stroke-width="3" marker-end="url(#arrCoral2)"/>
+
+  <!-- ================================================================ -->
+  <!-- PILLAR 1 (TOP-LEFT): SMALL EMPOWERED TEAMS & NEW VENTURES        -->
+  <!-- ================================================================ -->
+  <rect x="34" y="114" width="400" height="200" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="34" y="114" width="400" height="38" rx="12" fill="#0D9488"/>
+  <rect x="34" y="138" width="400" height="14" fill="#0D9488"/>
+  <text x="52" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">1. Small Empowered Teams &amp; Micro-Ventures</text>
+
+  <text x="52" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">High-Agency Pods + Economics of Abundance</text>
+  <text x="52" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• 3–8 person pods replace multi-layer departments</text>
+  <text x="52" y="218" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• One AI-amplified builder matches 2-person cross-silo team</text>
+  <text x="52" y="238" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• New entrepreneurship: solo &amp; micro-founders scale globally</text>
+  <rect x="52" y="254" width="364" height="46" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-opacity="0.35"/>
+  <text x="64" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#0F766E">Evidence: Carta 36.3% solo startups • LinkedIn +60% YoY founders</text>
+  <text x="64" y="290" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">MBO Partners 2026: 74.9M U.S. independents (5.8M six-figure)</text>
+
+  <!-- ================================================================ -->
+  <!-- PILLAR 2 (TOP-RIGHT): HUMAN OVERSIGHT & GOVERNANCE               -->
+  <!-- ================================================================ -->
+  <rect x="686" y="114" width="400" height="200" rx="12" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="686" y="114" width="400" height="38" rx="12" fill="#0F1E36"/>
+  <rect x="686" y="138" width="400" height="14" fill="#0F1E36"/>
+  <text x="704" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">2. Human Oversight &amp; Transparent Governance</text>
+
+  <text x="704" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Clear Boundaries Between Speed and Accountability</text>
+  <text x="704" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Named human owners verify high-stakes customer decisions</text>
+  <text x="704" y="218" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Explicit red lines: hiring, safety, credit &amp; care remain human</text>
+  <text x="704" y="238" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Blameless AI post-mortems &amp; auditable evaluation logs</text>
+  <rect x="704" y="254" width="364" height="46" rx="7" fill="#F1F5F9" stroke="#0F1E36" stroke-opacity="0.25"/>
+  <text x="716" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#0F1E36">Evidence: Microsoft 2026: only 19% in Frontier sweet spot</text>
+  <text x="716" y="290" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">31% misaligned — governance &amp; redesign beat tool spending</text>
+
+  <!-- ================================================================ -->
+  <!-- PILLAR 3 (BOTTOM-RIGHT): WORKFLOW-EMBEDDED RESKILLING            -->
+  <!-- ================================================================ -->
+  <rect x="686" y="356" width="400" height="200" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="686" y="356" width="400" height="38" rx="12" fill="#D97706"/>
+  <rect x="686" y="380" width="400" height="14" fill="#D97706"/>
+  <text x="704" y="380" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">3. Workflow-Embedded Lifelong Reskilling</text>
+
+  <text x="704" y="418" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Bring Learning Directly Inside Daily Work</text>
+  <text x="704" y="440" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Retire separate portals (&lt;30% completion) for live coaching</text>
+  <text x="704" y="460" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Pair AI fluency (L1–L2) with judgment &amp; depth (L3–L5)</text>
+  <text x="704" y="480" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Protected paid hours weekly for cross-role mobility</text>
+  <rect x="704" y="496" width="364" height="46" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.4"/>
+  <text x="714" y="515" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.3" font-weight="700" fill="#92400E">Evidence: WEF 2025: 39–40% core skills shift • 59% need reskilling</text>
+  <text x="714" y="532" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" fill="#475569">63% cite skills gap #1 barrier • Disprz 2026: 50% faster onboarding</text>
+
+  <!-- ================================================================ -->
+  <!-- PILLAR 4 (BOTTOM-LEFT): SHARED PROSPERITY & BROAD ACCESS         -->
+  <!-- ================================================================ -->
+  <rect x="34" y="356" width="400" height="200" rx="12" fill="#FFFFFF" stroke="#E05A47" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="34" y="356" width="400" height="38" rx="12" fill="#E05A47"/>
+  <rect x="34" y="380" width="400" height="14" fill="#E05A47"/>
+  <text x="52" y="380" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">4. Shared Prosperity &amp; Broad Access</text>
+
+  <text x="52" y="418" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F1E36">Distribute AI Gains Equitably Across Society</text>
+  <text x="52" y="440" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Equip frontline &amp; deskless roles—not only executives</text>
+  <text x="52" y="460" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Reinvest productivity surplus into wages, time &amp; transition</text>
+  <text x="52" y="480" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.3" fill="#334155">• Lead with Bob Chapman's Span of Care, not Span of Control</text>
+  <rect x="52" y="496" width="364" height="46" rx="7" fill="#FEF2F2" stroke="#E05A47" stroke-opacity="0.4"/>
+  <text x="64" y="515" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C">Evidence: Gallup 2026: 8.7× AI impact with supportive manager</text>
+  <text x="64" y="532" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#475569">WEF 2025: 170M new roles vs. 92M displaced (+78M net gain)</text>
+
+  <!-- ================================================================ -->
+  <!-- CENTER MEDALLION: TRULY HUMAN-AI ORGANIZATION CORE               -->
+  <!-- ================================================================ -->
+  <g filter="url(#shadow2)">
+    <circle cx="560" cy="335" r="102" fill="#FAF8F5" stroke="#0F1E36" stroke-width="3.5"/>
+    <circle cx="560" cy="335" r="90" fill="#0F1E36"/>
+    <circle cx="560" cy="335" r="82" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="560" y="302" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#F59E0B">SPAN OF CARE</text>
+    <text x="560" y="322" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">Human-AI</text>
+    <text x="560" y="340" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">Organization</text>
+    <line x1="510" y1="353" x2="610" y2="353" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="560" y="370" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="600" fill="#CBD5E1">Capability Stack L1–L5</text>
+    <text x="560" y="385" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="600" fill="#CBD5E1">Opportunity Flywheel</text>
+  </g>
+
+  <!-- Footer Attribution -->
+  <text x="34" y="592" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#475569">Sources: WEF Future of Jobs (2025); Microsoft Work Trend Index (2025–2026); Gallup (2026); Carta Solo Founders; MBO Partners (2026); LinkedIn Economic Graph (2025–2026); Campus Tech / Disprz (2026).</text>
+</svg>

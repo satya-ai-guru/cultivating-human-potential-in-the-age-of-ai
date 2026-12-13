@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EEE6"/>
+    </linearGradient>
+    <linearGradient id="navyBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1A3257"/>
+    </linearGradient>
+    <linearGradient id="tier5Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="tier4Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="tier3Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A3257"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="tier2Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="tier1Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowUpGold" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 10 L 5 0 L 10 10 Z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background & Border -->
+  <rect width="1120" height="620" fill="url(#bgCream)"/>
+  <rect x="14" y="14" width="1092" height="592" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header Block -->
+  <rect x="34" y="28" width="1052" height="60" rx="8" fill="url(#navyBar)"/>
+  <text x="56" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.3">
+    THE FIVE-TIER PROOF PYRAMID: FROM STATIC CLAIM TO VERIFIED OUTCOME
+  </text>
+  <text x="56" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="400" fill="#CBD5E1">
+    Why hiring trust collapses at the bottom of the 2026 application flood—and compounds rapidly as evidence becomes inspectable
+  </text>
+  <rect x="916" y="43" width="152" height="30" rx="15" fill="#D97706"/>
+  <text x="992" y="62" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5" letter-spacing="0.5">
+    CHAPTER 26 MODEL
+  </text>
+
+  <!-- Left Vertical Axis: Trust & Signal Gradient -->
+  <g>
+    <rect x="34" y="104" width="44" height="446" rx="8" fill="#EFEAE0" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="56" y1="532" x2="56" y2="452" stroke="#D97706" stroke-width="2.4" stroke-dasharray="5 5"/>
+    <line x1="56" y1="202" x2="56" y2="124" stroke="#D97706" stroke-width="2.4" stroke-dasharray="5 5" marker-end="url(#arrowUpGold)"/>
+    <text x="56" y="328" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#0F1E36" letter-spacing="1.4" transform="rotate(-90 56 328)">
+      RISING EMPLOYER TRUST &amp; PROOF
+    </text>
+  </g>
+
+  <!-- Column Subheaders -->
+  <text x="315" y="122" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="1">
+    EVIDENCE HIERARCHY (TIER 1 → TIER 5)
+  </text>
+  <text x="820" y="122" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#475569" letter-spacing="1">
+    WHAT IT PROVES IN 2026 &amp; CONCRETE EXAMPLES
+  </text>
+
+  <!-- ====================================================================== -->
+  <!-- TIER 5 (APEX — STRONGEST): y=134..206 (height 72)                      -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <!-- Pyramid Apex Trapezoid/Cap centered at x=315 -->
+    <polygon points="242,134 388,134 422,206 208,206" fill="url(#tier5Grad)"/>
+    <text x="315" y="158" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#FEF3C7" letter-spacing="0.8">
+      TIER 5 · STRONGEST
+    </text>
+    <text x="315" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F5">
+      Live Artifact + 3-Min Demo
+    </text>
+    <text x="315" y="195" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#FEF3C7">
+      + Measurable Outcome
+    </text>
+
+    <!-- Connector line -->
+    <line x1="418" y1="170" x2="554" y2="170" stroke="#D97706" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="554" cy="170" r="4" fill="#D97706"/>
+
+    <!-- Right Detail Card -->
+    <rect x="562" y="134" width="524" height="72" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="562" y="134" width="8" height="72" rx="3" fill="#D97706"/>
+    <text x="582" y="156" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Undeniable Human Voice, Execution &amp; Business Impact
+    </text>
+    <text x="582" y="175" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#475569">
+      Working AI app/model + 180-sec screen tour + quantified result (e.g., 4.5 hrs/wk saved).
+    </text>
+    <text x="582" y="193" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#B45309">
+      Defeats 90% AI-fake skepticism immediately · Answers what 85% of employers crave
+    </text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- TIER 4: y=218..290 (height 72)                                         -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <polygon points="202,218 428,218 456,290 174,290" fill="url(#tier4Grad)"/>
+    <text x="315" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#CCFBF1" letter-spacing="0.8">
+      TIER 4 · HIGH SIGNAL
+    </text>
+    <text x="315" y="262" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">
+      Inspectable Work &amp; Prototypes
+    </text>
+    <text x="315" y="280" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#E6FFFA">
+      Repos, micro-apps, dashboards, workbooks
+    </text>
+
+    <line x1="450" y1="254" x2="554" y2="254" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="554" cy="254" r="4" fill="#0D9488"/>
+
+    <rect x="562" y="218" width="524" height="72" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="562" y="218" width="8" height="72" rx="3" fill="#0D9488"/>
+    <text x="582" y="240" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Hands-On Capability Across Technical &amp; Non-Technical Roles
+    </text>
+    <text x="582" y="259" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#475569">
+      Public GitHub repos, live finance/policy dashboards, SOP playbooks, or AI utilities.
+    </text>
+    <text x="582" y="277" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F766E">
+      Aligns with WEF 2025: 48% of employers rely on work samples &amp; skills assessments
+    </text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- TIER 3: y=302..374 (height 72)                                         -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <polygon points="168,302 462,302 490,374 140,374" fill="url(#tier3Grad)"/>
+    <text x="315" y="325" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="0.8">
+      TIER 3 · CREDIBLE JUDGMENT
+    </text>
+    <text x="315" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">
+      Case Studies &amp; Lessons Learned
+    </text>
+    <text x="315" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#CBD5E1">
+      Problem framing, trade-offs, NDA-safe briefs
+    </text>
+
+    <line x1="484" y1="338" x2="554" y2="338" stroke="#1A3257" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="554" cy="338" r="4" fill="#1A3257"/>
+
+    <rect x="562" y="302" width="524" height="72" rx="8" fill="#FFFFFF" stroke="#1A3257" stroke-width="1.4"/>
+    <rect x="562" y="302" width="8" height="72" rx="3" fill="#1A3257"/>
+    <text x="582" y="324" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Documented Thinking, Constraints &amp; Honest Postmortems
+    </text>
+    <text x="582" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#475569">
+      Explains why choices were made, what failed first, and anonymized enterprise lessons.
+    </text>
+    <text x="582" y="361" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1E3A5F">
+      Austin Kleon's rule: "Think process, not product" — proves Capability Stack L3 &amp; L4
+    </text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- TIER 2: y=386..458 (height 72)                                         -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <polygon points="134,386 496,386 524,458 106,458" fill="url(#tier2Grad)"/>
+    <text x="315" y="409" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#CBD5E1" letter-spacing="0.8">
+      TIER 2 · BASELINE FLOOR
+    </text>
+    <text x="315" y="430" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">
+      Degrees, Courses &amp; Certificates
+    </text>
+    <text x="315" y="448" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#E2E8F0">
+      Proves attendance &amp; foundation, not applied judgment
+    </text>
+
+    <line x1="518" y1="422" x2="554" y2="422" stroke="#475569" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="554" cy="422" r="4" fill="#475569"/>
+
+    <rect x="562" y="386" width="524" height="72" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
+    <rect x="562" y="386" width="8" height="72" rx="3" fill="#475569"/>
+    <text x="582" y="408" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0F1E36">
+      Necessary Context, Insufficient Differentiator Alone
+    </text>
+    <text x="582" y="427" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#475569">
+      Valuable when coursework is converted into public proof—invisible when left as a line item.
+    </text>
+    <text x="582" y="445" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#475569">
+      NACE 2026: 70% of employers now use skills-based hiring for entry-level roles
+    </text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- TIER 1 (BASE — WEAKEST): y=470..542 (height 72)                        -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <polygon points="100,470 530,470 546,542 84,542" fill="url(#tier1Grad)"/>
+    <text x="315" y="492" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#F1F5F9" letter-spacing="0.8">
+      TIER 1 · WEAKEST SIGNAL (TRUST COLLAPSE ZONE)
+    </text>
+    <text x="315" y="513" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FAF8F5">
+      Unverified Resume Bullet Claims
+    </text>
+    <text x="315" y="531" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#F1F5F9">
+      "Expert in AI, analytics &amp; leadership" — zero inspectable evidence
+    </text>
+
+    <line x1="542" y1="506" x2="554" y2="506" stroke="#E05A47" stroke-width="2"/>
+    <circle cx="554" cy="506" r="4" fill="#E05A47"/>
+
+    <rect x="562" y="470" width="524" height="72" rx="8" fill="#FFF7F5" stroke="#E05A47" stroke-width="1.6"/>
+    <rect x="562" y="470" width="8" height="72" rx="3" fill="#E05A47"/>
+    <text x="582" y="492" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#9A3412">
+      Drowned Inside Synthetic Sameness &amp; Skepticism
+    </text>
+    <text x="582" y="511" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#475569">
+      291 apps/hire (3.6%–4.7% interview rate); 81% of employers caught AI screener gaming.
+    </text>
+    <text x="582" y="529" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#C2410C">
+      Novoresume 2026: AI-heavy resumes are 3× more likely to fabricate claims (74.8% vs. 24.6%)
+    </text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="34" y="558" width="1052" height="36" rx="6" fill="#0F1E36"/>
+  <text x="560" y="580" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#FAF8F5">
+    <tspan fill="#D97706" font-weight="700">KEY SHIFT:</tspan> Climbing even two rungs—from Tier 1 claims to Tier 4–5 inspectable artifacts + 3-minute demos—exits the 291-applicant queue and proves real craft.
+  </text>
+</svg>

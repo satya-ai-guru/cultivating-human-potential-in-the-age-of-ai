@@ -1,0 +1,331 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Sky & Atmosphere Gradients -->
+    <linearGradient id="leftSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8DEE6"/>
+      <stop offset="65%" stop-color="#E8ECEF"/>
+      <stop offset="100%" stop-color="#D5DCE3"/>
+    </linearGradient>
+    <linearGradient id="rightSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="48%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.78" cy="0.34" r="0.42">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#FBBF24" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#FDE68A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="archLight" cx="0.5" cy="0.45" r="0.58">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="45%" stop-color="#FDE68A"/>
+      <stop offset="85%" stop-color="#F59E0B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.25"/>
+    </radialGradient>
+    <linearGradient id="lightSpill" x1="0" y1="0.2" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#FBBF24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wallFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#273952"/>
+      <stop offset="55%" stop-color="#1A2C47"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="wallSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334866"/>
+      <stop offset="100%" stop-color="#1E3250"/>
+    </linearGradient>
+    <linearGradient id="leftGround" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="rightGround" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="50%" stop-color="#F3EDE0"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="goldFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="hillTeal1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="hillTeal2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <clipPath id="archClip">
+      <path d="M 790 540 L 790 285 A 118 118 0 0 1 1026 285 L 1026 540 Z"/>
+    </clipPath>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Split Background: Subdued Left vs Warm Sunlit Right -->
+  <rect x="0" y="0" width="760" height="720" fill="url(#leftSky)"/>
+  <rect x="760" y="0" width="520" height="720" fill="url(#rightSky)"/>
+
+  <!-- Atmospheric Sunlit Glow Behind Right Horizon -->
+  <rect x="600" y="0" width="680" height="560" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Geometric Clouds on Left (Flat, Stagnant) -->
+  <g fill="#CBD5E1" opacity="0.55">
+    <rect x="65" y="76" width="165" height="22" rx="11"/>
+    <rect x="115" y="64" width="95" height="18" rx="9"/>
+    <rect x="330" y="96" width="190" height="20" rx="10"/>
+    <rect x="380" y="84" width="100" height="16" rx="8"/>
+  </g>
+
+  <!-- Right Side Open Horizon Beyond the Wall -->
+  <g>
+    <!-- Sun Orb -->
+    <circle cx="1118" cy="182" r="54" fill="#F59E0B" opacity="0.92"/>
+    <circle cx="1118" cy="182" r="78" fill="#FBBF24" opacity="0.22"/>
+    <circle cx="1118" cy="182" r="108" fill="#FDE68A" opacity="0.14"/>
+
+    <!-- Distant Architectural Skyline & Terraced Teal Hills -->
+    <path d="M 990 470 Q 1085 370 1190 415 Q 1245 438 1280 400 L 1280 545 L 990 545 Z" fill="#0D9488" opacity="0.28"/>
+    <path d="M 970 500 Q 1070 412 1175 452 Q 1235 474 1280 442 L 1280 555 L 970 555 Z" fill="url(#hillTeal1)" opacity="0.72"/>
+    <path d="M 1015 538 Q 1125 462 1280 492 L 1280 568 L 1015 568 Z" fill="url(#hillTeal2)" opacity="0.88"/>
+
+    <!-- Minimalist Geometric Pavilion / City Towers on Distant Horizon -->
+    <g fill="#0F1E36" opacity="0.18">
+      <rect x="1084" y="346" width="20" height="70" rx="2"/>
+      <rect x="1110" y="324" width="26" height="92" rx="2"/>
+      <rect x="1142" y="356" width="18" height="60" rx="2"/>
+      <polygon points="1110,324 1123,306 1136,324"/>
+    </g>
+    <!-- Delicate Flying Birds -->
+    <g fill="none" stroke="#0F1E36" stroke-width="2" stroke-linecap="round" opacity="0.45">
+      <path d="M 1048 158 Q 1054 150 1060 158 Q 1066 150 1072 158"/>
+      <path d="M 1085 130 Q 1090 124 1095 130 Q 1100 124 1105 130"/>
+      <path d="M 1185 215 Q 1191 208 1197 215 Q 1203 208 1209 215"/>
+    </g>
+  </g>
+
+  <!-- Ground Plane Split -->
+  <polygon points="0,538 750,538 690,720 0,720" fill="url(#leftGround)"/>
+  <polygon points="750,538 1280,538 1280,720 690,720" fill="url(#rightGround)"/>
+
+  <!-- Subtle Perspective Paving Lines on Left -->
+  <g stroke="#64748B" stroke-width="1" opacity="0.28">
+    <line x1="0" y1="585" x2="732" y2="585"/>
+    <line x1="0" y1="642" x2="715" y2="642"/>
+    <line x1="120" y1="538" x2="40" y2="720"/>
+    <line x1="280" y1="538" x2="215" y2="720"/>
+    <line x1="440" y1="538" x2="390" y2="720"/>
+    <line x1="600" y1="538" x2="565" y2="720"/>
+  </g>
+
+  <!-- Massive Monolithic Wall Running Across Left & Center -->
+  <g>
+    <!-- Main Wall Body -->
+    <rect x="0" y="148" width="764" height="390" fill="url(#wallFace)"/>
+    <!-- Architectural Cap Molding -->
+    <rect x="0" y="136" width="772" height="16" fill="#334866"/>
+    <rect x="0" y="152" width="764" height="4" fill="#0B1526" opacity="0.6"/>
+    <!-- Wall Masonry Grid Texture -->
+    <g stroke="#3B5070" stroke-width="1" opacity="0.32">
+      <line x1="0" y1="210" x2="764" y2="210"/>
+      <line x1="0" y1="274" x2="764" y2="274"/>
+      <line x1="0" y1="338" x2="764" y2="338"/>
+      <line x1="0" y1="402" x2="764" y2="402"/>
+      <line x1="0" y1="466" x2="764" y2="466"/>
+      <line x1="110" y1="152" x2="110" y2="538"/>
+      <line x1="230" y1="152" x2="230" y2="538"/>
+      <line x1="650" y1="152" x2="650" y2="538"/>
+    </g>
+    <!-- Wall End Depth / Bevel Next to New Archway -->
+    <polygon points="764,148 790,164 790,540 764,538" fill="url(#wallSide)"/>
+  </g>
+
+  <!-- Closed Heavy Gray Iron Gate Embedded in Left-Center Wall -->
+  <g>
+    <!-- Recessed Gate Frame -->
+    <rect x="336" y="218" width="234" height="320" fill="#111C2D" stroke="#475569" stroke-width="5"/>
+    <!-- Heavy Closed Gate Doors -->
+    <rect x="348" y="230" width="102" height="306" fill="#475569"/>
+    <rect x="456" y="230" width="102" height="306" fill="#3E4C5E"/>
+    <!-- Vertical Iron Bars -->
+    <g fill="#2A3647">
+      <rect x="366" y="230" width="7" height="306"/>
+      <rect x="392" y="230" width="7" height="306"/>
+      <rect x="418" y="230" width="7" height="306"/>
+      <rect x="476" y="230" width="7" height="306"/>
+      <rect x="502" y="230" width="7" height="306"/>
+      <rect x="528" y="230" width="7" height="306"/>
+    </g>
+    <!-- Horizontal Crossbars -->
+    <rect x="348" y="294" width="210" height="10" fill="#232E3E"/>
+    <rect x="348" y="426" width="210" height="10" fill="#232E3E"/>
+    <!-- Heavy Central Padlock / Latch -->
+    <rect x="441" y="362" width="24" height="30" rx="4" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+    <path d="M 447 362 L 447 352 A 6 6 0 0 1 459 352 L 459 362" fill="none" stroke="#94A3B8" stroke-width="3"/>
+    <!-- Shadow Cast Below Gate -->
+    <polygon points="336,538 570,538 545,568 308,568" fill="#0F1E36" opacity="0.16"/>
+  </g>
+
+  <!-- Row of Passive Silhouettes Waiting Motionlessly at the Closed Gate -->
+  <g>
+    <!-- Ground Shadows -->
+    <ellipse cx="145" cy="602" rx="28" ry="7" fill="#0F1E36" opacity="0.16"/>
+    <ellipse cx="235" cy="596" rx="28" ry="7" fill="#0F1E36" opacity="0.16"/>
+    <ellipse cx="328" cy="590" rx="28" ry="7" fill="#0F1E36" opacity="0.16"/>
+    <ellipse cx="422" cy="586" rx="28" ry="7" fill="#0F1E36" opacity="0.18"/>
+    <ellipse cx="514" cy="588" rx="28" ry="7" fill="#0F1E36" opacity="0.16"/>
+
+    <!-- Figure 1 (Far Left, Slouched, Looking Down at Phone) -->
+    <g fill="#475569">
+      <circle cx="146" cy="456" r="15"/>
+      <path d="M 129 476 Q 146 471 161 478 L 166 534 L 156 598 L 145 598 L 143 546 L 137 598 L 126 598 L 128 530 Z"/>
+      <rect x="160" y="502" width="8" height="12" rx="1.5" fill="#94A3B8" transform="rotate(-18 164 508)"/>
+    </g>
+
+    <!-- Figure 2 (Hands in Pockets, Waiting) -->
+    <g fill="#3E4E63">
+      <circle cx="235" cy="448" r="15.5"/>
+      <path d="M 218 468 Q 235 464 252 470 L 254 532 L 246 592 L 236 592 L 234 542 L 228 592 L 218 592 L 217 532 Z"/>
+    </g>
+
+    <!-- Figure 3 (Holding Briefcase, Staring Blankly Forward) -->
+    <g fill="#334155">
+      <circle cx="328" cy="442" r="15.5"/>
+      <path d="M 311 462 Q 328 458 345 464 L 348 528 L 340 586 L 329 586 L 327 536 L 321 586 L 310 586 L 311 526 Z"/>
+      <rect x="345" y="528" width="26" height="20" rx="3" fill="#475569"/>
+      <path d="M 353 528 L 353 523 L 363 523 L 363 528" fill="none" stroke="#475569" stroke-width="2.5"/>
+    </g>
+
+    <!-- Figure 4 (Closest to Closed Gate, Arms Crossed) -->
+    <g fill="#273548">
+      <circle cx="422" cy="437" r="16"/>
+      <path d="M 404 458 Q 422 453 440 460 L 442 524 L 434 582 L 423 582 L 421 532 L 415 582 L 404 582 L 404 522 Z"/>
+    </g>
+
+    <!-- Figure 5 (Looking Back Toward the Builder, Hesitating) -->
+    <g fill="#3B4B61">
+      <circle cx="515" cy="440" r="15.5"/>
+      <path d="M 498 460 Q 515 456 531 462 L 533 526 L 525 584 L 515 584 L 513 534 L 507 584 L 497 584 L 497 524 Z"/>
+    </g>
+  </g>
+
+  <!-- Luminous Golden Arched Doorway Constructed Beside the Wall -->
+  <g>
+    <!-- Soft Warm Halo Behind Arch -->
+    <path d="M 768 542 L 768 282 A 140 140 0 0 1 1048 282 L 1048 542 Z" fill="#FDE68A" opacity="0.34" filter="url(#softGlow)"/>
+
+    <!-- Inner Sunlit Landscape Seen Through the Archway -->
+    <g clip-path="url(#archClip)">
+      <rect x="786" y="160" width="244" height="385" fill="url(#archLight)"/>
+      <!-- Winding Golden-Teal Path Leading to Open Horizon -->
+      <path d="M 786 462 Q 875 415 1030 436 L 1030 545 L 786 545 Z" fill="#0D9488" opacity="0.30"/>
+      <path d="M 786 496 Q 905 450 1030 472 L 1030 545 L 786 545 Z" fill="#0D9488" opacity="0.58"/>
+      <path d="M 852 542 Q 908 492 965 470 Q 988 462 1018 464 L 1018 476 Q 960 490 936 542 Z" fill="#FAF8F5" opacity="0.88"/>
+      <!-- Sun Rays Inside Arch -->
+      <polygon points="1026,200 790,340 790,415 1026,275" fill="#FFFFFF" opacity="0.22"/>
+      <polygon points="1026,295 790,435 790,485 1026,355" fill="#FFFFFF" opacity="0.16"/>
+    </g>
+
+    <!-- Sculpted Golden Archway Masonry Blocks (Constructed by the Builder) -->
+    <!-- Outer Arch Ring -->
+    <path d="M 776 540 L 776 285 A 132 132 0 0 1 1040 285 L 1040 540 L 1018 540 L 1018 285 A 110 110 0 0 0 798 285 L 798 540 Z" fill="url(#goldFrame)"/>
+    <!-- Inner Highlight Rim -->
+    <path d="M 796 540 L 796 285 A 112 112 0 0 1 1020 285 L 1020 540" fill="none" stroke="#FEF3C7" stroke-width="3.5"/>
+    <!-- Keystone & Voussoir Architectural Joints -->
+    <g stroke="#92400E" stroke-width="1.6" opacity="0.65">
+      <line x1="776" y1="470" x2="798" y2="470"/>
+      <line x1="776" y1="400" x2="798" y2="400"/>
+      <line x1="776" y1="330" x2="798" y2="330"/>
+      <line x1="1018" y1="470" x2="1040" y2="470"/>
+      <line x1="1018" y1="400" x2="1040" y2="400"/>
+      <line x1="1018" y1="330" x2="1040" y2="330"/>
+      <!-- Radial Arch Joints -->
+      <line x1="794" y1="215" x2="813" y2="226"/>
+      <line x1="844" y1="168" x2="854" y2="188"/>
+      <line x1="972" y1="168" x2="962" y2="188"/>
+      <line x1="1022" y1="215" x2="1003" y2="226"/>
+    </g>
+    <!-- Radiant Crown Keystone -->
+    <polygon points="894,148 922,148 916,177 900,177" fill="#FBBF24" stroke="#92400E" stroke-width="1.5"/>
+
+    <!-- Light Spilling Out From Golden Archway Across the Ground -->
+    <polygon points="796,540 1020,540 1165,720 658,720" fill="url(#lightSpill)"/>
+  </g>
+
+  <!-- Builder's Workbench / Stacked Golden Blocks & Architectural Tools -->
+  <g>
+    <!-- Neat Stack of Newly Placed Amber & Teal Building Blocks -->
+    <rect x="1050" y="498" width="52" height="40" rx="4" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+    <rect x="1056" y="462" width="44" height="36" rx="4" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+    <rect x="1106" y="510" width="42" height="28" rx="4" fill="#0D9488" stroke="#0F766E" stroke-width="1.5"/>
+    <!-- Leaning Wooden/Brass Ladder Against Archway Side -->
+    <g stroke="#0F1E36" stroke-width="4" stroke-linecap="round">
+      <line x1="1062" y1="322" x2="1096" y2="542"/>
+      <line x1="1086" y1="322" x2="1120" y2="542"/>
+    </g>
+    <g stroke="#D97706" stroke-width="3" stroke-linecap="round">
+      <line x1="1067" y1="355" x2="1091" y2="355"/>
+      <line x1="1073" y1="395" x2="1097" y2="395"/>
+      <line x1="1079" y1="435" x2="1103" y2="435"/>
+      <line x1="1085" y1="475" x2="1109" y2="475"/>
+      <line x1="1091" y1="515" x2="1115" y2="515"/>
+    </g>
+    <!-- Rolled Blueprint & Drafting Triangle on Ground -->
+    <rect x="692" y="582" width="66" height="14" rx="7" fill="#0D9488" transform="rotate(-8 725 589)"/>
+    <circle cx="694" cy="591" r="6" fill="#FAF8F5" stroke="#0D9488" stroke-width="2"/>
+    <polygon points="776,612 824,612 776,574" fill="none" stroke="#D97706" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- The High-Agency Builder (Dynamic, Active, Setting the Archway & Stepping Forward) -->
+  <g>
+    <!-- Warm Ground Shadow -->
+    <ellipse cx="878" cy="602" rx="44" ry="10" fill="#B45309" opacity="0.22"/>
+
+    <!-- Back Leg (Pushing Forward in Stride) -->
+    <path d="M 862 518 L 832 592 L 849 596 L 879 524 Z" fill="#0F1E36"/>
+    <!-- Front Leg (Stepping Through the Archway) -->
+    <path d="M 884 516 L 916 594 L 934 590 L 900 512 Z" fill="#1E3A5F"/>
+
+    <!-- Builder's Warm Coral-Terracotta Tailored Jacket -->
+    <path d="M 852 442 Q 878 430 906 444 L 912 522 L 854 522 Z" fill="#E05A47"/>
+    <!-- Jacket Collar & Teal Under-Shirt Accent -->
+    <polygon points="872,438 892,438 884,468" fill="#0D9488"/>
+
+    <!-- Head (Turned Confidently Toward the Sunlit Archway) -->
+    <circle cx="884" cy="410" r="18.5" fill="#0F1E36"/>
+    <!-- Subtle Warm Hair/Profile Rim Highlight -->
+    <path d="M 892 394 A 18.5 18.5 0 0 1 901 416" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Raised Right Arm Setting a Glowing Amber Block Into the Arch Frame -->
+    <path d="M 898 446 L 948 418 L 982 406" fill="none" stroke="#E05A47" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="984" cy="405" r="7.5" fill="#0F1E36"/>
+    <!-- Glowing Golden Block Being Placed -->
+    <rect x="976" y="382" width="32" height="24" rx="4" fill="#FBBF24" stroke="#FAF8F5" stroke-width="2" filter="url(#softGlow)"/>
+
+    <!-- Left Arm Holding Rolled Teal Plan / Compass -->
+    <path d="M 858 450 L 832 486 L 848 502" fill="none" stroke="#C94A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="836" y="494" width="36" height="10" rx="5" fill="#0D9488" transform="rotate(24 854 499)"/>
+  </g>
+
+  <!-- Subtle Floating Golden Sparks Around the Newly Built Archway -->
+  <g fill="#F59E0B">
+    <circle cx="764" cy="240" r="4" opacity="0.8"/>
+    <circle cx="826" cy="142" r="3.5" opacity="0.7"/>
+    <circle cx="986" cy="134" r="5" opacity="0.85"/>
+    <circle cx="1056" cy="212" r="4" opacity="0.75"/>
+    <circle cx="1032" cy="368" r="3.5" opacity="0.9"/>
+    <circle cx="952" cy="336" r="3" opacity="0.8"/>
+  </g>
+
+  <!-- Subtle Crisp Editorial Frame Border -->
+  <rect x="18" y="18" width="1244" height="684" rx="10" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="2"/>
+</svg>

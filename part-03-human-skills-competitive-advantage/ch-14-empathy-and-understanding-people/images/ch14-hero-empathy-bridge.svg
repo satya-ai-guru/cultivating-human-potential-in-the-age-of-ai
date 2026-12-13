@@ -1,0 +1,331 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Upper warm sunlit room atmosphere -->
+    <linearGradient id="upperRoom" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="52%" stop-color="#FDF6E9"/>
+      <stop offset="100%" stop-color="#F3EFE6"/>
+    </linearGradient>
+
+    <!-- Diagonal warm morning sunbeam -->
+    <linearGradient id="sunBeam" x1="0.15" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Deep ocean / submerged realm beneath the table -->
+    <linearGradient id="deepWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13294B"/>
+      <stop offset="45%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+
+    <!-- Warm amber & teal overlapping aura glows -->
+    <radialGradient id="amberAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Submerged iceberg luminous glow -->
+    <radialGradient id="icebergCoreGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F1E36" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Iceberg facet gradients -->
+    <linearGradient id="iceLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F2942"/>
+    </linearGradient>
+    <linearGradient id="iceCenter" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.92"/>
+      <stop offset="58%" stop-color="#0F766E" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#134E4A" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="iceAmberFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="iceCoralFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#B83E2E" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="tableWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+
+    <!-- Coat gradients -->
+    <linearGradient id="navyGarment" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="tealGarment" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F5C58"/>
+    </linearGradient>
+    <linearGradient id="coralScarf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#C24130"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F1E36" flood-opacity="0.22"/>
+    </filter>
+    <filter id="warmGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- UPPER HALF: SUNLIT ROOM ABOVE WATERLINE (y=0 to y=338) -->
+  <rect x="0" y="0" width="1280" height="340" fill="url(#upperRoom)"/>
+
+  <!-- Architectural window arches in soft background -->
+  <g opacity="0.55">
+    <path d="M 110 338 L 110 120 A 95 95 0 0 1 300 120 L 300 338 Z" fill="#EFEAE0"/>
+    <path d="M 545 338 L 545 105 A 95 95 0 0 1 735 105 L 735 338 Z" fill="#FBF5E6"/>
+    <path d="M 980 338 L 980 120 A 95 95 0 0 1 1170 120 L 1170 338 Z" fill="#EFEAE0"/>
+    <!-- Subtle window mullions -->
+    <line x1="640" y1="10" x2="640" y2="338" stroke="#E5DEC9" stroke-width="2"/>
+    <line x1="545" y1="170" x2="735" y2="170" stroke="#E5DEC9" stroke-width="2"/>
+    <line x1="205" y1="25" x2="205" y2="338" stroke="#E2DDD2" stroke-width="1.5"/>
+    <line x1="1075" y1="25" x2="1075" y2="338" stroke="#E2DDD2" stroke-width="1.5"/>
+  </g>
+
+  <!-- Sunlit diagonal shafts pouring across the table -->
+  <polygon points="480,0 790,0 980,340 310,340" fill="url(#sunBeam)"/>
+  <polygon points="560,0 700,0 820,340 460,340" fill="#FDE68A" opacity="0.18"/>
+
+  <!-- Subtle potted botanical silhouette on far left & right for Monocle warmth -->
+  <g opacity="0.72">
+    <rect x="64" y="278" width="48" height="60" rx="6" fill="#475569"/>
+    <path d="M 88 278 C 80 232 52 212 42 190 C 66 196 86 226 88 260 Z" fill="#0D9488"/>
+    <path d="M 88 278 C 98 228 124 205 138 188 C 112 198 96 225 90 260 Z" fill="#0F766E"/>
+    <path d="M 88 278 C 86 218 82 184 90 154 C 98 186 96 224 91 264 Z" fill="#14B8A6"/>
+
+    <rect x="1168" y="282" width="46" height="56" rx="6" fill="#475569"/>
+    <path d="M 1191 282 C 1182 238 1156 218 1146 196 C 1170 202 1188 232 1191 265 Z" fill="#0F766E"/>
+    <path d="M 1191 282 C 1200 232 1226 212 1240 194 C 1214 204 1198 232 1193 265 Z" fill="#0D9488"/>
+  </g>
+
+  <!-- LOWER HALF: DEEP SUBMERGED REALM BENEATH THE TABLE (y=338 to y=720) -->
+  <rect x="0" y="338" width="1280" height="382" fill="url(#deepWater)"/>
+
+  <!-- Subtle underwater horizontal depth bands & concentric sonar arcs -->
+  <g opacity="0.22">
+    <line x1="0" y1="420" x2="1280" y2="420" stroke="#2DD4BF" stroke-width="1" stroke-dasharray="6 10"/>
+    <line x1="0" y1="518" x2="1280" y2="518" stroke="#F59E0B" stroke-width="1" stroke-dasharray="6 10"/>
+    <line x1="0" y1="622" x2="1280" y2="622" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 10"/>
+  </g>
+  <ellipse cx="640" cy="520" rx="460" ry="190" fill="url(#icebergCoreGlow)"/>
+
+  <!-- OVERLAPPING AMBER & TEAL EMPATHY LIGHT RINGS (bridging above and below the table) -->
+  <g>
+    <!-- Left person's warm amber rings -->
+    <circle cx="525" cy="280" r="245" fill="url(#amberAura)"/>
+    <circle cx="525" cy="280" r="195" fill="none" stroke="#D97706" stroke-width="2" stroke-opacity="0.45"/>
+    <circle cx="525" cy="280" r="145" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-opacity="0.62" stroke-dasharray="8 6"/>
+    <circle cx="525" cy="280" r="95" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-opacity="0.7"/>
+
+    <!-- Right person's ocean teal rings -->
+    <circle cx="755" cy="280" r="245" fill="url(#tealAura)"/>
+    <circle cx="755" cy="280" r="195" fill="none" stroke="#0D9488" stroke-width="2" stroke-opacity="0.48"/>
+    <circle cx="755" cy="280" r="145" fill="none" stroke="#14B8A6" stroke-width="2.2" stroke-opacity="0.62" stroke-dasharray="8 6"/>
+    <circle cx="755" cy="280" r="95" fill="none" stroke="#99F6E4" stroke-width="1.8" stroke-opacity="0.7"/>
+
+    <!-- Illuminated vesica piscis overlap glow right in the middle -->
+    <path d="M 640 165 A 145 145 0 0 1 640 395 A 145 145 0 0 1 640 165 Z" fill="#FDE68A" fill-opacity="0.16"/>
+  </g>
+
+  <!-- THE SUBMERGED EMPATHY ICEBERG (Architectural Faceted Crystal Beneath the Table) -->
+  <g filter="url(#softShadow)">
+    <!-- Outer architectural iceberg silhouette -->
+    <polygon points="462,346 818,346 912,458 842,592 640,694 438,592 368,458" fill="#0F2942" stroke="#2DD4BF" stroke-width="1.8" stroke-opacity="0.65"/>
+
+    <!-- Left structural facets -->
+    <polygon points="462,346 588,346 530,456 368,458" fill="url(#iceLeft)"/>
+    <polygon points="368,458 530,456 570,580 438,592" fill="#163252"/>
+    <polygon points="438,592 570,580 640,694" fill="#10253F"/>
+
+    <!-- Right structural facets -->
+    <polygon points="692,346 818,346 912,458 750,456" fill="#173857"/>
+    <polygon points="750,456 912,458 842,592 710,580" fill="#12304C"/>
+    <polygon points="710,580 842,592 640,694" fill="#0D2239"/>
+
+    <!-- Illuminated center crystalline spine (where the overlapping light rings reveal unspoken needs) -->
+    <polygon points="588,346 692,346 750,456 530,456" fill="url(#iceCenter)"/>
+    <polygon points="530,456 750,456 710,580 570,580" fill="#134E4A" fill-opacity="0.88"/>
+    <polygon points="570,580 710,580 640,694" fill="#0F766E" fill-opacity="0.82"/>
+
+    <!-- Facet highlight ridges -->
+    <polyline points="588,346 530,456 570,580 640,694" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-opacity="0.72"/>
+    <polyline points="692,346 750,456 710,580 640,694" fill="none" stroke="#FDE68A" stroke-width="1.6" stroke-opacity="0.72"/>
+    <line x1="368" y1="458" x2="912" y2="458" stroke="#99F6E4" stroke-width="1.2" stroke-opacity="0.45"/>
+    <line x1="438" y1="592" x2="842" y2="592" stroke="#FDE68A" stroke-width="1.2" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- THREE ILLUMINATED CHAMBERS INSIDE THE SUBMERGED ICEBERG (Unspoken Feelings, Hopes, Underlying Needs) -->
+  <!-- Chamber 1 (Left-mid): Unspoken Feelings — concentric warm coral heart/pulse rings -->
+  <g transform="translate(490, 488)">
+    <polygon points="0,-42 42,0 0,42 -42,0" fill="url(#iceCoralFacet)" stroke="#FECACA" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="21" fill="none" stroke="#FAF8F5" stroke-width="1.8" stroke-opacity="0.85"/>
+    <circle cx="0" cy="0" r="11" fill="#FAF8F5" fill-opacity="0.92"/>
+    <circle cx="0" cy="0" r="5" fill="#E05A47"/>
+  </g>
+
+  <!-- Chamber 2 (Center-core): Shared Human Needs — luminous golden-amber geometric lantern diamond -->
+  <g transform="translate(640, 520)" filter="url(#warmGlow)">
+    <polygon points="0,-54 56,0 0,54 -56,0" fill="url(#iceAmberFacet)" stroke="#FEF3C7" stroke-width="2"/>
+    <polygon points="0,-32 34,0 0,32 -34,0" fill="#FEF3C7" fill-opacity="0.88"/>
+    <circle cx="0" cy="0" r="12" fill="#D97706"/>
+    <!-- Radiating golden resonance lines -->
+    <line x1="-88" y1="0" x2="-62" y2="0" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="62" y1="0" x2="88" y2="0" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="0" y1="-80" x2="0" y2="-60" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="0" y1="60" x2="0" y2="82" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Chamber 3 (Right-mid): Hopes & Aspirations — ascending teal-and-gold layered arcs -->
+  <g transform="translate(790, 488)">
+    <polygon points="0,-42 42,0 0,42 -42,0" fill="#0D9488" stroke="#99F6E4" stroke-width="1.5"/>
+    <path d="M -20 12 A 20 20 0 0 1 20 12" fill="none" stroke="#FEF3C7" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M -12 12 A 12 12 0 0 1 12 12" fill="none" stroke="#FAF8F5" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="0" cy="-11" r="6" fill="#FDE68A"/>
+  </g>
+
+  <!-- Deep foundation blocks at bottom apex (dignity & trust bedrock) -->
+  <g transform="translate(640, 628)">
+    <polygon points="-44,0 0,-18 44,0 0,18" fill="#F59E0B" fill-opacity="0.85" stroke="#FEF3C7" stroke-width="1.2"/>
+    <polygon points="-44,0 0,18 0,36 -44,18" fill="#B45309"/>
+    <polygon points="44,0 0,18 0,36 44,18" fill="#D97706"/>
+  </g>
+
+  <!-- Rising glowing light particles ascending from the submerged iceberg up through the table -->
+  <g opacity="0.85">
+    <circle cx="565" cy="405" r="3.5" fill="#FDE68A"/>
+    <circle cx="615" cy="382" r="4.5" fill="#5EEAD4"/>
+    <circle cx="668" cy="396" r="3.5" fill="#FDE68A"/>
+    <circle cx="722" cy="412" r="4" fill="#99F6E4"/>
+    <circle cx="595" cy="445" r="3" fill="#FECACA"/>
+    <circle cx="688" cy="440" r="3" fill="#FDE68A"/>
+    <circle cx="545" cy="560" r="3" fill="#5EEAD4"/>
+    <circle cx="735" cy="562" r="3.5" fill="#FDE68A"/>
+  </g>
+
+  <!-- TRANSLUCENT WATERLINE & WARM SUNLIT ARCHITECTURAL TABLE -->
+  <g>
+    <!-- Glowing waterline shimmer -->
+    <rect x="0" y="335" width="1280" height="7" fill="#0D9488" opacity="0.72"/>
+    <line x1="0" y1="336" x2="1280" y2="336" stroke="#99F6E4" stroke-width="1.8" stroke-opacity="0.8"/>
+
+    <!-- Table legs descending softly -->
+    <rect x="404" y="338" width="14" height="110" fill="#1E3A5F" opacity="0.55"/>
+    <rect x="862" y="338" width="14" height="110" fill="#1E3A5F" opacity="0.55"/>
+
+    <!-- Tabletop surface -->
+    <rect x="352" y="318" width="576" height="22" rx="8" fill="url(#tableWood)" filter="url(#softShadow)"/>
+    <rect x="358" y="320" width="564" height="5" rx="2.5" fill="#FDE68A" opacity="0.55"/>
+  </g>
+
+  <!-- ABOVE THE TABLE: SMALL SURFACE-WORD CAPSULES (Tip of the Iceberg) -->
+  <g transform="translate(640, 260)">
+    <!-- Subtle crystalline tip resting on the table -->
+    <polygon points="-58,58 0,14 58,58" fill="#FAF8F5" fill-opacity="0.88" stroke="#0D9488" stroke-width="1.8"/>
+    <polygon points="0,14 58,58 0,58" fill="#99F6E4" fill-opacity="0.45"/>
+
+    <!-- Minimal abstract speech-wave pills hovering gently between the two people -->
+    <rect x="-74" y="-58" width="62" height="16" rx="8" fill="#FAF8F5" stroke="#D97706" stroke-width="1.8"/>
+    <line x1="-60" y1="-50" x2="-26" y2="-50" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="14" y="-34" width="66" height="16" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.8"/>
+    <line x1="28" y1="-26" x2="66" y2="-26" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="-42" y="-12" width="52" height="14" rx="7" fill="#FAF8F5" stroke="#475569" stroke-width="1.5"/>
+    <line x1="-30" y1="-5" x2="-2" y2="-5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- TWO CERAMIC CUPS ON THE TABLE (Warm human conversation detail) -->
+  <g>
+    <!-- Left cup -->
+    <rect x="462" y="294" width="28" height="24" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M 462 300 C 452 300 452 312 462 312" fill="none" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M 472 287 C 470 280 476 277 474 270" fill="none" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 480 287 C 478 281 484 277 482 271" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Right cup -->
+    <rect x="790" y="294" width="28" height="24" rx="4" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M 818 300 C 828 300 828 312 818 312" fill="none" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M 800 287 C 798 280 804 277 802 270" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 808 287 C 806 281 812 277 810 271" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- PERSON 1 (LEFT): ATTENTIVE LISTENER IN NAVY COAT & CORAL SCARF, LEANING GENTLY FORWARD -->
+  <g filter="url(#softShadow)">
+    <!-- Chair back -->
+    <path d="M 272 212 L 298 334 L 314 334 L 290 212 Z" fill="#475569"/>
+    <rect x="294" y="318" width="96" height="14" rx="5" fill="#334155"/>
+
+    <!-- Torso / tailored navy blazer leaning forward -->
+    <path d="M 322 318 L 340 205 C 344 182 365 170 390 172 L 424 180 C 446 186 456 206 450 232 L 434 318 Z" fill="url(#navyGarment)"/>
+
+    <!-- Coral scarf drape -->
+    <path d="M 378 172 C 396 174 416 184 424 198 L 404 240 L 382 232 L 392 196 L 370 184 Z" fill="url(#coralScarf)"/>
+
+    <!-- Extended forearm & open resting hand on table -->
+    <path d="M 412 218 L 486 286 L 516 304 C 524 309 520 318 509 318 L 456 318 L 392 260 Z" fill="#1E3A5F"/>
+    <!-- Hand -->
+    <ellipse cx="520" cy="312" rx="16" ry="7.5" fill="#D49A74"/>
+
+    <!-- Neck & Head (stylized Monocle geometric profile facing right) -->
+    <rect x="384" y="148" width="22" height="28" rx="8" fill="#D49A74"/>
+    <circle cx="402" cy="126" r="30" fill="#E0A984"/>
+    <!-- Hair silhouette -->
+    <path d="M 372 126 C 370 96 394 84 422 94 C 430 98 432 108 426 114 C 414 106 394 108 386 124 C 384 134 378 140 374 142 Z" fill="#0F1E36"/>
+    <!-- Subtle facial profile accent (eye/brow line) -->
+    <line x1="414" y1="122" x2="422" y2="122" stroke="#0F1E36" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- PERSON 2 (RIGHT): THOUGHTFUL SPEAKER IN OCEAN TEAL GARMENT & AMBER COLLAR, LEANING IN -->
+  <g filter="url(#softShadow)">
+    <!-- Chair back -->
+    <path d="M 1008 212 L 982 334 L 966 334 L 990 212 Z" fill="#475569"/>
+    <rect x="890" y="318" width="96" height="14" rx="5" fill="#334155"/>
+
+    <!-- Torso / tailored teal jacket leaning gently toward table -->
+    <path d="M 958 318 L 940 205 C 936 182 915 170 890 172 L 856 180 C 834 186 824 206 830 232 L 846 318 Z" fill="url(#tealGarment)"/>
+
+    <!-- Warm amber shawl/collar accent -->
+    <path d="M 902 172 C 884 174 864 184 856 198 L 876 238 L 896 230 L 888 196 L 910 184 Z" fill="#D97706"/>
+
+    <!-- Forearm & expressive hand resting near cup -->
+    <path d="M 868 218 L 796 286 L 764 304 C 756 309 760 318 771 318 L 824 318 L 888 260 Z" fill="#0F766E"/>
+    <!-- Hand -->
+    <ellipse cx="760" cy="312" rx="16" ry="7.5" fill="#8D5B4C"/>
+
+    <!-- Neck & Head (stylized Monocle geometric profile facing left) -->
+    <rect x="874" y="148" width="22" height="28" rx="8" fill="#8D5B4C"/>
+    <circle cx="878" cy="126" r="30" fill="#9E6B5B"/>
+    <!-- Hair silhouette with low architectural bun -->
+    <path d="M 908 126 C 910 96 886 84 858 94 C 850 98 848 108 854 114 C 866 106 886 108 894 124 C 896 134 902 140 906 142 Z" fill="#0F1E36"/>
+    <circle cx="912" cy="128" r="13" fill="#0F1E36"/>
+    <!-- Subtle facial profile accent -->
+    <line x1="858" y1="122" x2="866" y2="122" stroke="#0F1E36" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle architectural golden border frame -->
+  <rect x="18" y="18" width="1244" height="684" rx="10" fill="none" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.35"/>
+</svg>

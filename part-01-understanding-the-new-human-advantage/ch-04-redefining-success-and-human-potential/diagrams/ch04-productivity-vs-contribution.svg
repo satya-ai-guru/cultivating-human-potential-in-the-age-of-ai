@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="flourishGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <filter id="shadow2" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+    <marker id="axisArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="goldArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad2)"/>
+  <rect x="24" y="24" width="1072" height="572" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="64" y="64" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#0D9488">CHAPTER 4 · CONTRIBUTION MATRIX</text>
+  <text x="64" y="96" font-size="27" font-weight="800" fill="#0F1E36">Productivity vs. Meaningful Human Contribution</text>
+  <text x="64" y="120" font-size="14" fill="#475569">Why multiplying raw output without purpose creates burnout—and how AI + dignity unlock flourishing</text>
+
+  <!-- Y-Axis Label (Vertical) -->
+  <text x="62" y="346" text-anchor="middle" font-size="12.5" font-weight="800" letter-spacing="1.6" fill="#0F1E36" transform="rotate(-90 62 346)">HUMAN MEANING, PURPOSE &amp; DIGNITY</text>
+  <text x="98" y="160" text-anchor="end" font-size="11.5" font-weight="700" fill="#0D9488">HIGH</text>
+  <text x="98" y="528" text-anchor="end" font-size="11.5" font-weight="700" fill="#475569">LOW</text>
+
+  <!-- Main Axes Lines -->
+  <line x1="114" y1="538" x2="114" y2="146" stroke="#0F1E36" stroke-width="2.5" marker-end="url(#axisArrow)"/>
+  <line x1="114" y1="538" x2="1056" y2="538" stroke="#0F1E36" stroke-width="2.5" marker-end="url(#axisArrow)"/>
+
+  <!-- X-Axis Labels -->
+  <text x="134" y="562" font-size="11.5" font-weight="700" fill="#475569">LOW OUTPUT VELOCITY</text>
+  <text x="585" y="564" text-anchor="middle" font-size="12.5" font-weight="800" letter-spacing="1.6" fill="#0F1E36">OUTPUT VELOCITY &amp; AI LEVERAGE</text>
+  <text x="1036" y="562" text-anchor="end" font-size="11.5" font-weight="700" fill="#0D9488">HIGH OUTPUT VELOCITY</text>
+
+  <!-- Quadrant Grid: Left x=132 w=446 | Right x=594 w=446 | Top y=152 h=180 | Bottom y=346 h=180 -->
+
+  <!-- Top-Left: Quiet Idealism -->
+  <g filter="url(#shadow2)">
+    <rect x="132" y="152" width="446" height="180" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="132" y="152" width="10" height="180" rx="5" fill="#D97706"/>
+    <rect x="160" y="168" width="234" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="277" y="184" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#92400E">HIGH MEANING · LOW VELOCITY</text>
+    <text x="160" y="218" font-size="20" font-weight="800" fill="#0F1E36">Quiet Idealism</text>
+    <text x="160" y="242" font-size="13" fill="#475569">Worthy mission, deep empathy, and real care—but</text>
+    <text x="160" y="261" font-size="13" fill="#475569">trapped in manual drudgery and narrow reach.</text>
+    <rect x="160" y="280" width="396" height="34" rx="8" fill="#FAF8F5" stroke="#FDE68A"/>
+    <text x="174" y="301" font-size="12" font-weight="600" fill="#92400E">Next Move: Use AI to lift mechanical weight &amp; scale impact</text>
+  </g>
+
+  <!-- Top-Right: Human + AI Flourishing Zone (HERO) -->
+  <g filter="url(#shadow2)">
+    <rect x="594" y="152" width="446" height="180" rx="14" fill="url(#flourishGrad)" stroke="#D97706" stroke-width="2.5"/>
+    <rect x="618" y="168" width="234" height="24" rx="12" fill="#D97706"/>
+    <text x="735" y="184" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.9" fill="#FFFFFF">TARGET ZONE · HIGH BOTH</text>
+    <text x="618" y="218" font-size="21" font-weight="800" fill="#FFFFFF">Human + AI Flourishing Zone</text>
+    <text x="618" y="242" font-size="13" fill="#E2E8F0">AI handles routine volume so humans invest in judgment,</text>
+    <text x="618" y="261" font-size="13" fill="#E2E8F0">mentorship, creative breakthroughs, and lasting dignity.</text>
+    <rect x="618" y="280" width="398" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.14" stroke="#5EEAD4" stroke-opacity="0.6"/>
+    <text x="632" y="301" font-size="12" font-weight="700" fill="#FEF3C7">Result: Autonomy + Mastery + Purpose + Compounding Value</text>
+  </g>
+
+  <!-- Bottom-Left: The Busywork Trap -->
+  <g filter="url(#shadow2)">
+    <rect x="132" y="346" width="446" height="180" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+    <rect x="132" y="346" width="10" height="180" rx="5" fill="#475569"/>
+    <rect x="160" y="362" width="234" height="24" rx="12" fill="#F1F5F9"/>
+    <text x="277" y="378" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#475569">LOW MEANING · LOW VELOCITY</text>
+    <text x="160" y="412" font-size="20" font-weight="800" fill="#0F1E36">The Busywork Trap</text>
+    <text x="160" y="436" font-size="13" fill="#475569">Box-checking, passive compliance, and waiting for</text>
+    <text x="160" y="455" font-size="13" fill="#475569">permission. Highest risk of disengagement &amp; automation.</text>
+    <rect x="160" y="474" width="396" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="174" y="495" font-size="12" font-weight="600" fill="#475569">Symptom: Gallup's 80% unengaged global workforce</text>
+  </g>
+
+  <!-- Bottom-Right: Algorithmic Burnout -->
+  <g filter="url(#shadow2)">
+    <rect x="594" y="346" width="446" height="180" rx="14" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <rect x="594" y="346" width="10" height="180" rx="5" fill="#E05A47"/>
+    <rect x="618" y="362" width="234" height="24" rx="12" fill="#FEE2E2"/>
+    <text x="735" y="378" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#991B1B">LOW MEANING · HIGH VELOCITY</text>
+    <text x="618" y="412" font-size="20" font-weight="800" fill="#0F1E36">Algorithmic Burnout</text>
+    <text x="618" y="436" font-size="13" fill="#475569">AI-accelerated motion with zero moral compass: faster</text>
+    <text x="618" y="455" font-size="13" fill="#475569">slop, fuller calendars, emptier titles, eroded dignity.</text>
+    <rect x="618" y="474" width="398" height="34" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="632" y="495" font-size="12" font-weight="600" fill="#991B1B">Warning: Speed without purpose only accelerates exhaustion</text>
+  </g>
+
+  <!-- Subtle Center Intersection Badge -->
+  <circle cx="586" cy="339" r="18" fill="#FAF8F5" stroke="#D97706" stroke-width="2.5"/>
+  <path d="M 579 346 L 592 333" stroke="#D97706" stroke-width="2.6" stroke-linecap="round" marker-end="url(#goldArrow)"/>
+
+  <!-- Footer -->
+  <text x="585" y="590" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">True success in the AI era is not doing hollow work faster—it is using intelligent leverage to expand meaningful human contribution.</text>
+</svg>

@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of a dignified human steward holding a glowing brass mirror of prudence and a balanced ethical scale while guiding streams of teal algorithmic light safely around a sunlit hillside village">
+  <defs>
+    <!-- Sky gradient from midnight navy left to warm sunlit cream right -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="42%" stop-color="#1A3252"/>
+      <stop offset="72%" stop-color="#C98A56"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+
+    <!-- Warm dawn sun glow -->
+    <radialGradient id="sunGlow" cx="78%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#FFF7E6" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#F5B041" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mirror radiant reflection glow -->
+    <radialGradient id="mirrorGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="38%" stop-color="#FDE68A"/>
+      <stop offset="75%" stop-color="#D97706" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mirror glass face -->
+    <linearGradient id="mirrorGlass" x1="20%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="45%" stop-color="#E6F7F5"/>
+      <stop offset="80%" stop-color="#99E2D8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- Brass metallic gradient -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="45%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+
+    <!-- Teal algorithmic stream gradient -->
+    <linearGradient id="tealStream" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.25"/>
+      <stop offset="40%" stop-color="#14B8A6" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#5EEAD4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Hill gradients -->
+    <linearGradient id="farHill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A4563"/>
+      <stop offset="60%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#8B7B6B"/>
+    </linearGradient>
+
+    <linearGradient id="midHill" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#19334D"/>
+      <stop offset="50%" stop-color="#2D5F66"/>
+      <stop offset="100%" stop-color="#C8A97E"/>
+    </linearGradient>
+
+    <linearGradient id="villageHill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9DCC9"/>
+      <stop offset="55%" stop-color="#D6BE9B"/>
+      <stop offset="100%" stop-color="#B08968"/>
+    </linearGradient>
+
+    <!-- Stone terrace gradient -->
+    <linearGradient id="terraceStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="45%" stop-color="#E8DFD1"/>
+      <stop offset="100%" stop-color="#C5B5A0"/>
+    </linearGradient>
+
+    <!-- Steward cloak gradient -->
+    <linearGradient id="cloakGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1B355B"/>
+      <stop offset="60%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+
+    <!-- Subtle editorial grain pattern -->
+    <pattern id="paperGrain" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="0.7" fill="#FAF8F5" opacity="0.06"/>
+      <circle cx="16" cy="14" r="0.6" fill="#0F1E36" opacity="0.04"/>
+      <circle cx="10" cy="20" r="0.5" fill="#D97706" opacity="0.05"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="canvasClip">
+      <rect x="20" y="20" width="1240" height="680" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer cream editorial passe-partout frame -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F5"/>
+
+  <!-- Main clipped artwork -->
+  <g clip-path="url(#canvasClip)">
+    <!-- Sky background -->
+    <rect x="20" y="20" width="1240" height="680" fill="url(#skyGrad)"/>
+    <rect x="20" y="20" width="1240" height="680" fill="url(#sunGlow)"/>
+
+    <!-- Subtle geometric celestial arcs in upper left navy sky -->
+    <g opacity="0.18" fill="none" stroke="#FAF8F5" stroke-width="1">
+      <circle cx="260" cy="220" r="190" stroke-dasharray="4 8"/>
+      <circle cx="260" cy="220" r="290" stroke-dasharray="2 10"/>
+      <circle cx="995" cy="195" r="140" stroke="#FDE68A" stroke-dasharray="5 7"/>
+      <circle cx="995" cy="195" r="210" stroke="#FDE68A" stroke-dasharray="3 9"/>
+    </g>
+
+    <!-- Distant geometric stars on navy left -->
+    <g fill="#FAF8F5" opacity="0.65">
+      <circle cx="110" cy="95" r="2.2"/>
+      <circle cx="185" cy="70" r="1.6"/>
+      <circle cx="290" cy="105" r="2"/>
+      <circle cx="145" cy="165" r="1.5"/>
+      <circle cx="380" cy="82" r="1.8"/>
+      <circle cx="465" cy="118" r="1.4"/>
+      <path d="M235 88 L238 96 L246 99 L238 102 L235 110 L232 102 L224 99 L232 96 Z" fill="#FDE68A" opacity="0.85"/>
+      <path d="M98 135 L100 140 L105 142 L100 144 L98 149 L96 144 L91 142 L96 140 Z" fill="#5EEAD4" opacity="0.75"/>
+    </g>
+
+    <!-- Warm rising sun over the village hills -->
+    <circle cx="995" cy="195" r="64" fill="#FFF7E6" opacity="0.95"/>
+    <circle cx="995" cy="195" r="82" fill="none" stroke="#FDE68A" stroke-width="2" opacity="0.55"/>
+
+    <!-- Distant mountain silhouette layers -->
+    <path d="M20 420 Q220 310 460 365 T920 325 Q1100 290 1260 355 L1260 700 L20 700 Z" fill="url(#farHill)" opacity="0.88"/>
+    <path d="M20 465 Q240 400 500 435 T960 390 Q1130 360 1260 405 L1260 700 L20 700 Z" fill="url(#midHill)"/>
+
+    <!-- Elevated Architectural Viaduct carrying guided teal algorithmic light safely around the village -->
+    <g opacity="0.92">
+      <!-- Viaduct stone deck & arches -->
+      <path d="M20 470 Q310 440 590 485 T1260 540 L1260 562 Q940 520 590 505 Q310 462 20 492 Z" fill="#172D4A"/>
+      <!-- Arched piers -->
+      <path d="M90 485 L90 580 M180 478 L180 585 M270 476 L270 590 M360 480 L360 595 M450 488 L450 600 M540 498 L540 610 M640 510 L640 620 M750 522 L750 630 M860 532 L860 640 M970 542 L970 650 M1080 548 L1080 655 M1185 554 L1185 660" stroke="#1E3A5F" stroke-width="10" opacity="0.7"/>
+      <!-- Soft arched cutouts beneath viaduct -->
+      <path d="M95 520 Q135 488 175 520 M185 516 Q225 484 265 516 M275 514 Q315 484 355 514 M365 520 Q405 490 445 520 M455 528 Q495 498 535 528" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.45"/>
+    </g>
+
+    <!-- Sunlit Hillside Village (Right side — protected, warm, human-centered) -->
+    <g>
+      <!-- Rolling warm sunlit hillside cradling the village -->
+      <path d="M610 510 Q740 370 960 358 Q1125 350 1260 405 L1260 640 L590 640 Z" fill="url(#villageHill)"/>
+      <!-- Soft terraced garden bands on hill -->
+      <path d="M680 465 Q870 412 1080 422 Q1180 428 1260 450" fill="none" stroke="#FAF8F5" stroke-width="2.5" opacity="0.5"/>
+      <path d="M645 515 Q865 462 1105 478 Q1190 485 1260 502" fill="none" stroke="#C59F76" stroke-width="2" opacity="0.6"/>
+
+      <!-- Cypress & olive trees around village -->
+      <g fill="#1F5F5B">
+        <ellipse cx="755" cy="396" rx="8" ry="26"/>
+        <ellipse cx="772" cy="402" rx="6" ry="20"/>
+        <ellipse cx="905" cy="348" rx="7" ry="24"/>
+        <ellipse cx="1072" cy="368" rx="8" ry="27"/>
+        <ellipse cx="1090" cy="376" rx="6" ry="20"/>
+        <ellipse cx="1175" cy="410" rx="8" ry="25"/>
+        <ellipse cx="835" cy="442" rx="14" ry="12" fill="#2A7A72"/>
+        <ellipse cx="1028" cy="436" rx="16" ry="13" fill="#2A7A72"/>
+      </g>
+
+      <!-- Village houses — warm cream facades, coral terracotta roofs, glowing amber windows -->
+      <!-- House 1 (Upper central bell/community pavilion) -->
+      <rect x="920" y="305" width="46" height="68" fill="#FAF8F5"/>
+      <rect x="920" y="305" width="16" height="68" fill="#E6DAC8"/>
+      <polygon points="914,305 943,280 972,305" fill="#E05A47"/>
+      <path d="M936 332 A7 7 0 0 1 950 332 L950 348 L936 348 Z" fill="#D97706"/>
+      <circle cx="943" cy="316" r="3.5" fill="#D97706"/>
+
+      <!-- House 2 (Left cluster) -->
+      <rect x="790" y="366" width="66" height="46" fill="#FAF8F5"/>
+      <rect x="790" y="366" width="22" height="46" fill="#E4D7C5"/>
+      <polygon points="784,366 823,342 862,366" fill="#E05A47"/>
+      <rect x="818" y="382" width="10" height="14" rx="2" fill="#D97706"/>
+      <rect x="836" y="382" width="10" height="14" rx="2" fill="#F59E0B"/>
+
+      <!-- House 3 (Center-left) -->
+      <rect x="862" y="346" width="56" height="58" fill="#FDFBF7"/>
+      <rect x="862" y="346" width="18" height="58" fill="#E6DAC8"/>
+      <polygon points="856,346 890,326 924,346" fill="#C94B3A"/>
+      <rect x="886" y="362" width="9" height="13" rx="1.5" fill="#D97706"/>
+      <rect x="901" y="362" width="9" height="13" rx="1.5" fill="#D97706"/>
+      <path d="M889 404 L889 388 A6 6 0 0 1 901 388 L901 404 Z" fill="#0F1E36" opacity="0.75"/>
+
+      <!-- House 4 (Center-right) -->
+      <rect x="972" y="340" width="76" height="54" fill="#FAF8F5"/>
+      <rect x="972" y="340" width="24" height="54" fill="#E4D7C5"/>
+      <polygon points="966,340 1010,318 1054,340" fill="#E05A47"/>
+      <rect x="1004" y="356" width="11" height="14" rx="2" fill="#F59E0B"/>
+      <rect x="1024" y="356" width="11" height="14" rx="2" fill="#D97706"/>
+
+      <!-- House 5 (Lower sunlit courtyard building) -->
+      <rect x="885" y="408" width="96" height="48" fill="#FFFDF9"/>
+      <rect x="885" y="408" width="28" height="48" fill="#E4D7C5"/>
+      <polygon points="878,408 933,386 988,408" fill="#E05A47"/>
+      <!-- Arched colonnade -->
+      <path d="M920 456 L920 432 A8 8 0 0 1 936 432 L936 456 Z" fill="#D97706" opacity="0.85"/>
+      <path d="M944 456 L944 432 A8 8 0 0 1 960 432 L960 456 Z" fill="#D97706" opacity="0.85"/>
+
+      <!-- House 6 (Far right hillside home) -->
+      <rect x="1096" y="374" width="66" height="46" fill="#FAF8F5"/>
+      <rect x="1096" y="374" width="20" height="46" fill="#E4D7C5"/>
+      <polygon points="1090,374 1129,354 1168,374" fill="#C94B3A"/>
+      <rect x="1124" y="390" width="10" height="13" rx="2" fill="#D97706"/>
+      <rect x="1142" y="390" width="10" height="13" rx="2" fill="#F59E0B"/>
+
+      <!-- Village plaza & stylized human figures walking together in peace -->
+      <ellipse cx="945" cy="472" rx="110" ry="18" fill="#FAF8F5" opacity="0.82"/>
+      <!-- Human figure pair 1 (adult & child holding hands) -->
+      <g fill="#0F1E36">
+        <circle cx="898" cy="450" r="4.2"/>
+        <path d="M893 456 L903 456 L905 474 L891 474 Z" fill="#0F1E36"/>
+        <circle cx="911" cy="457" r="3.2"/>
+        <path d="M907 462 L915 462 L916 474 L906 474 Z" fill="#E05A47"/>
+        <line x1="902" y1="463" x2="908" y2="466" stroke="#0F1E36" stroke-width="1.6"/>
+      </g>
+      <!-- Human figure pair 2 (two villagers conversing) -->
+      <g>
+        <circle cx="964" cy="449" r="4.2" fill="#0F1E36"/>
+        <path d="M959 455 L969 455 L971 474 L957 474 Z" fill="#0D9488"/>
+        <circle cx="979" cy="450" r="4.2" fill="#0F1E36"/>
+        <path d="M974 456 L984 456 L986 474 L972 474 Z" fill="#D97706"/>
+      </g>
+      <!-- Human figure 3 (elder seated near courtyard) -->
+      <g>
+        <circle cx="1018" cy="454" r="4" fill="#0F1E36"/>
+        <path d="M1013 460 L1023 460 L1024 475 L1012 475 Z" fill="#1B355B"/>
+      </g>
+    </g>
+
+    <!-- Luminous Streams of Teal Algorithmic Light gracefully guided safely AROUND and BELOW the village -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Outer soft aura -->
+      <path d="M20 265 C155 265, 210 355, 340 385 C470 415, 520 510, 740 538 C930 562, 1110 535, 1260 570" stroke="#0D9488" stroke-width="26" opacity="0.18"/>
+      <!-- Primary algorithmic ribbons -->
+      <path d="M20 250 C150 250, 215 340, 345 372 C480 405, 535 500, 750 526 C940 550, 1115 524, 1260 556" stroke="url(#tealStream)" stroke-width="7"/>
+      <path d="M20 272 C160 272, 222 362, 352 392 C485 424, 540 518, 755 544 C945 568, 1115 542, 1260 578" stroke="url(#tealStream)" stroke-width="4.5" opacity="0.85"/>
+      <path d="M20 294 C165 296, 232 384, 360 410 C495 440, 550 536, 765 562 C955 585, 1120 562, 1260 598" stroke="#5EEAD4" stroke-width="2" stroke-dasharray="10 8" opacity="0.75"/>
+
+      <!-- Secondary upper protective arc curving high over the valley and sweeping safely past the village -->
+      <path d="M20 228 C170 218, 250 270, 365 288" stroke="#5EEAD4" stroke-width="2.5" opacity="0.55" stroke-dasharray="6 8"/>
+    </g>
+
+    <!-- Luminous geometric algorithmic nodes riding smoothly along the guided teal channel -->
+    <g filter="url(#softGlow)">
+      <circle cx="115" cy="272" r="5" fill="#5EEAD4"/>
+      <rect x="202" y="328" width="9" height="9" transform="rotate(45 206 332)" fill="#99F6E4"/>
+      <circle cx="535" cy="472" r="5.5" fill="#5EEAD4"/>
+      <rect x="655" y="514" width="10" height="10" transform="rotate(45 660 519)" fill="#5EEAD4"/>
+      <circle cx="790" cy="540" r="6" fill="#99F6E4"/>
+      <circle cx="945" cy="552" r="5" fill="#5EEAD4"/>
+      <rect x="1088" y="544" width="9" height="9" transform="rotate(45 1092 548)" fill="#99F6E4"/>
+      <circle cx="1205" cy="564" r="5" fill="#5EEAD4"/>
+    </g>
+
+    <!-- Calm reflecting pool / terraced canal in lower right foreground -->
+    <path d="M510 612 Q860 575 1260 618 L1260 700 L510 700 Z" fill="#0F2C44"/>
+    <path d="M560 632 Q870 606 1210 638" fill="none" stroke="#5EEAD4" stroke-width="2" opacity="0.45"/>
+    <path d="M620 658 Q910 638 1190 662" fill="none" stroke="#FDE68A" stroke-width="1.8" opacity="0.35"/>
+
+    <!-- Foreground Sculpted Sandstone Terrace & Balustrade (Left-Center) -->
+    <g>
+      <!-- Stone terrace platform -->
+      <path d="M20 558 L615 558 L545 700 L20 700 Z" fill="url(#terraceStone)"/>
+      <!-- Terrace beveled lip -->
+      <polygon points="20,558 615,558 604,578 20,578" fill="#FAF8F5"/>
+      <!-- Inlaid brass geometric compass arcs on terrace floor -->
+      <g fill="none" stroke="#D97706" stroke-width="1.6" opacity="0.5">
+        <ellipse cx="345" cy="645" rx="165" ry="38"/>
+        <ellipse cx="345" cy="645" rx="110" ry="24" stroke-dasharray="6 5"/>
+        <line x1="180" y1="645" x2="510" y2="645"/>
+      </g>
+      <!-- Low stone parapet wall on far left -->
+      <rect x="20" y="512" width="165" height="46" fill="#DDD0BE"/>
+      <rect x="20" y="504" width="172" height="10" rx="2" fill="#FAF8F5"/>
+      <rect x="46" y="524" width="24" height="24" rx="12" fill="#0F1E36" opacity="0.12"/>
+      <rect x="92" y="524" width="24" height="24" rx="12" fill="#0F1E36" opacity="0.12"/>
+      <rect x="138" y="524" width="24" height="24" rx="12" fill="#0F1E36" opacity="0.12"/>
+    </g>
+
+    <!-- Golden guiding light cone radiating from the Steward's Mirror toward the algorithmic stream -->
+    <polygon points="248,266 560,395 470,485 242,310" fill="url(#mirrorGlow)" opacity="0.32"/>
+
+    <!-- THE DIGNIFIED HUMAN STEWARD (Foreground Center-Left) -->
+    <g>
+      <!-- Soft shadow on terrace floor -->
+      <ellipse cx="355" cy="638" rx="74" ry="15" fill="#0F1E36" opacity="0.22"/>
+
+      <!-- Flowing Midnight-Navy Cloak & Garment -->
+      <path d="M312 316 C298 415, 286 525, 275 636 L422 636 C410 528, 400 420, 392 316 Z" fill="url(#cloakGrad)"/>
+      <!-- Inner cream tunic panel -->
+      <path d="M336 318 L368 318 L376 636 L326 636 Z" fill="#FAF8F5" opacity="0.92"/>
+      <!-- Warm amber vertical sash & shoulder trim -->
+      <path d="M348 318 L358 318 L360 620 L345 620 Z" fill="#D97706"/>
+      <path d="M310 318 Q352 340 394 318 L398 334 Q352 358 306 334 Z" fill="url(#brassGrad)"/>
+
+      <!-- Left sleeve extending gently outward to hold the Mirror of Prudence -->
+      <path d="M314 324 C284 338, 256 355, 232 365 L242 388 C272 380, 298 368, 322 356 Z" fill="#173052"/>
+      <!-- Left hand -->
+      <circle cx="228" cy="374" r="11" fill="#D49A72"/>
+
+      <!-- Right sleeve extending steadily outward to hold the Balanced Ethical Scale -->
+      <path d="M390 326 C428 336, 466 340, 505 335 L504 358 C464 364, 424 360, 384 352 Z" fill="#173052"/>
+      <!-- Right hand -->
+      <circle cx="512" cy="346" r="11" fill="#D49A72"/>
+
+      <!-- Neck & dignified stylized head in calm three-quarter profile looking toward the village -->
+      <rect x="342" y="286" width="20" height="32" rx="8" fill="#C98D64"/>
+      <circle cx="354" cy="256" r="32" fill="#D8A078"/>
+      <!-- Sculpted dark navy hair & warm golden halo arc behind head -->
+      <path d="M322 254 C322 224, 344 216, 366 222 C378 225, 386 236, 384 248 C372 239, 348 238, 334 252 C330 256, 326 264, 324 270 Z" fill="#0F1E36"/>
+      <circle cx="354" cy="256" r="46" fill="none" stroke="#FDE68A" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="354" cy="256" r="56" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="4 6" opacity="0.5"/>
+    </g>
+
+    <!-- GLOWING BRASS-FRAMED MIRROR OF PRUDENCE / PHRONESIS (Held in Left Hand) -->
+    <g>
+      <!-- Radiant halo behind mirror -->
+      <circle cx="224" cy="268" r="88" fill="url(#mirrorGlow)" opacity="0.8"/>
+
+      <!-- Ornate brass handle -->
+      <rect x="219" y="338" width="10" height="72" rx="5" fill="url(#brassGrad)"/>
+      <circle cx="224" cy="414" r="8" fill="url(#brassGrad)"/>
+      <rect x="213" y="336" width="22" height="8" rx="3" fill="#FDE68A"/>
+
+      <!-- Outer engraved brass oval frame -->
+      <ellipse cx="224" cy="268" rx="48" ry="68" fill="url(#brassGrad)" stroke="#92400E" stroke-width="2"/>
+      <!-- Decorative brass crown finial -->
+      <path d="M214 198 L224 182 L234 198 Z" fill="url(#brassGrad)"/>
+      <circle cx="224" cy="180" r="4.5" fill="#FFFBEB"/>
+
+      <!-- Inner luminous reflective glass -->
+      <ellipse cx="224" cy="268" rx="38" ry="57" fill="url(#mirrorGlass)"/>
+      <!-- Symbolic golden reflection ripples & inner eye-arc of wisdom inside mirror -->
+      <ellipse cx="224" cy="268" rx="25" ry="38" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.55"/>
+      <ellipse cx="224" cy="268" rx="13" ry="20" fill="none" stroke="#0D9488" stroke-width="1.5" opacity="0.65"/>
+      <path d="M204 242 Q224 226 244 242" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <circle cx="224" cy="268" r="5.5" fill="#D97706"/>
+      <path d="M224 252 L227 265 L240 268 L227 271 L224 284 L221 271 L208 268 L221 265 Z" fill="#FFFBEB" opacity="0.9"/>
+    </g>
+
+    <!-- BALANCED BRASS ETHICAL SCALE (Held in Right Hand — Exact Equilibrium) -->
+    <g>
+      <!-- Top brass ring held by right hand -->
+      <circle cx="514" cy="342" r="10" fill="none" stroke="#F59E0B" stroke-width="4"/>
+      <!-- Vertical suspension rod (rect so gradient fills cleanly) -->
+      <rect x="511.5" y="352" width="5" height="44" rx="2.5" fill="url(#brassGrad)"/>
+      <!-- Perfectly horizontal balance beam (rect so gradient fills cleanly) -->
+      <rect x="430" y="392" width="168" height="6" rx="3" fill="url(#brassGrad)" stroke="#92400E" stroke-width="0.8"/>
+      <!-- Central fulcrum diamond -->
+      <polygon points="514,385 524,395 514,405 504,395" fill="#FDE68A" stroke="#92400E" stroke-width="1.5"/>
+      <circle cx="432" cy="395" r="5.5" fill="#FDE68A" stroke="#92400E" stroke-width="1"/>
+      <circle cx="596" cy="395" r="5.5" fill="#FDE68A" stroke="#92400E" stroke-width="1"/>
+
+      <!-- Left Pan (Faceted Teal Algorithmic Prism) -->
+      <line x1="432" y1="395" x2="404" y2="462" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="432" y1="395" x2="460" y2="462" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="432" y1="395" x2="432" y2="462" stroke="#FDE68A" stroke-width="1.4" opacity="0.85"/>
+      <path d="M398 462 Q432 480 466 462 Z" fill="url(#brassGrad)"/>
+      <!-- Faceted Ocean-Teal Crystal resting on left pan -->
+      <polygon points="432,424 449,446 432,461 415,446" fill="#0D9488"/>
+      <polygon points="432,424 449,446 432,446" fill="#5EEAD4"/>
+      <polygon points="432,424 415,446 432,446" fill="#14B8A6"/>
+
+      <!-- Right Pan (Warm Glowing Amber Sphere of Human Dignity) -->
+      <line x1="596" y1="395" x2="568" y2="462" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="596" y1="395" x2="624" y2="462" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="596" y1="395" x2="596" y2="462" stroke="#FDE68A" stroke-width="1.4" opacity="0.85"/>
+      <path d="M562 462 Q596 480 630 462 Z" fill="url(#brassGrad)"/>
+      <!-- Warm Glowing Amber-Coral Sphere resting on right pan -->
+      <circle cx="596" cy="444" r="18" fill="#D97706"/>
+      <circle cx="591" cy="439" r="11" fill="#FDE68A" opacity="0.7"/>
+      <circle cx="596" cy="444" r="24" fill="none" stroke="#FDE68A" stroke-width="1.2" opacity="0.55"/>
+    </g>
+
+    <!-- Subtle editorial paper grain overlay -->
+    <rect x="20" y="20" width="1240" height="680" fill="url(#paperGrain)"/>
+  </g>
+
+  <!-- Crisp architectural thin frame border -->
+  <rect x="20" y="20" width="1240" height="680" rx="14" fill="none" stroke="#0F1E36" stroke-width="2" opacity="0.18"/>
+</svg>

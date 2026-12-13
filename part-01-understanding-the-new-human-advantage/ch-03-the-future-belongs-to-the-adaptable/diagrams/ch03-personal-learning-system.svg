@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="plsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <filter id="plsShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.11"/>
+    </filter>
+    <marker id="loopArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#plsBg)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="54" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#0D9488">CHAPTER 3 · PERSONAL OPERATING SYSTEM</text>
+  <text x="52" y="86" font-size="26" font-weight="800" fill="#0F1E36">The Personal Learning &amp; Experimentation Loop</text>
+  <text x="52" y="110" font-size="13.8" fill="#475569">A closed-loop rhythm that converts daily curiosity, Scientist Mode, and small bets into compounding learning velocity</text>
+
+  <!-- Orbital Track Ring -->
+  <ellipse cx="560" cy="336" rx="286" ry="138" fill="none" stroke="#0F1E36" stroke-opacity="0.08" stroke-width="24"/>
+  <ellipse cx="560" cy="336" rx="286" ry="138" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="9 7"/>
+
+  <!-- Center Hub -->
+  <g filter="url(#plsShadow)">
+    <circle cx="560" cy="336" r="76" fill="#0F1E36"/>
+    <circle cx="560" cy="336" r="67" fill="none" stroke="#D97706" stroke-width="2"/>
+    <text x="560" y="317" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#FBBF24">COMPOUNDING</text>
+    <text x="560" y="340" text-anchor="middle" font-size="17.5" font-weight="800" fill="#FFFFFF">LEARNING</text>
+    <text x="560" y="361" text-anchor="middle" font-size="16" font-weight="800" fill="#5EEAD4">VELOCITY</text>
+  </g>
+
+  <!-- STAGE 1: CURATE SIGNAL (Top Center) -->
+  <g filter="url(#plsShadow)">
+    <rect x="415" y="134" width="290" height="82" rx="12" fill="#0F1E36"/>
+    <rect x="415" y="134" width="290" height="5" rx="2.5" fill="#0D9488"/>
+    <text x="560" y="161" text-anchor="middle" font-size="13.5" font-weight="800" letter-spacing="0.6" fill="#FBBF24">1. CURATE SIGNAL</text>
+    <text x="560" y="182" text-anchor="middle" font-size="12" fill="#E2E8F0">Filter hype into 5–7 trusted builders,</text>
+    <text x="560" y="199" text-anchor="middle" font-size="12" fill="#E2E8F0">primary research &amp; live practitioners</text>
+  </g>
+
+  <!-- STAGE 2: QUESTION IN SCIENTIST MODE (Upper Right) -->
+  <g filter="url(#plsShadow)">
+    <rect x="768" y="224" width="294" height="84" rx="12" fill="#1E3A5F"/>
+    <rect x="768" y="224" width="294" height="5" rx="2.5" fill="#5EEAD4"/>
+    <text x="915" y="251" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="0.5" fill="#5EEAD4">2. QUESTION IN SCIENTIST MODE</text>
+    <text x="915" y="272" text-anchor="middle" font-size="12" fill="#E2E8F0">Replace certainty with hypotheses;</text>
+    <text x="915" y="289" text-anchor="middle" font-size="12" fill="#E2E8F0">ask "What might I be wrong about?"</text>
+  </g>
+
+  <!-- STAGE 3: RUN 2-WEEK MICRO-EXPERIMENTS (Lower Right) -->
+  <g filter="url(#plsShadow)">
+    <rect x="706" y="416" width="308" height="86" rx="12" fill="#0D9488"/>
+    <rect x="706" y="416" width="308" height="5" rx="2.5" fill="#0F1E36" fill-opacity="0.35"/>
+    <text x="860" y="443" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="0.4" fill="#FFFFFF">3. RUN 2-WEEK MICRO-EXPERIMENTS</text>
+    <text x="860" y="464" text-anchor="middle" font-size="12" fill="#ECFDF5">Test one new skill, AI workflow, or build</text>
+    <text x="860" y="481" text-anchor="middle" font-size="12" fill="#ECFDF5">on a real problem — small stakes, fast data</text>
+  </g>
+
+  <!-- STAGE 4: SYNTHESIZE & PUBLISH (Lower Left) -->
+  <g filter="url(#plsShadow)">
+    <rect x="106" y="416" width="308" height="86" rx="12" fill="#D97706"/>
+    <rect x="106" y="416" width="308" height="5" rx="2.5" fill="#0F1E36" fill-opacity="0.28"/>
+    <text x="260" y="443" text-anchor="middle" font-size="13.5" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">4. SYNTHESIZE &amp; PUBLISH</text>
+    <text x="260" y="464" text-anchor="middle" font-size="12" fill="#FEF3C7">Distill lessons into notes, demos, or</text>
+    <text x="260" y="481" text-anchor="middle" font-size="12" fill="#FEF3C7">repos to lock in recall &amp; visible proof</text>
+  </g>
+
+  <!-- STAGE 5: UNLEARN & UPDATE (Upper Left) -->
+  <g filter="url(#plsShadow)">
+    <rect x="58" y="224" width="294" height="84" rx="12" fill="#E05A47"/>
+    <rect x="58" y="224" width="294" height="5" rx="2.5" fill="#0F1E36" fill-opacity="0.28"/>
+    <text x="205" y="251" text-anchor="middle" font-size="13.5" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">5. UNLEARN &amp; UPDATE</text>
+    <text x="205" y="272" text-anchor="middle" font-size="12" fill="#FFF1F2">Retire outdated assumptions without ego</text>
+    <text x="205" y="289" text-anchor="middle" font-size="12" fill="#FFF1F2">&amp; feed fresh questions back to Stage 1</text>
+  </g>
+
+  <!-- Directional Clockwise Flow Arrows (Cleanly Outside All Cards) -->
+  <!-- 1 -> 2 -->
+  <path d="M 712 174 Q 782 182 820 218" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#loopArrow)"/>
+  <!-- 2 -> 3 -->
+  <path d="M 946 314 Q 956 368 928 408" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#loopArrow)"/>
+  <!-- 3 -> 4 -->
+  <path d="M 698 462 L 422 462" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#loopArrow)"/>
+  <!-- 4 -> 5 -->
+  <path d="M 192 408 Q 164 368 174 314" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#loopArrow)"/>
+  <!-- 5 -> 1 -->
+  <path d="M 300 218 Q 338 182 408 174" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#loopArrow)"/>
+
+  <!-- Operating Rhythm Strip -->
+  <g filter="url(#plsShadow)">
+    <rect x="52" y="522" width="1016" height="44" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="1.2"/>
+    <text x="179" y="548" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E36"><tspan fill="#0D9488">DAILY (20m):</tspan> Curate Signal</text>
+    <line x1="306" y1="532" x2="306" y2="556" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="433" y="548" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E36"><tspan fill="#1E3A5F">WEEKLY (30m):</tspan> Hypothesis Check</text>
+    <line x1="560" y1="532" x2="560" y2="556" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="687" y="548" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E36"><tspan fill="#D97706">BIWEEKLY:</tspan> 1 Micro-Experiment</text>
+    <line x1="814" y1="532" x2="814" y2="556" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="941" y="548" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E36"><tspan fill="#E05A47">QUARTERLY:</tspan> Obsolescence Audit</text>
+  </g>
+
+  <!-- Editorial Footer Caption -->
+  <text x="560" y="588" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">Because 72% of workers face shifting skill demands while only 36% get adequate training (BCG 2026), your personal learning loop is your career safety net.</text>
+</svg>

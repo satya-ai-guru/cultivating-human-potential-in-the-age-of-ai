@@ -1,0 +1,14 @@
+# Dependencies & build outputs
+website/node_modules/
+website/dist/
+website/.vite/
+website/public/book-content/
+website/public/data/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+.vercel

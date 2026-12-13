@@ -1,0 +1,34 @@
+{
+  "letter": "M",
+  "slug": "appendix-m-project-case-study-template",
+  "title": "Project Case Study Template",
+  "status": "complete",
+  "wordCount": 1309,
+  "estimatedMinutes": 60,
+  "linkedChapters": [
+    26,
+    27,
+    29
+  ],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L2: AI Orchestration",
+    "L3: Cognitive Depth",
+    "L4: Human Judgment"
+  ],
+  "flywheelStages": [
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate"
+  ],
+  "interactiveToolType": "project-case-study-builder",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

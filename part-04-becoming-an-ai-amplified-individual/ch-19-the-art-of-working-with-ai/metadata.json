@@ -1,0 +1,73 @@
+{
+  "chapterNumber": 19,
+  "partNumber": 4,
+  "partTitle": "Becoming an AI-Amplified Individual",
+  "slug": "ch-19-the-art-of-working-with-ai",
+  "title": "The Art of Working With AI",
+  "subtitle": "Moving beyond one-line prompts into context engineering, task decomposition, iterative Centaur and Cyborg collaboration, rigorous output validation, and reusable AI workflows",
+  "status": "complete",
+  "wordCount": 2690,
+  "readingTimeMinutes": 11,
+  "centralQuestion": "How do you move beyond casual one-line prompting to engineer clean context, decompose complex work, iterate like a studio craftsperson, validate outputs against blind trust, and build reusable human-AI workflows?",
+  "capabilityStackLayers": [
+    "Level 2: AI Orchestration",
+    "Level 4: Human Judgment"
+  ],
+  "flywheelStages": [
+    "3. Build",
+    "7. Improve"
+  ],
+  "outlineTopics": [
+    "Moving beyond basic prompting.",
+    "Context engineering and giving AI clear objectives and constraints.",
+    "Breaking complex work into manageable tasks.",
+    "Iterative collaboration.",
+    "Reviewing and validating outputs.",
+    "Building reusable AI workflows.",
+    "Using AI for research, analysis, writing, coding, and design.",
+    "Treating AI as a collaborator rather than an unquestionable authority."
+  ],
+  "keyTakeaways": [
+    "Context engineering—coined by Shopify CEO Tobi Lütke and sharpened by Andrej Karpathy's LLM-as-OS model (LLM = CPU, context window = finite RAM)—replaces magic-prompt hunting with curating the exact role, constraints, grounded sources, examples, and output spec needed for each step.",
+    "Anthropic (September 2025) warns that every model operates under a finite attention budget where bloated threads cause context rot; high-signal curation, periodic compaction, and clean fresh windows outperform dumping everything into one marathon chat.",
+    "Harvard Business School and BCG's landmark study of 758 consultants (Organization Science, March 2026) proves a Jagged Technological Frontier: +12.2% tasks, 25.1% faster speed, and +40% quality inside the frontier, versus a −19 percentage-point drop outside it from blind adoption—rewarding deliberate Centaur and Cyborg operating modes.",
+    "Harvard Business School and Procter & Gamble's Cybernetic Teammate experiment (2025/2026) shows individuals with AI match two-person non-AI teams and bridge R&D–Commercial silos, while Microsoft Research and CMU (CHI 2025) reveal that unengaged trust erodes critical thinking (β = −0.69), making a 4-Gate Validation Reflex essential.",
+    "True leverage compounds when practitioners decompose messy work, iterate across four tight studio cycles across research, analysis, writing, coding, and design, and codify winning sessions into a reusable Workflow Library (Flywheel Stage 7: Improve)."
+  ],
+  "featuredQuote": {
+    "text": "I much prefer the term 'context engineering' over 'prompt engineering'. It describes the core skill much better. The art of providing all the context for the task to be plausibly solvable by an LLM.",
+    "author": "Tobi Lütke",
+    "source": "CEO of Shopify, public statement on X (June 19, 2025)"
+  },
+  "tags": [
+    "context-engineering",
+    "co-intelligence",
+    "jagged-technological-frontier",
+    "centaur-and-cyborg",
+    "iterative-collaboration",
+    "output-validation",
+    "reusable-workflows",
+    "attention-budget",
+    "capability-stack-level-2",
+    "capability-stack-level-4",
+    "flywheel-stages-3-7"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch19-hero-context-architect.png",
+      "images/ch19-concept-iterative-studio.png",
+      "images/ch19-hero-context-architect.svg",
+      "images/ch19-concept-iterative-studio.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch19-context-engineering-architecture.svg",
+      "diagrams/ch19-iterative-collaboration-workflow.svg"
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Executive Pyramid Communication Structure paired with Technical to Non-Technical Translation Bridge">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-hdr { font-size: 11px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .pill-txt { font-size: 11px; font-weight: 700; fill: #0F1E36; }
+      .apex-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FEF3C7; }
+      .apex-title { font-size: 15.5px; font-weight: 800; fill: #FFFFFF; }
+      .apex-sub { font-size: 11.5px; font-weight: 500; fill: #FFFBEB; }
+      .pillar-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .pillar-title { font-size: 13px; font-weight: 800; fill: #0F1E36; }
+      .pillar-body { font-size: 11px; font-weight: 500; fill: #475569; }
+      .base-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #5EEAD4; }
+      .base-main { font-size: 12.2px; font-weight: 700; fill: #FFFFFF; }
+      .base-sub { font-size: 11px; font-weight: 400; fill: #CBD5E1; }
+      .col-hdr { font-size: 10px; font-weight: 800; letter-spacing: 1px; fill: #FFFFFF; }
+      .row-title { font-size: 11.5px; font-weight: 800; fill: #0F1E36; }
+      .row-body { font-size: 11px; font-weight: 500; fill: #334155; }
+      .lens-top { font-size: 9.5px; font-weight: 800; letter-spacing: 0.8px; fill: #92400E; }
+      .lens-bot { font-size: 9.5px; font-weight: 800; letter-spacing: 0.8px; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; letter-spacing: 0.5px; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="apexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topAccent)"/>
+
+  <!-- Header -->
+  <text x="36" y="34" class="font-sans eyebrow">CHAPTER 13  •  STRUCTURED COMMUNICATION ARCHITECTURE</text>
+  <text x="36" y="61" class="font-sans title">The Executive Pyramid &amp; Technical ↔ Non-Technical Translation Bridge</text>
+  <text x="36" y="81" class="font-sans subtitle">Lead with the governing answer supported by MECE evidence (left), then translate complexity into audience-ready meaning (right)</text>
+
+  <!-- ====================================================================== -->
+  <!-- LEFT PANEL: EXECUTIVE PYRAMID STRUCTURE (BARBARA MINTO)                -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <rect x="36" y="98" width="504" height="460" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M36 108 A10 10 0 0 1 46 98 L530 98 A10 10 0 0 1 540 108 L540 132 L36 132 Z" fill="#0F1E36"/>
+    <text x="54" y="120" class="font-sans panel-hdr">PART A  •  EXECUTIVE PYRAMID (BARBARA MINTO)</text>
+    <text x="522" y="120" text-anchor="end" class="font-sans panel-hdr" opacity="0.85">TOP-DOWN CLARITY</text>
+  </g>
+
+  <!-- SCQA Context Strip -->
+  <rect x="52" y="144" width="472" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="288" y="162" text-anchor="middle" class="font-sans pill-txt">SCQA Framing:  Situation  →  Complication  →  Question  →  Answer</text>
+
+  <!-- TIER 1: APEX (ANSWER FIRST) -->
+  <g filter="url(#softShadow)">
+    <polygon points="118,184 458,184 494,264 82,264" fill="url(#apexGrad)"/>
+    <text x="288" y="205" text-anchor="middle" class="font-sans apex-kicker">TIER 1  •  ANSWER FIRST (GOVERNING THOUGHT)</text>
+    <text x="288" y="229" text-anchor="middle" class="font-sans apex-title">State Your Clear Recommendation Up Front</text>
+    <text x="288" y="249" text-anchor="middle" class="font-sans apex-sub">Leads slide 1, the memo top, or a 90-second executive update</text>
+  </g>
+
+  <!-- Connector Lines: Apex to 3 Pillars -->
+  <line x1="288" y1="264" x2="288" y2="278" stroke="#0F1E36" stroke-width="2"/>
+  <line x1="126" y1="278" x2="450" y2="278" stroke="#0F1E36" stroke-width="2"/>
+  <line x1="126" y1="278" x2="126" y2="292" stroke="#0D9488" stroke-width="2"/>
+  <line x1="288" y1="278" x2="288" y2="292" stroke="#0D9488" stroke-width="2"/>
+  <line x1="450" y1="278" x2="450" y2="292" stroke="#0D9488" stroke-width="2"/>
+  <polygon points="126,294 121,286 131,286" fill="#0D9488"/>
+  <polygon points="288,294 283,286 293,286" fill="#0D9488"/>
+  <polygon points="450,294 445,286 455,286" fill="#0D9488"/>
+
+  <!-- TIER 2: 3 EVIDENCE PILLARS -->
+  <!-- Pillar 1 -->
+  <g>
+    <rect x="52" y="294" width="148" height="114" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M52 302 A8 8 0 0 1 60 294 L192 294 A8 8 0 0 1 200 302 L200 320 L52 320 Z" fill="#0D9488"/>
+    <text x="126" y="311" text-anchor="middle" class="font-sans pillar-tag">PILLAR 1</text>
+    <text x="126" y="341" text-anchor="middle" class="font-sans pillar-title">Problem &amp; Fit</text>
+    <text x="126" y="361" text-anchor="middle" class="font-sans pillar-body">Why this addresses</text>
+    <text x="126" y="377" text-anchor="middle" class="font-sans pillar-body">the root constraint</text>
+    <text x="126" y="393" text-anchor="middle" class="font-sans pillar-body">right now</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g>
+    <rect x="214" y="294" width="148" height="114" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M214 302 A8 8 0 0 1 222 294 L354 294 A8 8 0 0 1 362 302 L362 320 L214 320 Z" fill="#0D9488"/>
+    <text x="288" y="311" text-anchor="middle" class="font-sans pillar-tag">PILLAR 2</text>
+    <text x="288" y="341" text-anchor="middle" class="font-sans pillar-title">Impact &amp; Trade-Offs</text>
+    <text x="288" y="361" text-anchor="middle" class="font-sans pillar-body">Measurable upside,</text>
+    <text x="288" y="377" text-anchor="middle" class="font-sans pillar-body">cost boundaries,</text>
+    <text x="288" y="393" text-anchor="middle" class="font-sans pillar-body">&amp; honest risks</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g>
+    <rect x="376" y="294" width="148" height="114" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M376 302 A8 8 0 0 1 384 294 L516 294 A8 8 0 0 1 524 302 L524 320 L376 320 Z" fill="#0D9488"/>
+    <text x="450" y="311" text-anchor="middle" class="font-sans pillar-tag">PILLAR 3</text>
+    <text x="450" y="341" text-anchor="middle" class="font-sans pillar-title">Action &amp; Ownership</text>
+    <text x="450" y="361" text-anchor="middle" class="font-sans pillar-body">Named owner, clear</text>
+    <text x="450" y="377" text-anchor="middle" class="font-sans pillar-body">timeline, &amp; concrete</text>
+    <text x="450" y="393" text-anchor="middle" class="font-sans pillar-body">decision ask</text>
+  </g>
+
+  <!-- MECE Strip -->
+  <rect x="92" y="418" width="392" height="24" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="288" y="434" text-anchor="middle" class="font-sans pill-txt">MECE Logic: Mutually Exclusive · Collectively Exhaustive</text>
+
+  <!-- Connectors to Base -->
+  <line x1="126" y1="442" x2="126" y2="455" stroke="#0F1E36" stroke-width="1.8"/>
+  <line x1="288" y1="442" x2="288" y2="455" stroke="#0F1E36" stroke-width="1.8"/>
+  <line x1="450" y1="442" x2="450" y2="455" stroke="#0F1E36" stroke-width="1.8"/>
+
+  <!-- TIER 3: GROUNDED DATA BASE -->
+  <g>
+    <rect x="52" y="456" width="472" height="86" rx="8" fill="#0F1E36"/>
+    <text x="288" y="478" text-anchor="middle" class="font-sans base-kicker">TIER 3  •  GROUNDED EVIDENCE &amp; VERIFIABLE DATA</text>
+    <text x="288" y="501" text-anchor="middle" class="font-sans base-main">Primary Metrics  ·  User Evidence  ·  Benchmarks  ·  Verified Sources</text>
+    <text x="288" y="523" text-anchor="middle" class="font-sans base-sub">Facts live beneath the pillars—ready for deep inspection without drowning the verdict</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CENTER BRIDGE CONNECTOR                                                -->
+  <!-- ====================================================================== -->
+  <g>
+    <circle cx="560" cy="328" r="18" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+    <path d="M551 324 L567 324 M563 319 L568 324 L563 329" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M569 333 L553 333 M557 328 L552 333 L557 338" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- RIGHT PANEL: TECHNICAL <-> NON-TECHNICAL TRANSLATION BRIDGE            -->
+  <!-- ====================================================================== -->
+  <g filter="url(#softShadow)">
+    <rect x="580" y="98" width="504" height="460" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M580 108 A10 10 0 0 1 590 98 L1074 98 A10 10 0 0 1 1084 108 L1084 132 L580 132 Z" fill="#0D9488"/>
+    <text x="598" y="120" class="font-sans panel-hdr">PART B  •  TECH ↔ NON-TECH TRANSLATION BRIDGE</text>
+    <text x="1066" y="120" text-anchor="end" class="font-sans panel-hdr" opacity="0.9">SHARED MEANING</text>
+  </g>
+
+  <!-- Column Headers -->
+  <rect x="596" y="144" width="174" height="26" rx="5" fill="#475569"/>
+  <text x="683" y="161" text-anchor="middle" class="font-sans col-hdr">TECHNICAL REALITY</text>
+
+  <rect x="780" y="144" width="104" height="26" rx="5" fill="#D97706"/>
+  <text x="832" y="161" text-anchor="middle" class="font-sans col-hdr">CLARITY LENS</text>
+
+  <rect x="894" y="144" width="174" height="26" rx="5" fill="#0F1E36"/>
+  <text x="981" y="161" text-anchor="middle" class="font-sans col-hdr">AUDIENCE MEANING</text>
+
+  <!-- ROW 1: Architecture -> Customer Outcome -->
+  <g>
+    <rect x="596" y="180" width="174" height="72" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="608" y="200" class="font-sans row-title">System &amp; Code</text>
+    <text x="608" y="218" class="font-sans row-body">"p99 checkout latency</text>
+    <text x="608" y="234" class="font-sans row-body">spiked to 1.8 seconds"</text>
+
+    <rect x="782" y="192" width="100" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="832" y="211" text-anchor="middle" class="font-sans lens-top">MECHANISM</text>
+    <text x="832" y="227" text-anchor="middle" class="font-sans lens-bot">↔ OUTCOME</text>
+
+    <rect x="894" y="180" width="174" height="72" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="906" y="200" class="font-sans row-title">Customer &amp; Revenue</text>
+    <text x="906" y="218" class="font-sans row-body">"1 in 5 buyers drops out;</text>
+    <text x="906" y="234" class="font-sans row-body">$40K/week now at risk"</text>
+  </g>
+
+  <!-- ROW 2: Model Metrics -> Human Stakes -->
+  <g>
+    <rect x="596" y="262" width="174" height="72" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="608" y="282" class="font-sans row-title">AI / Model Metrics</text>
+    <text x="608" y="300" class="font-sans row-body">"F1 score = 0.89; false</text>
+    <text x="608" y="316" class="font-sans row-body">negative rate is 6.4%"</text>
+
+    <rect x="782" y="274" width="100" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="832" y="293" text-anchor="middle" class="font-sans lens-top">STATISTICS</text>
+    <text x="832" y="309" text-anchor="middle" class="font-sans lens-bot">↔ REAL RISK</text>
+
+    <rect x="894" y="262" width="174" height="72" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="906" y="282" class="font-sans row-title">Operational Safety</text>
+    <text x="906" y="300" class="font-sans row-body">"1 in 15 urgent alerts</text>
+    <text x="906" y="316" class="font-sans row-body">missed; keep human check"</text>
+  </g>
+
+  <!-- ROW 3: Technical Constraints -> Clear Options -->
+  <g>
+    <rect x="596" y="344" width="174" height="72" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="608" y="364" class="font-sans row-title">Engineering Debt</text>
+    <text x="608" y="382" class="font-sans row-body">"Coupled legacy schema</text>
+    <text x="608" y="398" class="font-sans row-body">blocks async scaling"</text>
+
+    <rect x="782" y="356" width="100" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="832" y="375" text-anchor="middle" class="font-sans lens-top">CONSTRAINT</text>
+    <text x="832" y="391" text-anchor="middle" class="font-sans lens-bot">↔ OPTIONS</text>
+
+    <rect x="894" y="344" width="174" height="72" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="906" y="364" class="font-sans row-title">Executive Trade-Off</text>
+    <text x="906" y="382" class="font-sans row-body">"Option A: 2-wk fix (fast);</text>
+    <text x="906" y="398" class="font-sans row-body">Option B: 6-wk scale base"</text>
+  </g>
+
+  <!-- ROW 4: Jargon -> Mental Model -->
+  <g>
+    <rect x="596" y="426" width="174" height="72" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="608" y="446" class="font-sans row-title">Specialized Jargon</text>
+    <text x="608" y="464" class="font-sans row-body">"Hybrid RAG pipeline</text>
+    <text x="608" y="480" class="font-sans row-body">with semantic reranking"</text>
+
+    <rect x="782" y="438" width="100" height="48" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="832" y="457" text-anchor="middle" class="font-sans lens-top">JARGON</text>
+    <text x="832" y="473" text-anchor="middle" class="font-sans lens-bot">↔ ANALOGY</text>
+
+    <rect x="894" y="426" width="174" height="72" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="906" y="446" class="font-sans row-title">Shared Mental Model</text>
+    <text x="906" y="464" class="font-sans row-body">"An open-book assistant</text>
+    <text x="906" y="480" class="font-sans row-body">that cites exact pages"</text>
+  </g>
+
+  <!-- Listener-First Bottom Note in Right Panel -->
+  <rect x="596" y="510" width="472" height="32" rx="6" fill="#FEE2E2" stroke="#E05A47" stroke-width="1.2"/>
+  <text x="832" y="530" text-anchor="middle" class="font-sans pill-txt">Golden Question: "What decision or worry does this listener hold right now?"</text>
+
+  <!-- Bottom Footer Strip -->
+  <rect x="36" y="572" width="1048" height="34" rx="7" fill="#0F1E36"/>
+  <text x="560" y="593" text-anchor="middle" class="font-sans footer-txt">CAPABILITY STACK LEVEL 3 (COMMUNICATION &amp; SYSTEMS)  •  FLYWHEEL STAGE 4 (DEMONSTRATE)  •  MAKE COMPLEX IDEAS ACTIONABLE</text>
+</svg>

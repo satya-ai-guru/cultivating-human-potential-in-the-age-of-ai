@@ -1,0 +1,31 @@
+{
+  "letter": "Q",
+  "slug": "appendix-q-interview-storytelling-and-evidence-framework",
+  "title": "Interview Storytelling and Evidence Framework",
+  "status": "complete",
+  "wordCount": 1265,
+  "estimatedMinutes": 60,
+  "linkedChapters": [13, 26, 27, 29],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L4 Human Judgment"
+  ],
+  "flywheelStages": [
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "starl-story-bank-and-interview-studio",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

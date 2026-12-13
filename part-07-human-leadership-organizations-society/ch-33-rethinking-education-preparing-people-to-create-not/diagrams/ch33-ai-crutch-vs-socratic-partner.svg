@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="bgWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+    <marker id="arrowTeal2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F1E36; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #475569; }
+    .lane-hdr { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; letter-spacing: 0.5px; fill: #FAF8F5; }
+    .lane-tag { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #FAF8F5; opacity: 0.92; }
+    .step-num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #FAF8F5; }
+    .box-hdr { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F1E36; }
+    .box-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.2px; font-weight: 400; fill: #475569; }
+    .outcome-hdr { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FAF8F5; }
+    .outcome-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 400; fill: #FAF8F5; opacity: 0.94; }
+    .cite-hdr { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F1E36; }
+    .cite-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="url(#bgWarm)" rx="8"/>
+  <rect x="14" y="14" width="1092" height="592" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.2" rx="6"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="6" height="40" fill="#D97706" rx="3"/>
+  <text x="52" y="48" class="title">AI as a Cognitive Crutch vs. AI as a Socratic Learning Partner</text>
+  <text x="52" y="67" class="subtitle">Why pedagogical design matters far more than raw model power (Bastani et al. 2024; Oakley &amp; Sejnowski 2025; OECD &amp; Vanacore et al. 2026)</text>
+
+  <!-- ================= TOP LANE: GENERIC AI CRUTCH (COGNITIVE OUTSOURCING) ================= -->
+  <g filter="url(#softShadow)">
+    <rect x="34" y="88" width="1052" height="206" fill="#FFFFFF" stroke="#E05A47" stroke-opacity="0.45" stroke-width="1.5" rx="8"/>
+    <path d="M 34 96 A 8 8 0 0 1 42 88 L 1078 88 A 8 8 0 0 1 1086 96 L 1086 126 L 34 126 Z" fill="#E05A47"/>
+  </g>
+  <text x="54" y="112" class="lane-hdr">PATH A: UNCONSTRAINED AI CRUTCH  —  THE COGNITIVE OUTSOURCING TRAP</text>
+  <text x="1066" y="112" text-anchor="end" class="lane-tag">Bypasses Productive Struggle</text>
+
+  <!-- Path A Step 1 -->
+  <rect x="52" y="144" width="218" height="128" fill="#FEF2F2" stroke="#E05A47" stroke-opacity="0.4" stroke-width="1.2" rx="6"/>
+  <circle cx="72" cy="164" r="11" fill="#E05A47"/>
+  <text x="72" y="168" text-anchor="middle" class="step-num">1</text>
+  <text x="90" y="168" class="box-hdr">Copy-Paste Prompt</text>
+  <text x="64" y="191" class="box-txt">Student pastes problem or essay</text>
+  <text x="64" y="207" class="box-txt">prompt straight into a general-</text>
+  <text x="64" y="223" class="box-txt">purpose chatbot asking for the</text>
+  <text x="64" y="239" class="box-txt">complete solution immediately.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="274" y1="208" x2="304" y2="208" stroke="#E05A47" stroke-width="2.2" marker-end="url(#arrowCoral)"/>
+
+  <!-- Path A Step 2 -->
+  <rect x="312" y="144" width="224" height="128" fill="#FEF2F2" stroke="#E05A47" stroke-opacity="0.4" stroke-width="1.2" rx="6"/>
+  <circle cx="332" cy="164" r="11" fill="#E05A47"/>
+  <text x="332" y="168" text-anchor="middle" class="step-num">2</text>
+  <text x="350" y="168" class="box-hdr">Instant Direct Answer</text>
+  <text x="324" y="191" class="box-txt">Over-helpful LLM generates polished</text>
+  <text x="324" y="207" class="box-txt">output in seconds, creating an</text>
+  <text x="324" y="223" class="box-txt">illusion of competence without</text>
+  <text x="324" y="239" class="box-txt">encoding memory or reasoning.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="540" y1="208" x2="570" y2="208" stroke="#E05A47" stroke-width="2.2" marker-end="url(#arrowCoral)"/>
+
+  <!-- Path A Step 3 -->
+  <rect x="578" y="144" width="224" height="128" fill="#FEF2F2" stroke="#E05A47" stroke-opacity="0.4" stroke-width="1.2" rx="6"/>
+  <circle cx="598" cy="164" r="11" fill="#E05A47"/>
+  <text x="598" y="168" text-anchor="middle" class="step-num">3</text>
+  <text x="616" y="168" class="box-hdr">Cognitive Outsourcing</text>
+  <text x="590" y="191" class="box-txt">Mental retrieval &amp; error correction</text>
+  <text x="590" y="207" class="box-txt">are skipped (Oakley &amp; Sejnowski</text>
+  <text x="590" y="223" class="box-txt">2025: Memory Paradox); neural</text>
+  <text x="590" y="239" class="box-txt">pathways fail to consolidate.</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="806" y1="208" x2="836" y2="208" stroke="#E05A47" stroke-width="2.2" marker-end="url(#arrowCoral)"/>
+
+  <!-- Path A Outcome -->
+  <rect x="844" y="144" width="224" height="128" fill="#475569" rx="6"/>
+  <rect x="844" y="144" width="6" height="128" fill="#E05A47" rx="2"/>
+  <text x="862" y="168" class="outcome-hdr">Shallow Fluency &amp; Collapse</text>
+  <text x="862" y="191" class="outcome-txt">• Worse closed-book exam scores</text>
+  <text x="862" y="207" class="outcome-txt">  once AI is removed (Bastani 2024)</text>
+  <text x="862" y="227" class="outcome-txt">• Unable to debug, defend, or</text>
+  <text x="862" y="243" class="outcome-txt">  adapt in novel work contexts</text>
+
+  <!-- ================= BOTTOM LANE: SOCRATIC AI PARTNER + HUMAN MENTOR ================= -->
+  <g filter="url(#softShadow)">
+    <rect x="34" y="314" width="1052" height="218" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.6" rx="8"/>
+    <path d="M 34 322 A 8 8 0 0 1 42 314 L 1078 314 A 8 8 0 0 1 1086 322 L 1086 352 L 34 352 Z" fill="#0F1E36"/>
+  </g>
+  <text x="54" y="338" class="lane-hdr">PATH B: SOCRATIC AI PARTNER + HUMAN MENTOR  —  THE CREATOR MASTERY LOOP</text>
+  <text x="1066" y="338" text-anchor="end" class="lane-tag">Sustains Productive Struggle &amp; Agency</text>
+
+  <!-- Path B Step 1 -->
+  <rect x="52" y="370" width="218" height="132" fill="#F0FDFA" stroke="#0D9488" stroke-opacity="0.45" stroke-width="1.2" rx="6"/>
+  <circle cx="72" cy="390" r="11" fill="#0D9488"/>
+  <text x="72" y="394" text-anchor="middle" class="step-num">1</text>
+  <text x="90" y="394" class="box-hdr">Own First Attempt</text>
+  <text x="64" y="417" class="box-txt">Learner frames a real problem and</text>
+  <text x="64" y="433" class="box-txt">sketches their own hypothesis first</text>
+  <text x="64" y="449" class="box-txt">("Googling in your head" before</text>
+  <text x="64" y="465" class="box-txt">opening any AI tool).</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="274" y1="436" x2="304" y2="436" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal2)"/>
+
+  <!-- Path B Step 2 -->
+  <rect x="312" y="370" width="224" height="132" fill="#F0FDFA" stroke="#0D9488" stroke-opacity="0.45" stroke-width="1.2" rx="6"/>
+  <circle cx="332" cy="390" r="11" fill="#0D9488"/>
+  <text x="332" y="394" text-anchor="middle" class="step-num">2</text>
+  <text x="350" y="394" class="box-hdr">Socratic Hint Scaffolding</text>
+  <text x="324" y="417" class="box-txt">Guardrailed AI withholds direct</text>
+  <text x="324" y="433" class="box-txt">answers, asks probing questions,</text>
+  <text x="324" y="449" class="box-txt">and gives calibrated hints to keep</text>
+  <text x="324" y="465" class="box-txt">productive struggle alive.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="540" y1="436" x2="570" y2="436" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal2)"/>
+
+  <!-- Path B Step 3 -->
+  <rect x="578" y="370" width="224" height="132" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.5" stroke-width="1.2" rx="6"/>
+  <circle cx="598" cy="390" r="11" fill="#D97706"/>
+  <text x="598" y="394" text-anchor="middle" class="step-num">3</text>
+  <text x="616" y="394" class="box-hdr">Human Mentor &amp; Defense</text>
+  <text x="590" y="417" class="box-txt">Teacher or intergenerational mentor</text>
+  <text x="590" y="433" class="box-txt">guides ethics, live oral explanation,</text>
+  <text x="590" y="449" class="box-txt">and metacognitive reflection</text>
+  <text x="590" y="465" class="box-txt">(OECD 2026; AARP 2026).</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="806" y1="436" x2="836" y2="436" stroke="#D97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Path B Outcome -->
+  <rect x="844" y="370" width="224" height="132" fill="#0F1E36" rx="6"/>
+  <rect x="844" y="370" width="6" height="132" fill="#0D9488" rx="2"/>
+  <text x="862" y="394" class="outcome-hdr">Durable Mastery &amp; Creation</text>
+  <text x="862" y="417" class="outcome-txt">• Stronger transfer on advanced</text>
+  <text x="862" y="433" class="outcome-txt">  problems (Vanacore et al. 2026)</text>
+  <text x="862" y="453" class="outcome-txt">• Shipped public project + oral</text>
+  <text x="862" y="469" class="outcome-txt">  defense (Flywheel Stages 1–4)</text>
+
+  <!-- Feedback Loop Arc under Path B -->
+  <path d="M 956 502 L 956 518 L 161 518 L 161 506" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowTeal2)"/>
+  <rect x="444" y="509" width="232" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="560" y="522" text-anchor="middle" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #0D9488;">Iterates into Deeper Curiosity &amp; Next Build</text>
+
+  <!-- ================= BOTTOM RESEARCH ANCHOR BAR ================= -->
+  <rect x="34" y="548" width="1052" height="44" fill="#0F1E36" fill-opacity="0.06" stroke="#0F1E36" stroke-opacity="0.16" stroke-width="1" rx="6"/>
+  <text x="52" y="574" class="cite-hdr">Empirical Consensus (2024–2026):</text>
+  <text x="248" y="574" class="cite-txt">Wharton RCT (Bastani et al. 2024): unconstrained AI harms retention; OECD &amp; Vanacore et al. (2026): Socratic hints + human oversight build mastery.</text>
+</svg>

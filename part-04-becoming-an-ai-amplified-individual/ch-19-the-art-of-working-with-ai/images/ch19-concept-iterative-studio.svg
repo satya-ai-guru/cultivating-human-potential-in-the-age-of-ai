@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Editorial illustration of a rhythmic spiral workshop showing a rough clay model passing back and forth between human hands and a glowing teal instrument across four tightening cycles until emerging as a refined golden architectural form">
+  <defs>
+    <linearGradient id="bgPaper19b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#EAE2D3"/>
+    </linearGradient>
+
+    <radialGradient id="summitGoldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.96"/>
+      <stop offset="38%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="tealBeamGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="clayRough" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E05A47"/>
+      <stop offset="60%" stop-color="#C44D3C"/>
+      <stop offset="100%" stop-color="#9A3B2E"/>
+    </linearGradient>
+
+    <linearGradient id="clayRefined" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8935A"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+
+    <linearGradient id="tealFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+
+    <linearGradient id="goldJewel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="40%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="navyPedestal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <filter id="drop19b" x="-14%" y="-14%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0F1E36" flood-opacity="0.16"/>
+    </filter>
+
+    <filter id="glow19b" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="studioDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0F1E36" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm Cream Architectural Workshop Canvas -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#bgPaper19b)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#studioDots)"/>
+
+  <!-- Subtle Horizontal Workshop Bench Horizon Bands -->
+  <rect x="0" y="546" width="1280" height="174" fill="#EFE8DA" opacity="0.72"/>
+  <line x1="0" y1="546" x2="1280" y2="546" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ====================================================================== -->
+  <!-- CONCENTRIC / ASCENDING RHYTHMIC SPIRAL RINGS (4 TIGHTENING CYCLES)     -->
+  <!-- ====================================================================== -->
+  <!-- Subtle architectural drafting guides radiating toward the summit -->
+  <g opacity="0.35">
+    <ellipse cx="640" cy="368" rx="540" ry="266" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="5 7"/>
+    <ellipse cx="670" cy="364" rx="400" ry="206" fill="none" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="6 6"/>
+    <ellipse cx="705" cy="358" rx="268" ry="148" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="7 5"/>
+    <ellipse cx="745" cy="352" rx="142" ry="88" fill="none" stroke="#0F1E36" stroke-width="1.6"/>
+  </g>
+
+  <!-- Flowing Continuous Ribbon Spiral Connecting Four Tightening Cycles -->
+  <!-- Cycle 1 -> Cycle 2 -> Cycle 3 -> Cycle 4 (Human Bottom/Left <-> Teal Top/Right) -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Cycle 1 Outer Loop (Coral-to-Teal) -->
+    <path d="M 192 430 C 138 258, 286 116, 466 138 C 600 154, 650 250, 560 456"
+          stroke="#E05A47" stroke-width="4.5" opacity="0.82"/>
+    <!-- Cycle 2 Mid Loop (Teal-to-Navy) -->
+    <path d="M 560 456 C 482 590, 324 550, 386 382 C 436 244, 598 164, 738 214"
+          stroke="#0D9488" stroke-width="4.5" opacity="0.88"/>
+    <!-- Cycle 3 Tighter Loop (Amber-to-Teal) -->
+    <path d="M 738 214 C 846 254, 868 416, 756 472 C 654 522, 578 410, 656 300"
+          stroke="#D97706" stroke-width="4.5" opacity="0.92"/>
+    <!-- Cycle 4 Final Tightening Ascension into Radiant Golden Form -->
+    <path d="M 656 300 C 718 214, 886 218, 996 322"
+          stroke="#0F1E36" stroke-width="4" stroke-dasharray="10 6"/>
+    <path d="M 960 288 C 984 306, 998 320, 1012 336"
+          stroke="#D97706" stroke-width="4.5"/>
+  </g>
+
+  <!-- Directional Rhythm Chevrons Along the Spiral -->
+  <polygon points="334,132 348,136 336,144" fill="#E05A47"/>
+  <polygon points="418,526 404,522 414,512" fill="#0D9488"/>
+  <polygon points="622,196 636,194 628,206" fill="#0D9488"/>
+  <polygon points="798,444 786,454 788,438" fill="#D97706"/>
+  <polygon points="884,244 898,248 886,256" fill="#0F1E36"/>
+
+  <!-- ====================================================================== -->
+  <!-- CYCLE 1 (FAR LEFT): HUMAN HANDS SHAPING ROUGH CLAY MODEL               -->
+  <!-- ====================================================================== -->
+  <g filter="url(#drop19b)">
+    <!-- Circular Workshop Turntable Disc 1 -->
+    <ellipse cx="212" cy="488" rx="94" ry="26" fill="#FFFFFF" stroke="#0F1E36" stroke-width="2"/>
+    <ellipse cx="212" cy="488" rx="74" ry="18" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.2"/>
+    <!-- Rough Irregular Terracotta Clay Block -->
+    <path d="M 166 476 C 156 446, 168 408, 198 398 C 224 390, 246 404, 258 424 C 268 442, 264 468, 248 480 C 224 490, 184 488, 166 476 Z"
+          fill="url(#clayRough)" stroke="#0F1E36" stroke-width="2.2"/>
+    <!-- Raw organic thumb-sculpted ridges -->
+    <path d="M 184 422 C 200 416, 224 418, 242 432" fill="none" stroke="#FDE68A" stroke-width="1.8" opacity="0.45"/>
+    <path d="M 178 446 C 204 442, 230 444, 250 456" fill="none" stroke="#0F1E36" stroke-width="1.5" opacity="0.35"/>
+
+    <!-- Stylized Warm Human Hands Embracing & Shaping the Rough Clay -->
+    <!-- Left Human Cuff & Hand -->
+    <path d="M 86 520 L 146 472 L 160 490 L 104 542 Z" fill="#0F1E36"/>
+    <rect x="136" y="468" width="12" height="24" rx="2" fill="#FAF8F5" transform="rotate(-40 142 480)"/>
+    <path d="M 146 462 C 156 446, 174 444, 182 454 C 186 460, 178 474, 162 482 Z" fill="#D5966A" stroke="#0F1E36" stroke-width="1.6"/>
+    <!-- Right Human Cuff & Hand -->
+    <path d="M 332 522 L 272 472 L 258 490 L 314 542 Z" fill="#0F1E36"/>
+    <rect x="270" y="468" width="12" height="24" rx="2" fill="#FAF8F5" transform="rotate(40 276 480)"/>
+    <path d="M 272 462 C 262 446, 244 444, 236 454 C 232 460, 240 474, 256 482 Z" fill="#D5966A" stroke="#0F1E36" stroke-width="1.6"/>
+
+    <!-- Cycle 1 Marker Dot -->
+    <circle cx="212" cy="536" r="9" fill="#E05A47" stroke="#0F1E36" stroke-width="2"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CYCLE 2 (TOP LEFT-CENTER): GLOWING TEAL INSTRUMENT FIRST SCULPTING     -->
+  <!-- ====================================================================== -->
+  <g>
+    <circle cx="468" cy="186" r="82" fill="url(#tealBeamGlow)"/>
+    <g filter="url(#drop19b)">
+      <!-- Floating Sleek Teal Collaborator Instrument (Geometric Arc & Prism) -->
+      <path d="M 398 156 A 76 76 0 0 1 538 156" fill="none" stroke="#0F1E36" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 404 156 A 70 70 0 0 1 532 156" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Precision Teal Emitter Prism at Apex -->
+      <polygon points="468,84 494,114 468,144 442,114" fill="url(#tealFacet)" stroke="#0F1E36" stroke-width="2"/>
+      <circle cx="468" cy="114" r="6" fill="#FEF3C7" filter="url(#glow19b)"/>
+
+      <!-- Luminous Teal Sculpting Scan Cone -->
+      <polygon points="468,144 422,226 514,226" fill="#2DD4BF" opacity="0.22"/>
+      <line x1="468" y1="144" x2="444" y2="218" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <line x1="468" y1="144" x2="492" y2="218" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+      <!-- Emerging Semi-Faceted Clay+Slate Geometry (Cycle 2 Form) -->
+      <ellipse cx="468" cy="240" rx="64" ry="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+      <polygon points="468,184 508,204 498,238 438,238 428,204" fill="#C46A4D" stroke="#0F1E36" stroke-width="2"/>
+      <polygon points="468,184 508,204 468,218 428,204" fill="#E08B64" opacity="0.72"/>
+      <polygon points="468,218 508,204 498,238 468,238" fill="#475569" opacity="0.55"/>
+      <!-- Subtle blueprint grid lines etched onto model -->
+      <line x1="448" y1="208" x2="488" y2="208" stroke="#5EEAD4" stroke-width="1.5"/>
+      <line x1="468" y1="184" x2="468" y2="238" stroke="#5EEAD4" stroke-width="1.4" stroke-dasharray="3 3"/>
+    </g>
+    <!-- Cycle 2 Marker Dots -->
+    <circle cx="460" cy="272" r="5" fill="#0D9488" stroke="#0F1E36" stroke-width="1.5"/>
+    <circle cx="476" cy="272" r="5" fill="#0D9488" stroke="#0F1E36" stroke-width="1.5"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CYCLE 3 (BOTTOM CENTER): HUMAN TASTE & CALIPER INSPECTION + REFINEMENT -->
+  <!-- ====================================================================== -->
+  <g filter="url(#drop19b)">
+    <!-- Circular Platform 3 -->
+    <ellipse cx="628" cy="492" rx="84" ry="23" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <ellipse cx="628" cy="492" rx="64" ry="15" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.18" stroke-width="1.2"/>
+
+    <!-- Sharper Multi-Faceted Amber-and-Navy Proto-Architecture -->
+    <polygon points="628,408 674,434 666,484 590,484 582,434" fill="url(#clayRefined)" stroke="#0F1E36" stroke-width="2"/>
+    <polygon points="628,408 674,434 628,452 582,434" fill="#FDE68A" opacity="0.65"/>
+    <polygon points="628,452 674,434 666,484 628,484" fill="#0F1E36" opacity="0.42"/>
+    <!-- Architectural arch carved into proto-form -->
+    <path d="M 616 484 L 616 458 A 12 12 0 0 1 640 458 L 640 484 Z" fill="#0F1E36"/>
+    <path d="M 619 484 L 619 459 A 9 9 0 0 1 637 459 L 637 484 Z" fill="#5EEAD4" opacity="0.45"/>
+
+    <!-- Human Precision Hand Holding Brass Drafting Calipers (Taste & Validation) -->
+    <path d="M 526 568 L 566 510 L 584 522 L 548 584 Z" fill="#1E3A5F"/>
+    <circle cx="576" cy="508" r="10" fill="#D5966A" stroke="#0F1E36" stroke-width="1.5"/>
+    <!-- Brass Compass Caliper measuring the form -->
+    <path d="M 576 504 L 586 436 M 576 504 L 622 452" fill="none" stroke="#D97706" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="576" cy="504" r="5" fill="#0F1E36"/>
+
+    <!-- Magnifying Lens Checking Edge Alignment on Right -->
+    <line x1="686" y1="454" x2="722" y2="492" stroke="#0F1E36" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="672" cy="440" r="22" fill="#CCFBF1" fill-opacity="0.42" stroke="#0D9488" stroke-width="3.5"/>
+    <path d="M 664 432 A 12 12 0 0 1 678 428" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Cycle 3 Marker Dots -->
+    <circle cx="614" cy="530" r="4.8" fill="#D97706" stroke="#0F1E36" stroke-width="1.4"/>
+    <circle cx="628" cy="530" r="4.8" fill="#D97706" stroke="#0F1E36" stroke-width="1.4"/>
+    <circle cx="642" cy="530" r="4.8" fill="#D97706" stroke="#0F1E36" stroke-width="1.4"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CYCLE 3.5 (UPPER MID-RIGHT): SECONDARY TEAL PRECISION CALIBRATION RING -->
+  <!-- ====================================================================== -->
+  <g>
+    <circle cx="786" cy="242" r="56" fill="url(#tealBeamGlow)"/>
+    <g filter="url(#drop19b)">
+      <circle cx="786" cy="242" r="34" fill="#0F1E36" stroke="#0D9488" stroke-width="3"/>
+      <circle cx="786" cy="242" r="22" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-dasharray="6 4"/>
+      <polygon points="786,222 802,242 786,262 770,242" fill="#0D9488" stroke="#FEF3C7" stroke-width="1.5"/>
+      <circle cx="786" cy="242" r="5" fill="#FDE68A"/>
+    </g>
+    <!-- Precision alignment beam cast onto the final golden architectural form -->
+    <line x1="820" y1="254" x2="964" y2="334" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="6 4"/>
+    <line x1="816" y1="264" x2="964" y2="370" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CYCLE 4 (RIGHT SUMMIT): REFINED GOLDEN ARCHITECTURAL MASTERFORM        -->
+  <!-- ====================================================================== -->
+  <g>
+    <!-- Radiant Golden Sun Halo Behind Masterform -->
+    <circle cx="1044" cy="348" r="174" fill="url(#summitGoldGlow)"/>
+    <circle cx="1044" cy="348" r="126" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="6 6" opacity="0.65"/>
+    <circle cx="1044" cy="348" r="148" fill="none" stroke="#0D9488" stroke-width="1.2" opacity="0.38"/>
+
+    <!-- Midnight Navy Museum Display Pedestal -->
+    <g filter="url(#drop19b)">
+      <polygon points="944,486 1144,486 1160,518 928,518" fill="url(#navyPedestal)" stroke="#D97706" stroke-width="2"/>
+      <rect x="928" y="518" width="232" height="58" rx="4" fill="#0F1E36"/>
+      <rect x="942" y="532" width="204" height="4" rx="2" fill="#0D9488" opacity="0.72"/>
+      <!-- Glowing Rim Pad -->
+      <ellipse cx="1044" cy="486" rx="92" ry="18" fill="#1E3A5F" stroke="#FDE68A" stroke-width="2"/>
+    </g>
+
+    <!-- The Refined Precision Golden Architectural Pavilion / Faceted Crown -->
+    <g filter="url(#drop19b)">
+      <!-- Stepped golden base plinth -->
+      <polygon points="972,468 1116,468 1126,482 962,482" fill="#D97706" stroke="#0F1E36" stroke-width="2"/>
+      <!-- Main symmetrical architectural facade -->
+      <polygon points="984,468 984,358 1044,322 1104,358 1104,468" fill="url(#goldJewel)" stroke="#0F1E36" stroke-width="2.4"/>
+      <!-- Left illuminated facet -->
+      <polygon points="984,358 1044,322 1044,468 984,468" fill="#FEF3C7" opacity="0.38"/>
+      <!-- Right deep warm gold facet -->
+      <polygon points="1044,322 1104,358 1104,468 1044,468" fill="#B45309" opacity="0.32"/>
+
+      <!-- Upper Faceted Glass-and-Gold Dome Crown -->
+      <polygon points="1044,234 1084,302 1044,326 1004,302" fill="#FDE68A" stroke="#0F1E36" stroke-width="2.2"/>
+      <polygon points="1044,234 1084,302 1044,326" fill="#D97706" opacity="0.55"/>
+      <polygon points="1044,254 1068,298 1044,314 1020,298" fill="#0D9488" stroke="#0F1E36" stroke-width="1.6"/>
+      <circle cx="1044" cy="288" r="7" fill="#FEF3C7" filter="url(#glow19b)"/>
+
+      <!-- Precision Colonnade Arches inside Golden Form -->
+      <path d="M 1026 468 L 1026 404 A 18 18 0 0 1 1062 404 L 1062 468 Z" fill="#0F1E36"/>
+      <path d="M 1031 468 L 1031 406 A 13 13 0 0 1 1057 406 L 1057 468 Z" fill="#0D9488" opacity="0.72"/>
+      <path d="M 996 468 L 996 422 A 10 10 0 0 1 1016 422 L 1016 468 Z" fill="#0F1E36" opacity="0.88"/>
+      <path d="M 1072 468 L 1072 422 A 10 10 0 0 1 1092 422 L 1092 468 Z" fill="#0F1E36" opacity="0.88"/>
+
+      <!-- Fine horizontal cornice band -->
+      <rect x="978" y="356" width="132" height="8" rx="2" fill="#0F1E36"/>
+      <rect x="978" y="356" width="132" height="3" fill="#FEF3C7"/>
+
+      <!-- Radiating geometric sparkle points around finished crown -->
+      <polygon points="1044,202 1047,212 1057,215 1047,218 1044,228 1041,218 1031,215 1041,212" fill="#D97706"/>
+      <circle cx="964" cy="272" r="4.5" fill="#0D9488"/>
+      <circle cx="1126" cy="278" r="4.5" fill="#D97706"/>
+      <circle cx="1142" cy="352" r="3.5" fill="#E05A47"/>
+    </g>
+
+    <!-- Four Progress Completion Dots on Pedestal Front -->
+    <circle cx="1014" cy="554" r="5" fill="#E05A47"/>
+    <circle cx="1034" cy="554" r="5" fill="#0D9488"/>
+    <circle cx="1054" cy="554" r="5" fill="#D97706"/>
+    <circle cx="1074" cy="554" r="5" fill="#FEF3C7"/>
+  </g>
+
+  <!-- Subtle Editorial Museum Border Frame -->
+  <rect x="16" y="16" width="1248" height="688" rx="10" fill="none" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>

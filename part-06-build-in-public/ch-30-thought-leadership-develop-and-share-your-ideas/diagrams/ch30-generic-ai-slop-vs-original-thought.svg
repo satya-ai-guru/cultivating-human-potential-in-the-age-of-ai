@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Architectural comparison diagram contrasting Generic AI Slop against Original Human Thought Leadership with verified 2026 empirical metrics">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EFE7"/>
+    </linearGradient>
+    <filter id="panelShadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="28" y="20" width="1064" height="68" rx="12" fill="#0F1E36"/>
+  <text x="50" y="48" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#FAF8F5">Generic AI Slop vs. Original Human Thought Leadership</text>
+  <text x="50" y="71" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Why recycled AI platitudes collapse under 2026 feeds &amp; AI summaries — while original frameworks compound trust</text>
+  <rect x="910" y="37" width="162" height="32" rx="16" fill="#0D9488"/>
+  <text x="991" y="57" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">2026 EMPIRICAL VIEW</text>
+
+  <!-- LEFT COLUMN: Generic AI Slop -->
+  <g transform="translate(28, 106)" filter="url(#panelShadow)">
+    <rect width="484" height="420" rx="14" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <!-- Header Band -->
+    <path d="M 0 14 Q 0 0 14 0 L 470 0 Q 484 0 484 14 L 484 52 L 0 52 Z" fill="#FEF2F2"/>
+    <line x1="0" y1="52" x2="484" y2="52" stroke="#FECACA" stroke-width="1.5"/>
+    <circle cx="28" cy="26" r="10" fill="#E05A47"/>
+    <line x1="23" y1="21" x2="33" y2="31" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="33" y1="21" x2="23" y2="31" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="48" y="24" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#991B1B">Generic AI-Generated Slop</text>
+    <text x="48" y="41" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.2" fill="#475569">High volume, zero lived friction — evaporates on contact</text>
+
+    <!-- Row 1: Feed Saturation -->
+    <rect x="18" y="68" width="448" height="62" rx="8" fill="#FFF7F6" stroke="#FCD5CE" stroke-width="1"/>
+    <text x="28" y="105" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E05A47">40.5%</text>
+    <text x="112" y="90" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Long-Form Feeds Flooded by AI Posts</text>
+    <text x="112" y="109" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">LinkedIn posts Apr–Jun 2026 fully AI-generated (Pangram)</text>
+
+    <!-- Row 2: Algorithmic & Human Rejection -->
+    <rect x="18" y="142" width="448" height="62" rx="8" fill="#FFF7F6" stroke="#FCD5CE" stroke-width="1"/>
+    <text x="28" y="179" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E05A47">-40%</text>
+    <text x="112" y="164" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Fewer Views + 1M+ "AI Slop" Clicks</text>
+    <text x="112" y="183" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">First 2 weeks of LinkedIn's slop flag (Aug 2026)</text>
+
+    <!-- Row 3: AI Summary Collapse -->
+    <rect x="18" y="216" width="448" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="28" y="253" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">84%</text>
+    <text x="112" y="238" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Buyers Compress Reads via AI</text>
+    <text x="112" y="257" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">Recycled clichés vanish to zero distinct insight</text>
+
+    <!-- Row 4: Disqualification Penalty -->
+    <rect x="18" y="290" width="448" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="28" y="327" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E05A47">44%</text>
+    <text x="112" y="312" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Contenders Dropped Over Weak Ideas</text>
+    <text x="112" y="331" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">Poor or absent thought leadership cuts finalists</text>
+
+    <!-- Bottom Tag -->
+    <rect x="18" y="366" width="448" height="36" rx="8" fill="#FEF2F2"/>
+    <text x="242" y="388" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#991B1B">OUTCOME: Interchangeable Voice · Eroded Trust · Ignored</text>
+  </g>
+
+  <!-- CENTER CONNECTOR: AI Compression Filter -->
+  <g transform="translate(524, 240)">
+    <rect x="0" y="0" width="72" height="156" rx="14" fill="#0F1E36"/>
+    <polygon points="36,16 56,42 36,68 16,42" fill="#D97706"/>
+    <text x="36" y="92" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FAF8F5">AI</text>
+    <text x="36" y="108" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">FILTER</text>
+    <text x="36" y="128" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" fill="#14B8A6">SURVIVAL</text>
+    <text x="36" y="142" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="9.5" fill="#14B8A6">TEST</text>
+  </g>
+
+  <!-- RIGHT COLUMN: Original Human Thought Leadership -->
+  <g transform="translate(608, 106)" filter="url(#panelShadow)">
+    <rect width="484" height="420" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.2"/>
+    <!-- Header Band -->
+    <path d="M 0 14 Q 0 0 14 0 L 470 0 Q 484 0 484 14 L 484 52 L 0 52 Z" fill="#F0FDFA"/>
+    <line x1="0" y1="52" x2="484" y2="52" stroke="#99F6E4" stroke-width="1.5"/>
+    <circle cx="28" cy="26" r="10" fill="#0D9488"/>
+    <polyline points="23,26 27,30 34,22" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="24" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1E36">Original Human Thought Leadership</text>
+    <text x="48" y="41" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.2" fill="#0F766E">Lived experiments + named frameworks — survives compression</text>
+
+    <!-- Row 1: Rising Value in AI Era -->
+    <rect x="18" y="68" width="448" height="62" rx="8" fill="#F0FDFA" stroke="#CCFBF1" stroke-width="1"/>
+    <text x="28" y="105" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#0D9488">82%</text>
+    <text x="102" y="90" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Value Thought Leadership MORE Now</text>
+    <text x="102" y="109" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">As AI commoditizes advice (Edelman–LinkedIn 2026)</text>
+
+    <!-- Row 2: Trust Builder -->
+    <rect x="18" y="142" width="448" height="62" rx="8" fill="#F0FDFA" stroke="#CCFBF1" stroke-width="1"/>
+    <text x="28" y="179" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#0D9488">56%</text>
+    <text x="102" y="164" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Trust Grasp of Real Challenges (#1)</text>
+    <text x="102" y="183" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">Outperforms product or self-boasts (14%) 4-to-1</text>
+
+    <!-- Row 3: Dark Social Amplification -->
+    <rect x="18" y="216" width="448" height="62" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="28" y="253" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#D97706">89%</text>
+    <text x="102" y="238" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Shared Privately in "Dark Social"</text>
+    <text x="102" y="257" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">Forwarded via email, DMs, work chats &amp; meetings</text>
+
+    <!-- Row 4: Massive Quality Opportunity -->
+    <rect x="18" y="290" width="448" height="62" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="28" y="327" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#D97706">15%</text>
+    <text x="102" y="312" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F1E36">Only 15% Rated "Very Good / Excellent"</text>
+    <text x="102" y="331" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#475569">Huge quality gap: 52% pick partners via great ideas</text>
+
+    <!-- Bottom Tag -->
+    <rect x="18" y="366" width="448" height="36" rx="8" fill="#0F1E36"/>
+    <text x="242" y="388" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FAF8F5">OUTCOME: Distinct Voice · Cited by Humans &amp; AI · Inbound Pull</text>
+  </g>
+
+  <!-- Bottom Book Framework Synthesis Bar -->
+  <rect x="28" y="544" width="1064" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="28" y="544" width="8" height="56" rx="4" fill="#D97706"/>
+  <text x="50" y="568" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#475569"><tspan font-weight="700" fill="#0F1E36">Capability Stack &amp; Flywheel Link: </tspan>Proves L3 Cognitive Depth + L4 Judgment + L5 Purpose — bridging Demonstrate (4) to Connect (5).</text>
+  <text x="50" y="588" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.8" fill="#64748B">Sources: 2026 Edelman–LinkedIn B2B Thought Leadership Impact Report (Nov 2026, n=1,135); 2024 baseline; Pangram (Jul 2026); LinkedIn (Aug 2026).</text>
+</svg>

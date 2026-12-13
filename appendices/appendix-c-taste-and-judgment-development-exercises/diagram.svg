@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="56" font-size="12" font-weight="700" letter-spacing="2.2" fill="#D97706">APPENDIX C · DISCERNMENT &amp; CALIBRATION GYMNASIUM</text>
+  <text x="52" y="86" font-size="25" font-weight="800" fill="#0F1E36">Taste &amp; Judgment Development System</text>
+  <text x="52" y="109" font-size="13.5" fill="#475569">10 weekly Taste Calibration drills, Comparative Critique Log, and Decision Journal Pre-Mortem loop (Ch. 6, 7, 12, 19)</text>
+
+  <!-- LEFT PANEL: 10 Taste Calibration Drills (3 Craft Pillars) -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="128" width="440" height="444" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+    <rect x="52" y="128" width="440" height="46" rx="14" fill="url(#navyGrad)"/>
+    <rect x="52" y="158" width="440" height="16" fill="url(#navyGrad)"/>
+    <text x="74" y="157" font-size="13.5" font-weight="800" fill="#FFFFFF">1 · TEN TASTE CALIBRATION DRILLS</text>
+  </g>
+
+  <!-- Pillar 1: See Quality (Drills 1-4) -->
+  <rect x="72" y="190" width="400" height="122" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="84" y="201" width="152" height="22" rx="6" fill="#0D9488"/>
+  <text x="160" y="216" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">PILLAR A · SEE QUALITY</text>
+  <text x="86" y="242" font-size="12" font-weight="600" fill="#0F1E36">01 Gold-Standard Dissection</text>
+  <text x="86" y="261" font-size="12" font-weight="600" fill="#0F1E36">02 Generic AI vs. Human Craft Contrast</text>
+  <text x="86" y="280" font-size="12" font-weight="600" fill="#0F1E36">03 Blind Ranking Before Generation</text>
+  <text x="86" y="299" font-size="12" font-weight="600" fill="#0F1E36">04 First-30-Seconds Stranger Audit</text>
+
+  <!-- Pillar 2: Strip Noise (Drills 5-7) -->
+  <rect x="72" y="324" width="400" height="106" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="84" y="335" width="152" height="22" rx="6" fill="#D97706"/>
+  <text x="160" y="350" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">PILLAR B · STRIP NOISE</text>
+  <text x="86" y="376" font-size="12" font-weight="600" fill="#0F1E36">05 The 30% Subtraction Pass</text>
+  <text x="86" y="395" font-size="12" font-weight="600" fill="#0F1E36">06 Strict Constraint Remix</text>
+  <text x="86" y="414" font-size="12" font-weight="600" fill="#0F1E36">07 Cross-Discipline Craft Borrowing</text>
+
+  <!-- Pillar 3: Stress-Test Ethics & Reality (Drills 8-10) -->
+  <rect x="72" y="442" width="400" height="108" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <rect x="84" y="453" width="218" height="22" rx="6" fill="#E05A47"/>
+  <text x="193" y="468" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">PILLAR C · STRESS-TEST REALITY</text>
+  <text x="86" y="494" font-size="12" font-weight="600" fill="#0F1E36">08 Skeptical Audience Empathy Swap</text>
+  <text x="86" y="513" font-size="12" font-weight="600" fill="#0F1E36">09 Non-Happy-Path Edge-Case Read</text>
+  <text x="86" y="532" font-size="12" font-weight="600" fill="#0F1E36">10 Ethical Trade-Off &amp; Hidden-Cost Check</text>
+
+  <!-- RIGHT TOP PANEL: Comparative Critique Log -->
+  <g filter="url(#shadow)">
+    <rect x="514" y="128" width="554" height="196" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="514" y="128" width="554" height="44" rx="14" fill="#0D9488"/>
+    <rect x="514" y="156" width="554" height="16" fill="#0D9488"/>
+    <text x="536" y="156" font-size="13.5" font-weight="800" fill="#FFFFFF">2 · COMPARATIVE CRITIQUE ENGINE</text>
+  </g>
+
+  <!-- 3 Horizontal Steps inside Critique Engine -->
+  <rect x="534" y="190" width="154" height="112" rx="10" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.30"/>
+  <text x="611" y="213" text-anchor="middle" font-size="11" font-weight="800" fill="#E05A47">STEP A</text>
+  <text x="611" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#0F1E36">AI First Draft</text>
+  <text x="611" y="253" text-anchor="middle" font-size="11" fill="#475569">Spot generic phrasing,</text>
+  <text x="611" y="268" text-anchor="middle" font-size="11" fill="#475569">missing context, or</text>
+  <text x="611" y="283" text-anchor="middle" font-size="11" fill="#475569">false confidence</text>
+
+  <line x1="690" y1="246" x2="710" y2="246" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+
+  <rect x="714" y="190" width="154" height="112" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="791" y="213" text-anchor="middle" font-size="11" font-weight="800" fill="#92400E">STEP B</text>
+  <text x="791" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#0F1E36">Craft Benchmark</text>
+  <text x="791" y="253" text-anchor="middle" font-size="11" fill="#475569">Compare side-by-side</text>
+  <text x="791" y="268" text-anchor="middle" font-size="11" fill="#475569">against an exemplary</text>
+  <text x="791" y="283" text-anchor="middle" font-size="11" fill="#475569">human standard</text>
+
+  <line x1="870" y1="246" x2="890" y2="246" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+
+  <rect x="894" y="190" width="154" height="112" rx="10" fill="#0F1E36"/>
+  <text x="971" y="213" text-anchor="middle" font-size="11" font-weight="800" fill="#FBBF24">STEP C</text>
+  <text x="971" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Human Revision</text>
+  <text x="971" y="253" text-anchor="middle" font-size="11" fill="#CBD5E1">Document exact edit</text>
+  <text x="971" y="268" text-anchor="middle" font-size="11" fill="#CBD5E1">made + reusable</text>
+  <text x="971" y="283" text-anchor="middle" font-size="11" fill="#CBD5E1">taste rule learned</text>
+
+  <!-- RIGHT BOTTOM PANEL: Decision Journal & Pre-Mortem Loop -->
+  <g filter="url(#shadow)">
+    <rect x="514" y="342" width="554" height="230" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.40" stroke-width="1.5"/>
+    <rect x="514" y="342" width="554" height="44" rx="14" fill="#D97706"/>
+    <rect x="514" y="370" width="554" height="16" fill="#D97706"/>
+    <text x="536" y="370" font-size="13.5" font-weight="800" fill="#FFFFFF">3 · DECISION JOURNAL &amp; PRE-MORTEM LOOP</text>
+  </g>
+
+  <!-- Timeline Box 1 -->
+  <rect x="534" y="404" width="154" height="108" rx="10" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.20"/>
+  <text x="611" y="425" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F1E36">BEFORE DECISION</text>
+  <text x="611" y="446" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F1E36">Write Hypothesis</text>
+  <text x="611" y="466" text-anchor="middle" font-size="11" fill="#475569">Options, assumptions,</text>
+  <text x="611" y="481" text-anchor="middle" font-size="11" fill="#475569">expected outcome &amp;</text>
+  <text x="611" y="496" text-anchor="middle" font-size="11" fill="#475569">confidence %</text>
+
+  <line x1="690" y1="458" x2="710" y2="458" stroke="#D97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Timeline Box 2 -->
+  <rect x="714" y="404" width="154" height="108" rx="10" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <text x="791" y="425" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B91C1C">PRE-MORTEM</text>
+  <text x="791" y="446" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F1E36">Imagine Failure</text>
+  <text x="791" y="466" text-anchor="middle" font-size="11" fill="#475569">6 months ahead: list</text>
+  <text x="791" y="481" text-anchor="middle" font-size="11" fill="#475569">3 failure causes &amp;</text>
+  <text x="791" y="496" text-anchor="middle" font-size="11" fill="#475569">build guardrails now</text>
+
+  <line x1="870" y1="458" x2="890" y2="458" stroke="#D97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Timeline Box 3 -->
+  <rect x="894" y="404" width="154" height="108" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="971" y="425" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F766E">30 / 90-DAY REVIEW</text>
+  <text x="971" y="446" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F1E36">Calibrate Rules</text>
+  <text x="971" y="466" text-anchor="middle" font-size="11" fill="#475569">Separate skill from</text>
+  <text x="971" y="481" text-anchor="middle" font-size="11" fill="#475569">luck; update mental</text>
+  <text x="971" y="496" text-anchor="middle" font-size="11" fill="#475569">model for next time</text>
+
+  <!-- Return Calibration Feedback Arrow -->
+  <path d="M 971 516 L 971 544 L 611 544 L 611 520" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowTeal)"/>
+  <rect x="688" y="532" width="206" height="22" rx="6" fill="#FFFFFF" stroke="#0D9488" stroke-width="1"/>
+  <text x="791" y="547" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">Compounding Judgment Loop</text>
+
+  <!-- Bottom Attribution -->
+  <text x="560" y="591" text-anchor="middle" font-size="11" fill="#64748B">Cultivating Human Potential in the Age of AI · Satya Gunampalli · Appendix C Reference Sheet</text>
+</svg>

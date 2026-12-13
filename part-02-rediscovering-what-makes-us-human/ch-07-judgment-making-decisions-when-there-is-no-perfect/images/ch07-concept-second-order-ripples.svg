@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Deep Midnight Pond Gradient -->
+    <radialGradient id="pondGrad" cx="38%" cy="54%" r="68%">
+      <stop offset="0%" stop-color="#173859"/>
+      <stop offset="38%" stop-color="#112744"/>
+      <stop offset="76%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#081224"/>
+    </radialGradient>
+    <radialGradient id="impactGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#F59E0B" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stoneGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="85%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </radialGradient>
+    <radialGradient id="beaconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#D97706" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shoreCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="sailLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <clipPath id="pondFrame">
+      <rect x="28" y="28" width="1224" height="664" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Editorial Margin -->
+  <rect width="1280" height="720" fill="#FAF8F5"/>
+
+  <g clip-path="url(#pondFrame)">
+    <!-- Pond Water Base -->
+    <rect x="28" y="28" width="1224" height="664" fill="url(#pondGrad)"/>
+
+    <!-- Subtle Geometric Water Grid / Bathymetry Contours -->
+    <g fill="none" stroke="#5EEAD4" stroke-opacity="0.06" stroke-width="1.2">
+      <ellipse cx="456" cy="390" rx="680" ry="340"/>
+      <ellipse cx="456" cy="390" rx="580" ry="290"/>
+      <ellipse cx="456" cy="390" rx="480" ry="240"/>
+    </g>
+
+    <!-- SUBMERGED HIDDEN ROCKS (Visible Beneath Translucent Water) -->
+    <!-- Rock Cluster 1: Lower-Right Submerged Coral/Slate Reef -->
+    <g id="hidden-rock-1" transform="translate(836, 518)">
+      <!-- Underwater Shadow -->
+      <ellipse cx="8" cy="14" rx="74" ry="36" fill="#060E1B" opacity="0.65"/>
+      <!-- Submerged Geometric Rock Facets -->
+      <polygon points="-58,10 -22,-22 24,-18 56,12 18,32 -34,26" fill="#E05A47" opacity="0.45"/>
+      <polygon points="-42,6 -16,-18 16,-14 38,8 8,22 -24,18" fill="#E05A47" opacity="0.72"/>
+      <polygon points="-16,-18 16,-14 6,6 -20,4" fill="#FCA5A5" opacity="0.55"/>
+      <!-- Emergent Sharp Tip -->
+      <polygon points="-10,-12 8,-10 2,2 -12,0" fill="#475569"/>
+      <!-- Second-Order Interference Ripples Radiating FROM the Hidden Rock -->
+      <g fill="none" stroke="#E05A47">
+        <ellipse cx="0" cy="4" rx="72" ry="34" stroke-width="2.4" stroke-opacity="0.68"/>
+        <ellipse cx="0" cy="4" rx="116" ry="55" stroke-width="1.8" stroke-opacity="0.46" stroke-dasharray="18 10"/>
+        <ellipse cx="0" cy="4" rx="168" ry="80" stroke-width="1.4" stroke-opacity="0.28" stroke-dasharray="12 12"/>
+      </g>
+    </g>
+
+    <!-- Rock Cluster 2: Upper-Center Submerged Slate/Coral Shoal -->
+    <g id="hidden-rock-2" transform="translate(658, 224)">
+      <ellipse cx="4" cy="10" rx="54" ry="25" fill="#060E1B" opacity="0.58"/>
+      <polygon points="-42,6 -14,-16 20,-12 40,8 10,20 -26,16" fill="#E05A47" opacity="0.38"/>
+      <polygon points="-24,4 -10,-12 12,-8 22,6 2,14 -16,10" fill="#475569" opacity="0.78"/>
+      <polygon points="-10,-12 12,-8 4,2 -12,0" fill="#E05A47" opacity="0.62"/>
+      <!-- Interference Ripples from Rock 2 -->
+      <g fill="none" stroke="#E05A47">
+        <ellipse cx="0" cy="4" rx="56" ry="26" stroke-width="2" stroke-opacity="0.58"/>
+        <ellipse cx="0" cy="4" rx="94" ry="44" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="14 10"/>
+        <ellipse cx="0" cy="4" rx="136" ry="64" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="10 12"/>
+      </g>
+    </g>
+
+    <!-- Rock Cluster 3: Far Lower-Left Submerged Shoal -->
+    <g id="hidden-rock-3" transform="translate(216, 566)">
+      <ellipse cx="0" cy="6" rx="44" ry="20" fill="#060E1B" opacity="0.55"/>
+      <polygon points="-32,4 -8,-14 22,-8 30,8 4,16 -22,12" fill="#475569" opacity="0.55"/>
+      <polygon points="-8,-14 14,-8 4,4 -14,2" fill="#E05A47" opacity="0.48"/>
+      <ellipse cx="0" cy="4" rx="48" ry="22" fill="none" stroke="#E05A47" stroke-width="1.6" stroke-opacity="0.42"/>
+      <ellipse cx="0" cy="4" rx="82" ry="38" fill="none" stroke="#E05A47" stroke-width="1.2" stroke-opacity="0.24" stroke-dasharray="10 10"/>
+    </g>
+
+    <!-- PRIMARY CONCENTRIC SECOND-ORDER RIPPLES FROM GOLDEN STONE IMPACT (456, 390) -->
+    <circle cx="456" cy="390" r="195" fill="url(#impactGlow)"/>
+
+    <!-- First-Order Ripples (Warm Amber Gold) -->
+    <g fill="none">
+      <ellipse cx="456" cy="390" rx="56" ry="27" stroke="#FEF3C7" stroke-width="3.6" stroke-opacity="0.95"/>
+      <ellipse cx="456" cy="390" rx="108" ry="52" stroke="#F59E0B" stroke-width="3.2" stroke-opacity="0.88"/>
+      <ellipse cx="456" cy="390" rx="168" ry="81" stroke="#D97706" stroke-width="2.8" stroke-opacity="0.78"/>
+    </g>
+
+    <!-- Second-Order Ripples (Luminous Ocean Teal) -->
+    <g fill="none">
+      <ellipse cx="456" cy="390" rx="242" ry="116" stroke="#2DD4BF" stroke-width="2.6" stroke-opacity="0.78"/>
+      <ellipse cx="456" cy="390" rx="326" ry="157" stroke="#0D9488" stroke-width="2.4" stroke-opacity="0.72"/>
+      <ellipse cx="456" cy="390" rx="418" ry="201" stroke="#0D9488" stroke-width="2.1" stroke-opacity="0.58" stroke-dasharray="48 14 18 14"/>
+    </g>
+
+    <!-- Third-Order Long-Horizon Ripples (Teal-to-Amber Reaching Distant Boats & Shore) -->
+    <g fill="none">
+      <ellipse cx="456" cy="390" rx="520" ry="250" stroke="#5EEAD4" stroke-width="1.8" stroke-opacity="0.45" stroke-dasharray="60 18 22 18"/>
+      <ellipse cx="456" cy="390" rx="630" ry="303" stroke="#D97706" stroke-width="1.6" stroke-opacity="0.40" stroke-dasharray="42 20"/>
+      <ellipse cx="456" cy="390" rx="745" ry="358" stroke="#FAF8F5" stroke-width="1.3" stroke-opacity="0.24" stroke-dasharray="32 24"/>
+    </g>
+
+    <!-- GOLDEN DECISION STONE & SPLASH CROWN AT FOCAL POINT (456, 390) -->
+    <g id="golden-stone" transform="translate(456, 390)">
+      <!-- Water Splash Arcs -->
+      <path d="M -26 -2 Q -34 -22 -18 -26" fill="none" stroke="#FEF3C7" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 26 -2 Q 34 -20 20 -25" fill="none" stroke="#FEF3C7" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+      <circle cx="-30" cy="-26" r="3" fill="#FDE68A"/>
+      <circle cx="31" cy="-24" r="2.6" fill="#FDE68A"/>
+      <circle cx="4" cy="-38" r="2.4" fill="#FEF3C7"/>
+      <!-- Faceted Luminous Golden Stone -->
+      <polygon points="0,-24 22,-8 16,12 -16,12 -22,-8" fill="url(#stoneGrad)"/>
+      <polygon points="0,-24 22,-8 4,-4" fill="#FEF3C7" opacity="0.88"/>
+      <polygon points="0,-24 -22,-8 4,-4" fill="#F59E0B"/>
+      <polygon points="-22,-8 4,-4 -16,12" fill="#B45309" opacity="0.85"/>
+      <!-- Specular Water Ring Touching Stone -->
+      <ellipse cx="0" cy="10" rx="28" ry="11" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.9"/>
+    </g>
+
+    <!-- ORGANIC SHORELINE TERRACES (Upper-Left & Far-Right Harbor) -->
+    <!-- Upper-Left Shoreline -->
+    <path d="M 28 28 L 368 28 C 316 94, 224 148, 126 196 C 84 218, 52 248, 28 286 Z" fill="url(#shoreCream)"/>
+    <path d="M 28 28 L 320 28 C 272 82, 192 128, 108 168 C 74 184, 48 206, 28 238 Z" fill="#0F1E36" opacity="0.10"/>
+    <!-- Shoreline Foam Line -->
+    <path d="M 380 28 C 324 102, 232 158, 134 206 C 90 228, 56 260, 28 302" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.48"/>
+    <!-- Minimalist Geometric Pines on Upper-Left Shore -->
+    <g transform="translate(86, 62)">
+      <circle cx="0" cy="0" r="32" fill="#0D9488" opacity="0.88"/>
+      <circle cx="52" cy="14" r="24" fill="#0F1E36" opacity="0.85"/>
+      <circle cx="24" cy="46" r="20" fill="#0F766E" opacity="0.9"/>
+      <circle cx="106" cy="-6" r="22" fill="#0D9488" opacity="0.72"/>
+    </g>
+
+    <!-- Far-Right Harbor Peninsula with Warm Guiding Lighthouse Beacon -->
+    <path d="M 1252 120 C 1172 146, 1112 188, 1082 242 C 1062 278, 1094 320, 1160 352 C 1200 372, 1228 394, 1252 426 Z" fill="url(#shoreCream)"/>
+    <path d="M 1252 108 C 1164 136, 1098 182, 1068 242 C 1046 286, 1084 334, 1156 368 C 1196 388, 1228 412, 1252 444" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.42"/>
+    <!-- Harbor Beacon Tower -->
+    <g transform="translate(1150, 224)">
+      <circle cx="14" cy="0" r="68" fill="url(#beaconGlow)"/>
+      <polygon points="4,46 24,46 20,8 8,8" fill="#0F1E36"/>
+      <rect x="6" y="20" width="16" height="8" fill="#E05A47"/>
+      <rect x="7" y="0" width="14" height="10" rx="2" fill="#FEF3C7"/>
+      <polygon points="4,0 24,0 14,-10" fill="#D97706"/>
+      <!-- Beacon Light Sweep -->
+      <polygon points="7,5 -180,-34 -180,44" fill="#FEF3C7" opacity="0.14"/>
+    </g>
+
+    <!-- THREE MINIMALIST EDITORIAL SAILBOATS RIDING THE RIPPLES -->
+    <!-- Boat 1: Mid-Distance Upper-Right (Riding Second-Order Teal Wave) -->
+    <g id="boat-1" transform="translate(888, 294) rotate(-5)">
+      <!-- Soft Water Reflection -->
+      <ellipse cx="0" cy="24" rx="44" ry="10" fill="#060E1B" opacity="0.45"/>
+      <polygon points="-28,22 28,22 18,42 -16,42" fill="#5EEAD4" opacity="0.16"/>
+      <!-- Hull -->
+      <path d="M -38 14 L 38 14 L 26 26 L -28 26 Z" fill="#0F1E36" stroke="#FAF8F5" stroke-width="1.5"/>
+      <line x1="-32" y1="19" x2="32" y2="19" stroke="#D97706" stroke-width="2"/>
+      <!-- Mast -->
+      <line x1="0" y1="14" x2="0" y2="-62" stroke="#FAF8F5" stroke-width="2.4"/>
+      <!-- Main Sail & Jib -->
+      <polygon points="3,-58 3,-6 34,8" fill="url(#sailLight)"/>
+      <polygon points="-3,-50 -3,-4 -26,8" fill="#E05A47"/>
+      <!-- Wake Arc -->
+      <path d="M -48 26 Q 0 36 48 26" fill="none" stroke="#5EEAD4" stroke-width="1.8" opacity="0.7"/>
+    </g>
+
+    <!-- Boat 2: Distant Lower-Center-Right (Approaching Rock & Riding Outer Ripple) -->
+    <g id="boat-2" transform="translate(656, 566) rotate(4) scale(0.84)">
+      <ellipse cx="0" cy="22" rx="42" ry="9" fill="#060E1B" opacity="0.45"/>
+      <path d="M -36 14 L 36 14 L 24 25 L -26 25 Z" fill="#FAF8F5"/>
+      <path d="M -32 19 L 32 19 L 26 25 L -26 25 Z" fill="#0D9488"/>
+      <line x1="0" y1="14" x2="0" y2="-56" stroke="#FAF8F5" stroke-width="2.2"/>
+      <polygon points="3,-52 3,-6 30,8" fill="#FDE68A"/>
+      <polygon points="-3,-42 -3,-4 -24,8" fill="#FAF8F5"/>
+      <path d="M -44 26 Q 0 34 44 26" fill="none" stroke="#D97706" stroke-width="1.6" opacity="0.65"/>
+    </g>
+
+    <!-- Boat 3: Near-Left (Tilting on First-Order Amber Ripple) -->
+    <g id="boat-3" transform="translate(262, 314) rotate(7) scale(0.92)">
+      <ellipse cx="0" cy="22" rx="44" ry="9" fill="#060E1B" opacity="0.45"/>
+      <path d="M -36 14 L 36 14 L 24 26 L -26 26 Z" fill="#0F1E36" stroke="#FDE68A" stroke-width="1.4"/>
+      <line x1="0" y1="14" x2="0" y2="-58" stroke="#FAF8F5" stroke-width="2.3"/>
+      <polygon points="3,-54 3,-5 32,9" fill="#FAF8F5"/>
+      <polygon points="-3,-46 -3,-4 -26,9" fill="#D97706"/>
+      <path d="M -44 26 Q 0 35 44 26" fill="none" stroke="#F59E0B" stroke-width="1.8" opacity="0.72"/>
+    </g>
+
+    <!-- Subtle Floating Lily Pads / Organic Calm Details near Upper-Left Shore -->
+    <g fill="#0D9488" opacity="0.68">
+      <path d="M 192 222 A 16 8 0 1 1 206 218 L 198 222 Z"/>
+      <path d="M 224 236 A 12 6 0 1 1 234 233 L 228 236 Z" fill="#0F766E"/>
+      <path d="M 152 248 A 14 7 0 1 1 164 245 L 158 248 Z"/>
+    </g>
+
+    <!-- Crisp Editorial Inner Border -->
+    <rect x="28" y="28" width="1224" height="664" rx="16" fill="none" stroke="#0F1E36" stroke-opacity="0.20" stroke-width="2"/>
+  </g>
+</svg>

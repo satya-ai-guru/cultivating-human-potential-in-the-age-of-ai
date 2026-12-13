@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Dual-panel diagram showing James Clear's Systems-Over-Goals Habit Flywheel (Cue, Tiny Frictionless Routine, Identity Vote, Compounding Endurance) on the left and Sustainable Ambition Balance comparing Burnout Sprint versus Resilient Cadence on the right">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1.05px; fill: #FFFFFF; }
+      .node-tag { font-size: 9.5px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .node-title { font-size: 13px; font-weight: 800; fill: #0F1E36; }
+      .node-body { font-size: 10.2px; font-weight: 500; fill: #334155; }
+      .hub-title { font-size: 11.5px; font-weight: 800; fill: #FFFFFF; }
+      .hub-sub { font-size: 9.5px; font-weight: 600; fill: #FDE68A; }
+      .axis-lbl { font-size: 10.2px; font-weight: 700; fill: #475569; }
+      .chart-lbl { font-size: 10.8px; font-weight: 800; }
+      .metric-num { font-size: 17px; font-weight: 800; fill: #0F1E36; }
+      .metric-lbl { font-size: 9.8px; font-weight: 600; fill: #475569; }
+      .quote-box { font-size: 10.5px; font-weight: 700; fill: #0F1E36; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="headerBar16b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <filter id="cardShadow16b" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#headerBar16b)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 16  •  DISCIPLINED HABITS &amp; SUSTAINABLE LONGEVITY</text>
+  <text x="40" y="61" class="font-sans title">Systems-Over-Goals Habit Flywheel &amp; Sustainable Ambition Balance</text>
+  <text x="40" y="81" class="font-sans subtitle">Durable systems outlast spikes of motivation—pairing high ambition with recovery protects clarity and endurance</text>
+
+  <!-- ====================================================================== -->
+  <!-- LEFT PANEL: JAMES CLEAR'S HABIT FLYWHEEL (x=40..540, y=98..556)        -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow16b)">
+    <rect x="40" y="98" width="500" height="458" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 108 A 10 10 0 0 1 50 98 L 530 98 A 10 10 0 0 1 540 108 L 540 130 L 40 130 Z" fill="#0F1E36"/>
+    <text x="56" y="119" class="font-sans panel-badge">A. JAMES CLEAR'S SYSTEMS-OVER-GOALS HABIT FLYWHEEL</text>
+
+    <!-- Subtle Connecting Circular Track Behind Nodes (Center 290, 316, r=122) -->
+    <circle cx="290" cy="316" r="118" fill="none" stroke="#CBD5E1" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+    <!-- Directional Curved Arrows Between the 4 Flywheel Nodes (Clear Whitespace Arrowheads) -->
+    <!-- Top -> Right -->
+    <path d="M 404 198 Q 438 226 445 274" fill="none" stroke="#0D9488" stroke-width="2.8"/>
+    <polygon points="446,283 438,271 452,270" fill="#0D9488"/>
+    <!-- Right -> Bottom -->
+    <path d="M 446 374 Q 438 418 410 438" fill="none" stroke="#D97706" stroke-width="2.8"/>
+    <polygon points="402,443 409,431 417,442" fill="#D97706"/>
+    <!-- Bottom -> Left -->
+    <path d="M 176 442 Q 142 418 135 381" fill="none" stroke="#E05A47" stroke-width="2.8"/>
+    <polygon points="134,372 142,384 128,385" fill="#E05A47"/>
+    <!-- Left -> Top -->
+    <path d="M 134 282 Q 142 228 170 204" fill="none" stroke="#0F1E36" stroke-width="2.8"/>
+    <polygon points="178,198 171,210 163,199" fill="#0F1E36"/>
+
+    <!-- Central Core Medallion (290, 316) -->
+    <circle cx="290" cy="316" r="56" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+    <text x="290" y="305" text-anchor="middle" class="font-sans hub-title">SYSTEMS</text>
+    <text x="290" y="320" text-anchor="middle" class="font-sans hub-title">OVER GOALS</text>
+    <text x="290" y="337" text-anchor="middle" class="font-sans hub-sub">Atomic Habits</text>
+    <text x="290" y="350" text-anchor="middle" class="font-sans hub-sub">(2018)</text>
+
+    <!-- NODE 1 (TOP): CUE -->
+    <rect x="180" y="144" width="220" height="82" rx="8" fill="#F8FAFC" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="180" y="144" width="220" height="22" rx="6" fill="#0F1E36"/>
+    <text x="290" y="159" text-anchor="middle" class="font-sans node-tag">1. OBVIOUS CUE</text>
+    <text x="290" y="183" text-anchor="middle" class="font-sans node-title">Environmental Trigger</text>
+    <text x="290" y="199" text-anchor="middle" class="font-sans node-body">Design workspace &amp; calendar so</text>
+    <text x="290" y="213" text-anchor="middle" class="font-sans node-body">discipline never relies on mood.</text>
+
+    <!-- NODE 2 (RIGHT): TINY FRICTIONLESS ROUTINE -->
+    <rect x="362" y="286" width="166" height="84" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="362" y="286" width="166" height="22" rx="6" fill="#0D9488"/>
+    <text x="445" y="301" text-anchor="middle" class="font-sans node-tag">2. MICRO-ROUTINE</text>
+    <text x="445" y="324" text-anchor="middle" class="font-sans node-title">Tiny Frictionless Start</text>
+    <text x="445" y="340" text-anchor="middle" class="font-sans node-body">Two-minute entry lowers fear</text>
+    <text x="445" y="354" text-anchor="middle" class="font-sans node-body">and builds delayed gratification.</text>
+
+    <!-- NODE 3 (BOTTOM): IDENTITY VOTE -->
+    <rect x="180" y="408" width="220" height="82" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="180" y="408" width="220" height="22" rx="6" fill="#D97706"/>
+    <text x="290" y="423" text-anchor="middle" class="font-sans node-tag">3. IDENTITY VOTE</text>
+    <text x="290" y="446" text-anchor="middle" class="font-sans node-title">Intrinsic Motivation</text>
+    <text x="290" y="462" text-anchor="middle" class="font-sans node-body">Every completed rep casts a vote</text>
+    <text x="290" y="476" text-anchor="middle" class="font-sans node-body">for the person you are becoming.</text>
+
+    <!-- NODE 4 (LEFT): COMPOUNDING ENDURANCE -->
+    <rect x="52" y="286" width="166" height="84" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="52" y="286" width="166" height="22" rx="6" fill="#E05A47"/>
+    <text x="135" y="301" text-anchor="middle" class="font-sans node-tag">4. COMPOUNDING</text>
+    <text x="135" y="324" text-anchor="middle" class="font-sans node-title">Enduring Craft</text>
+    <text x="135" y="340" text-anchor="middle" class="font-sans node-body">Small daily wins accumulate</text>
+    <text x="135" y="354" text-anchor="middle" class="font-sans node-body">into rare, durable excellence.</text>
+
+    <!-- Left Panel Bottom Verbatim Anchor -->
+    <rect x="58" y="502" width="464" height="40" rx="6" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="290" y="519" text-anchor="middle" class="font-sans quote-box">"You do not rise to the level of your goals. You fall to the level of your systems."</text>
+    <text x="290" y="534" text-anchor="middle" class="font-sans metric-lbl">— James Clear, Atomic Habits (2018, p. 27)  •  Will Durant (1926): Excellence as habit</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- RIGHT PANEL: SUSTAINABLE AMBITION BALANCE (x=564..1080, y=98..556)     -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow16b)">
+    <rect x="564" y="98" width="516" height="458" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 564 108 A 10 10 0 0 1 574 98 L 1070 98 A 10 10 0 0 1 1080 108 L 1080 130 L 564 130 Z" fill="#0D9488"/>
+    <text x="580" y="119" class="font-sans panel-badge">B. SUSTAINABLE AMBITION: BURNOUT SPRINT VS. RESILIENT CADENCE</text>
+
+    <!-- Chart Frame Area (x=618..1054, y=156..364) -->
+    <!-- Grid Lines -->
+    <line x1="624" y1="176" x2="1050" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="624" y1="224" x2="1050" y2="224" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="624" y1="272" x2="1050" y2="272" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="624" y1="320" x2="1050" y2="320" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Shaded Optimal Compounding Zone -->
+    <path d="M 624 336 C 710 318 790 278 880 232 C 945 198 1000 176 1048 164 L 1048 364 L 624 364 Z" fill="#0D9488" opacity="0.08"/>
+
+    <!-- Axes -->
+    <line x1="624" y1="154" x2="624" y2="364" stroke="#0F1E36" stroke-width="1.8"/>
+    <line x1="624" y1="364" x2="1054" y2="364" stroke="#0F1E36" stroke-width="1.8"/>
+
+    <!-- Y-Axis Label (Rotated Cleanly) -->
+    <text x="594" y="264" transform="rotate(-90 594 264)" text-anchor="middle" class="font-sans axis-lbl">CUMULATIVE OUTPUT &amp; WELL-BEING</text>
+
+    <!-- X-Axis Ticks & Labels -->
+    <text x="646" y="381" text-anchor="middle" class="font-sans axis-lbl">Month 1</text>
+    <text x="746" y="381" text-anchor="middle" class="font-sans axis-lbl">Month 3</text>
+    <text x="846" y="381" text-anchor="middle" class="font-sans axis-lbl">Month 6</text>
+    <text x="946" y="381" text-anchor="middle" class="font-sans axis-lbl">Month 9</text>
+    <text x="1036" y="381" text-anchor="middle" class="font-sans axis-lbl">Month 12+</text>
+
+    <!-- CURVE 1: BURNOUT SPRINT (Coral Dashed: Fast Hero Spike -> Exhaustion Crash) -->
+    <path d="M 624 336 C 655 248 682 184 714 186 C 748 188 768 292 804 336 C 836 372 872 308 906 320 C 942 332 982 348 1046 350"
+          fill="none" stroke="#E05A47" stroke-width="3.2" stroke-dasharray="8 5" stroke-linecap="round"/>
+
+    <!-- Burnout Peak & Crash Dots -->
+    <circle cx="714" cy="186" r="5" fill="#E05A47" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="804" cy="336" r="5" fill="#E05A47" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <!-- Burnout Annotations (Non-overlapping clean pills) -->
+    <rect x="652" y="148" width="152" height="24" rx="5" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.1"/>
+    <text x="728" y="164" text-anchor="middle" class="font-sans chart-lbl" style="fill:#B91C1C;">Burnout Sprint Spike</text>
+
+    <rect x="868" y="328" width="166" height="24" rx="5" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.1"/>
+    <text x="951" y="344" text-anchor="middle" class="font-sans chart-lbl" style="fill:#B91C1C;">Exhaustion &amp; Drop-Off</text>
+
+    <!-- CURVE 2: RESILIENT CADENCE (Teal Solid with Amber Milestones: Steady Compounding) -->
+    <path d="M 624 336 C 685 322 738 298 796 270 C 858 240 924 206 1046 164"
+          fill="none" stroke="#0D9488" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- Milestone Recovery & Growth Nodes along Resilient Curve -->
+    <circle cx="746" cy="294" r="5.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="846" cy="246" r="5.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="946" cy="198" r="5.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="1046" cy="164" r="6.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Resilient Cadence Annotation Pill -->
+    <rect x="862" y="142" width="174" height="24" rx="5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="949" y="158" text-anchor="middle" class="font-sans chart-lbl" style="fill:#0F766E;">Resilient Cadence Wins</text>
+
+    <!-- Recovery Rhythm Micro-Legend -->
+    <circle cx="854" cy="276" r="4" fill="#D97706"/>
+    <text x="864" y="280" class="font-sans metric-lbl" style="fill:#92400E;">= Deliberate recovery + weekly review</text>
+
+    <!-- Empirical Crisis Evidence Strip (3 Clean Cards, y=398..486) -->
+    <!-- Card 1: Gallup Global Engagement -->
+    <rect x="582" y="400" width="152" height="84" rx="8" fill="#F8FAFC" stroke="#0F1E36" stroke-width="1.4"/>
+    <text x="658" y="427" text-anchor="middle" class="font-sans metric-num">20%</text>
+    <text x="658" y="445" text-anchor="middle" class="font-sans metric-lbl" style="fill:#0F1E36;font-weight:700;">Global Engagement</text>
+    <text x="658" y="460" text-anchor="middle" class="font-sans metric-lbl">Gallup 2026 Report</text>
+    <text x="658" y="473" text-anchor="middle" class="font-sans metric-lbl">(down from 23%)</text>
+
+    <!-- Card 2: Manager Engagement Drop -->
+    <rect x="746" y="400" width="152" height="84" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.4"/>
+    <text x="822" y="427" text-anchor="middle" class="font-sans metric-num" style="fill:#B91C1C;">31% → 22%</text>
+    <text x="822" y="445" text-anchor="middle" class="font-sans metric-lbl" style="fill:#991B1B;font-weight:700;">Manager Engagement</text>
+    <text x="822" y="460" text-anchor="middle" class="font-sans metric-lbl">Gallup 2026 Report</text>
+    <text x="822" y="473" text-anchor="middle" class="font-sans metric-lbl">Burnout hits leaders too</text>
+
+    <!-- Card 3: Deloitte Burnout Stressors -->
+    <rect x="910" y="400" width="152" height="84" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+    <text x="986" y="427" text-anchor="middle" class="font-sans metric-num" style="fill:#B45309;">~47%</text>
+    <text x="986" y="445" text-anchor="middle" class="font-sans metric-lbl" style="fill:#92400E;font-weight:700;">Gen Z Burnout Rate</text>
+    <text x="986" y="460" text-anchor="middle" class="font-sans metric-lbl">Deloitte 2026 Survey</text>
+    <text x="986" y="473" text-anchor="middle" class="font-sans metric-lbl">Hours, time &amp; culture</text>
+
+    <!-- Right Panel Bottom Verbatim Anchor -->
+    <rect x="582" y="502" width="480" height="40" rx="6" fill="#FAF8F5" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="822" y="519" text-anchor="middle" class="font-sans quote-box">"Enthusiasm is common. Endurance is rare."</text>
+    <text x="822" y="534" text-anchor="middle" class="font-sans metric-lbl">— Angela Duckworth, Grit (2016)  •  Pair high challenge with recovery and support</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="40" y="574" width="1040" height="32" rx="6" fill="#0F1E36"/>
+  <text x="560" y="594" text-anchor="middle" class="font-sans footer-txt">Sustainable ambition treats sleep, deep focus, and intrinsic purpose as strategic performance multipliers—not rewards earned after burnout</text>
+</svg>

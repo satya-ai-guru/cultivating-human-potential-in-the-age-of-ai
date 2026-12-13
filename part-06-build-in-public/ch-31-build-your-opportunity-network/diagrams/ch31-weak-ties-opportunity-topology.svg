@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F1E36" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="12" y="12" width="1096" height="596" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="28" y="28" width="6" height="44" rx="3" fill="#0D9488"/>
+  <text x="46" y="47" font-size="20" font-weight="800" fill="#0F1E36" letter-spacing="0.3">THE STRENGTH OF WEAK TIES: OPPORTUNITY NETWORK TOPOLOGY</text>
+  <text x="46" y="68" font-size="12.5" font-weight="500" fill="#475569">Causal proof from 20M+ LinkedIn users (MIT / Harvard / Stanford, Science 2022) paired with four contribution-first bridge channels</text>
+
+  <!-- ========================================================= -->
+  <!-- LEFT PANEL: CONCENTRIC NETWORK TOPOLOGY                   -->
+  <!-- ========================================================= -->
+  <rect x="28" y="88" width="572" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#cardShadow)"/>
+
+  <!-- Topology Center: (314, 308) -->
+  <!-- Outer Horizon Ring (Distant Clusters) -->
+  <circle cx="314" cy="308" r="154" fill="#FFFBEB" fill-opacity="0.45" stroke="#D97706" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <!-- Sweet-Spot Bridge Ring (Moderately Weak Ties ~10 Mutuals) -->
+  <circle cx="314" cy="308" r="102" fill="#F0FDFA" fill-opacity="0.72" stroke="#0D9488" stroke-width="3"/>
+  <!-- Inner Ring (Strong Ties) -->
+  <circle cx="314" cy="308" r="50" fill="#FEF2F2" fill-opacity="0.75" stroke="#E05A47" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Bridge Connector Lines -->
+  <g stroke="#0D9488" stroke-width="2" stroke-opacity="0.65">
+    <line x1="314" y1="308" x2="232" y2="246"/>
+    <line x1="314" y1="308" x2="398" y2="250"/>
+    <line x1="314" y1="308" x2="394" y2="370"/>
+    <line x1="314" y1="308" x2="236" y2="372"/>
+  </g>
+  <g stroke="#D97706" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.8">
+    <line x1="232" y1="246" x2="180" y2="230"/>
+    <line x1="398" y1="250" x2="452" y2="236"/>
+    <line x1="394" y1="370" x2="448" y2="386"/>
+    <line x1="236" y1="372" x2="184" y2="390"/>
+  </g>
+
+  <!-- Strong Tie Nodes (Inner Ring) -->
+  <circle cx="282" cy="272" r="6" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="348" cy="274" r="6" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="345" cy="342" r="6" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="282" cy="340" r="6" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Moderately Weak Bridge Nodes (~10 Mutuals) -->
+  <g>
+    <circle cx="232" cy="246" r="11" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="398" cy="250" r="11" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="394" cy="370" r="11" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="236" cy="372" r="11" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="314" cy="206" r="9" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="314" cy="410" r="9" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Distant Opportunity Cluster Nodes (Outer Horizon) -->
+  <g>
+    <circle cx="180" cy="230" r="8" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="452" cy="236" r="8" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="448" cy="386" r="8" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="184" cy="390" r="8" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="160" cy="308" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="468" cy="308" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Center Core: YOU -->
+  <circle cx="314" cy="308" r="24" fill="#0F1E36" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="314" y="313" text-anchor="middle" font-size="12" font-weight="800" fill="#FAF8F5" letter-spacing="0.8">YOU</text>
+
+  <!-- Clean Corner Callout Cards (Zero Overlap With Rings) -->
+  <!-- Top-Left: Strong Ties -->
+  <rect x="44" y="102" width="186" height="58" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.4"/>
+  <text x="56" y="121" font-size="11.5" font-weight="800" fill="#B91C1C">INNER RING: STRONG TIES</text>
+  <text x="56" y="137" font-size="10.5" fill="#475569">High emotional support, but</text>
+  <text x="56" y="151" font-size="10.5" fill="#475569">redundant job information</text>
+  <path d="M 192 160 L 274 264" fill="none" stroke="#E05A47" stroke-width="1.3" stroke-dasharray="3 3"/>
+
+  <!-- Top-Right: Moderately Weak Ties -->
+  <rect x="380" y="102" width="206" height="58" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="392" y="121" font-size="11.5" font-weight="800" fill="#0F766E">SWEET SPOT: WEAK BRIDGES</text>
+  <text x="392" y="137" font-size="10.5" fill="#1E293B" font-weight="600">~10 mutual connections (MIT)</text>
+  <text x="392" y="151" font-size="10.5" fill="#475569">Highest causal job mobility</text>
+  <path d="M 426 160 L 398 238" fill="none" stroke="#0D9488" stroke-width="1.6"/>
+
+  <!-- Bottom-Left: Distant Clusters -->
+  <rect x="44" y="454" width="194" height="58" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+  <text x="56" y="473" font-size="11.5" font-weight="800" fill="#B45309">OUTER HORIZON CLUSTERS</text>
+  <text x="56" y="489" font-size="10.5" fill="#475569">Novel teams, adjacent domains,</text>
+  <text x="56" y="503" font-size="10.5" fill="#475569">and unposted role openings</text>
+  <path d="M 156 454 L 180 400" fill="none" stroke="#D97706" stroke-width="1.3" stroke-dasharray="3 3"/>
+
+  <!-- Bottom-Right: Dark Social Sharing -->
+  <rect x="374" y="454" width="212" height="58" rx="8" fill="#F1F5F9" stroke="#0F1E36" stroke-width="1.4"/>
+  <text x="386" y="473" font-size="11.5" font-weight="800" fill="#0F1E36">PRIVATE DARK-SOCIAL FLOW</text>
+  <text x="386" y="489" font-size="10.5" fill="#1E293B" font-weight="600">89% share standout work via</text>
+  <text x="386" y="503" font-size="10.5" fill="#475569">DMs, email, chats &amp; meetings</text>
+  <path d="M 412 454 L 396 382" fill="none" stroke="#0F1E36" stroke-width="1.3" stroke-dasharray="3 3"/>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT PANEL: 4 CONTRIBUTION CHANNELS                      -->
+  <!-- ========================================================= -->
+  <rect x="616" y="88" width="476" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#cardShadow)"/>
+
+  <!-- Panel Header -->
+  <path d="M 616 100 Q 616 88 628 88 L 1080 88 Q 1092 88 1092 100 L 1092 126 L 616 126 Z" fill="#0F1E36"/>
+  <text x="634" y="112" font-size="12.5" font-weight="800" fill="#FAF8F5" letter-spacing="0.6">4 CONTRIBUTION CHANNELS THAT BUILD BRIDGE TIES</text>
+
+  <!-- Channel 1: Professional Communities -->
+  <rect x="632" y="138" width="444" height="84" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="632" y="138" width="7" height="84" rx="3" fill="#0D9488"/>
+  <text x="652" y="160" font-size="13" font-weight="800" fill="#0F1E36">1. Professional Communities</text>
+  <rect x="936" y="146" width="128" height="20" rx="10" fill="#CCFBF1"/>
+  <text x="1000" y="160" text-anchor="middle" font-size="10" font-weight="700" fill="#0F766E">PEER VISIBILITY</text>
+  <text x="652" y="180" font-size="11.5" fill="#334155">Answer tricky threads in niche Slack, Discord, and local meetups.</text>
+  <text x="652" y="198" font-size="11.5" fill="#475569">Summarize messy discussions into crisp playbooks before ever pitching.</text>
+
+  <!-- Channel 2: Open-Source Projects -->
+  <rect x="632" y="232" width="444" height="84" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="632" y="232" width="7" height="84" rx="3" fill="#D97706"/>
+  <text x="652" y="254" font-size="13" font-weight="800" fill="#0F1E36">2. Open-Source Projects</text>
+  <rect x="910" y="240" width="154" height="20" rx="10" fill="#FEF3C7"/>
+  <text x="987" y="254" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">225M+ DEVS (2026)</text>
+  <text x="652" y="274" font-size="11.5" fill="#334155">GitHub Octoverse 2026: 34.3B commits &amp; 1.3B merged pull requests.</text>
+  <text x="652" y="292" font-size="11.5" fill="#475569">Docs PRs, issue triage &amp; reproducible bugs connect you to maintainers.</text>
+
+  <!-- Channel 3: Builder Collaborations -->
+  <rect x="632" y="326" width="444" height="84" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="632" y="326" width="7" height="84" rx="3" fill="#E05A47"/>
+  <text x="652" y="348" font-size="13" font-weight="800" fill="#0F1E36">3. Builder &amp; Entrepreneur Collaborations</text>
+  <rect x="936" y="334" width="128" height="20" rx="10" fill="#FEE2E2"/>
+  <text x="1000" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#B91C1C">SHARED SHIPPING</text>
+  <text x="652" y="368" font-size="11.5" fill="#334155">Co-build weekend prototypes, test early tools, share honest teardowns.</text>
+  <text x="652" y="386" font-size="11.5" fill="#475569">Working side by side builds deeper trust in 48 hours than 48 mixers.</text>
+
+  <!-- Channel 4: Bidirectional Mentoring -->
+  <rect x="632" y="420" width="444" height="84" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="632" y="420" width="7" height="84" rx="3" fill="#0F1E36"/>
+  <text x="652" y="442" font-size="13" font-weight="800" fill="#0F1E36">4. Bidirectional Mentoring (Up &amp; Down)</text>
+  <rect x="920" y="428" width="144" height="20" rx="10" fill="#E2E8F0"/>
+  <text x="992" y="442" text-anchor="middle" font-size="10" font-weight="700" fill="#0F1E36">86% VITAL (AARP)</text>
+  <text x="652" y="462" font-size="11.5" fill="#334155">AARP 2026: 87% of younger workers gain fresh views from older peers.</text>
+  <text x="652" y="480" font-size="11.5" fill="#475569">Mentor someone one step behind; learn judgment from those ahead.</text>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM EVIDENCE STRIP                                     -->
+  <!-- ========================================================= -->
+  <rect x="28" y="540" width="1064" height="54" rx="10" fill="#0F1E36"/>
+
+  <!-- Col 1 -->
+  <text x="50" y="563" font-size="12" font-weight="800" fill="#2DD4BF">SCIENCE (2022) CAUSAL PROOF</text>
+  <text x="50" y="581" font-size="11" fill="#E2E8F0">20M+ LinkedIn users · 2B connections · 600K jobs</text>
+
+  <line x1="392" y1="550" x2="392" y2="584" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Col 2 -->
+  <text x="412" y="563" font-size="12" font-weight="800" fill="#FBBF24">GRANOVETTER (1973) VALIDATED</text>
+  <text x="412" y="581" font-size="11" fill="#E2E8F0">27.8% of leads came from contacts seen ≤1x/year</text>
+
+  <line x1="744" y1="550" x2="744" y2="584" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Col 3 -->
+  <text x="764" y="563" font-size="12" font-weight="800" fill="#FCA5A5">REFERRAL ADVANTAGE (2025–2026)</text>
+  <text x="764" y="581" font-size="11" fill="#E2E8F0">10:1 warm referrals (SHRM/ERIN) vs. 291:1 cold portals</text>
+</svg>

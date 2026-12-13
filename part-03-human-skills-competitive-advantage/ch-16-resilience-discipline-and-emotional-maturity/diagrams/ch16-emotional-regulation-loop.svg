@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Emotional Maturity Pause-and-Reframe Circuit showing 5 sequential stages: Trigger/Setback/Criticism, 90-Second Physiological Pause, Separate Identity from Data, Stockdale Confront-Facts plus Faith, and Disciplined Next Micro-Action feeding into Flywheel Stage 7 Improve">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .step-badge { font-size: 10px; font-weight: 800; letter-spacing: 1px; fill: #FFFFFF; }
+      .card-title { font-size: 14px; font-weight: 800; fill: #0F1E36; }
+      .card-sub { font-size: 10.8px; font-weight: 700; fill: #0D9488; }
+      .card-body { font-size: 10.6px; font-weight: 500; fill: #334155; }
+      .band-title { font-size: 11.5px; font-weight: 800; letter-spacing: 0.8px; fill: #FFFFFF; }
+      .band-text { font-size: 11px; font-weight: 500; fill: #334155; }
+      .band-strong { font-size: 11px; font-weight: 800; fill: #0F1E36; }
+      .loop-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.7px; fill: #0D9488; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="headerBar16a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <filter id="cardShadow16a" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#headerBar16a)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 16  •  EMOTIONAL REGULATION &amp; ADAPTIVE CALIBRATION</text>
+  <text x="40" y="61" class="font-sans title">The Emotional Maturity Pause-and-Reframe Circuit</text>
+  <text x="40" y="81" class="font-sans subtitle">Converting setbacks, criticism, and uncertainty into calm diagnostic learning (Flywheel Stage 7: Improve)</text>
+
+  <!-- ====================================================================== -->
+  <!-- TOP ROW: STAGES 01 -> 02 -> 03 (y=104..264)                            -->
+  <!-- ====================================================================== -->
+
+  <!-- STAGE 01: Trigger / Setback / Criticism (x=40..346) -->
+  <g filter="url(#cardShadow16a)">
+    <rect x="40" y="104" width="306" height="162" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <path d="M 40 114 A 10 10 0 0 1 50 104 L 336 104 A 10 10 0 0 1 346 114 L 346 134 L 40 134 Z" fill="#E05A47"/>
+    <text x="56" y="123" class="font-sans step-badge">STAGE 01  •  ACUTE STRESS INPUT</text>
+
+    <text x="56" y="158" class="font-sans card-title">Trigger, Setback, or Criticism</text>
+    <text x="56" y="177" class="font-sans card-sub" style="fill:#B91C1C;">High-friction reality hits the nervous system</text>
+    <text x="56" y="198" class="font-sans card-body">• Rejection email, failed build, or blunt critique</text>
+    <text x="56" y="216" class="font-sans card-body">• Sudden AI disruption or shifting project scope</text>
+    <text x="56" y="234" class="font-sans card-body">• Reflexive threat spike: urge to defend, hide,</text>
+    <text x="64" y="249" class="font-sans card-body">snap back, or quit prematurely</text>
+  </g>
+
+  <!-- Arrow 01 -> 02 -->
+  <g>
+    <line x1="348" y1="185" x2="392" y2="185" stroke="#0F1E36" stroke-width="2.6"/>
+    <polygon points="400,185 388,178 388,192" fill="#0F1E36"/>
+  </g>
+
+  <!-- STAGE 02: 90-Second Physiological Pause (x=404..716) -->
+  <g filter="url(#cardShadow16a)">
+    <rect x="404" y="104" width="312" height="162" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <path d="M 404 114 A 10 10 0 0 1 414 104 L 706 104 A 10 10 0 0 1 716 114 L 716 134 L 404 134 Z" fill="#D97706"/>
+    <text x="420" y="123" class="font-sans step-badge">STAGE 02  •  CIRCUIT BREAKER</text>
+
+    <text x="420" y="158" class="font-sans card-title">90-Second Physiological Pause</text>
+    <text x="420" y="177" class="font-sans card-sub" style="fill:#B45309;">Clear Gallwey's Interference before acting</text>
+    <text x="420" y="198" class="font-sans card-body">• Do not reply, post, or decide while flooded</text>
+    <text x="420" y="216" class="font-sans card-body">• Name the feeling plainly ("stung / anxious")</text>
+    <text x="420" y="234" class="font-sans card-body">• Let the initial ~90-second neurochemical surge</text>
+    <text x="428" y="249" class="font-sans card-body">crest and subside without feeding rumination</text>
+  </g>
+
+  <!-- Arrow 02 -> 03 -->
+  <g>
+    <line x1="718" y1="185" x2="762" y2="185" stroke="#0F1E36" stroke-width="2.6"/>
+    <polygon points="770,185 758,178 758,192" fill="#0F1E36"/>
+  </g>
+
+  <!-- STAGE 03: Separate Identity from Data (x=774..1080) -->
+  <g filter="url(#cardShadow16a)">
+    <rect x="774" y="104" width="306" height="162" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M 774 114 A 10 10 0 0 1 784 104 L 1070 104 A 10 10 0 0 1 1080 114 L 1080 134 L 774 134 Z" fill="#0D9488"/>
+    <text x="790" y="123" class="font-sans step-badge">STAGE 03  •  EGO DECOUPLING</text>
+
+    <text x="790" y="158" class="font-sans card-title">Separate Identity from Data</text>
+    <text x="790" y="177" class="font-sans card-sub" style="fill:#0F766E;">Your craft is editable; your worth is intact</text>
+    <text x="790" y="198" class="font-sans card-body">• Replace "I failed" with "Version 1 missed X"</text>
+    <text x="790" y="216" class="font-sans card-body">• Filter harsh delivery to extract the true signal</text>
+    <text x="790" y="234" class="font-sans card-body">• Ask one calm question: "What 10% of this</text>
+    <text x="798" y="249" class="font-sans card-body">critique makes my next iteration stronger?"</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- CONNECTOR FROM STAGE 03 DOWN TO STAGE 04                               -->
+  <!-- ====================================================================== -->
+  <g>
+    <path d="M 927 268 L 927 302" fill="none" stroke="#0D9488" stroke-width="2.8"/>
+    <polygon points="927,310 920,298 934,298" fill="#0D9488"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- MIDDLE ROW: STAGE 05 (LEFT) <- STAGE 04 (RIGHT) (y=312..468)           -->
+  <!-- ====================================================================== -->
+
+  <!-- STAGE 04: Stockdale Confront-Facts + Faith (x=590..1080) -->
+  <g filter="url(#cardShadow16a)">
+    <rect x="590" y="312" width="490" height="154" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <path d="M 590 322 A 10 10 0 0 1 600 312 L 1070 312 A 10 10 0 0 1 1080 322 L 1080 342 L 590 342 Z" fill="#0F1E36"/>
+    <text x="606" y="331" class="font-sans step-badge">STAGE 04  •  THE STOCKDALE PARADOX CALIBRATION</text>
+
+    <text x="606" y="366" class="font-sans card-title">Confront Brutal Facts + Unwavering Faith</text>
+    <text x="606" y="385" class="font-sans card-sub" style="fill:#0F1E36;">Admiral James Stockdale / Jim Collins (Good to Great)</text>
+
+    <!-- Two side-by-side mini boxes inside Stage 04 -->
+    <rect x="606" y="397" width="222" height="54" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="618" y="415" class="font-sans band-strong">1. Brutal Honesty Today</text>
+    <text x="618" y="431" class="font-sans card-body">Name real gaps—no denial,</text>
+    <text x="618" y="444" class="font-sans card-body">no wishful blind optimism.</text>
+
+    <rect x="842" y="397" width="222" height="54" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+    <text x="854" y="415" class="font-sans band-strong" style="fill:#92400E;">2. Unwavering Long-Term Faith</text>
+    <text x="854" y="431" class="font-sans card-body">Hold deep conviction that you</text>
+    <text x="854" y="444" class="font-sans card-body">will adapt, learn, and prevail.</text>
+  </g>
+
+  <!-- Arrow 04 -> 05 (Right to Left) -->
+  <g>
+    <line x1="588" y1="389" x2="542" y2="389" stroke="#0F1E36" stroke-width="2.6"/>
+    <polygon points="534,389 546,382 546,396" fill="#0F1E36"/>
+  </g>
+
+  <!-- STAGE 05: Disciplined Next Micro-Action (x=40..530) -->
+  <g filter="url(#cardShadow16a)">
+    <rect x="40" y="312" width="490" height="154" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <path d="M 40 322 A 10 10 0 0 1 50 312 L 520 312 A 10 10 0 0 1 530 322 L 530 342 L 40 342 Z" fill="#1E3A5F"/>
+    <text x="56" y="331" class="font-sans step-badge">STAGE 05  •  FLYWHEEL STAGE 7: IMPROVE</text>
+
+    <text x="56" y="366" class="font-sans card-title">Disciplined Next Micro-Action (Within 24 Hours)</text>
+    <text x="56" y="385" class="font-sans card-sub" style="fill:#0D9488;">Turn sting into verifiable forward momentum</text>
+    <text x="56" y="406" class="font-sans card-body">• Convert one lesson into a concrete fix, patch, or upgraded portfolio artifact</text>
+    <text x="56" y="424" class="font-sans card-body">• Log the update in your learning journal (evidence of resilience, not perfection)</text>
+    <text x="56" y="442" class="font-sans card-body">• Feed upgraded judgment into the next cycle—compounding emotional steadiness</text>
+  </g>
+
+  <!-- Compounding Return Arrow from Stage 05 back up toward Stage 01 (Stronger Baseline) -->
+  <g>
+    <path d="M 193 310 L 193 276" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-dasharray="5 4"/>
+    <polygon points="193,268 186,280 200,280" fill="#0D9488"/>
+    <rect x="206" y="278" width="248" height="22" rx="11" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="330" y="293" text-anchor="middle" class="font-sans loop-label">STRONGER BASELINE FOR NEXT STORM</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM CONTRAST BAR: INTERFERENCE TRAP VS. REGULATED ENDURANCE         -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow16a)">
+    <!-- Left Contrast Card: Interference Trap -->
+    <rect x="40" y="486" width="508" height="72" rx="8" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+    <rect x="40" y="486" width="10" height="72" rx="3" fill="#E05A47"/>
+    <text x="64" y="508" class="font-sans band-strong" style="fill:#B91C1C;">UNREGULATED INTERFERENCE TRAP (NO PAUSE)</text>
+    <text x="64" y="527" class="font-sans band-text">Trigger → Ego Defense / Shame Spiral → Rumination → Quitting or Burnout</text>
+    <text x="64" y="544" class="font-sans band-text" style="fill:#64748B;">Talent stays trapped behind self-doubt and reactive emotion.</text>
+
+    <!-- Right Contrast Card: Gallwey Inner Game Equation -->
+    <rect x="572" y="486" width="508" height="72" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="572" y="486" width="10" height="72" rx="3" fill="#0D9488"/>
+    <text x="596" y="508" class="font-sans band-strong" style="fill:#0F766E;">TIM GALLWEY'S INNER GAME FORMULA (2000)</text>
+    <text x="596" y="527" class="font-sans band-strong">"Performance = Potential − Interference"</text>
+    <text x="596" y="544" class="font-sans band-text" style="fill:#334155;">Emotional maturity subtracts ego noise so real human capability shines through.</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="40" y="574" width="1040" height="32" rx="6" fill="#0F1E36"/>
+  <text x="560" y="594" text-anchor="middle" class="font-sans footer-txt">WEF Future of Jobs Report 2025: "Resilience, flexibility, and agility" ranks #2 among core workforce skills surging through 2030  •  Capability Stack Levels 1 &amp; 5</text>
+</svg>

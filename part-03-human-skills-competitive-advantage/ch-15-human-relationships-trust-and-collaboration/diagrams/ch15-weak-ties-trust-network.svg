@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Weak-Ties Trust Network diagram showing an inner core of strong ties, outer bridging moderately weak ties across disciplines, the inverted-U job mobility curve from Granovetter and MIT/LinkedIn Science 2022, and the Contribution-First Outreach Principle">
+  <defs>
+    <style>
+      .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #0D9488; }
+      .title { font-size: 22px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #475569; }
+      .panel-badge { font-size: 10.5px; font-weight: 800; letter-spacing: 1.1px; fill: #FFFFFF; }
+      .panel-title { font-size: 14.5px; font-weight: 800; fill: #0F1E36; }
+      .node-title { font-size: 11px; font-weight: 800; fill: #0F1E36; }
+      .node-sub { font-size: 9.8px; font-weight: 600; fill: #475569; }
+      .node-white { font-size: 11px; font-weight: 800; fill: #FFFFFF; }
+      .label-sm { font-size: 10.5px; font-weight: 600; fill: #475569; }
+      .label-bold { font-size: 11px; font-weight: 700; fill: #0F1E36; }
+      .callout-txt { font-size: 10.5px; font-weight: 700; fill: #92400E; }
+      .step-num { font-size: 11.5px; font-weight: 800; fill: #FFFFFF; }
+      .step-head { font-size: 11.5px; font-weight: 800; fill: #0F1E36; }
+      .step-body { font-size: 10.5px; font-weight: 500; fill: #475569; }
+      .footer-txt { font-size: 11px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="headerBar15" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="curveArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <filter id="cardShadow15" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#headerBar15)"/>
+
+  <!-- Header -->
+  <text x="40" y="34" class="font-sans eyebrow">CHAPTER 15  •  NETWORK TOPOLOGY &amp; OPPORTUNITY BRIDGES</text>
+  <text x="40" y="61" class="font-sans title">The Weak-Ties Trust Network: Why Bridges Beat Cold Mass-Applying</text>
+  <text x="40" y="81" class="font-sans subtitle">Combining a trusted inner core with cross-disciplinary moderately weak ties unlocks non-redundant opportunities</text>
+
+  <!-- ================================================================ -->
+  <!-- LEFT PANEL: NETWORK TOPOLOGY MAP (x=40..616, y=98..552)          -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow15)">
+    <rect x="40" y="98" width="576" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 40 108 A 10 10 0 0 1 50 98 L 606 98 A 10 10 0 0 1 616 108 L 616 130 L 40 130 Z" fill="#0F1E36"/>
+    <text x="56" y="119" class="font-sans panel-badge">1. HUMAN TRUST TOPOLOGY  •  STRONG CORE + BRIDGING WEAK TIES</text>
+
+    <!-- Outer Weak-Tie Orbital Ring -->
+    <circle cx="328" cy="338" r="168" fill="none" stroke="#0D9488" stroke-width="1.4" stroke-dasharray="6 6" opacity="0.55"/>
+    <!-- Inner Strong-Tie Core Ring -->
+    <circle cx="328" cy="338" r="80" fill="#FEF3C7" fill-opacity="0.48" stroke="#E05A47" stroke-width="1.8" stroke-dasharray="4 4"/>
+
+    <!-- Bridging Weak-Tie Edges (Golden Dashed/Solid Connectors) -->
+    <!-- Center/Inner to Top-Left (Engineering & AI Builders) -->
+    <line x1="274" y1="286" x2="156" y2="206" stroke="#D97706" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <!-- Center/Inner to Top-Right (Design & Product) -->
+    <line x1="382" y1="286" x2="500" y2="206" stroke="#D97706" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <!-- Center/Inner to Bottom-Left (Research & Academia) -->
+    <line x1="274" y1="390" x2="156" y2="466" stroke="#D97706" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <!-- Center/Inner to Bottom-Right (Industry & Community) -->
+    <line x1="382" y1="390" x2="500" y2="466" stroke="#D97706" stroke-width="2.6" stroke-dasharray="6 4"/>
+
+    <!-- Cross-Cluster Weak-Tie Bridges -->
+    <path d="M 192 184 Q 328 150 464 184" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+    <path d="M 192 486 Q 328 518 464 486" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+
+    <!-- Bridge Midpoint Golden Lantern Badges -->
+    <circle cx="218" cy="248" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="438" cy="248" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="218" cy="426" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="438" cy="426" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Strong-Tie Internal Spokes -->
+    <g stroke="#E05A47" stroke-width="2.2">
+      <line x1="328" y1="338" x2="278" y2="294"/>
+      <line x1="328" y1="338" x2="378" y2="294"/>
+      <line x1="328" y1="338" x2="278" y2="382"/>
+      <line x1="328" y1="338" x2="378" y2="382"/>
+    </g>
+
+    <!-- Strong-Tie Inner Nodes -->
+    <circle cx="278" cy="294" r="14" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="378" cy="294" r="14" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="278" cy="382" r="14" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="378" cy="382" r="14" fill="#E05A47" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Center Node ("YOU") -->
+    <circle cx="328" cy="338" r="28" fill="#0F1E36" stroke="#D97706" stroke-width="3.5"/>
+    <text x="328" y="342" text-anchor="middle" class="font-sans node-white">YOU</text>
+
+    <!-- Inner Core Annotation Pill -->
+    <rect x="248" y="424" width="160" height="22" rx="11" fill="#FEE2E2" stroke="#E05A47" stroke-width="1"/>
+    <text x="328" y="439" text-anchor="middle" class="font-sans label-bold" style="fill:#991B1B; font-size:10px;">Strong Ties: Deep Support Core</text>
+
+    <!-- Four Outer Domain Cluster Cards (Moderately Weak Ties) -->
+    <!-- Cluster 1: Top-Left -->
+    <rect x="58" y="150" width="164" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="76" cy="171" r="6" fill="#0D9488"/>
+    <text x="88" y="175" class="font-sans node-title">Engineering &amp; AI</text>
+    <text x="70" y="193" class="font-sans node-sub">Open-source maintainers,</text>
+    <text x="70" y="205" class="font-sans node-sub">hackathon &amp; GitHub peers</text>
+
+    <!-- Cluster 2: Top-Right -->
+    <rect x="434" y="150" width="164" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="452" cy="171" r="6" fill="#0D9488"/>
+    <text x="464" y="175" class="font-sans node-title">Design &amp; Product</text>
+    <text x="446" y="193" class="font-sans node-sub">UX thinkers, PM alumni,</text>
+    <text x="446" y="205" class="font-sans node-sub">cross-functional builders</text>
+
+    <!-- Cluster 3: Bottom-Left -->
+    <rect x="58" y="460" width="164" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="76" cy="481" r="6" fill="#0D9488"/>
+    <text x="88" y="485" class="font-sans node-title">Research &amp; Policy</text>
+    <text x="70" y="503" class="font-sans node-sub">Faculty, seminar guests,</text>
+    <text x="70" y="515" class="font-sans node-sub">domain writers &amp; labs</text>
+
+    <!-- Cluster 4: Bottom-Right -->
+    <rect x="434" y="460" width="164" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="452" cy="481" r="6" fill="#0D9488"/>
+    <text x="464" y="485" class="font-sans node-title">Industry &amp; Founders</text>
+    <text x="446" y="503" class="font-sans node-sub">Hiring leads, meetup peers,</text>
+    <text x="446" y="515" class="font-sans node-sub">alumni two hops away</text>
+
+    <!-- Legend Strip inside Bottom of Left Panel -->
+    <line x1="58" y1="534" x2="598" y2="534" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="72" cy="543" r="4.5" fill="#E05A47"/>
+    <text x="82" y="547" class="font-sans label-sm">Strong Ties (shared circle, emotional safety)</text>
+    <line x1="330" y1="543" x2="352" y2="543" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5 3"/>
+    <text x="358" y="547" class="font-sans label-sm">Weak-Tie Bridges (fresh roles &amp; referrals)</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT TOP PANEL: INVERTED-U MOBILITY CURVE (x=636..1080, y=98..356) -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow15)">
+    <rect x="636" y="98" width="444" height="258" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 636 108 A 10 10 0 0 1 646 98 L 1070 98 A 10 10 0 0 1 1080 108 L 1080 130 L 636 130 Z" fill="#0D9488"/>
+    <text x="652" y="119" class="font-sans panel-badge">2. THE INVERTED-U EVIDENCE  •  MIT / LINKEDIN (SCIENCE, 2022)</text>
+
+    <!-- Chart Axes -->
+    <line x1="686" y1="296" x2="1054" y2="296" stroke="#0F1E36" stroke-width="2"/>
+    <line x1="686" y1="296" x2="686" y2="146" stroke="#0F1E36" stroke-width="2"/>
+    <!-- Subtle Gridlines -->
+    <line x1="686" y1="248" x2="1054" y2="248" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="686" y1="200" x2="1054" y2="200" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Y-axis label -->
+    <text x="662" y="222" transform="rotate(-90 662 222)" text-anchor="middle" class="font-sans label-bold" style="font-size:10px;">JOB MOBILITY GAIN</text>
+
+    <!-- Optimal Highlight Band -->
+    <rect x="768" y="146" width="110" height="150" fill="#FEF3C7" opacity="0.62"/>
+
+    <!-- Inverted-U Area & Curve -->
+    <path d="M 692 288 C 728 282, 762 174, 822 174 C 884 174, 944 246, 1044 264 L 1044 296 L 692 296 Z" fill="url(#curveArea)"/>
+    <path d="M 692 288 C 728 282, 762 174, 822 174 C 884 174, 944 246, 1044 264" fill="none" stroke="#D97706" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Peak Marker -->
+    <circle cx="822" cy="174" r="6.5" fill="#0F1E36" stroke="#D97706" stroke-width="3"/>
+
+    <!-- Peak Callout Box (Clean clearance above descending curve) -->
+    <rect x="866" y="139" width="200" height="50" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <text x="877" y="155" class="font-sans callout-txt">PEAK: MODERATELY WEAK TIES</text>
+    <text x="877" y="169" class="font-sans node-sub">~10 mutual ties; strongest causal lift</text>
+    <text x="877" y="182" class="font-sans node-sub">in digital, software &amp; AI industries</text>
+    <line x1="866" y1="164" x2="830" y2="173" stroke="#D97706" stroke-width="1.5"/>
+
+    <!-- X-Axis Labels -->
+    <text x="708" y="312" text-anchor="middle" class="font-sans label-sm">Cold Strangers</text>
+    <text x="708" y="325" text-anchor="middle" class="font-sans node-sub">(0 context)</text>
+
+    <text x="822" y="312" text-anchor="middle" class="font-sans label-bold" style="fill:#B45309;">Moderately Weak</text>
+    <text x="822" y="325" text-anchor="middle" class="font-sans node-sub">(Sweet spot)</text>
+
+    <text x="1022" y="312" text-anchor="middle" class="font-sans label-sm">Very Strong Ties</text>
+    <text x="1022" y="325" text-anchor="middle" class="font-sans node-sub">(Redundant info)</text>
+
+    <text x="870" y="344" text-anchor="middle" class="font-sans label-bold" style="font-size:10px; letter-spacing:0.8px;">TIE STRENGTH &amp; SHARED NETWORK OVERLAP</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT BOTTOM PANEL: CONTRIBUTION-FIRST OUTREACH (x=636..1080)    -->
+  <!-- ================================================================ -->
+  <g filter="url(#cardShadow15)">
+    <rect x="636" y="372" width="444" height="180" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <path d="M 636 382 A 10 10 0 0 1 646 372 L 1070 372 A 10 10 0 0 1 1080 382 L 1080 404 L 636 404 Z" fill="#D97706"/>
+    <text x="652" y="393" class="font-sans panel-badge">3. CONTRIBUTION-FIRST OUTREACH  •  HOW TO ACTIVATE BRIDGES</text>
+
+    <!-- Step 1 -->
+    <circle cx="664" cy="430" r="12" fill="#0F1E36"/>
+    <text x="664" y="434" text-anchor="middle" class="font-sans step-num">1</text>
+    <text x="686" y="427" class="font-sans step-head">Study Real Work First</text>
+    <text x="686" y="442" class="font-sans step-body">Read their article, repo, or product closely—never send generic AI templates.</text>
+
+    <!-- Step 2 -->
+    <circle cx="664" cy="476" r="12" fill="#0D9488"/>
+    <text x="664" y="480" text-anchor="middle" class="font-sans step-num">2</text>
+    <text x="686" y="473" class="font-sans step-head">Lead With Useful Value</text>
+    <text x="686" y="488" class="font-sans step-body">Share a sharp insight, bug fix, resource, or teardown before asking anything.</text>
+
+    <!-- Step 3 -->
+    <circle cx="664" cy="522" r="12" fill="#E05A47"/>
+    <text x="664" y="526" text-anchor="middle" class="font-sans step-num">3</text>
+    <text x="686" y="519" class="font-sans step-head">Close the Loop &amp; Compound Trust</text>
+    <text x="686" y="534" class="font-sans step-body">Report back on how their work helped you; turn 1 exchange into a lasting bridge.</text>
+  </g>
+
+  <!-- Footer Evidence Bar -->
+  <rect x="40" y="568" width="1040" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="590" text-anchor="middle" class="font-sans footer-txt">Evidence Anchor: Granovetter (1973) + Rajkumar et al., MIT/LinkedIn/Harvard/Stanford (Science 2022, 20M+ users)  •  Flywheel Stage 5: Connect</text>
+</svg>

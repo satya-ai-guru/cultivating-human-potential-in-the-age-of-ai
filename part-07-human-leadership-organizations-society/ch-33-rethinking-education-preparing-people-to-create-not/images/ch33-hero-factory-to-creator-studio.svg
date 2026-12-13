@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#EFE9DC"/>
+    </linearGradient>
+    <linearGradient id="skyWash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.55"/>
+      <stop offset="48%" stop-color="#FAF8F5" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#CCFBF1" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tealBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="navyWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="bridgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="45%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F1E36" stroke-width="0.5" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <!-- Base archival cream paper -->
+  <rect width="1280" height="720" fill="url(#bgCream)"/>
+  <rect width="1280" height="720" fill="url(#subtleGrid)"/>
+  <rect x="40" y="36" width="1200" height="648" fill="url(#skyWash)" rx="6"/>
+
+  <!-- Subtle architectural frame -->
+  <rect x="40" y="36" width="1200" height="648" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-opacity="0.16" rx="6"/>
+
+  <!-- Warm sun disc & radiant arcs on the Creator Studio side (upper right) -->
+  <circle cx="1056" cy="158" r="110" fill="url(#amberGlow)"/>
+  <circle cx="1056" cy="158" r="50" fill="#D97706" fill-opacity="0.92"/>
+  <circle cx="1056" cy="158" r="70" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 7" stroke-opacity="0.55"/>
+  <circle cx="1056" cy="158" r="94" fill="none" stroke="#0D9488" stroke-width="1.2" stroke-dasharray="3 9" stroke-opacity="0.45"/>
+
+  <!-- Ground horizon terrace -->
+  <rect x="40" y="556" width="1200" height="128" fill="#0F1E36"/>
+  <rect x="40" y="544" width="1200" height="14" fill="#1E3A5F"/>
+  <!-- Subtle floor grid lines in perspective -->
+  <line x1="40" y1="590" x2="1240" y2="590" stroke="#FAF8F5" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="40" y1="628" x2="1240" y2="628" stroke="#FAF8F5" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="40" y1="664" x2="1240" y2="664" stroke="#FAF8F5" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- ================= LEFT HALF: INDUSTRIAL MEMORIZATION HALL ================= -->
+  <!-- Rigid factory roof sawtooth silhouette -->
+  <path d="M 76 232 L 76 168 L 176 232 L 176 168 L 276 232 L 276 168 L 376 232 L 456 232 L 456 544 L 76 544 Z" fill="#E6E9EE" stroke="#475569" stroke-width="2"/>
+  <!-- Clerestory narrow slate windows -->
+  <rect x="104" y="258" width="52" height="72" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="180" y="258" width="52" height="72" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="256" y="258" width="52" height="72" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="332" y="258" width="52" height="72" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <!-- Window mullions -->
+  <line x1="130" y1="258" x2="130" y2="330" stroke="#475569" stroke-width="1"/>
+  <line x1="206" y1="258" x2="206" y2="330" stroke="#475569" stroke-width="1"/>
+  <line x1="282" y1="258" x2="282" y2="330" stroke="#475569" stroke-width="1"/>
+  <line x1="358" y1="258" x2="358" y2="330" stroke="#475569" stroke-width="1"/>
+
+  <!-- Rigid dark blackboard & metronomic clock -->
+  <rect x="104" y="352" width="124" height="74" fill="#0F1E36" rx="2"/>
+  <line x1="120" y1="374" x2="210" y2="374" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="14 6"/>
+  <line x1="120" y1="392" x2="196" y2="392" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <line x1="120" y1="410" x2="206" y2="410" stroke="#E05A47" stroke-width="2.5" stroke-dasharray="8 8"/>
+
+  <!-- Overhead rigid conveyor rail with muted coral warning pulses -->
+  <line x1="88" y1="244" x2="444" y2="244" stroke="#475569" stroke-width="3"/>
+  <circle cx="136" cy="244" r="5" fill="#E05A47"/>
+  <circle cx="212" cy="244" r="5" fill="#E05A47"/>
+  <circle cx="288" cy="244" r="5" fill="#E05A47"/>
+  <circle cx="364" cy="244" r="5" fill="#E05A47"/>
+
+  <!-- Uniform rows of identical factory desks and seated silhouettes facing forward -->
+  <!-- Row 1 (back) -->
+  <g fill="#475569">
+    <rect x="108" y="454" width="58" height="10" rx="2"/>
+    <rect x="116" y="464" width="6" height="32"/>
+    <rect x="152" y="464" width="6" height="32"/>
+    <circle cx="136" cy="434" r="10" fill="#334155"/>
+    <path d="M 122 454 C 122 444 150 444 150 454 Z" fill="#334155"/>
+
+    <rect x="190" y="454" width="58" height="10" rx="2"/>
+    <rect x="198" y="464" width="6" height="32"/>
+    <rect x="234" y="464" width="6" height="32"/>
+    <circle cx="218" cy="434" r="10" fill="#334155"/>
+    <path d="M 204 454 C 204 444 232 444 232 454 Z" fill="#334155"/>
+
+    <rect x="272" y="454" width="58" height="10" rx="2"/>
+    <rect x="280" y="464" width="6" height="32"/>
+    <rect x="316" y="464" width="6" height="32"/>
+    <circle cx="300" cy="434" r="10" fill="#334155"/>
+    <path d="M 286 454 C 286 444 314 444 314 454 Z" fill="#334155"/>
+
+    <rect x="354" y="454" width="58" height="10" rx="2"/>
+    <rect x="362" y="464" width="6" height="32"/>
+    <rect x="398" y="464" width="6" height="32"/>
+    <circle cx="382" cy="434" r="10" fill="#334155"/>
+    <path d="M 368 454 C 368 444 396 444 396 454 Z" fill="#334155"/>
+  </g>
+  <!-- Row 2 (front) -->
+  <g fill="#0F1E36">
+    <rect x="96" y="504" width="64" height="11" rx="2"/>
+    <rect x="104" y="515" width="7" height="29"/>
+    <rect x="145" y="515" width="7" height="29"/>
+    <circle cx="128" cy="482" r="11"/>
+    <path d="M 112 504 C 112 492 144 492 144 504 Z"/>
+
+    <rect x="182" y="504" width="64" height="11" rx="2"/>
+    <rect x="190" y="515" width="7" height="29"/>
+    <rect x="231" y="515" width="7" height="29"/>
+    <circle cx="214" cy="482" r="11"/>
+    <path d="M 198 504 C 198 492 230 492 230 504 Z"/>
+
+    <rect x="268" y="504" width="64" height="11" rx="2"/>
+    <rect x="276" y="515" width="7" height="29"/>
+    <rect x="317" y="515" width="7" height="29"/>
+    <circle cx="300" cy="482" r="11"/>
+    <path d="M 284 504 C 284 492 316 492 316 504 Z"/>
+
+    <rect x="354" y="504" width="64" height="11" rx="2"/>
+    <rect x="362" y="515" width="7" height="29"/>
+    <rect x="403" y="515" width="7" height="29"/>
+    <circle cx="386" cy="482" r="11"/>
+    <path d="M 370 504 C 370 492 402 492 402 504 Z"/>
+  </g>
+  <!-- Identical muted coral boxes on desks symbolizing passive copying -->
+  <rect x="116" y="497" width="24" height="7" fill="#E05A47" rx="1"/>
+  <rect x="202" y="497" width="24" height="7" fill="#E05A47" rx="1"/>
+  <rect x="288" y="497" width="24" height="7" fill="#E05A47" rx="1"/>
+  <rect x="374" y="497" width="24" height="7" fill="#E05A47" rx="1"/>
+
+  <!-- ================= CENTER: TRANSFORMATION BRIDGE & ASCENDING PATH ================= -->
+  <!-- Arched doorway breaking out of the factory wall -->
+  <path d="M 432 544 L 432 414 A 42 42 0 0 1 516 414 L 516 544 Z" fill="#FAF8F5" stroke="#0D9488" stroke-width="3"/>
+  <!-- Flowing bridge ribbons connecting memorization hall to creator studio -->
+  <path d="M 456 520 C 515 470, 560 440, 646 436" fill="none" stroke="url(#bridgeGrad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 456 494 C 520 432, 568 386, 654 374" fill="none" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <path d="M 470 452 C 538 380, 610 318, 720 278" fill="none" stroke="#D97706" stroke-width="2.5" stroke-dasharray="4 7" stroke-linecap="round"/>
+
+  <!-- Walking learner crossing threshold with glowing open notebook / blueprint -->
+  <g transform="translate(534, 434)">
+    <circle cx="0" cy="-28" r="13" fill="#0F1E36"/>
+    <path d="M -16 14 C -16 -12, 16 -12, 16 14 L 12 46 L -12 46 Z" fill="#0D9488"/>
+    <path d="M -8 46 L -18 106 L -6 106 L 2 56 L 14 106 L 26 106 L 12 46 Z" fill="#0F1E36"/>
+    <!-- Raised arm holding glowing amber prism/notebook -->
+    <path d="M 10 0 L 34 -18" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="36,-32 54,-22 46,-6 28,-16" fill="#D97706"/>
+    <circle cx="44" cy="-28" r="18" fill="#D97706" fill-opacity="0.18"/>
+  </g>
+
+  <!-- ================= RIGHT HALF: SUNLIT CREATOR STUDIO & MAKERSPACE ================= -->
+  <!-- Vaulted architectural pavilion with soaring curved roof -->
+  <path d="M 636 544 L 636 282 C 636 168, 790 120, 926 120 C 1064 120, 1196 172, 1196 282 L 1196 544 Z" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+  <!-- Interior light wash -->
+  <path d="M 648 544 L 648 286 C 648 182, 794 134, 926 134 C 1058 134, 1184 184, 1184 286 L 1184 544 Z" fill="url(#tealBeam)"/>
+
+  <!-- Three grand architectural arches inside the studio -->
+  <path d="M 674 544 L 674 300 A 68 68 0 0 1 810 300 L 810 544" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-opacity="0.65"/>
+  <path d="M 848 544 L 848 266 A 78 78 0 0 1 1004 266 L 1004 544" fill="none" stroke="#0F1E36" stroke-width="2.2" stroke-opacity="0.45"/>
+  <path d="M 1042 544 L 1042 300 A 68 68 0 0 1 1178 300 L 1178 544" fill="none" stroke="#D97706" stroke-width="2.2" stroke-opacity="0.65"/>
+
+  <!-- Mezzanine library shelves & hanging warm amber lanterns -->
+  <rect x="668" y="346" width="148" height="10" fill="#0F1E36"/>
+  <!-- Colorful minimal book spines on shelf -->
+  <rect x="678" y="314" width="12" height="32" fill="#0D9488"/>
+  <rect x="694" y="318" width="10" height="28" fill="#D97706"/>
+  <rect x="708" y="310" width="14" height="36" fill="#0F1E36"/>
+  <rect x="726" y="320" width="11" height="26" fill="#E05A47"/>
+  <rect x="742" y="312" width="13" height="34" fill="#0D9488"/>
+  <rect x="760" y="316" width="12" height="30" fill="#475569"/>
+  <rect x="776" y="308" width="14" height="38" fill="#D97706"/>
+
+  <!-- Hanging studio pendant lamps -->
+  <line x1="742" y1="166" x2="742" y2="238" stroke="#0F1E36" stroke-width="1.8"/>
+  <path d="M 724 238 L 760 238 L 752 252 L 732 252 Z" fill="#D97706"/>
+  <circle cx="742" cy="256" r="14" fill="#D97706" fill-opacity="0.24"/>
+
+  <line x1="926" y1="134" x2="926" y2="208" stroke="#0F1E36" stroke-width="1.8"/>
+  <path d="M 906 208 L 946 208 L 938 224 L 914 224 Z" fill="#0D9488"/>
+  <circle cx="926" cy="230" r="18" fill="#0D9488" fill-opacity="0.22"/>
+
+  <line x1="1110" y1="166" x2="1110" y2="238" stroke="#0F1E36" stroke-width="1.8"/>
+  <path d="M 1092 238 L 1128 238 L 1120 252 L 1100 252 Z" fill="#D97706"/>
+  <circle cx="1110" cy="256" r="14" fill="#D97706" fill-opacity="0.24"/>
+
+  <!-- Floating Socratic geometric constellation above workbench (AI as co-creation partner) -->
+  <g transform="translate(926, 304)">
+    <polygon points="0,-46 42,-12 26,38 -26,38 -42,-12" fill="none" stroke="#0D9488" stroke-width="2"/>
+    <polygon points="0,-28 26,-6 16,24 -16,24 -26,-6" fill="#0D9488" fill-opacity="0.14" stroke="#D97706" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="10" fill="#D97706"/>
+    <circle cx="0" cy="-46" r="5" fill="#0F1E36"/>
+    <circle cx="42" cy="-12" r="5" fill="#0D9488"/>
+    <circle cx="26" cy="38" r="5" fill="#E05A47"/>
+    <circle cx="-26" cy="38" r="5" fill="#0D9488"/>
+    <circle cx="-42" cy="-12" r="5" fill="#D97706"/>
+    <line x1="0" y1="0" x2="0" y2="-46" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="0" y1="0" x2="42" y2="-12" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="0" y1="0" x2="26" y2="38" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="0" y1="0" x2="-26" y2="38" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="0" y1="0" x2="-42" y2="-12" stroke="#0F1E36" stroke-width="1" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- Central collaborative studio workbench -->
+  <rect x="786" y="458" width="280" height="16" fill="#0F1E36" rx="3"/>
+  <rect x="804" y="474" width="12" height="70" fill="#0F1E36"/>
+  <rect x="1036" y="474" width="12" height="70" fill="#0F1E36"/>
+  <rect x="816" y="514" width="220" height="7" fill="#475569"/>
+
+  <!-- Architectural prototype model & blueprint on workbench -->
+  <polygon points="878,458 926,416 974,458" fill="#0D9488" fill-opacity="0.88"/>
+  <polygon points="902,458 926,432 950,458" fill="#FAF8F5" fill-opacity="0.75"/>
+  <rect x="822" y="446" width="44" height="12" fill="#D97706" rx="2"/>
+  <circle cx="1008" cy="442" r="14" fill="none" stroke="#E05A47" stroke-width="3"/>
+  <circle cx="1008" cy="442" r="5" fill="#E05A47"/>
+
+  <!-- Intergenerational team around workbench -->
+  <!-- Left: Young student builder pointing toward prototype -->
+  <g transform="translate(744, 434)">
+    <circle cx="0" cy="-22" r="14" fill="#0F1E36"/>
+    <path d="M -18 20 C -18 -8, 18 -8, 18 20 L 14 62 L -14 62 Z" fill="#E05A47"/>
+    <rect x="-12" y="62" width="10" height="48" fill="#0F1E36"/>
+    <rect x="2" y="62" width="10" height="48" fill="#0F1E36"/>
+    <path d="M 14 4 L 54 14" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right: Elder / Mentor figure with warm amber shawl conversing & guiding -->
+  <g transform="translate(1108, 428)">
+    <circle cx="0" cy="-24" r="15" fill="#475569"/>
+    <path d="M -20 22 C -20 -8, 20 -8, 20 22 L 16 68 L -16 68 Z" fill="#D97706"/>
+    <rect x="-12" y="68" width="10" height="48" fill="#0F1E36"/>
+    <rect x="2" y="68" width="10" height="48" fill="#0F1E36"/>
+    <path d="M -16 8 L -52 18" stroke="#0F1E36" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Background studio peer working on vertical geometric prototype board -->
+  <g transform="translate(1124, 338)">
+    <rect x="-32" y="-36" width="64" height="84" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2" rx="3"/>
+    <rect x="-20" y="-24" width="24" height="20" fill="#0D9488"/>
+    <rect x="8" y="-24" width="14" height="20" fill="#D97706"/>
+    <rect x="-20" y="4" width="42" height="12" fill="#E05A47"/>
+    <circle cx="-12" cy="30" r="7" fill="#0F1E36"/>
+    <circle cx="10" cy="30" r="7" fill="#0D9488"/>
+  </g>
+
+  <!-- Bottom dark navy foundation accent bars (visual cadence, zero text) -->
+  <rect x="76" y="598" width="380" height="6" fill="#475569" rx="3"/>
+  <rect x="476" y="598" width="140" height="6" fill="#0D9488" rx="3"/>
+  <rect x="636" y="598" width="560" height="6" fill="#D97706" rx="3"/>
+  <circle cx="476" cy="601" r="7" fill="#FAF8F5" stroke="#0D9488" stroke-width="3"/>
+  <circle cx="636" cy="601" r="7" fill="#FAF8F5" stroke="#D97706" stroke-width="3"/>
+</svg>

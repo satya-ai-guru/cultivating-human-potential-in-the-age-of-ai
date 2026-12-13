@@ -1,0 +1,29 @@
+{
+  "letter": "D",
+  "slug": "appendix-d-critical-thinking-and-decision-making-framework",
+  "title": "Critical Thinking and Decision-Making Framework",
+  "status": "complete",
+  "wordCount": 1379,
+  "estimatedMinutes": 30,
+  "linkedChapters": [7, 10, 17, 19],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L4 Human Judgment"
+  ],
+  "flywheelStages": [
+    "2. Think Critically",
+    "3. Build"
+  ],
+  "interactiveToolType": "verification-gates-and-systems-workbench",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

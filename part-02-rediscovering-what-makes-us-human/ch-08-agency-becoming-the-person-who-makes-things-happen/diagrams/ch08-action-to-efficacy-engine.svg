@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgCream2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="hubGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="aiStrip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="softShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.10"/>
+    </filter>
+    <marker id="cwAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="cwTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgCream2)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="54" y="56" font-size="12" font-weight="700" letter-spacing="2.4" fill="#D97706">CHAPTER 8 · BANDURA SELF-EFFICACY ENGINE</text>
+  <text x="54" y="87" font-size="26" font-weight="800" fill="#0F1E36">The Action-First Self-Efficacy Flywheel</text>
+  <text x="54" y="110" font-size="13.5" fill="#475569">Why confidence is earned downstream of small shipped experiments—never upstream from passive waiting</text>
+
+  <!-- Subtle Orbit Ring Behind Flywheel -->
+  <circle cx="390" cy="362" r="186" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="6 8" opacity="0.32"/>
+
+  <!-- Clockwise Curved Connecting Arrows Between the 6 Flywheel Nodes -->
+  <!-- 1 -> 2 (Top to Upper-Right) -->
+  <path d="M 484 188 Q 556 196 588 232" fill="none" stroke="#0D9488" stroke-width="3" marker-end="url(#cwTeal)"/>
+  <!-- 2 -> 3 (Upper-Right to Lower-Right) -->
+  <path d="M 612 310 Q 626 362 612 408" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#cwAmber)"/>
+  <!-- 3 -> 4 (Lower-Right to Bottom) -->
+  <path d="M 584 488 Q 548 528 486 538" fill="none" stroke="#0D9488" stroke-width="3" marker-end="url(#cwTeal)"/>
+  <!-- 4 -> 5 (Bottom to Lower-Left) -->
+  <path d="M 294 538 Q 230 526 196 490" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#cwAmber)"/>
+  <!-- 5 -> 6 (Lower-Left to Upper-Left) -->
+  <path d="M 168 412 Q 154 362 168 314" fill="none" stroke="#0D9488" stroke-width="3" marker-end="url(#cwTeal)"/>
+  <!-- 6 -> 1 (Upper-Left to Top) -->
+  <path d="M 196 236 Q 232 196 292 188" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#cwAmber)"/>
+
+  <!-- Central Hub -->
+  <g filter="url(#softShadow)">
+    <circle cx="390" cy="362" r="78" fill="url(#hubGrad)" stroke="#D97706" stroke-width="3"/>
+    <circle cx="390" cy="362" r="69" fill="none" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="390" y="335" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.6" fill="#FBBF24">CORE ENGINE</text>
+    <text x="390" y="357" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Confidence Is</text>
+    <text x="390" y="376" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FFFFFF">Downstream</text>
+    <text x="390" y="395" text-anchor="middle" font-size="15.5" font-weight="800" fill="#FBBF24">of Action</text>
+  </g>
+
+  <!-- NODE 1: Spot Friction (Top, cx=390, cy=182) -->
+  <g filter="url(#softShadow)">
+    <rect x="300" y="148" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="300" y="148" width="180" height="6" rx="3" fill="#E05A47"/>
+    <text x="390" y="172" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#E05A47">STEP 1</text>
+    <text x="390" y="190" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">Spot Friction</text>
+    <text x="390" y="207" text-anchor="middle" font-size="11.5" fill="#475569">Notice a real bottleneck</text>
+  </g>
+
+  <!-- NODE 2: 48-Hour Small Ship (Upper-Right, cx=595, cy=272) -->
+  <g filter="url(#softShadow)">
+    <rect x="505" y="238" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="505" y="238" width="180" height="6" rx="3" fill="#0D9488"/>
+    <text x="595" y="262" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#0D9488">STEP 2 · AI BOOSTED</text>
+    <text x="595" y="280" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">48-Hour Small Ship</text>
+    <text x="595" y="297" text-anchor="middle" font-size="11.5" fill="#475569">Build a tiny working artifact</text>
+  </g>
+
+  <!-- NODE 3: Real-World Feedback (Lower-Right, cx=595, cy=450) -->
+  <g filter="url(#softShadow)">
+    <rect x="505" y="416" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="505" y="416" width="180" height="6" rx="3" fill="#D97706"/>
+    <text x="595" y="440" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#D97706">STEP 3</text>
+    <text x="595" y="458" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">Real-World Feedback</text>
+    <text x="595" y="475" text-anchor="middle" font-size="11.5" fill="#475569">Test with users, not doubt</text>
+  </g>
+
+  <!-- NODE 4: Mastery Evidence (Bottom, cx=390, cy=540) -->
+  <g filter="url(#softShadow)">
+    <rect x="300" y="506" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <rect x="300" y="506" width="180" height="6" rx="3" fill="#D97706"/>
+    <text x="390" y="530" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#D97706">STEP 4 · BANDURA #1</text>
+    <text x="390" y="548" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">Mastery Evidence</text>
+    <text x="390" y="565" text-anchor="middle" font-size="11.5" fill="#475569">Proof: "I figure things out"</text>
+  </g>
+
+  <!-- NODE 5: Expanded Agency (Lower-Left, cx=185, cy=450) -->
+  <g filter="url(#softShadow)">
+    <rect x="95" y="416" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="95" y="416" width="180" height="6" rx="3" fill="#0D9488"/>
+    <text x="185" y="440" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#0D9488">STEP 5</text>
+    <text x="185" y="458" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">Expanded Agency</text>
+    <text x="185" y="475" text-anchor="middle" font-size="11.5" fill="#475569">Internal locus strengthens</text>
+  </g>
+
+  <!-- NODE 6: Bigger Arena (Upper-Left, cx=185, cy=272) -->
+  <g filter="url(#softShadow)">
+    <rect x="95" y="238" width="180" height="68" rx="12" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="95" y="238" width="180" height="6" rx="3" fill="#0F1E36"/>
+    <text x="185" y="262" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#0F1E36">STEP 6</text>
+    <text x="185" y="280" text-anchor="middle" font-size="14" font-weight="800" fill="#0F1E36">Bigger Arena</text>
+    <text x="185" y="297" text-anchor="middle" font-size="11.5" fill="#475569">Higher-stakes problems</text>
+  </g>
+
+  <!-- RIGHT SIDEBAR: Bandura's 4 Efficacy Sources + AI Acceleration Note -->
+  <g filter="url(#softShadow)">
+    <rect x="726" y="148" width="340" height="426" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.18" stroke-width="1.5"/>
+    <rect x="726" y="148" width="340" height="46" rx="14" fill="#0F1E36"/>
+    <rect x="726" y="178" width="340" height="16" fill="#0F1E36"/>
+    <text x="748" y="176" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FBBF24">BANDURA'S 4 SOURCES OF EFFICACY</text>
+
+    <!-- Source 1 -->
+    <rect x="744" y="208" width="304" height="66" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="758" y="229" font-size="12.5" font-weight="800" fill="#0F1E36">1. Mastery Experiences (Strongest)</text>
+    <text x="758" y="247" font-size="11.5" fill="#475569">Direct proof earned by finishing a small,</text>
+    <text x="758" y="263" font-size="11.5" fill="#475569">challenging project in the real world.</text>
+
+    <!-- Source 2 -->
+    <rect x="744" y="284" width="304" height="58" rx="10" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="758" y="305" font-size="12.5" font-weight="700" fill="#0F1E36">2. Vicarious Modeling</text>
+    <text x="758" y="323" font-size="11.5" fill="#475569">Surrounding yourself with peers who ship</text>
+    <text x="758" y="337" font-size="11.5" fill="#475569">raises your baseline of what feels possible.</text>
+
+    <!-- Source 3 -->
+    <rect x="744" y="352" width="304" height="58" rx="10" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="758" y="373" font-size="12.5" font-weight="700" fill="#0F1E36">3. Social Persuasion</text>
+    <text x="758" y="391" font-size="11.5" fill="#475569">Credible mentors and honest communities</text>
+    <text x="758" y="405" font-size="11.5" fill="#475569">who hold high standards for your craft.</text>
+
+    <!-- Source 4 -->
+    <rect x="744" y="420" width="304" height="58" rx="10" fill="#FAF8F5" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="758" y="441" font-size="12.5" font-weight="700" fill="#0F1E36">4. Emotional Regulation</text>
+    <text x="758" y="459" font-size="11.5" fill="#475569">Reading butterflies as energy to start</text>
+    <text x="758" y="473" font-size="11.5" fill="#475569">rather than as proof that you should stop.</text>
+
+    <!-- AI Multiplier Callout -->
+    <rect x="744" y="492" width="304" height="68" rx="10" fill="url(#aiStrip)"/>
+    <text x="758" y="514" font-size="11.5" font-weight="800" letter-spacing="1" fill="#FEF3C7">AI ACCELERATION MULTIPLIER</text>
+    <text x="758" y="533" font-size="11.5" fill="#FFFFFF">AI collapses Step 2 from months to hours—</text>
+    <text x="758" y="549" font-size="11.5" fill="#FFFFFF">spinning the mastery loop 10x faster.</text>
+  </g>
+</svg>

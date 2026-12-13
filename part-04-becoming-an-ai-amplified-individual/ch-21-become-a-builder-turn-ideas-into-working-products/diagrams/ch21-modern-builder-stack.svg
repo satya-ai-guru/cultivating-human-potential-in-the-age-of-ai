@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="The Accessible Modern Builder Stack flowing from Problem and Spec through Frontend UI, APIs and AI Logic, Database and Auth, GitHub Version Control, and Cloud Deployment, underpinned by a non-negotiable Automated Testing and Security Verification Layer">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #0D9488; }
+      .title { font-size: 20.5px; font-weight: 800; fill: #0F1E36; }
+      .subtitle { font-size: 12px; font-weight: 400; fill: #475569; }
+      .step-tag { font-size: 9px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .card-title { font-size: 12.5px; font-weight: 800; fill: #0F1E36; }
+      .card-title-lt { font-size: 12.5px; font-weight: 800; fill: #FFFFFF; }
+      .card-sub { font-size: 9.8px; font-weight: 700; fill: #0D9488; }
+      .card-sub-gold { font-size: 9.8px; font-weight: 700; fill: #FBBF24; }
+      .bullet { font-size: 9.8px; font-weight: 500; fill: #334155; }
+      .bullet-lt { font-size: 9.8px; font-weight: 500; fill: #E2E8F0; }
+      .tool-chip { font-size: 8.8px; font-weight: 700; fill: #0F1E36; }
+      .tool-chip-lt { font-size: 8.8px; font-weight: 700; fill: #FEF3C7; }
+      .sec-head { font-size: 11px; font-weight: 800; letter-spacing: 0.9px; fill: #FFFFFF; }
+      .sec-title { font-size: 10.8px; font-weight: 800; fill: #0F1E36; }
+      .sec-body { font-size: 9.4px; font-weight: 500; fill: #334155; }
+      .footer-txt { font-size: 10.2px; font-weight: 600; fill: #FAF8F5; }
+    </style>
+
+    <linearGradient id="topBar21a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <linearGradient id="navyCard21" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#193257"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+
+    <filter id="cardShadow21" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E05A47"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1120" height="620" rx="12" fill="#FAF8F5"/>
+  <rect x="0" y="0" width="1120" height="6" rx="3" fill="url(#topBar21a)"/>
+
+  <!-- Header -->
+  <text x="28" y="31" class="sans eyebrow">CHAPTER 21  •  THE ACCESSIBLE MODERN BUILDER STACK</text>
+  <text x="28" y="55" class="sans title">From Human Problem to Live Product: The Six-Layer Stack &amp; Verification Shield</text>
+  <text x="28" y="74" class="sans subtitle">Every modern builder combines accessible software layers with GitHub version control and an automated testing + security verification foundation</text>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 1: PROBLEM & SPEC (x=28..188, y=98..360)                     -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="28" y="98" width="160" height="262" rx="10" fill="url(#navyCard21)" stroke="#D97706" stroke-width="2"/>
+    <rect x="40" y="110" width="136" height="20" rx="10" fill="#D97706"/>
+    <text x="108" y="123" text-anchor="middle" class="sans step-tag">1. PROBLEM &amp; SPEC</text>
+
+    <text x="40" y="152" class="sans card-title-lt">Human Discovery</text>
+    <text x="40" y="168" class="sans card-sub-gold">Capability Stack L3–L4</text>
+    <line x1="40" y1="178" x2="176" y2="178" stroke="#334155" stroke-width="1"/>
+
+    <text x="40" y="197" class="sans bullet-lt">• Spot painful real</text>
+    <text x="48" y="211" class="sans bullet-lt">human workflow</text>
+    <text x="40" y="231" class="sans bullet-lt">• Cut scope to ONE</text>
+    <text x="48" y="245" class="sans bullet-lt">core MVP feature</text>
+    <text x="40" y="265" class="sans bullet-lt">• Write 1-page spec</text>
+    <text x="48" y="279" class="sans bullet-lt">&amp; success checks</text>
+
+    <rect x="40" y="302" width="136" height="44" rx="6" fill="#0B1628" stroke="#D97706" stroke-width="1"/>
+    <text x="108" y="320" text-anchor="middle" class="sans tool-chip-lt">OUTPUT ARTIFACT</text>
+    <text x="108" y="335" text-anchor="middle" class="sans bullet-lt">spec.md + wireframe</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="188" y1="229" x2="205" y2="229" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 2: FRONTEND UI (x=209..369, y=98..360)                       -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="209" y="98" width="160" height="262" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <path d="M 209 108 A 10 10 0 0 1 219 98 L 359 98 A 10 10 0 0 1 369 108 L 369 128 L 209 128 Z" fill="#0D9488"/>
+    <text x="289" y="117" text-anchor="middle" class="sans step-tag">2. FRONTEND UI</text>
+
+    <text x="221" y="150" class="sans card-title">What Users See</text>
+    <text x="221" y="166" class="sans card-sub">No-Code / Low-Code / Code</text>
+    <line x1="221" y1="176" x2="357" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="221" y="195" class="sans bullet">• Clean forms, views,</text>
+    <text x="229" y="209" class="sans bullet">&amp; mobile layouts</text>
+    <text x="221" y="229" class="sans bullet">• AI-assisted scaffold</text>
+    <text x="229" y="243" class="sans bullet">or visual builder</text>
+    <text x="221" y="263" class="sans bullet">• Clear error &amp; empty</text>
+    <text x="229" y="277" class="sans bullet">user states</text>
+
+    <rect x="221" y="302" width="136" height="44" rx="6" fill="#E6F4F2" stroke="#0D9488" stroke-width="1"/>
+    <text x="289" y="320" text-anchor="middle" class="sans tool-chip">COMMON TOOLS</text>
+    <text x="289" y="335" text-anchor="middle" class="sans bullet">React · TS · Webflow</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="369" y1="229" x2="386" y2="229" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 3: APIs & AI LOGIC (x=390..550, y=98..360)                   -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="390" y="98" width="160" height="262" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <path d="M 390 108 A 10 10 0 0 1 400 98 L 540 98 A 10 10 0 0 1 550 108 L 550 128 L 390 128 Z" fill="#0D9488"/>
+    <text x="470" y="117" text-anchor="middle" class="sans step-tag">3. APIs &amp; AI LOGIC</text>
+
+    <text x="402" y="150" class="sans card-title">The Waiter &amp; Brain</text>
+    <text x="402" y="166" class="sans card-sub">Contracts &amp; Integrations</text>
+    <line x1="402" y1="176" x2="538" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="402" y="195" class="sans bullet">• REST / JSON routes</text>
+    <text x="410" y="209" class="sans bullet">between UI &amp; data</text>
+    <text x="402" y="229" class="sans bullet">• Connect LLMs, email,</text>
+    <text x="410" y="243" class="sans bullet">maps, or payments</text>
+    <text x="402" y="263" class="sans bullet">• Server-side keys &amp;</text>
+    <text x="410" y="277" class="sans bullet">rate/input limits</text>
+
+    <rect x="402" y="302" width="136" height="44" rx="6" fill="#E6F4F2" stroke="#0D9488" stroke-width="1"/>
+    <text x="470" y="320" text-anchor="middle" class="sans tool-chip">COMMON TOOLS</text>
+    <text x="470" y="335" text-anchor="middle" class="sans bullet">FastAPI · Node · Stripe</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="550" y1="229" x2="567" y2="229" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 4: DATABASE & AUTH (x=571..731, y=98..360)                   -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="571" y="98" width="160" height="262" rx="10" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2"/>
+    <path d="M 571 108 A 10 10 0 0 1 581 98 L 721 98 A 10 10 0 0 1 731 108 L 731 128 L 571 128 Z" fill="#1E3A5F"/>
+    <text x="651" y="117" text-anchor="middle" class="sans step-tag">4. DATABASE &amp; AUTH</text>
+
+    <text x="583" y="150" class="sans card-title">Memory &amp; Identity</text>
+    <text x="583" y="166" class="sans card-sub">Structured Persistence</text>
+    <line x1="583" y1="176" x2="719" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="583" y="195" class="sans bullet">• Tables &amp; schemas</text>
+    <text x="591" y="209" class="sans bullet">that survive refresh</text>
+    <text x="583" y="229" class="sans bullet">• User sign-in &amp; row-</text>
+    <text x="591" y="243" class="sans bullet">level access rules</text>
+    <text x="583" y="263" class="sans bullet">• Clean migrations &amp;</text>
+    <text x="591" y="277" class="sans bullet">scheduled backups</text>
+
+    <rect x="583" y="302" width="136" height="44" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+    <text x="651" y="320" text-anchor="middle" class="sans tool-chip">COMMON TOOLS</text>
+    <text x="651" y="335" text-anchor="middle" class="sans bullet">Postgres · Supabase</text>
+  </g>
+
+  <!-- Connector 4 -> 5 -->
+  <line x1="731" y1="229" x2="748" y2="229" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 5: GITHUB & VERSION CONTROL (x=752..912, y=98..360)          -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="752" y="98" width="160" height="262" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <path d="M 752 108 A 10 10 0 0 1 762 98 L 902 98 A 10 10 0 0 1 912 108 L 912 128 L 752 128 Z" fill="#D97706"/>
+    <text x="832" y="117" text-anchor="middle" class="sans step-tag">5. GITHUB &amp; GIT</text>
+
+    <text x="764" y="150" class="sans card-title">Safety Net &amp; History</text>
+    <text x="764" y="166" class="sans card-sub">Source of Truth</text>
+    <line x1="764" y1="176" x2="900" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="764" y="195" class="sans bullet">• Small, atomic Git</text>
+    <text x="772" y="209" class="sans bullet">commits per slice</text>
+    <text x="764" y="229" class="sans bullet">• Feature branches &amp;</text>
+    <text x="772" y="243" class="sans bullet">Pull Request diffs</text>
+    <text x="764" y="263" class="sans bullet">• 1-command rollback</text>
+    <text x="772" y="277" class="sans bullet">when AI breaks code</text>
+
+    <rect x="764" y="302" width="136" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+    <text x="832" y="320" text-anchor="middle" class="sans tool-chip">PORTFOLIO PROOF</text>
+    <text x="832" y="335" text-anchor="middle" class="sans bullet">README + clean diffs</text>
+  </g>
+
+  <!-- Connector 5 -> 6 -->
+  <line x1="912" y1="229" x2="929" y2="229" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+
+  <!-- ================================================================== -->
+  <!-- STAGE 6: CLOUD DEPLOYMENT (x=933..1093, y=98..360)                 -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="933" y="98" width="160" height="262" rx="10" fill="url(#navyCard21)" stroke="#0D9488" stroke-width="2"/>
+    <rect x="945" y="110" width="136" height="20" rx="10" fill="#0D9488"/>
+    <text x="1013" y="123" text-anchor="middle" class="sans step-tag">6. CLOUD DEPLOY</text>
+
+    <text x="945" y="152" class="sans card-title-lt">Live Global URL</text>
+    <text x="945" y="168" class="sans card-sub-gold">Shipped Visible Proof</text>
+    <line x1="945" y1="178" x2="1081" y2="178" stroke="#334155" stroke-width="1"/>
+
+    <text x="945" y="197" class="sans bullet-lt">• Auto-deploy on</text>
+    <text x="953" y="211" class="sans bullet-lt">GitHub main merge</text>
+    <text x="945" y="231" class="sans bullet-lt">• HTTPS preview URLs</text>
+    <text x="953" y="245" class="sans bullet-lt">for real user tests</text>
+    <text x="945" y="265" class="sans bullet-lt">• Health logs, error</text>
+    <text x="953" y="279" class="sans bullet-lt">alerts &amp; analytics</text>
+
+    <rect x="945" y="302" width="136" height="44" rx="6" fill="#0B1628" stroke="#0D9488" stroke-width="1"/>
+    <text x="1013" y="320" text-anchor="middle" class="sans tool-chip-lt">COMMON HOSTS</text>
+    <text x="1013" y="335" text-anchor="middle" class="sans bullet-lt">Vercel · Render · Fly</text>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- UPWARD VERIFICATION CONNECTORS (FROM SHIELD TO STAGES 2..6)        -->
+  <!-- ================================================================== -->
+  <g stroke="#E05A47" stroke-width="2.2" stroke-dasharray="4 3">
+    <line x1="289" y1="402" x2="289" y2="365" marker-end="url(#arrCoral)"/>
+    <line x1="470" y1="402" x2="470" y2="365" marker-end="url(#arrCoral)"/>
+    <line x1="651" y1="402" x2="651" y2="365" marker-end="url(#arrCoral)"/>
+    <line x1="832" y1="402" x2="832" y2="365" marker-end="url(#arrCoral)"/>
+    <line x1="1013" y1="402" x2="1013" y2="365" marker-end="url(#arrCoral)"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- CROSS-CUTTING FOUNDATION: AUTOMATED TESTING & SECURITY LAYER       -->
+  <!-- ================================================================== -->
+  <g filter="url(#cardShadow21)">
+    <rect x="28" y="402" width="1065" height="148" rx="10" fill="#FFF7F5" stroke="#E05A47" stroke-width="2.2"/>
+    <path d="M 28 412 A 10 10 0 0 1 38 402 L 1083 402 A 10 10 0 0 1 1093 412 L 1093 432 L 28 432 Z" fill="#E05A47"/>
+    <text x="44" y="421" class="sans sec-head">CROSS-CUTTING SRE FOUNDATION  •  AUTOMATED TESTING &amp; SECURITY VERIFICATION LAYER (NEVER SHIP UNTESTED AI CODE)</text>
+
+    <!-- Verification Pillar 1 -->
+    <rect x="44" y="444" width="246" height="92" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="44" y="444" width="5" height="92" rx="2.5" fill="#E05A47"/>
+    <text x="58" y="464" class="sans sec-title">1. Automated Test Suite</text>
+    <text x="58" y="482" class="sans sec-body">• Unit &amp; API tests (pytest / Vitest)</text>
+    <text x="58" y="498" class="sans sec-body">• Test empty, null &amp; bad-input paths</text>
+    <text x="58" y="514" class="sans sec-body">• CI runs on every GitHub PR</text>
+
+    <!-- Verification Pillar 2 -->
+    <rect x="306" y="444" width="246" height="92" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="306" y="444" width="5" height="92" rx="2.5" fill="#D97706"/>
+    <text x="320" y="464" class="sans sec-title">2. Secret &amp; Credential Hygiene</text>
+    <text x="320" y="482" class="sans sec-body">• Keep API keys in .env (gitignored)</text>
+    <text x="320" y="498" class="sans sec-body">• Enable GitHub Push Protection</text>
+    <text x="320" y="514" class="sans sec-body">• 5.8B secret scans in 2026 (4× 2025)</text>
+
+    <!-- Verification Pillar 3 -->
+    <rect x="568" y="444" width="246" height="92" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="568" y="444" width="5" height="92" rx="2.5" fill="#0D9488"/>
+    <text x="582" y="464" class="sans sec-title">3. Dependency &amp; Threat Checks</text>
+    <text x="582" y="482" class="sans sec-body">• Verify AI didn't invent fake packages</text>
+    <text x="582" y="498" class="sans sec-body">• Enable Dependabot security PRs</text>
+    <text x="582" y="514" class="sans sec-body">• Enforce auth &amp; row-level access</text>
+
+    <!-- Verification Pillar 4 -->
+    <rect x="830" y="444" width="246" height="92" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="830" y="444" width="5" height="92" rx="2.5" fill="#0F1E36"/>
+    <text x="844" y="464" class="sans sec-title">4. Human Code &amp; Edge Audit</text>
+    <text x="844" y="482" class="sans sec-body">• Read every diff before merging</text>
+    <text x="844" y="498" class="sans sec-body">• Click through live URL end-to-end</text>
+    <text x="844" y="514" class="sans sec-body">• Confirm instant Git rollback works</text>
+  </g>
+
+  <!-- Footer Evidence Banner -->
+  <rect x="28" y="566" width="1065" height="36" rx="8" fill="#0F1E36"/>
+  <text x="560" y="588" text-anchor="middle" class="sans footer-txt">GitHub Octoverse 2025–2026: 225M+ developers · 17.9B pushes · 80% of new devs use Copilot in Week 1 · 30M+ Dependabot PRs — Speed demands verification</text>
+</svg>

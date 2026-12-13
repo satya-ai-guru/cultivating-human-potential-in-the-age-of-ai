@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <style>
+      .title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+      .subtitle { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; fill: #475569; }
+      .ring-num { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+      .ring-lbl { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; }
+      .card-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+      .card-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 400; fill: #475569; }
+      .card-stat { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; }
+      .footer-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; fill: #FAF8F5; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="14" y="14" width="1092" height="592" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="560" y="50" text-anchor="middle" class="title" font-size="24">The Intergenerational Ripple Impact Model</text>
+  <text x="560" y="73" text-anchor="middle" class="subtitle" font-size="13.5">Four expanding concentric ripples turning personal clarity into mentorship, communities, and generational human potential</text>
+  <line x1="110" y1="88" x2="1010" y2="88" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- LEFT VISUAL: 4 Concentric Ripples Diagram -->
+  <g transform="translate(268, 326)">
+    <!-- Ring 4: Intergenerational Human Potential (Outer - Muted Coral) -->
+    <circle cx="0" cy="0" r="212" fill="#FEF2F2" stroke="#E05A47" stroke-width="3"/>
+    <!-- Ring 3: Mentorship & Community Building (Warm Amber) -->
+    <circle cx="0" cy="0" r="160" fill="#FFFBEB" stroke="#D97706" stroke-width="3"/>
+    <!-- Ring 2: Meaningful Craft & Problem-Solving (Ocean Teal) -->
+    <circle cx="0" cy="0" r="108" fill="#F0FDFA" stroke="#0D9488" stroke-width="3"/>
+    <!-- Ring 1: Self-Clarified Values (Innermost - Midnight Navy) -->
+    <circle cx="0" cy="0" r="56" fill="#0F1E36"/>
+
+    <!-- Center Ring 1 Label -->
+    <text x="0" y="-12" text-anchor="middle" class="ring-num" font-size="13" fill="#F59E0B">RING 1</text>
+    <text x="0" y="7" text-anchor="middle" class="ring-lbl" font-size="12.5" fill="#FAF8F5">Personal</text>
+    <text x="0" y="23" text-anchor="middle" class="ring-lbl" font-size="12.5" fill="#FAF8F5">Values</text>
+
+    <!-- Ring 2 Label (Top Band) -->
+    <text x="0" y="-76" text-anchor="middle" class="ring-lbl" font-size="12" fill="#0F766E">2. Meaningful Craft</text>
+
+    <!-- Ring 3 Label (Top Band) -->
+    <text x="0" y="-128" text-anchor="middle" class="ring-lbl" font-size="12" fill="#B45309">3. Mentorship &amp; Community</text>
+
+    <!-- Ring 4 Label (Top Band) -->
+    <text x="0" y="-180" text-anchor="middle" class="ring-lbl" font-size="12" fill="#C2410C">4. Intergenerational Potential</text>
+
+    <!-- Bottom Ring Accent Echo Labels -->
+    <text x="0" y="81" text-anchor="middle" class="ring-lbl" font-size="10.2" fill="#0D9488">Problems Worth Solving</text>
+    <text x="0" y="135" text-anchor="middle" class="ring-lbl" font-size="11" fill="#D97706">Opening Doors for Others</text>
+    <text x="0" y="187" text-anchor="middle" class="ring-lbl" font-size="11" fill="#E05A47">Next Generation Rising</text>
+
+    <!-- Connector Dots on Right Edge of Each Ring -->
+    <circle cx="56" cy="0" r="5" fill="#0F1E36" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="108" cy="0" r="5" fill="#0D9488" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="160" cy="0" r="5" fill="#D97706" stroke="#FAF8F5" stroke-width="2"/>
+    <circle cx="212" cy="0" r="5" fill="#E05A47" stroke="#FAF8F5" stroke-width="2"/>
+  </g>
+
+  <!-- Clean Stepped Connector Lines From Rings to Right Cards -->
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <!-- Ring 1 -> Card 1 (top) -->
+    <path d="M324 326 L360 326 L360 156 L516 156" stroke="#0F1E36" stroke-dasharray="4 4" opacity="0.65"/>
+    <!-- Ring 2 -> Card 2 -->
+    <path d="M376 326 L412 326 L412 266 L516 266" stroke="#0D9488" opacity="0.8"/>
+    <!-- Ring 3 -> Card 3 -->
+    <path d="M428 326 L456 326 L456 376 L516 376" stroke="#D97706" opacity="0.85"/>
+    <!-- Ring 4 -> Card 4 -->
+    <path d="M480 326 L496 326 L496 486 L516 486" stroke="#E05A47" opacity="0.85"/>
+  </g>
+
+  <!-- RIGHT STACK: 4 Structured Ripple Cards -->
+  <!-- Card 1: Ring 1 -->
+  <g transform="translate(520, 108)">
+    <rect x="0" y="0" width="560" height="96" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="0" y="0" width="8" height="96" rx="4" fill="#0F1E36"/>
+    <rect x="20" y="13" width="68" height="20" rx="10" fill="#0F1E36"/>
+    <text x="54" y="27" text-anchor="middle" class="ring-num" font-size="10.5" fill="#FAF8F5">RIPPLE 1</text>
+    <text x="98" y="28" class="card-title" font-size="15">Self-Clarified Values &amp; Inner Compass</text>
+    <text x="20" y="53" class="card-body" font-size="12.4">Define non-negotiable values before speed or status choose for you. Practice quiet</text>
+    <text x="20" y="71" class="card-body" font-size="12.4">reflection ("Googling in your head") to align daily work with human dignity.</text>
+    <text x="20" y="88" class="card-stat" font-size="11.2" fill="#0F1E36">Anchor: Personal Values Charter · Rejecting hollow prestige</text>
+  </g>
+
+  <!-- Card 2: Ring 2 -->
+  <g transform="translate(520, 218)">
+    <rect x="0" y="0" width="560" height="96" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <rect x="0" y="0" width="8" height="96" rx="4" fill="#0D9488"/>
+    <rect x="20" y="13" width="68" height="20" rx="10" fill="#0D9488"/>
+    <text x="54" y="27" text-anchor="middle" class="ring-num" font-size="10.5" fill="#FAF8F5">RIPPLE 2</text>
+    <text x="98" y="28" class="card-title" font-size="15">Meaningful Craft &amp; Problem-Solving</text>
+    <text x="20" y="53" class="card-body" font-size="12.4">Aim AI literacy, orchestration, depth, and judgment at worthy human problems—</text>
+    <text x="20" y="71" class="card-body" font-size="12.4">healthcare navigation, civic tools, accessible learning, and sustainable giver craft.</text>
+    <text x="20" y="88" class="card-stat" font-size="11.2" fill="#0F766E">Anchor: Fei-Fei Li (Human-Centered AI) · Adam Grant (Giver Framework)</text>
+  </g>
+
+  <!-- Card 3: Ring 3 -->
+  <g transform="translate(520, 328)">
+    <rect x="0" y="0" width="560" height="96" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="0" y="0" width="8" height="96" rx="4" fill="#D97706"/>
+    <rect x="20" y="13" width="68" height="20" rx="10" fill="#D97706"/>
+    <text x="54" y="27" text-anchor="middle" class="ring-num" font-size="10.5" fill="#FAF8F5">RIPPLE 3</text>
+    <text x="98" y="28" class="card-title" font-size="15">Mentorship &amp; Community Building</text>
+    <text x="20" y="53" class="card-body" font-size="12.4">Expand The Opportunity Flywheel from self to others through bidirectional mentoring,</text>
+    <text x="20" y="71" class="card-body" font-size="12.4">Saturday AI learning circles, and welcoming peer spaces where newcomers thrive.</text>
+    <text x="20" y="88" class="card-stat" font-size="11.2" fill="#B45309">Evidence: 86% mentorship vital · 87% fresh perspective · 85% new skills (AARP 2026)</text>
+  </g>
+
+  <!-- Card 4: Ring 4 -->
+  <g transform="translate(520, 438)">
+    <rect x="0" y="0" width="560" height="96" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.8"/>
+    <rect x="0" y="0" width="8" height="96" rx="4" fill="#E05A47"/>
+    <rect x="20" y="13" width="68" height="20" rx="10" fill="#E05A47"/>
+    <text x="54" y="27" text-anchor="middle" class="ring-num" font-size="10.5" fill="#FAF8F5">RIPPLE 4</text>
+    <text x="98" y="28" class="card-title" font-size="15">Intergenerational Human Potential</text>
+    <text x="20" y="53" class="card-body" font-size="12.4">Widen access for youth and workers still waiting at the starting line—measuring</text>
+    <text x="20" y="71" class="card-body" font-size="12.4">success by the lives we steward and the next generation we lift together.</text>
+    <text x="20" y="88" class="card-stat" font-size="11.2" fill="#C2410C">Evidence: 59% need upskilling (WEF 2025) · 40%/50% schools online (UNESCO 2026)</text>
+  </g>
+
+  <!-- Footer Bridge Bar -->
+  <g transform="translate(36, 554)">
+    <rect x="0" y="0" width="1048" height="40" rx="8" fill="#0F1E36"/>
+    <text x="524" y="25" text-anchor="middle" class="footer-txt" font-size="12.5">
+      Closes Part VII: Human Leadership, Organizations &amp; Society (Ch. 32–35)  →  Bridges Into Part VIII: Your Personal Human + AI Development Roadmap (Ch. 36)
+    </text>
+  </g>
+</svg>

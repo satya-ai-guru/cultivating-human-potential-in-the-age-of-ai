@@ -1,0 +1,76 @@
+{
+  "chapterNumber": 7,
+  "partNumber": 2,
+  "partTitle": "Rediscovering What Makes Us Human",
+  "slug": "ch-07-judgment-making-decisions-when-there-is-no-perfect",
+  "title": "Judgment: Making Decisions When There Is No Perfect Answer",
+  "subtitle": "Why collapsing prediction costs make human judgment priceless—and how to build calibrated, second-order decision-making under uncertainty",
+  "status": "complete",
+  "wordCount": 2741,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "When AI makes statistical prediction cheap and fluent answers abundant, how do humans make accountable decisions when priorities collide and there is no perfect answer?",
+  "capabilityStackLayers": [
+    "Level 4: Human Judgment",
+    "Level 3: Systems & Problem Thinking",
+    "Level 5: Vision & Purpose",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "2. Think",
+    "4. Demonstrate",
+    "7. Improve"
+  ],
+  "outlineTopics": [
+    "What judgment means in the age of AI.",
+    "Decision-making versus information gathering.",
+    "Recognizing incomplete or misleading information.",
+    "Evaluating competing priorities.",
+    "Understanding consequences and second-order effects.",
+    "Balancing short-term and long-term outcomes.",
+    "Knowing when to trust AI and when to challenge it.",
+    "Making decisions under uncertainty.",
+    "Developing judgment through deliberate practice and accountability."
+  ],
+  "keyTakeaways": [
+    "As AI lowers the cost of statistical prediction (Agrawal, Gans & Goldfarb), economic value migrates to its human complement: judgment—defining payoffs, weighing competing priorities, and owning real consequences.",
+    "Decision-making is not information gathering; past a modest threshold, endless AI research fuels analysis paralysis and confirmation bias rather than clearer choices.",
+    "Uncalibrated trust in fluent AI degrades performance sharply: HBS/BCG (2026) documented a 19-percentage-point accuracy drop outside the frontier, and Microsoft Research/CMU (CHI 2025) showed blind confidence in AI reduces critical scrutiny (β = −0.69).",
+    "Disciplined judgment requires second-order thinking (10-10-10 horizons), probabilistic bets that defeat 'resulting' (Annie Duke), noise hygiene (Daniel Kahneman), and prospective-hindsight premortems (+30% risk identification; Gary Klein / Mitchell, Russo & Pennington).",
+    "Judgment compounds only through deliberate practice and written accountability—logging reasoning in a Decision Journal before outcomes arrive and auditing process rather than luck."
+  ],
+  "featuredQuote": {
+    "text": "What makes a decision great is not that it has a great outcome. A great decision is the result of a good process.",
+    "author": "Annie Duke",
+    "source": "Thinking in Bets (2018)"
+  },
+  "tags": [
+    "human-judgment",
+    "decision-making",
+    "prediction-machines",
+    "second-order-thinking",
+    "premortem",
+    "decision-hygiene",
+    "thinking-in-bets",
+    "ai-trust-calibration",
+    "capability-stack-level-4",
+    "opportunity-flywheel-think"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch07-hero-judgment-crossroads.png",
+      "images/ch07-concept-second-order-ripples.png",
+      "images/ch07-hero-judgment-crossroads.svg",
+      "images/ch07-concept-second-order-ripples.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch07-prediction-vs-judgment.svg",
+      "diagrams/ch07-decision-calibration-loop.svg"
+    ]
+  }
+}

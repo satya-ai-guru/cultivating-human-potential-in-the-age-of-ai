@@ -1,0 +1,72 @@
+{
+  "chapterNumber": 15,
+  "partNumber": 3,
+  "partTitle": "The Human Skills That Become Your Competitive Advantage",
+  "slug": "ch-15-human-relationships-trust-and-collaboration",
+  "title": "Human Relationships, Trust, and Collaboration",
+  "subtitle": "Why human trust becomes the scarcest currency when AI makes polished output abundant—and how to build moderately weak-tie bridges, practice Radical Candor, and sail in a reciprocal mentorship flotilla",
+  "status": "complete",
+  "wordCount": 2534,
+  "readingTimeMinutes": 11,
+  "centralQuestion": "When generative AI makes polished resumes, messages, and individual output abundant, how do you build genuine trust, collaborate across differing disciplines, and turn mutual contribution into compounding human opportunity?",
+  "capabilityStackLayers": [
+    "Level 3: Systems & Problem Thinking",
+    "Cross-Cutting Pillar: Visible Evidence (Demonstrate)"
+  ],
+  "flywheelStages": [
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why relationships matter more in an increasingly automated world.",
+    "Building genuine professional relationships and long-term trust.",
+    "Collaboration across disciplines and with people who think differently.",
+    "Conflict resolution and giving and receiving feedback.",
+    "Building networks based on mutual contribution.",
+    "Mentorship and reciprocal learning.",
+    "Being someone others want to work with."
+  ],
+  "keyTakeaways": [
+    "When AI makes polished output abundant and cheap, earned human trust—compounded across Reliability, Competence, Honesty, and Generosity—becomes the scarcest career advantage.",
+    "Causal field evidence across 20M+ LinkedIn users (Rajkumar et al., MIT/Harvard/Stanford, Science 2022) confirms Granovetter's weak-ties theory with an inverted-U curve: moderately weak ties (~10 mutual connections) generate the highest job mobility, especially in digital and AI-intensive industries.",
+    "Genuine workplace friendships dramatically anchor retention and well-being—workers with trusted ties at work are 64% likely to plan staying 5+ years versus 27% without (Deloitte Global Gen Z & Millennial Survey 2026)—while warm referrals and community contributions cut through automated application noise (LinkedIn Work Change Report 2025).",
+    "High-trust cross-disciplinary teams handle conflict through Kim Scott's Radical Candor ('Care personally, challenge directly') and Ed Catmull's Pixar Braintrust discipline—avoiding Ruinous Empathy, Obnoxious Aggression, and Manipulative Insincerity.",
+    "Mentorship thrives as Angela Duckworth's proactive 'flotilla' of reciprocal learning: lead with contribution-first outreach, close the feedback loop consistently, and become the generous, reliable collaborator everyone wants to work with again."
+  ],
+  "featuredQuote": {
+    "text": "Give a good idea to a mediocre team, and they will screw it up. Give a mediocre idea to a great team, and they will either fix it or come up with something better.",
+    "author": "Ed Catmull",
+    "source": "Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration (2014)"
+  },
+  "tags": [
+    "human-relationships",
+    "trust",
+    "collaboration",
+    "weak-ties",
+    "radical-candor",
+    "conflict-resolution",
+    "reciprocal-mentorship",
+    "contribution-first-networking",
+    "capability-stack-level-3",
+    "flywheel-stage-5-connect"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch15-hero-trust-constellation.png",
+      "images/ch15-concept-reciprocal-mentorship.png",
+      "images/ch15-hero-trust-constellation.svg",
+      "images/ch15-concept-reciprocal-mentorship.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch15-weak-ties-trust-network.svg",
+      "diagrams/ch15-trust-and-candor-engine.svg"
+    ]
+  }
+}

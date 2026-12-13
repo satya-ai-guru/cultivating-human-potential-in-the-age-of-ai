@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="waterZone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E36" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.11"/>
+    </linearGradient>
+    <filter id="cardDrop" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F1E36" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="1120" height="620" rx="14" fill="#FAF8F5"/>
+  <rect x="1" y="1" width="1118" height="618" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1120" height="84" rx="14" fill="url(#headerGrad)"/>
+  <rect x="0" y="68" width="1120" height="16" fill="url(#headerGrad)"/>
+  <rect x="0" y="80" width="1120" height="4" fill="#D97706"/>
+
+  <text x="34" y="33" class="sans" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#FDE68A">CHAPTER 14 ARCHITECTURAL MODEL · DEEP HUMAN UNDERSTANDING</text>
+  <text x="34" y="62" class="sans" font-size="23" font-weight="800" fill="#FAF8F5">The Empathy Iceberg: Stated Requests vs. Underlying Human Needs</text>
+  <rect x="850" y="24" width="236" height="34" rx="17" fill="#0D9488" fill-opacity="0.22" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="968" y="45" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#99F6E4">CAPABILITY STACK · LEVELS 3–4</text>
+
+  <!-- Column Headers -->
+  <text x="34" y="110" class="sans" font-size="12" font-weight="800" letter-spacing="1.1" fill="#0F1E36">SURFACE WORDS VS. SUBMERGED REALITY</text>
+  <line x1="34" y1="118" x2="704" y2="118" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="734" y="110" class="sans" font-size="12" font-weight="800" letter-spacing="1.1" fill="#0D9488">4 ACTIVE LISTENING SIGNALS</text>
+  <line x1="734" y1="118" x2="1086" y2="118" stroke="#99F6E4" stroke-width="1.5"/>
+
+  <!-- LEFT PANEL: ICEBERG CROSS-SECTION CONTAINER -->
+  <!-- Subtle underwater tint zone below waterline (y=232 to y=552) -->
+  <rect x="34" y="232" width="670" height="320" rx="10" fill="url(#waterZone)" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Subtle Iceberg Geometric Backdrop Silhouette -->
+  <polygon points="369,130 472,226 266,226" fill="#E2E8F0" fill-opacity="0.45"/>
+  <polygon points="118,236 620,236 588,546 150,546" fill="#0F1E36" fill-opacity="0.04"/>
+
+  <!-- ABOVE THE WATERLINE CARD (~15% Visible Surface) -->
+  <g filter="url(#cardDrop)">
+    <rect x="82" y="130" width="574" height="84" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <rect x="82" y="130" width="10" height="84" rx="4" fill="#475569"/>
+    <rect x="106" y="142" width="136" height="22" rx="11" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+    <text x="174" y="157" text-anchor="middle" class="sans" font-size="10.5" font-weight="800" fill="#334155">VISIBLE TIP (~15%)</text>
+    <text x="254" y="158" class="sans" font-size="15.5" font-weight="800" fill="#0F1E36">Stated Requests, Complaints &amp; Surface Symptoms</text>
+    <text x="106" y="182" class="sans" font-size="12.5" fill="#334155">Literal words: "Add a dashboard filter." · "Can we move the deadline?" · "This won't work."</text>
+    <text x="106" y="201" class="sans" font-size="11.5" font-weight="600" fill="#64748B">Trap: Solving only the literal request often fixes the symptom while leaving the real pain intact.</text>
+  </g>
+
+  <!-- PROMINENT OCEAN TEAL WATERLINE DIVIDER -->
+  <line x1="34" y1="230" x2="704" y2="230" stroke="#0D9488" stroke-width="3" stroke-dasharray="10 5"/>
+  <rect x="219" y="218" width="300" height="24" rx="12" fill="#0D9488"/>
+  <text x="369" y="234" text-anchor="middle" class="sans" font-size="11" font-weight="800" letter-spacing="0.8" fill="#FAF8F5">WATERLINE · SUBMERGED REALITY (~85%)</text>
+
+  <!-- 4 SUBMERGED ICEBERG STRATA (y=252 to y=544, 4 cards x 66px height + 8px gap) -->
+  <!-- Layer 1: Unspoken Fears & Risks -->
+  <g filter="url(#cardDrop)">
+    <rect x="52" y="252" width="634" height="66" rx="9" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.6"/>
+    <rect x="52" y="252" width="10" height="66" rx="4" fill="#E05A47"/>
+    <rect x="74" y="264" width="112" height="22" rx="11" fill="#FEF2F2" stroke="#E05A47" stroke-width="1"/>
+    <text x="130" y="279" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#B91C1C">LAYER 1 · FEAR</text>
+    <text x="198" y="280" class="sans" font-size="14.5" font-weight="800" fill="#0F1E36">Unspoken Fears, Risks &amp; Emotional Load</text>
+    <text x="74" y="304" class="sans" font-size="12.2" fill="#334155">Fear of looking incompetent, failing in public, losing autonomy, or being blamed if a bet fails.</text>
+  </g>
+
+  <!-- Layer 2: Hidden Incentives & Pressures -->
+  <g filter="url(#cardDrop)">
+    <rect x="64" y="326" width="610" height="66" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/>
+    <rect x="64" y="326" width="10" height="66" rx="4" fill="#D97706"/>
+    <rect x="86" y="338" width="144" height="22" rx="11" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+    <text x="158" y="353" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#B45309">LAYER 2 · PRESSURES</text>
+    <text x="242" y="354" class="sans" font-size="14.2" font-weight="800" fill="#0F1E36">Hidden Incentives, Metrics &amp; Stakeholder Constraints</text>
+    <text x="86" y="378" class="sans" font-size="12.2" fill="#334155">Unseen KPIs, boss expectations, budget ceilings, competing deadlines, or political trade-offs.</text>
+  </g>
+
+  <!-- Layer 3: Identity, Autonomy & Dignity -->
+  <g filter="url(#cardDrop)">
+    <rect x="78" y="400" width="582" height="66" rx="9" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+    <rect x="78" y="400" width="10" height="66" rx="4" fill="#0D9488"/>
+    <rect x="100" y="412" width="128" height="22" rx="11" fill="#F0FDFA" stroke="#0D9488" stroke-width="1"/>
+    <text x="164" y="427" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#0F766E">LAYER 3 · DIGNITY</text>
+    <text x="240" y="428" class="sans" font-size="14.2" font-weight="800" fill="#0F1E36">Identity, Respect &amp; Being Treated as a Human Being</text>
+    <text x="100" y="452" class="sans" font-size="12.2" fill="#334155">Core need to feel heard, respected, and valued for judgment—not reduced to a function or ticket.</text>
+  </g>
+
+  <!-- Layer 4: Lived Context & Aspirations -->
+  <g filter="url(#cardDrop)">
+    <rect x="94" y="474" width="550" height="66" rx="9" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.8"/>
+    <rect x="94" y="474" width="10" height="66" rx="4" fill="#0F1E36"/>
+    <rect x="116" y="486" width="132" height="22" rx="11" fill="#EEF2F6" stroke="#0F1E36" stroke-width="1"/>
+    <text x="182" y="501" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#0F1E36">LAYER 4 · CONTEXT</text>
+    <text x="260" y="502" class="sans" font-size="14.2" font-weight="800" fill="#0F1E36">Lived Context, Personal Stakes &amp; Aspirations</text>
+    <text x="116" y="526" class="sans" font-size="12.2" fill="#334155">Life circumstances, career hopes, prior burns, and the deeper outcome they want to achieve.</text>
+  </g>
+
+  <!-- RIGHT COLUMN: 4 ACTIVE LISTENING SIGNALS (x=734..1086, y=130..546) -->
+  <!-- Signal 1 -->
+  <g filter="url(#cardDrop)">
+    <rect x="734" y="130" width="352" height="94" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <circle cx="764" cy="158" r="15" fill="#0D9488"/>
+    <text x="764" y="163" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="790" y="162" class="sans" font-size="14" font-weight="800" fill="#0F1E36">Emotional Tone &amp; Energy Shifts</text>
+    <text x="750" y="186" class="sans" font-size="12" fill="#334155">Notice pauses, sudden formality, sighed replies, or</text>
+    <text x="750" y="204" class="sans" font-size="12" fill="#334155">abrupt brevity—where emotion spikes, a need hides.</text>
+  </g>
+
+  <!-- Signal 2 -->
+  <g filter="url(#cardDrop)">
+    <rect x="734" y="236" width="352" height="94" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <circle cx="764" cy="264" r="15" fill="#D97706"/>
+    <text x="764" y="269" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="790" y="268" class="sans" font-size="14" font-weight="800" fill="#0F1E36">Repeated Friction Words</text>
+    <text x="750" y="292" class="sans" font-size="12" fill="#334155">Track metaphors people repeat twice ("drowning,"</text>
+    <text x="750" y="310" class="sans" font-size="12" fill="#334155">"bypassed," "stuck")—echo them back to unlock depth.</text>
+  </g>
+
+  <!-- Signal 3 -->
+  <g filter="url(#cardDrop)">
+    <rect x="734" y="342" width="352" height="94" rx="10" fill="#FFFFFF" stroke="#E05A47" stroke-width="1.5"/>
+    <circle cx="764" cy="370" r="15" fill="#E05A47"/>
+    <text x="764" y="375" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="790" y="374" class="sans" font-size="14" font-weight="800" fill="#0F1E36">Conspicuous Omissions</text>
+    <text x="750" y="398" class="sans" font-size="12" fill="#334155">Notice who or what is absent from the story—the</text>
+    <text x="750" y="416" class="sans" font-size="12" fill="#334155">unmentioned stakeholder, fear, or constraint.</text>
+  </g>
+
+  <!-- Signal 4 -->
+  <g filter="url(#cardDrop)">
+    <rect x="734" y="448" width="352" height="98" rx="10" fill="#FFFFFF" stroke="#0F1E36" stroke-width="1.5"/>
+    <circle cx="764" cy="476" r="15" fill="#0F1E36"/>
+    <text x="764" y="481" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#FFFFFF">4</text>
+    <text x="790" y="480" class="sans" font-size="14" font-weight="800" fill="#0F1E36">Words vs. Observed Actions</text>
+    <text x="750" y="504" class="sans" font-size="12" fill="#334155">Watch spreadsheet workarounds, hesitation, and</text>
+    <text x="750" y="522" class="sans" font-size="12" fill="#334155">real habits—behavior exposes needs surveys miss.</text>
+  </g>
+
+  <!-- Bottom Footer Synthesis Strip -->
+  <rect x="34" y="564" width="1052" height="40" rx="8" fill="#0F1E36"/>
+  <text x="560" y="589" text-anchor="middle" class="sans" font-size="12.8" font-weight="700" fill="#FAF8F5">
+    <tspan fill="#FDE68A">EMPATHY PRINCIPLE: </tspan>AI parses surface words at scale; human empathy decodes the submerged 85% before prescribing solutions.
+  </text>
+</svg>

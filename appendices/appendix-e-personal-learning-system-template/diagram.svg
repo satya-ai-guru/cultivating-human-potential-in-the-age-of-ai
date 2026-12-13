@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F2EDE4"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F1E36" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F1E36"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect width="1120" height="620" rx="18" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1080" height="580" rx="14" fill="none" stroke="#0F1E36" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="52" y="56" font-size="12" font-weight="700" letter-spacing="2.2" fill="#D97706">APPENDIX E · LIFELONG LEARNING OPERATING SYSTEM</text>
+  <text x="52" y="86" font-size="25" font-weight="800" fill="#0F1E36">Personal Learning System Architecture</text>
+  <text x="52" y="109" font-size="13.5" fill="#475569">Nested learning rhythms, 5-step Active-Recall Socratic AI study, and portable plain-text vault (Ch. 3, 5, 9, 33, 38)</text>
+
+  <!-- PANEL 1: Nested Learning Rhythms -->
+  <g filter="url(#shadow)">
+    <rect x="52" y="130" width="316" height="440" rx="14" fill="#FFFFFF" stroke="#0F1E36" stroke-opacity="0.14" stroke-width="1.5"/>
+    <rect x="52" y="130" width="316" height="46" rx="14" fill="url(#navyGrad)"/>
+    <rect x="52" y="160" width="316" height="16" fill="url(#navyGrad)"/>
+    <text x="72" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">1 · NESTED LEARNING RHYTHMS</text>
+  </g>
+
+  <!-- Daily Card -->
+  <rect x="70" y="192" width="280" height="88" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="82" y="203" width="128" height="22" rx="5" fill="#0D9488"/>
+  <text x="146" y="218" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">DAILY · 20–30 MIN</text>
+  <text x="82" y="244" font-size="12.5" font-weight="700" fill="#0F1E36">Focused Study + 5-Min Capture</text>
+  <text x="82" y="264" font-size="11.5" fill="#475569">1 active topic · log raw questions</text>
+
+  <!-- Weekly Card -->
+  <rect x="70" y="292" width="280" height="88" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="82" y="303" width="136" height="22" rx="5" fill="#D97706"/>
+  <text x="150" y="318" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">WEEKLY · 45–60 MIN</text>
+  <text x="82" y="344" font-size="12.5" font-weight="700" fill="#0F1E36">Socratic Synthesis + Mini-Build</text>
+  <text x="82" y="364" font-size="11.5" fill="#475569">Distill inbox into atomic concepts</text>
+
+  <!-- Monthly Card -->
+  <rect x="70" y="392" width="280" height="88" rx="10" fill="#0F1E36"/>
+  <rect x="82" y="403" width="136" height="22" rx="5" fill="#E05A47"/>
+  <text x="150" y="418" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">MONTHLY · 60 MIN</text>
+  <text x="82" y="444" font-size="12.5" font-weight="700" fill="#FFFFFF">Review, Prune &amp; Publish Proof</text>
+  <text x="82" y="464" font-size="11.5" fill="#CBD5E1">Audit Top-2 gaps + ship 1 update</text>
+
+  <!-- Minimum Viable Season Fallback -->
+  <rect x="70" y="494" width="280" height="58" rx="10" fill="#FAF8F5" stroke="#475569" stroke-dasharray="5 3" stroke-width="1.5"/>
+  <text x="210" y="516" text-anchor="middle" font-size="11" font-weight="800" fill="#0D9488">MINIMUM VIABLE SEASON MODE</text>
+  <text x="210" y="537" text-anchor="middle" font-size="11.5" fill="#475569">Busy week? 10 min/day keeps it alive</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="372" y1="350" x2="394" y2="350" stroke="#0F1E36" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <!-- PANEL 2: 5-Step Active-Recall & Socratic AI Protocol -->
+  <g filter="url(#shadow)">
+    <rect x="400" y="130" width="332" height="440" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="400" y="130" width="332" height="46" rx="14" fill="#0D9488"/>
+    <rect x="400" y="160" width="332" height="16" fill="#0D9488"/>
+    <text x="420" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">2 · ACTIVE-RECALL SOCRATIC LOOP</text>
+  </g>
+
+  <!-- Step 1 -->
+  <rect x="420" y="192" width="292" height="58" rx="9" fill="#FEF2F2" stroke="#E05A47" stroke-width="1.5"/>
+  <circle cx="444" cy="221" r="14" fill="#E05A47"/>
+  <text x="444" y="226" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="468" y="216" font-size="12.5" font-weight="800" fill="#0F1E36">Blank-Page Retrieval FIRST</text>
+  <text x="468" y="235" font-size="11" fill="#475569">Write what you know before opening AI</text>
+
+  <!-- Step 2 -->
+  <rect x="420" y="264" width="292" height="58" rx="9" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.20"/>
+  <circle cx="444" cy="293" r="14" fill="#0F1E36"/>
+  <text x="444" y="298" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="468" y="288" font-size="12.5" font-weight="800" fill="#0F1E36">Sharp Question Framing</text>
+  <text x="468" y="307" font-size="11" fill="#475569">Name 2 fuzzy spots or real tensions</text>
+
+  <!-- Step 3 -->
+  <rect x="420" y="336" width="292" height="58" rx="9" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="444" cy="365" r="14" fill="#D97706"/>
+  <text x="444" y="370" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="468" y="360" font-size="12.5" font-weight="800" fill="#0F1E36">Socratic AI Dialogue</text>
+  <text x="468" y="379" font-size="11" fill="#475569">One probe at a time — no lecture dumps</text>
+
+  <!-- Step 4 -->
+  <rect x="420" y="408" width="292" height="58" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <circle cx="444" cy="437" r="14" fill="#0D9488"/>
+  <text x="444" y="442" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">4</text>
+  <text x="468" y="432" font-size="12.5" font-weight="800" fill="#0F1E36">Concrete Mini-Artifact</text>
+  <text x="468" y="451" font-size="11" fill="#475569">Code, sketch, critique, or unguided lab</text>
+
+  <!-- Step 5 -->
+  <rect x="420" y="480" width="292" height="58" rx="9" fill="#0F1E36"/>
+  <circle cx="444" cy="509" r="14" fill="#D97706"/>
+  <text x="444" y="514" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">5</text>
+  <text x="468" y="504" font-size="12.5" font-weight="800" fill="#FFFFFF">Plain-Language Teach-Back</text>
+  <text x="468" y="523" font-size="11" fill="#CBD5E1">Explain core model in 4 clear sentences</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="736" y1="350" x2="758" y2="350" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+
+  <!-- PANEL 3: Portable Plain-Text Knowledge Vault -->
+  <g filter="url(#shadow)">
+    <rect x="764" y="130" width="304" height="440" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.40" stroke-width="1.5"/>
+    <rect x="764" y="130" width="304" height="46" rx="14" fill="#D97706"/>
+    <rect x="764" y="160" width="304" height="16" fill="#D97706"/>
+    <text x="784" y="159" font-size="13.5" font-weight="800" fill="#FFFFFF">3 · PLAIN-TEXT KNOWLEDGE VAULT</text>
+  </g>
+
+  <!-- Folder 00 -->
+  <rect x="784" y="194" width="264" height="62" rx="9" fill="#FAF8F5" stroke="#475569" stroke-opacity="0.30"/>
+  <text x="800" y="218" font-size="12.5" font-weight="800" fill="#0F1E36">00-inbox/</text>
+  <text x="800" y="238" font-size="11" fill="#475569">Daily Idea Journal &amp; raw questions</text>
+
+  <!-- Arrow down -->
+  <line x1="916" y1="258" x2="916" y2="274" stroke="#0F1E36" stroke-width="1.8" marker-end="url(#arrowNavy)"/>
+
+  <!-- Folder 01 -->
+  <rect x="784" y="278" width="264" height="62" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="800" y="302" font-size="12.5" font-weight="800" fill="#0F1E36">01-concepts/</text>
+  <text x="800" y="322" font-size="11" fill="#475569">Atomic Markdown notes in your own words</text>
+
+  <!-- Arrow down -->
+  <line x1="916" y1="342" x2="916" y2="358" stroke="#0D9488" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+
+  <!-- Folder 02 -->
+  <rect x="784" y="362" width="264" height="62" rx="9" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="800" y="386" font-size="12.5" font-weight="800" fill="#0F1E36">02-projects/</text>
+  <text x="800" y="406" font-size="11" fill="#475569">Applied labs, prototypes &amp; case studies</text>
+
+  <!-- Arrow down -->
+  <line x1="916" y1="426" x2="916" y2="442" stroke="#0F1E36" stroke-width="1.8" marker-end="url(#arrowNavy)"/>
+
+  <!-- Folder 03 + Flywheel Output -->
+  <rect x="784" y="446" width="264" height="62" rx="9" fill="#0F1E36"/>
+  <text x="800" y="470" font-size="12" font-weight="800" fill="#FBBF24">03-reviews/ → Flywheel Proof</text>
+  <text x="800" y="490" font-size="11" fill="#CBD5E1">Monthly audit &amp; public demonstration</text>
+
+  <!-- Tool-Agnostic Footer Note -->
+  <rect x="784" y="520" width="264" height="32" rx="7" fill="#FAF8F5" stroke="#0F1E36" stroke-opacity="0.14"/>
+  <text x="916" y="540" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">Portable .md · Obsidian / Notion / Git</text>
+
+  <!-- Bottom Attribution -->
+  <text x="560" y="591" text-anchor="middle" font-size="11" fill="#64748B">Cultivating Human Potential in the Age of AI · Satya Gunampalli · Appendix E Reference Sheet</text>
+</svg>

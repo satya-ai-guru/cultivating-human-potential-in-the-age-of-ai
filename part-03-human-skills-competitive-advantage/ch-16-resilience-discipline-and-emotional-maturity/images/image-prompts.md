@@ -1,0 +1,15 @@
+# Chapter 16 Editorial Image Prompts (Optional Raster Swap Archive)
+
+These editorial art-direction prompts match the book's unified Monocle / Harvard Business Review visual palette (`#0F1E36` Midnight Navy, `#0D9488` Ocean Teal, `#D97706` Warm Amber Gold, `#E05A47` Muted Coral, `#475569` Slate Gray, `#FAF8F5` Warm Cream) and can be used if raster editorial renders are later generated to supplement or replace the bespoke vector SVG/PNG illustrations.
+
+---
+
+## 1. Hero Illustration: `ch16-hero-steady-lighthouse` (`16:9` / `1280×720`)
+
+> **Prompt:** Architectural coastal editorial illustration in the style of Monocle magazine and Harvard Business Review, crisp layered geometric forms, subtle warm paper grain texture, zero text, no letters or numbers. Anchored on a deep, multi-tiered slate and basalt stone foundation rising out of rolling midnight-navy and ocean-teal storm waves with stylized white sea-foam crests, a tall octagonal warm cream-sandstone lighthouse with a muted coral accent band and domed ocean-teal copper roof stands completely calm and unshaken. Diagonal storm-rain lines fade across the dark midnight-navy left sky while a warm morning sunrise breaks along the distant right horizon. From the lighthouse's brass-and-glass lantern room, a sweeping, steady warm amber-gold beam cuts cleanly across the turbulent water toward dawn, illuminating a small midnight-navy and ocean-teal sailboat holding a disciplined course along a delicate dotted golden navigation arc toward the rising light. Cohesive color palette of deep midnight navy (`#0F1E36`), ocean teal (`#0D9488`), warm amber gold (`#D97706`), muted coral (`#E05A47`), slate gray (`#475569`), and warm cream (`#FAF8F5`). Serene, resolute, museum-grade editorial storytelling.
+
+---
+
+## 2. Concept Illustration: `ch16-concept-compounding-stones` (`16:9` / `1280×720`)
+
+> **Prompt:** Architectural landscape editorial illustration in the style of Monocle magazine and The New Yorker, clean layered geometric forms, subtle paper grain, zero text, no letters or numbers. Across a tranquil terraced hillside layered in midnight-navy, slate gray, and ocean-teal sculpted ridges rising smoothly from lower left to upper right, a winding trail of small warm amber-gold stepping stones—symbolizing quiet, sustainable daily habits—ascends patiently switchback by switchback toward a luminous warm-cream architectural sanctuary pavilion bathed in golden morning sunlight at the summit. A calm lone traveler in a warm cream coat with a muted coral scarf walks steadily upward along the middle terrace carrying a walking staff and small glowing lantern. Down in the cool twilight valley on the lower left, brief muted-coral flash-in-the-pan fireworks fizzle into thin drifting smoke trails above abandoned firework tubes—visually contrasting short-lived bursts of enthusiasm against compounding long-term endurance. Cohesive color palette of midnight navy (`#0F1E36`), ocean teal (`#0D9488`), warm amber gold (`#D97706`), muted coral (`#E05A47`), slate gray (`#475569`), and warm cream (`#FAF8F5`). Uplifting, disciplined, architectural visual metaphor.

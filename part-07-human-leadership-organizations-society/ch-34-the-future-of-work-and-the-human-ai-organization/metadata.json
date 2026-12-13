@@ -1,0 +1,86 @@
+{
+  "chapterNumber": 34,
+  "partNumber": 7,
+  "partTitle": "Human Leadership, Organizations, and Society",
+  "slug": "ch-34-the-future-of-work-and-the-human-ai-organization",
+  "title": "The Future of Work and the Human-AI Organization",
+  "subtitle": "How organizations move beyond bolted-on AI Theater to redesign around small, empowered human-agent pods, transparent human governance, workflow-embedded reskilling, new micro-entrepreneurship, and broadly shared prosperity",
+  "status": "complete",
+  "wordCount": 2753,
+  "readingTimeMinutes": 12,
+  "centralQuestion": "How can organizations, entrepreneurs, students, and workers redesign work around small, high-agency human-AI teams, transparent human oversight, and embedded lifelong reskilling so AI creates broadly shared prosperity rather than hollowing out human dignity?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "The evolution of jobs and professional roles.",
+    "Human-AI collaboration models.",
+    "The emergence of small, highly capable teams.",
+    "AI-native companies and the economics of abundance.",
+    "New forms of entrepreneurship.",
+    "Organizational redesign.",
+    "Human oversight and governance.",
+    "The importance of reskilling and lifelong learning.",
+    "Distributing the benefits of AI more equitably."
+  ],
+  "keyTakeaways": [
+    "The global workforce faces massive skill churn alongside net job creation: the World Economic Forum Future of Jobs Report 2025 projects 170M new roles vs. 92M displaced (+78M net gain) by 2030, while 39%–40% of core skills shift, 59% of workers require reskilling, 63% of employers cite skills gaps as the #1 transformation barrier, and 77% plan to upskill.",
+    "Organizational redesign—not software purchasing—is the real bottleneck: Microsoft's 2025–2026 Work Trend Index shows Frontier Firms operate on hybrid human-agent teams, yet only 19% of AI users sit in the Frontier sweet spot while 31% are misaligned; meanwhile Gallup 2026 finds 20% global engagement ($10T lost productivity) and an 8.7x AI transformation multiplier when managers actively support AI use.",
+    "Small pods and micro-entrepreneurship unlock the economics of abundance: HBS/P&G's Cybernetic Teammate study shows one AI-amplified individual matches a two-person non-AI team across silos, while Carta (36.3% solo startups), MBO Partners 2026 (74.9M U.S. independents, 5.8M six-figure), and LinkedIn Economic Graph (+60% YoY founders globally, ~70% U.S.) confirm a historic surge in small-team builders.",
+    "Reskilling succeeds only when embedded directly inside daily work: standalone corporate LMS courses finish below 30% completion, whereas workflow-embedded skills-first programs deliver 50% faster onboarding (Campus Technology / Disprz 2026)—critical for frontline and deskless roles driving highest-volume job growth through 2030.",
+    "Truly Human-AI organizations anchor speed with named human governance and Bob Chapman's 'span of care'—pairing Fei-Fei Li's reminder that AI is made by humans to serve human society with explicit ethical red lines, blameless AI post-mortems, and equitable reinvestment of productivity gains, bridging directly into Chapter 35 (Purpose)."
+  ],
+  "featuredQuote": {
+    "text": "I often tell my students not to be misled by the name 'artificial intelligence' – there is nothing artificial about it. A.I. is made by humans, intended to behave by humans and, ultimately, to impact humans' lives and human society.",
+    "author": "Fei-Fei Li",
+    "source": "Stanford Institute for Human-Centered Artificial Intelligence (HAI)"
+  },
+  "tags": [
+    "future-of-work",
+    "human-ai-organization",
+    "frontier-firm",
+    "small-capable-teams",
+    "human-agent-pods",
+    "economics-of-abundance",
+    "micro-entrepreneurship",
+    "organizational-redesign",
+    "human-oversight-governance",
+    "workflow-embedded-reskilling",
+    "lifelong-learning",
+    "shared-prosperity",
+    "span-of-care",
+    "truly-human-leadership",
+    "capability-stack-all-layers",
+    "opportunity-flywheel-full-loop"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch34-hero-human-ai-organization.png",
+      "images/ch34-concept-shared-prosperity-loom.png",
+      "images/ch34-hero-human-ai-organization.svg",
+      "images/ch34-concept-shared-prosperity-loom.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch34-legacy-pyramid-vs-human-ai-pod.svg",
+      "diagrams/ch34-human-ai-governance-reskilling-loop.svg"
+    ]
+  }
+}

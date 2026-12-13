@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="52%" stop-color="#F2EFE9"/>
+      <stop offset="100%" stop-color="#E6ECEF"/>
+    </linearGradient>
+    <linearGradient id="navySea" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1E36"/>
+      <stop offset="65%" stop-color="#152B4A"/>
+      <stop offset="100%" stop-color="#10243E"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="amberArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#0D9488" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealNodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralNodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frameClip">
+      <rect x="28" y="28" width="1224" height="664" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Editorial Paper Frame -->
+  <rect width="1280" height="720" fill="#FAF8F5"/>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Background Sky -->
+    <rect x="28" y="28" width="1224" height="664" fill="url(#skyGrad)"/>
+
+    <!-- Editorial Architectural Grid Lines (Subtle) -->
+    <g stroke="#0F1E36" stroke-opacity="0.05" stroke-width="1">
+      <line x1="220" y1="28" x2="220" y2="692"/>
+      <line x1="460" y1="28" x2="460" y2="692"/>
+      <line x1="700" y1="28" x2="700" y2="692"/>
+      <line x1="940" y1="28" x2="940" y2="692"/>
+      <line x1="28" y1="180" x2="1252" y2="180"/>
+      <line x1="28" y1="340" x2="1252" y2="340"/>
+      <line x1="28" y1="500" x2="1252" y2="500"/>
+    </g>
+
+    <!-- Distant Warm Sun Disc & Concentric Editorial Halos -->
+    <circle cx="965" cy="185" r="195" fill="url(#sunHalo)"/>
+    <circle cx="965" cy="185" r="135" fill="none" stroke="#D97706" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="965" cy="185" r="68" fill="#FDE68A" fill-opacity="0.55"/>
+    <circle cx="965" cy="185" r="44" fill="#D97706" fill-opacity="0.88"/>
+
+    <!-- Distant Horizon Ridge / Archipelago Silhouettes -->
+    <path d="M 28 488 Q 200 445 380 472 T 760 458 T 1120 440 L 1252 456 L 1252 692 L 28 692 Z" fill="#CBD5E1" fill-opacity="0.45"/>
+    <path d="M 420 492 Q 590 455 770 480 T 1140 462 L 1252 475 L 1252 692 L 420 692 Z" fill="#94A3B8" fill-opacity="0.35"/>
+
+    <!-- Midnight Navy Harbor / Sea Plane -->
+    <path d="M 28 505 C 240 492, 480 518, 760 502 C 980 490, 1140 508, 1252 496 L 1252 692 L 28 692 Z" fill="url(#navySea)"/>
+
+    <!-- Subtle Water Reflection Ripples -->
+    <g stroke="#FAF8F5" stroke-opacity="0.12" stroke-width="2" stroke-linecap="round">
+      <line x1="485" y1="548" x2="625" y2="548"/>
+      <line x1="530" y1="572" x2="710" y2="572"/>
+      <line x1="840" y1="540" x2="1040" y2="540"/>
+      <line x1="900" y1="566" x2="1080" y2="566"/>
+      <line x1="940" y1="594" x2="1010" y2="594"/>
+      <line x1="650" y1="615" x2="820" y2="615"/>
+    </g>
+    <g stroke="#D97706" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round">
+      <line x1="910" y1="526" x2="1025" y2="526"/>
+      <line x1="935" y1="552" x2="1002" y2="552"/>
+      <line x1="952" y1="578" x2="988" y2="578"/>
+    </g>
+
+    <!-- ===================================================== -->
+    <!-- CONSTELLATION ARCS: WEAK-TIE BRIDGES ACROSS HORIZON   -->
+    <!-- ===================================================== -->
+    <!-- Secondary subtle constellation lattice -->
+    <g fill="none" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.6" stroke-dasharray="4 6">
+      <path d="M 255 375 Q 485 110 740 245"/>
+      <path d="M 255 375 Q 610 190 965 185"/>
+      <path d="M 555 255 Q 760 115 965 185"/>
+      <path d="M 740 245 Q 945 140 1125 275"/>
+      <path d="M 555 255 Q 690 365 865 340"/>
+      <path d="M 865 340 Q 1015 315 1125 275"/>
+    </g>
+
+    <!-- Primary Sweeping Weak-Tie Suspension Bridges -->
+    <path d="M 255 375 C 365 205, 455 200, 555 255" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 555 255 C 630 212, 685 215, 740 245" fill="none" stroke="#0D9488" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 740 245 C 835 190, 900 185, 965 185" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 555 255 C 675 310, 770 340, 865 340" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 865 340 C 985 332, 1055 315, 1125 275" fill="none" stroke="#E05A47" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M 255 375 C 430 435, 650 405, 865 340" fill="none" stroke="url(#amberArc)" stroke-width="2.4" stroke-opacity="0.82"/>
+
+    <!-- Vertical suspension threads connecting constellation arcs to islands -->
+    <g stroke="#0F1E36" stroke-opacity="0.22" stroke-width="1.2">
+      <line x1="555" y1="255" x2="555" y2="442"/>
+      <line x1="740" y1="245" x2="740" y2="412"/>
+      <line x1="865" y1="340" x2="865" y2="468"/>
+      <line x1="1125" y1="275" x2="1125" y2="435"/>
+    </g>
+
+    <!-- ===================================================== -->
+    <!-- LEFT FOREGROUND: INNER HARBOR (STRONG TIES COURTYARD) -->
+    <!-- ===================================================== -->
+    <!-- Warm Inner Circle Glow -->
+    <circle cx="245" cy="405" r="145" fill="#D97706" fill-opacity="0.08"/>
+    <circle cx="245" cy="405" r="112" fill="none" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.8" stroke-dasharray="5 5"/>
+
+    <!-- Stepped Stone Pier & Courtyard Base -->
+    <path d="M 28 535 L 405 535 L 442 588 L 418 692 L 28 692 Z" fill="#0F1E36"/>
+    <path d="M 28 518 L 388 518 L 405 535 L 28 535 Z" fill="#FAF8F5"/>
+    <rect x="28" y="535" width="377" height="12" fill="#475569"/>
+
+    <!-- Classical Editorial Colonnade Pavilion (Home / Strong Ties) -->
+    <rect x="86" y="405" width="236" height="113" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.5"/>
+    <!-- Roof Pediment -->
+    <polygon points="72,405 204,348 336,405" fill="#0F1E36"/>
+    <polygon points="94,399 204,358 314,399" fill="#1E3A5F"/>
+    <!-- Three Arched Openings -->
+    <path d="M 110 518 L 110 452 A 22 22 0 0 1 154 452 L 154 518 Z" fill="#0F1E36"/>
+    <path d="M 182 518 L 182 444 A 22 22 0 0 1 226 444 L 226 518 Z" fill="#D97706" fill-opacity="0.22" stroke="#0F1E36" stroke-width="2"/>
+    <path d="M 254 518 L 254 452 A 22 22 0 0 1 298 452 L 298 518 Z" fill="#0F1E36"/>
+    <!-- Warm Glowing Lanterns Inside Strong-Tie Courtyard -->
+    <circle cx="132" cy="452" r="8" fill="#D97706"/>
+    <circle cx="204" cy="442" r="11" fill="#D97706"/>
+    <circle cx="204" cy="442" r="22" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="276" cy="452" r="8" fill="#D97706"/>
+
+    <!-- Stylized Human Silhouettes Conversing on Terrace -->
+    <!-- Figure 1 -->
+    <circle cx="238" cy="482" r="7.5" fill="#0F1E36"/>
+    <path d="M 227 518 C 228 498, 232 492, 238 492 C 244 492, 248 498, 249 518 Z" fill="#0F1E36"/>
+    <!-- Figure 2 (in teal cloak, gesturing toward horizon) -->
+    <circle cx="332" cy="479" r="8" fill="#0F1E36"/>
+    <path d="M 320 518 C 321 497, 326 490, 332 490 C 338 490, 343 497, 345 518 Z" fill="#0D9488"/>
+    <path d="M 339 498 L 362 487" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Figure 3 (coral accent) -->
+    <circle cx="364" cy="482" r="7.5" fill="#0F1E36"/>
+    <path d="M 353 518 C 354 498, 358 492, 364 492 C 370 492, 374 498, 375 518 Z" fill="#E05A47"/>
+
+    <!-- Primary Origin Node Above Courtyard -->
+    <circle cx="255" cy="375" r="24" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="255" cy="375" r="12" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+
+    <!-- ===================================================== -->
+    <!-- MID-DISTANCE ISLANDS: WEAK-TIE BRIDGE DESTINATIONS    -->
+    <!-- ===================================================== -->
+
+    <!-- Island 1: Open-Source Lighthouse Studio (x=555) -->
+    <g transform="translate(555, 442)">
+      <ellipse cx="0" cy="48" rx="76" ry="16" fill="#0A1526" fill-opacity="0.55"/>
+      <path d="M -68 42 Q 0 18 68 42 L 56 54 L -56 54 Z" fill="#475569"/>
+      <!-- Lighthouse Tower -->
+      <polygon points="-20,34 -13,-42 13,-42 20,34" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.2"/>
+      <rect x="-16" y="-12" width="32" height="12" fill="#0D9488"/>
+      <rect x="-18" y="10" width="36" height="10" fill="#0F1E36"/>
+      <!-- Lantern Dome -->
+      <rect x="-12" y="-58" width="24" height="16" fill="#D97706"/>
+      <path d="M -16 -58 L 0 -74 L 16 -58 Z" fill="#0F1E36"/>
+      <!-- Light Beam -->
+      <polygon points="12,-54 115,-88 115,-20 12,-46" fill="#D97706" fill-opacity="0.14"/>
+      <polygon points="-12,-54 -95,-76 -95,-28 -12,-46" fill="#0D9488" fill-opacity="0.12"/>
+    </g>
+
+    <!-- Island 2: Community Observatory Dome (x=740) -->
+    <g transform="translate(740, 412)">
+      <ellipse cx="0" cy="70" rx="84" ry="16" fill="#0A1526" fill-opacity="0.5"/>
+      <path d="M -72 64 Q 0 34 72 64 L 62 74 L -62 74 Z" fill="#334155"/>
+      <!-- Observatory Base -->
+      <rect x="-38" y="20" width="76" height="36" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2.2"/>
+      <!-- Dome -->
+      <path d="M -34 20 A 34 34 0 0 1 34 20 Z" fill="#0D9488" stroke="#0F1E36" stroke-width="2.2"/>
+      <path d="M -8 20 A 34 34 0 0 1 12 -12" fill="none" stroke="#FAF8F5" stroke-width="2.5"/>
+      <!-- Windows -->
+      <rect x="-24" y="30" width="12" height="16" rx="2" fill="#0F1E36"/>
+      <rect x="-6" y="30" width="12" height="16" rx="2" fill="#D97706"/>
+      <rect x="12" y="30" width="12" height="16" rx="2" fill="#0F1E36"/>
+    </g>
+
+    <!-- Island 3: Builder Workshop & Sailboat Dock (x=865) -->
+    <g transform="translate(865, 472)">
+      <path d="M -62 28 Q 0 8 62 28 L 52 38 L -52 38 Z" fill="#475569"/>
+      <rect x="-34" y="-8" width="44" height="32" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+      <polygon points="-38,-8 -12,-28 14,-8" fill="#E05A47"/>
+      <rect x="12" y="2" width="24" height="22" fill="#0F1E36"/>
+      <rect x="-24" y="2" width="14" height="14" fill="#0D9488"/>
+      <rect x="-4" y="2" width="10" height="14" fill="#D97706"/>
+    </g>
+
+    <!-- Island 4: Distant Horizon Creative Citadel (x=1125) -->
+    <g transform="translate(1125, 435)">
+      <path d="M -82 54 Q 0 16 82 54 L 74 66 L -74 66 Z" fill="#1E293B"/>
+      <rect x="-46" y="-10" width="28" height="54" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+      <rect x="-14" y="-36" width="32" height="80" fill="#0F1E36"/>
+      <rect x="22" y="4" width="28" height="40" fill="#FAF8F5" stroke="#0F1E36" stroke-width="2"/>
+      <!-- Glowing Windows -->
+      <rect x="-4" y="-22" width="12" height="12" fill="#D97706"/>
+      <rect x="-4" y="-2" width="12" height="12" fill="#0D9488"/>
+      <rect x="-4" y="18" width="12" height="12" fill="#D97706"/>
+      <rect x="-38" y="4" width="12" height="12" fill="#E05A47"/>
+      <rect x="30" y="16" width="12" height="12" fill="#0D9488"/>
+      <!-- Roof Spire -->
+      <polygon points="-14,-36 2,-56 18,-36" fill="#D97706"/>
+    </g>
+
+    <!-- Minimalist Geometric Sailboat Crossing the Bridge Channel -->
+    <g transform="translate(658, 558)">
+      <polygon points="-24,0 28,0 18,12 -16,12" fill="#FAF8F5"/>
+      <polygon points="0,-4 0,-42 22,-4" fill="#E05A47"/>
+      <polygon points="-4,-4 -4,-32 -18,-4" fill="#0D9488"/>
+    </g>
+
+    <!-- ===================================================== -->
+    <!-- LUMINOUS BRIDGE NODES (WEAK TIES SWEET SPOT)          -->
+    <!-- ===================================================== -->
+    <!-- Node 1 (x=555, y=255) - Moderately Weak Bridge Tie -->
+    <circle cx="555" cy="255" r="36" fill="url(#tealNodeGlow)"/>
+    <circle cx="555" cy="255" r="18" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="555" cy="255" r="10.5" fill="#0D9488" stroke="#FAF8F5" stroke-width="3"/>
+
+    <!-- Node 2 (x=740, y=245) -->
+    <circle cx="740" cy="245" r="32" fill="url(#tealNodeGlow)"/>
+    <circle cx="740" cy="245" r="9.5" fill="#0F1E36" stroke="#FAF8F5" stroke-width="3"/>
+    <circle cx="740" cy="245" r="4" fill="#0D9488"/>
+
+    <!-- Node 3 (x=865, y=340) -->
+    <circle cx="865" cy="340" r="32" fill="url(#coralNodeGlow)"/>
+    <circle cx="865" cy="340" r="9.5" fill="#E05A47" stroke="#FAF8F5" stroke-width="3"/>
+
+    <!-- Node 4 (x=1125, y=275) -->
+    <circle cx="1125" cy="275" r="36" fill="url(#sunHalo)"/>
+    <circle cx="1125" cy="275" r="16" fill="none" stroke="#D97706" stroke-width="1.8"/>
+    <circle cx="1125" cy="275" r="9.5" fill="#D97706" stroke="#FAF8F5" stroke-width="3"/>
+
+    <!-- Smaller Constellation Satellite Nodes (Peer Ecosystems) -->
+    <g>
+      <circle cx="415" cy="222" r="5" fill="#0D9488" stroke="#FAF8F5" stroke-width="1.8"/>
+      <circle cx="645" cy="186" r="5.5" fill="#D97706" stroke="#FAF8F5" stroke-width="1.8"/>
+      <circle cx="842" cy="176" r="5" fill="#0D9488" stroke="#FAF8F5" stroke-width="1.8"/>
+      <circle cx="1040" cy="228" r="5.5" fill="#E05A47" stroke="#FAF8F5" stroke-width="1.8"/>
+      <circle cx="485" cy="368" r="4.5" fill="#0F1E36" stroke="#FAF8F5" stroke-width="1.6"/>
+      <circle cx="678" cy="378" r="4.5" fill="#D97706" stroke="#FAF8F5" stroke-width="1.6"/>
+    </g>
+
+    <!-- Stylized Geometric Birds Flying Across Horizon -->
+    <g fill="none" stroke="#0F1E36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+      <path d="M 380 142 Q 388 134 396 142 Q 404 134 412 142"/>
+      <path d="M 426 126 Q 432 120 438 126 Q 444 120 450 126"/>
+      <path d="M 810 112 Q 817 105 824 112 Q 831 105 838 112"/>
+    </g>
+
+    <!-- Editorial Accent Corner Bars -->
+    <rect x="52" y="52" width="44" height="5" rx="2.5" fill="#0D9488"/>
+    <rect x="104" y="52" width="18" height="5" rx="2.5" fill="#D97706"/>
+    <rect x="130" y="52" width="10" height="5" rx="2.5" fill="#E05A47"/>
+  </g>
+
+  <!-- Crisp Editorial Hairline Border -->
+  <rect x="28" y="28" width="1224" height="664" rx="18" fill="none" stroke="#0F1E36" stroke-opacity="0.18" stroke-width="2"/>
+</svg>

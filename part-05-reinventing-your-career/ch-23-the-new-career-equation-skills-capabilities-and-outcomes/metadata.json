@@ -1,0 +1,84 @@
+{
+  "chapterNumber": 23,
+  "partNumber": 5,
+  "partTitle": "Reinventing Your Career in the Age of AI",
+  "slug": "ch-23-the-new-career-equation-skills-capabilities-and-outcomes",
+  "title": "The New Career Equation: Skills, Capabilities, and Outcomes",
+  "subtitle": "Why static job titles drown in a sea of 291 applicants—and how combining deep domain craft, AI-amplified T-shaped breadth, and verifiable outcomes unlocks a 15.9x skills-first career advantage",
+  "status": "complete",
+  "wordCount": 2607,
+  "readingTimeMinutes": 11,
+  "centralQuestion": "As job titles lose signal in an AI-saturated hiring market, how do you combine deep domain expertise, transferable human skills, and AI amplification into an unmistakable, outcome-anchored professional value proposition that travels across organizational boundaries?",
+  "capabilityStackLayers": [
+    "Level 1: AI Literacy",
+    "Level 2: AI Orchestration",
+    "Level 3: Cognitive Depth",
+    "Level 4: Human Judgment",
+    "Level 5: Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "outlineTopics": [
+    "Why job titles are becoming less informative.",
+    "Skills versus capabilities versus outcomes.",
+    "The difference between experience and demonstrated expertise.",
+    "Understanding transferable skills.",
+    "Building a T-shaped or multidisciplinary professional profile.",
+    "Combining domain expertise with AI capabilities.",
+    "Developing a unique professional value proposition.",
+    "Becoming valuable across organizational boundaries.",
+    "Positioning yourself around outcomes rather than responsibilities."
+  ],
+  "keyTakeaways": [
+    "Static job titles are collapsing as market signal: Ashby's 2026 Recruiter Productivity Report (109M applications across 247,000 jobs) shows applications per hire tripled from ~100 in 2021 to 291 in 2026 while interview rates fell to 3.6%–4.7%, echoing LinkedIn CEO Dan Shapero's warning of 'a sea of applicants' sending 30% more applications.",
+    "Skills-first positioning dramatically widens opportunity: LinkedIn's Economic Graph (2025–2026) finds filtering by skills rather than prior titles expands the eligible U.S. talent pool 15.9x, while 90% of leaders organize around task-specific skills, 75% prize human adaptability, 70% of entry-level hiring is skills-based (NACE 2026), and 48% expect skills assessments through 2030 (WEF 2025).",
+    "Separate skills (raw building blocks), capabilities (domain context × AI orchestration × human judgment), and outcomes (verifiable changes)—and escape Andy Hargadon's passive-tenure trap ('one year of experience repeated twenty times') through inspectable demonstrated expertise.",
+    "Grow the top of your T without sawing off the stem: honor Tim Brown's empathy-rooted T-shaped framework and Ruth Bridgstock's key-shaped multidisciplinary profile by letting AI expand horizontal cross-boundary fluency while guarding deep vertical craft and failure-mode judgment.",
+    "Anchor your career in a portable Unique Professional Value Proposition built around measurable outcomes across organizational boundaries—opening Part V from Chapter 22's Personal AI Operating System and setting up multi-stage reinvention in Chapter 24."
+  ],
+  "featuredQuote": {
+    "text": "The conundrum is that no single specialization is likely to be sufficient to support productivity over long working careers.",
+    "author": "Lynda Gratton & Andrew Scott",
+    "source": "The 100-Year Life"
+  },
+  "tags": [
+    "new-career-equation",
+    "skills-capabilities-outcomes",
+    "skills-based-hiring",
+    "demonstrated-expertise",
+    "transferable-skills",
+    "t-shaped-professional",
+    "key-shaped-profile",
+    "domain-plus-ai",
+    "professional-value-proposition",
+    "cross-boundary-leadership",
+    "outcome-positioning",
+    "part-5-opening",
+    "capability-stack-full",
+    "opportunity-flywheel-full"
+  ],
+  "assets": {
+    "narrative": "chapter.md",
+    "research": "research-and-evidence.md",
+    "diagramsDoc": "diagrams.md",
+    "toolkit": "career-and-student-toolkit.md",
+    "outline": "outline.md",
+    "images": [
+      "images/ch23-hero-new-career-equation.png",
+      "images/ch23-concept-t-shaped-amplifier.png",
+      "images/ch23-hero-new-career-equation.svg",
+      "images/ch23-concept-t-shaped-amplifier.svg",
+      "images/image-prompts.md"
+    ],
+    "svgDiagrams": [
+      "diagrams/ch23-skills-capabilities-outcomes-equation.svg",
+      "diagrams/ch23-t-shaped-key-profile-ai.svg"
+    ]
+  }
+}

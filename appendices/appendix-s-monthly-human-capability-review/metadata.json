@@ -1,0 +1,35 @@
+{
+  "letter": "S",
+  "slug": "appendix-s-monthly-human-capability-review",
+  "title": "Monthly Human Capability Review",
+  "status": "complete",
+  "wordCount": 1186,
+  "estimatedMinutes": 60,
+  "linkedChapters": [12, 35, 36, 38],
+  "targetAudiences": [
+    "College Students",
+    "Job Seekers & Career Switchers",
+    "Experienced Professionals"
+  ],
+  "capabilityStackLayers": [
+    "L1 AI Literacy",
+    "L2 AI Orchestration",
+    "L3 Cognitive Depth",
+    "L4 Human Judgment",
+    "L5 Vision & Purpose"
+  ],
+  "flywheelStages": [
+    "1. Learn Deeply",
+    "2. Think Critically",
+    "3. Build",
+    "4. Demonstrate",
+    "5. Connect",
+    "6. Create Opportunities"
+  ],
+  "interactiveToolType": "monthly-capability-review-calibrator",
+  "assets": {
+    "guide": "appendix.md",
+    "outline": "outline.md",
+    "diagram": "diagram.svg"
+  }
+}

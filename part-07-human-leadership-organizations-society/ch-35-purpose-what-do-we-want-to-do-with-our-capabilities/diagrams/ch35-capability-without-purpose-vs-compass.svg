@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <defs>
+    <style>
+      .title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+      .subtitle { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; fill: #475569; }
+      .col-head { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #FAF8F5; }
+      .col-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; fill: #E2E8F0; }
+      .card-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #0F1E36; }
+      .card-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 400; fill: #475569; }
+      .badge { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.6px; }
+      .footer-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; fill: #FAF8F5; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1120" height="620" fill="#FAF8F5"/>
+  <rect x="14" y="14" width="1092" height="592" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Section -->
+  <text x="560" y="52" text-anchor="middle" class="title" font-size="24">Capability Is an Engine — Purpose Is the Compass</text>
+  <text x="560" y="76" text-anchor="middle" class="subtitle" font-size="13.5">Why Level 5 (Vision &amp; Purpose) completes The Human-AI Capability Stack and turns speed into human dignity</text>
+  <line x1="120" y1="90" x2="1000" y2="90" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- LEFT PANEL: Amplified Capability Without Purpose -->
+  <g transform="translate(36, 108)">
+    <rect x="0" y="0" width="444" height="432" rx="12" fill="#FFFFFF" stroke="#E05A47" stroke-width="2"/>
+    <!-- Left Panel Header -->
+    <path d="M0 12 Q0 0 12 0 L432 0 Q444 0 444 12 L444 64 L0 64 Z" fill="#475569"/>
+    <rect x="16" y="14" width="152" height="20" rx="10" fill="#E05A47"/>
+    <text x="92" y="28" text-anchor="middle" class="badge" font-size="10.2" fill="#FAF8F5">UNANCHORED ENGINE</text>
+    <text x="16" y="53" class="col-head" font-size="17">Amplified Capability Without Purpose</text>
+
+    <!-- Left Card 1 -->
+    <g transform="translate(18, 78)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#E05A47"/>
+      <text x="20" y="25" class="card-title" font-size="14">1. Hyper-Speed Without Direction</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">AI accelerates output, yet chases hollow prestige, vanity</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">titles, and short-term status rather than lasting value.</text>
+    </g>
+
+    <!-- Left Card 2 -->
+    <g transform="translate(18, 164)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#E05A47"/>
+      <text x="20" y="25" class="card-title" font-size="14">2. Empty Optimization &amp; Busywork</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">Automates shallow tasks and synthetic volume while</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">leaving urgent human, civic, and educational needs untouched.</text>
+    </g>
+
+    <!-- Left Card 3 -->
+    <g transform="translate(18, 250)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#E05A47"/>
+      <text x="20" y="25" class="card-title" font-size="14">3. Isolated Individual Scorecards</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">Measures success narrowly by compensation or credentials</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">alone—treating people as instruments rather than lives.</text>
+    </g>
+
+    <!-- Left Card 4: Evidence Anchor -->
+    <g transform="translate(18, 336)">
+      <rect x="0" y="0" width="408" height="80" rx="8" fill="#0F1E36"/>
+      <text x="20" y="24" class="badge" font-size="10.8" fill="#E05A47">THE GLOBAL MEANING CRISIS (GALLUP 2026)</text>
+      <text x="20" y="47" class="col-head" font-size="14">Only 20% engaged at work  ·  34% thriving in life</text>
+      <text x="20" y="67" class="col-sub" font-size="11.5">High productivity tools alone cannot cure a deficit of meaning.</text>
+    </g>
+  </g>
+
+  <!-- CENTER PIVOT: LEVEL 5 COMPASS BRIDGE -->
+  <g transform="translate(480, 108)">
+    <!-- Vertical Dashed Spine -->
+    <line x1="80" y1="32" x2="80" y2="400" stroke="#D97706" stroke-width="2" stroke-dasharray="5 5"/>
+    <!-- Left-to-Right Transition Arrows -->
+    <line x1="4" y1="216" x2="150" y2="216" stroke="#0D9488" stroke-width="3"/>
+    <polygon points="156,216 144,209 144,223" fill="#0D9488"/>
+
+    <!-- Central Compass Medallion -->
+    <circle cx="80" cy="216" r="56" fill="#0F1E36" stroke="#D97706" stroke-width="3.5"/>
+    <circle cx="80" cy="216" r="46" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Small Compass Needle Icon -->
+    <polygon points="80,174 86,192 80,196 74,192" fill="#D97706"/>
+    <text x="80" y="213" text-anchor="middle" class="badge" font-size="12" fill="#F59E0B">LEVEL 5</text>
+    <text x="80" y="230" text-anchor="middle" class="col-head" font-size="12.5">PURPOSE</text>
+    <text x="80" y="246" text-anchor="middle" class="col-sub" font-size="10.5">COMPASS</text>
+
+    <!-- Upper & Lower Formula Pills -->
+    <rect x="14" y="86" width="132" height="44" rx="8" fill="#FAF8F5" stroke="#D97706" stroke-width="1.5"/>
+    <text x="80" y="105" text-anchor="middle" class="card-title" font-size="11">AI = Multiplier</text>
+    <text x="80" y="121" text-anchor="middle" class="card-body" font-size="10.5">Amplifies your aim</text>
+
+    <rect x="14" y="302" width="132" height="44" rx="8" fill="#FAF8F5" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="80" y="321" text-anchor="middle" class="card-title" font-size="11">Purpose = Direction</text>
+    <text x="80" y="337" text-anchor="middle" class="card-body" font-size="10.5">Anchors human dignity</text>
+  </g>
+
+  <!-- RIGHT PANEL: Purpose-Anchored Capability -->
+  <g transform="translate(640, 108)">
+    <rect x="0" y="0" width="444" height="432" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <!-- Right Panel Header -->
+    <path d="M0 12 Q0 0 12 0 L432 0 Q444 0 444 12 L444 64 L0 64 Z" fill="#0F1E36"/>
+    <rect x="16" y="14" width="160" height="20" rx="10" fill="#0D9488"/>
+    <text x="96" y="28" text-anchor="middle" class="badge" font-size="10.2" fill="#FAF8F5">HUMAN-CENTERED AIM</text>
+    <text x="16" y="53" class="col-head" font-size="17">Purpose-Anchored Capability</text>
+
+    <!-- Right Card 1 -->
+    <g transform="translate(18, 78)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#0D9488"/>
+      <text x="20" y="25" class="card-title" font-size="14">1. Clarified Personal Values</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">Non-negotiable dignity, curiosity, and ethical stewardship</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">guide which projects you build—and which you refuse.</text>
+    </g>
+
+    <!-- Right Card 2 -->
+    <g transform="translate(18, 164)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#D97706"/>
+      <text x="20" y="25" class="card-title" font-size="14">2. Meaningful Problems Worth Solving</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">Points L1–L4 skills toward real pain points in healthcare,</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">learning access, civic trust, and local community resilience.</text>
+    </g>
+
+    <!-- Right Card 3 -->
+    <g transform="translate(18, 250)">
+      <rect x="0" y="0" width="408" height="74" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+      <rect x="0" y="0" width="6" height="74" rx="3" fill="#0D9488"/>
+      <text x="20" y="25" class="card-title" font-size="14">3. Technology Serving Humanity</text>
+      <text x="20" y="45" class="card-body" font-size="12.2">Bridges opportunity gaps (only 40% primary / 50% lower-sec</text>
+      <text x="20" y="62" class="card-body" font-size="12.2">schools online — UNESCO 2026) and lifts 59% upskilling (WEF).</text>
+    </g>
+
+    <!-- Right Card 4: Impact Scorecard Anchor -->
+    <g transform="translate(18, 336)">
+      <rect x="0" y="0" width="408" height="80" rx="8" fill="#0D9488"/>
+      <text x="18" y="23" class="badge" font-size="10.8" fill="#FEF3C7">THE IMPACT SCORECARD (BOB CHAPMAN)</text>
+      <text x="18" y="45" class="col-head" font-size="11.6">"Always measure success by the way you touch the lives of people."</text>
+      <text x="18" y="66" class="col-sub" font-size="11.4" fill="#F0FDFA">Giver ethos (Adam Grant) · Mentorship (86% vital, AARP 2026)</text>
+    </g>
+  </g>
+
+  <!-- Footer Synthesis Bar -->
+  <g transform="translate(36, 554)">
+    <rect x="0" y="0" width="1048" height="40" rx="8" fill="#0F1E36"/>
+    <text x="524" y="25" text-anchor="middle" class="footer-txt" font-size="12.5">
+      Capability Stack: L1 AI Literacy → L2 Orchestration → L3 Cognitive Depth → L4 Judgment → L5 Vision &amp; Purpose  |  Opportunity Flywheel: Create Opportunities for Others
+    </text>
+  </g>
+</svg>
